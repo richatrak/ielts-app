@@ -1,0 +1,1199 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "title": "Practice Test — Museum & Heritage",
+  "targetBand": "9",
+  "promptVersion": "1.0",
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A visitor telephones the National Maritime Museum to book a group visit and a guided tour",
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Group Visit — Booking Form",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Caller's surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Whitfield"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "The caller spells his surname W-H-I-T-F-I-E-L-D, i.e. Whitfield."
+            },
+            {
+              "number": 2,
+              "prompt": "Organisation: ______ College",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Kelvin"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "The group is from Kelvin College."
+            },
+            {
+              "number": 3,
+              "prompt": "Number in group: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "28",
+                "twenty-eight"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "The initial estimate of thirty-two is corrected to a final figure of twenty-eight."
+            },
+            {
+              "number": 4,
+              "prompt": "Day of visit: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Thursday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "Wednesday is ruled out by a lecture, so they choose Thursday."
+            },
+            {
+              "number": 5,
+              "prompt": "Chosen tour theme: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "navigation"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s020"
+              ],
+              "explanation": "They pick the navigation tour over trade routes and shipbuilding."
+            },
+            {
+              "number": 6,
+              "prompt": "Cost per person: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "6",
+                "six"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "The standard eight pounds drops to six pounds for an educational group."
+            },
+            {
+              "number": 7,
+              "prompt": "Concession applies because group are all ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "students"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s025"
+              ],
+              "explanation": "The discount is automatic because everyone counts as students."
+            },
+            {
+              "number": 8,
+              "prompt": "Access requirement: ______ access needed",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "wheelchair"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s027"
+              ],
+              "explanation": "One member uses a wheelchair, so step-free wheelchair access is flagged."
+            },
+            {
+              "number": 9,
+              "prompt": "Group meets in the main ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "foyer"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s029"
+              ],
+              "explanation": "Tour groups assemble in the main foyer, not the café."
+            },
+            {
+              "number": 10,
+              "prompt": "Confirm final numbers ______ days before",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "7",
+                "seven"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s031"
+              ],
+              "explanation": "Numbers must be confirmed seven days before the visit, not five."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Bookings officer",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Caller",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, you've reached the bookings office at the National Maritime Museum. My name's Diane, and I look after group reservations. How can I help you today?"
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Morning. I'm hoping to arrange a group visit for a class I teach, and I'd also like to add a guided tour if there's one available."
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Of course, I can set all of that up for you over the phone. Let me just open a fresh booking form on the system. Could I start by taking your name, please?"
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Yes, it's Tom Whitfield."
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Would you mind spelling the surname for me? People tend to guess it wrongly, and I'd rather get it right first time."
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Not at all. It's Whitfield — W-H-I-T-F-I-E-L-D."
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Lovely, thank you. And are you booking on behalf of a school, a company, or perhaps a private club?"
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "It's for a college, actually. We're all from Kelvin College, which is the sixth-form place over on the east side of the city."
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Right, I'll record the organisation as Kelvin, and I'll add the full title in the notes. That way the guide knows who they're welcoming."
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "Perfect, thank you."
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "Now, roughly how many people should I put down for the group? I only need an approximate figure at this stage."
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Well, at first I thought it would be around thirty-two, but a handful of students have since dropped out, so the final number is twenty-eight."
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "So twenty-eight altogether. I'll pencil that in, and you can always confirm nearer the date if it shifts again."
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "That works nicely."
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "Which day were you hoping to visit? I should mention that we're closed to the public every Monday for maintenance, so that day is out, I'm afraid."
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "We were torn between Wednesday and Thursday, but the students have a compulsory lecture on Wednesday morning, so let's make it Thursday."
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "Thursday it is. And would you prefer a morning or an afternoon slot for the tour itself?"
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "The morning would suit us far better — shall we say a ten o'clock start?"
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Ten o'clock is free, so I'll hold that for you. Now, our guided tours come in several themes. There's one on trade routes, another on shipbuilding, and a very popular one on navigation."
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "The students are studying the great explorers this term, so the tour on navigation would suit our syllabus best of all."
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "An excellent choice. The navigation tour is led by one of our retired sea captains, and the students always find his stories memorable."
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "That sounds brilliant. Could you tell me what it costs, so I can let the finance office know?"
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "For a standard adult ticket it would normally be eight pounds, but for a booked educational group like yours the rate drops to six pounds per person."
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Six pounds each is very reasonable indeed."
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "It is. And because everyone in your party counts as students, the concession is applied automatically — there's no extra form for you to complete."
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "Good to know. There is one more thing I ought to mention — one member of our group uses a wheelchair, so I wanted to check about access before we come."
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "Absolutely no problem at all. I'll flag on the booking that you need step-free wheelchair access, and we'll reserve the lift so your group isn't kept waiting."
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "B",
+          "text": "Thank you, that's a real relief to hear."
+        },
+        {
+          "id": "p1_s029",
+          "speaker": "A",
+          "text": "Now, on the day, where should everyone gather? Some groups like to meet in the café first, but for guided tours we ask the whole party to assemble in the main foyer, just inside the entrance."
+        },
+        {
+          "id": "p1_s030",
+          "speaker": "B",
+          "text": "The foyer — understood. I'll tell them to head straight there rather than wandering off."
+        },
+        {
+          "id": "p1_s031",
+          "speaker": "A",
+          "text": "One final thing: I'll need you to confirm the final numbers seven days before the visit, so the guide knows exactly how many to expect and can prepare enough handouts."
+        },
+        {
+          "id": "p1_s032",
+          "speaker": "B",
+          "text": "I'd assumed it might be five days, but seven is absolutely fine — I'll email the office the week beforehand with a firm total."
+        },
+        {
+          "id": "p1_s033",
+          "speaker": "A",
+          "text": "That's everything I need. I'll send a confirmation to your inbox this afternoon, and we very much look forward to seeing your class."
+        },
+        {
+          "id": "p1_s034",
+          "speaker": "B",
+          "text": "Thank you so much for your help, Diane. I'll be in touch. Goodbye for now."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A museum guide gives an introductory talk to visitors at a maritime museum",
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The museum building was originally",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a dockside warehouse."
+                },
+                {
+                  "key": "B",
+                  "text": "the town's customs house."
+                },
+                {
+                  "key": "C",
+                  "text": "a naval hospital."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "The warehouse idea is dismissed as a common assumption; it was actually the customs house."
+            },
+            {
+              "number": 12,
+              "prompt": "According to the guide, the museum's most valuable item is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a carved figurehead."
+                },
+                {
+                  "key": "B",
+                  "text": "a collection of charts."
+                },
+                {
+                  "key": "C",
+                  "text": "a bronze ship's bell."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The figurehead and bell are distractors; the true treasure is the collection of hand-drawn charts."
+            },
+            {
+              "number": 13,
+              "prompt": "Photography in the museum is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "not permitted anywhere."
+                },
+                {
+                  "key": "B",
+                  "text": "allowed without flash."
+                },
+                {
+                  "key": "C",
+                  "text": "allowed only in the courtyard."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "Pictures are fine throughout provided the flash is off; the courtyard-only rule is described as an old one."
+            },
+            {
+              "number": 14,
+              "prompt": "The guide recommends that visitors start their tour",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "on the top floor."
+                },
+                {
+                  "key": "B",
+                  "text": "in the courtyard."
+                },
+                {
+                  "key": "C",
+                  "text": "in the shipwreck room."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "She advises taking the lift to the top floor and working downwards to follow the chronology."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "matching",
+          "instruction": "What does the guide say about each area of the museum? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "is temporarily closed for refurbishment"
+            },
+            {
+              "key": "B",
+              "text": "has recently been expanded"
+            },
+            {
+              "key": "C",
+              "text": "is best for younger visitors"
+            },
+            {
+              "key": "D",
+              "text": "offers the finest view"
+            },
+            {
+              "key": "E",
+              "text": "displays items recovered from the seabed"
+            },
+            {
+              "key": "F",
+              "text": "sells reproduction charts"
+            }
+          ],
+          "items": [
+            {
+              "number": 15,
+              "prompt": "the Trade gallery",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "It has reopened almost twice its former size, i.e. recently expanded."
+            },
+            {
+              "number": 16,
+              "prompt": "the Exploration gallery",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "It is temporarily closed for refurbishment while the ceiling is repaired."
+            },
+            {
+              "number": 17,
+              "prompt": "the Shipwreck room",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "Almost everything in it was recovered from the seabed by divers."
+            },
+            {
+              "number": 18,
+              "prompt": "the Children's deck",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "The hands-on space is described as the best area for younger visitors."
+            },
+            {
+              "number": 19,
+              "prompt": "the Rooftop terrace",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "On a clear day it offers the finest view in the city."
+            },
+            {
+              "number": 20,
+              "prompt": "the museum shop",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "It sells reproduction charts printed from the archive."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Museum guide",
+          "voice": "en-NZ-MollyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Good afternoon, everyone, and a very warm welcome to the Harbourside Maritime Museum. Before I let you loose among the exhibits, let me give you a quick orientation so you make the most of your visit."
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "People often ask about the building itself, because it clearly wasn't designed as a museum. A common assumption is that it started life as a dockside warehouse, but in fact this handsome stone structure was originally the town's customs house, where duties on imported goods were collected for well over a century."
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "That heritage is part of why the floors creak so wonderfully, so do forgive the odd groan underfoot as you walk around. When trade shifted to the deeper docks downriver in the eighteen-nineties, the building fell empty for decades before a local society rescued it and turned it into the museum you see today."
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "You'll notice the enormous iron weighing scales still bolted to the wall by the door; those are original, and they were once used to check the weight of every barrel and crate that came ashore. We've deliberately left them in place rather than tidying them away, because they tell you so much about what this room was for."
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Now, visitors frequently want to know what our single most valuable possession is. You might expect me to point to the enormous carved figurehead in the stairwell, or the great bronze ship's bell that everyone photographs. Both are wonderful, but our curators will tell you that the true treasure is our collection of hand-drawn charts, some of them the only surviving copies in the world."
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "A quick word on photography, because the rules here surprise some people. You are very welcome to take pictures throughout the galleries; the only condition is that you switch your flash off, since the light damages the older inks and pigments. So it's photography without flash, not confined to the courtyard as it used to be."
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "As for where to begin, I'd strongly advise you to take the lift straight to the top floor and then work your way gradually downwards. The exhibits are arranged chronologically from the top down, so starting at the top means you'll follow the story in the right order rather than backwards."
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "Let me now run through the individual galleries so you know what to expect in each, and I'll mention a couple that have changed recently."
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "On the fourth floor you'll find the Trade gallery. It has just reopened after a major project, and it's now almost twice the size it was last year, with a whole new section on the spice routes. In short, it has been recently expanded, so it's well worth lingering there."
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "Next door is the Exploration gallery, which I'm afraid is the one disappointment today. It's temporarily closed for refurbishment while the ceiling is repaired, so you won't be able to go in, but it should reopen in the spring."
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "Down on the second floor is the Shipwreck room, which is many people's favourite. Almost everything in there was recovered from the seabed by divers — coins, cannon, even a captain's pocket watch, all brought up from wrecks along this stretch of coast."
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "On the first floor we have the Children's deck. It's a hands-on space with ropes to tie, a wheel to steer and dressing-up costumes, so it's easily the best area for younger visitors, and parents can sit and enjoy a coffee while the little ones play."
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "If the weather holds, don't miss the Rooftop terrace. It's not really an exhibit as such, but on a clear day it offers the finest view in the whole city — you can see right across the harbour to the lighthouse and the hills beyond."
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "And finally, on your way out, do call in at the museum shop by the entrance. Alongside the usual postcards and pencils, it sells beautiful reproduction charts printed from our own archive — they make a lovely and rather unusual souvenir."
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "That's the tour in a nutshell. The toilets are on every floor, the café is on the ground floor next to the shop, and I'll be wandering about if you have any questions. Do enjoy yourselves, and take your time."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan a fieldwork report on a heritage site",
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The heritage site the students finally chose is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a Roman fort."
+                },
+                {
+                  "key": "B",
+                  "text": "a medieval abbey."
+                },
+                {
+                  "key": "C",
+                  "text": "a Victorian mill."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s003"
+              ],
+              "explanation": "The fort and mill are rejected alternatives; they settle on the medieval abbey."
+            },
+            {
+              "number": 22,
+              "prompt": "Their main research method will be",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a visitor survey."
+                },
+                {
+                  "key": "B",
+                  "text": "soil sampling."
+                },
+                {
+                  "key": "C",
+                  "text": "photographic recording."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "The survey and soil sampling are considered then dropped in favour of photographic recording."
+            },
+            {
+              "number": 23,
+              "prompt": "The tutor is most concerned about",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the cost."
+                },
+                {
+                  "key": "B",
+                  "text": "access permissions."
+                },
+                {
+                  "key": "C",
+                  "text": "the weather."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "He dismisses cost and weather; his real worry is gaining access permissions to private land."
+            },
+            {
+              "number": 24,
+              "prompt": "They decide to present their findings as",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a poster."
+                },
+                {
+                  "key": "B",
+                  "text": "a written report."
+                },
+                {
+                  "key": "C",
+                  "text": "an oral presentation."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "A written report and oral presentation are proposed, but they opt for a poster to suit their visual evidence."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who will do each task, or what is its status? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Priya will do it"
+            },
+            {
+              "key": "B",
+              "text": "Daniel will do it"
+            },
+            {
+              "key": "C",
+              "text": "both students will share it"
+            },
+            {
+              "key": "D",
+              "text": "it is already completed"
+            },
+            {
+              "key": "E",
+              "text": "it will be postponed"
+            },
+            {
+              "key": "F",
+              "text": "the tutor will arrange it"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "contacting the heritage trust",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "The tutor offers to arrange the permission through the department himself."
+            },
+            {
+              "number": 26,
+              "prompt": "drawing the site plan",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "Priya, the most confident with the software, will produce the site plan."
+            },
+            {
+              "number": 27,
+              "prompt": "the risk assessment",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s021"
+              ],
+              "explanation": "It was submitted last week and signed off, so it is already completed."
+            },
+            {
+              "number": 28,
+              "prompt": "the background reading",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s023"
+              ],
+              "explanation": "The tutor asks the two students to share the reading between them."
+            },
+            {
+              "number": 29,
+              "prompt": "booking the transport",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s025"
+              ],
+              "explanation": "Daniel volunteers to book the minibus, having done it before."
+            },
+            {
+              "number": 30,
+              "prompt": "editing the photographs",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s027",
+                "p3_s028"
+              ],
+              "explanation": "Photo editing is postponed until after the visit, once the pictures exist."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-RyanNeural"
+        },
+        {
+          "id": "B",
+          "role": "Priya",
+          "voice": "en-AU-NatashaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Daniel",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, Priya, Daniel — thanks for coming in. Let's firm up the plan for your heritage fieldwork report before you head out to the site. Remind me which site you finally settled on?"
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We went back and forth quite a bit. We nearly chose the Roman fort up on the ridge, and Daniel was keen on the old Victorian mill by the canal for a while."
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "C",
+          "text": "But in the end we decided the medieval abbey gives us the richest material — there's masonry from several periods, and the ruins are extensive enough to keep us busy."
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "A",
+          "text": "The abbey's a sound choice; there's a lot to get your teeth into there. Now, how are you planning to gather your evidence on site?"
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "B",
+          "text": "We talked about running a visitor survey at first, to capture how the public experience the ruins."
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "C",
+          "text": "And we briefly considered taking soil samples near the foundations, but neither of us is trained for that, and it felt like a distraction from the architecture."
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "B",
+          "text": "So we've agreed our main method will be systematic photographic recording — documenting every wall and archway in a consistent, labelled sequence."
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "A",
+          "text": "Good, photographic recording is exactly right for a structure like that, and it gives you a permanent dataset to analyse afterwards. What's worrying me a little, though, is something more practical."
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "C",
+          "text": "Is it the cost? We did wonder whether the camera hire would blow the budget."
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "A",
+          "text": "No, the budget's fine, and honestly the weather is the least of your concerns for a one-day trip. My real worry is access permissions — the abbey is on private land held in trust, and you simply can't turn up unannounced."
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "B",
+          "text": "Ah, that hadn't occurred to us. We assumed it was open to the public like the other ruins."
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "A",
+          "text": "It isn't, so that's the thing we most need to sort out. Now let's decide how you'll present the finished work."
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "C",
+          "text": "I rather liked the idea of a full written report, and Priya suggested an oral presentation to the seminar group."
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "B",
+          "text": "But given how visual our evidence is, we think a large poster showing the photographs alongside annotated plans will communicate our findings far more effectively."
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "I agree — a poster plays to the strengths of your material. Right, let's divide up the jobs so nothing falls through the cracks."
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "A",
+          "text": "First, someone has to contact the heritage trust for permission. That involves some formal correspondence and a phone call to their office, so leave that one with me — I'll arrange it through the department, as they already know us."
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "B",
+          "text": "That's a weight off, thank you. What about the measured drawing of the layout?"
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "A",
+          "text": "The site plan needs a careful, patient hand. Priya, you're the most confident with the drawing software, so would you take on producing the site plan yourself?"
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "B",
+          "text": "Happy to. I'll draft it from our measurements and tidy it up digitally afterwards."
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "C",
+          "text": "And the risk assessment — do we still need to do that? I remember it being a headache."
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "A",
+          "text": "Actually, you're ahead of the game there. The risk assessment is already completed — you submitted it last week and I've signed it off, so that one's done and dusted."
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "C",
+          "text": "Oh, brilliant, I'd half forgotten. What about the background reading on the abbey's history?"
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "A",
+          "text": "The background reading is substantial, so I'd like the two of you to share it between you — split the reading list down the middle and swap notes, rather than one person carrying it all."
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "B",
+          "text": "That's fair. We work well together on reading anyway. And who's booking the minibus?"
+        },
+        {
+          "id": "p3_s025",
+          "speaker": "C",
+          "text": "I'll handle the transport — I've booked the college minibus before, so booking it again will be straightforward. Leave that with me."
+        },
+        {
+          "id": "p3_s026",
+          "speaker": "A",
+          "text": "Good, Daniel on transport. Last thing: editing the photographs into a usable set."
+        },
+        {
+          "id": "p3_s027",
+          "speaker": "C",
+          "text": "Can we hold off on the photo editing until after the visit? There's obviously no point starting it before we've actually taken the pictures."
+        },
+        {
+          "id": "p3_s028",
+          "speaker": "A",
+          "text": "Quite right — editing the photographs will have to be postponed until you're back, so we'll pick that up in our next meeting once you've got the raw images."
+        },
+        {
+          "id": "p3_s029",
+          "speaker": "B",
+          "text": "That all sounds manageable. I feel much clearer about who's doing what now."
+        },
+        {
+          "id": "p3_s030",
+          "speaker": "A",
+          "text": "Excellent. Get the permission question resolved as your first priority, and everything else will follow. See you both next week."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the conservation and restoration of ancient artefacts",
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "Conservation of Ancient Artefacts — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "Guiding principle: every treatment must be ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "reversible"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "The key principle is that any treatment must be reversible."
+            },
+            {
+              "number": 32,
+              "prompt": "On arrival, each object is described and ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "photographed"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "Each object is carefully photographed before any work begins."
+            },
+            {
+              "number": 33,
+              "prompt": "Storage kept at about ______ percent relative humidity.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "50",
+                "fifty"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "Storage is held at around fifty percent relative humidity."
+            },
+            {
+              "number": 34,
+              "prompt": "Metal objects often suffer from ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "corrosion"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Metal frequently suffers from corrosion."
+            },
+            {
+              "number": 35,
+              "prompt": "Waterlogged wood is stabilised by ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "freeze-drying"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "Waterlogged timber is stabilised using freeze-drying."
+            },
+            {
+              "number": 36,
+              "prompt": "Cracks in ceramics are filled with a reversible ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "resin"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Missing areas are filled with a reversible resin."
+            },
+            {
+              "number": 37,
+              "prompt": "In display cases, light levels are kept ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "low"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "Light levels are kept deliberately low to slow fading."
+            },
+            {
+              "number": 38,
+              "prompt": "Warm, damp conditions attract insect ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pests"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "Damp conditions invite insect pests."
+            },
+            {
+              "number": 39,
+              "prompt": "Conservators wear ______ gloves when handling objects.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cotton"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "They wear clean cotton gloves to avoid transferring oils."
+            },
+            {
+              "number": 40,
+              "prompt": "All work is added to the object's permanent ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "record"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "Every treatment is added to the object's permanent record."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-GB-LibbyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "In today's lecture I want to take you inside the conservation laboratory and explain how we care for ancient artefacts once they leave the ground and enter a museum's collection. It's a discipline that blends chemistry, history and a good deal of patience."
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "The single most important principle governing everything we do is that any treatment we carry out must be reversible. In other words, a future conservator, armed with better methods than ours, should be able to undo our work without harming the original object. If a technique cannot be reversed, we generally refuse to use it."
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "It's worth pausing on why that rule matters so much. Museum objects are held in trust for future generations, not for us, and the history of the discipline is littered with well-meaning repairs that later turned out to be disastrous. In the nineteenth century, for example, statues were routinely scrubbed, repainted or drilled and bolted together with iron pins, and those iron pins have since rusted and split the very stone they were meant to support. So the modern conservator is, above all, cautious, and would far rather do too little than too much."
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "The process begins long before any cleaning takes place. When an object first arrives, each object is carefully photographed from every angle and its condition described in writing, so that we have a precise record of its state before we intervene."
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "Environmental control is the next pillar. Fluctuations in moisture are far more damaging than most people realise, so our storage rooms are held at a stable level of around fifty percent relative humidity, and the temperature is kept steady day and night."
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "Different materials pose very different problems. Metal objects, for instance, frequently suffer from corrosion, the chemical eating-away of the surface that, if left unchecked, can consume an artefact entirely from within."
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "Bronze is especially troublesome. A powdery, pale-green outbreak that conservators nickname bronze disease can spread across a coin or figurine and, given the wrong conditions, reduce it to fragments within a few short years. Halting it means lowering the humidity around the object and, sometimes, sealing the treated surface with a protective coating so that moisture and oxygen can no longer reach the vulnerable metal beneath."
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "Waterlogged organic materials are perhaps the greatest challenge of all. A timber recovered from a wreck may look solid but is really held together by the water inside it. If you simply let it dry in the air, it collapses into dust, so instead we stabilise it using a process known as freeze-drying, which removes the water as vapour without letting the cell walls buckle."
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Ceramics bring their own difficulties. When we reassemble a shattered pot, the cracks and missing areas are filled with a reversible resin, tinted to blend in, which can later be dissolved away if the join ever needs to be remade."
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "Light is another silent enemy, particularly for textiles, paper and painted surfaces. To slow the fading of colours, light levels in the display cases are kept deliberately low, and the most sensitive pieces are rotated off display to rest in the dark."
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Then there are the biological threats. Warm, damp conditions are an open invitation to insect pests, which will happily devour wood, wool and parchment, so regular inspection and careful monitoring are essential to catch an infestation early."
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "Handling matters too. The natural oils and salts on our skin can etch metal and stain paper over time, which is why conservators always wear clean cotton gloves whenever they touch a vulnerable object."
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "Finally, everything we have done is written down. Every treatment, every material used and every observation is added to the object's permanent record, so that decades from now a colleague can see exactly how the piece was cared for. These records are increasingly stored in shared digital archives, complete with photographs taken before, during and after the work, and they are updated every single time an object is examined again. Documentation, in the end, is as much a part of conservation as any chemical treatment, and a beautifully restored artefact with no accompanying paperwork is, to a professional, only half a job done. We'll pick up the thorny ethics of restoration, and where cleaning ends and forgery begins, in next week's lecture."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1253 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/weather-forecasting",
+  "title": "Practice Test — Weather & Forecasting",
+  "targetBand": "9",
+  "createdAt": "2026-07-06T00:04:30.670Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A caller enquires by phone about joining a weather-watchers club and booking a tour of a weather station",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Club secretary",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Caller",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, you've reached the Fenwick Weather-Watchers Club. This is Marilyn speaking — how can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 6936
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Oh, hello there. I spotted a poster about your club up at the library and I've been meaning to ring for weeks. I'm really keen to get into amateur meteorology, so ideally I'd like to join and, if I can, come along to one of your weather station tours as well.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 14544
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Wonderful — we're always delighted to welcome someone new. Let me take a few details and get you set up. Could I start with your full name, please?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 9648
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Of course. It's Daniel Ashworth. The surname is spelled A-S-H-W-O-R-T-H. People very often add a Y and write it as Ashworthy, but there's no Y at all — it simply finishes with T-H.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 12888
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Lovely, so that's Ashworth, ending in T-H — I've got that down. And were you thinking of an individual membership, or one of the other options we run?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 9504
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Well, I did wonder about the student rate at first, but my two children are every bit as mad about the weather as I am, so on balance I think the family membership makes the most sense for us.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 10008
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "A very popular choice — the family option covers up to four people at a single address. Now, our members gather regularly. The main meeting used to be on a Tuesday, but as of this season we've moved it to Thursday evenings, which seems to suit far more people.",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 16008
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "Thursday's perfect for me, as it happens. And whereabouts is it that you all meet?",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 5232
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "For most of the year we're in the community hall on Bridge Street, but through the winter months the sessions shift to the museum, because the hall gets far too cold to sit in. So from October onwards, it's the museum you'll want to head for.",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 13344
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "Right — the museum in winter. I've noted that down. And what does the family membership actually cost these days?",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 7632
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "The annual figure works out at ninety pounds, but most families prefer to spread the cost, so we offer a monthly payment of just eight pounds. I should add that the joining fee we used to charge — that was fifteen pounds — has been dropped altogether this year, so you needn't worry about that.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 16488
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Eight pounds a month is very reasonable indeed. Is there anything I ought to bring along to the meetings?",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 6120
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Nothing elaborate at all. A notebook is the one thing we'd genuinely insist on, so that you can keep your own running weather log — that habit of recording is really the heart of what we do. Some members bring binoculars too, but that's entirely up to you.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 15048
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "A notebook — easy enough, I'll dig one out this evening.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 3648
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "Splendid. And do you have a particular area of interest? Some of our lot are utterly obsessed with rainfall, others live for the wind, and we've a small band devoted entirely to frost.",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 11784
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "I've always been fascinated by clouds, actually — learning to identify the different types and working out what sort of weather they tend to bring.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 7704
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "Then you'll get on famously with our Wednesday sub-group. Now, you mentioned the weather station tour — the next one does still have a few spaces. It runs on the 12 — the 12th of September, a Saturday.",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 13008
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "The 12th of September — I'll put that straight in the diary. And where does everyone meet for the tour itself?",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 6336
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "The station is a fair way out of town and rather tricky to find, so we all gather first at the car park beside the old mill, and then travel up together in a minibus. Please don't try to drive to the station itself, because there's genuinely nowhere to leave a vehicle up there.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 15528
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "The car park by the mill — understood. Is there anything particular I need for the visit?",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 5736
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "The site is very exposed and often ankle-deep in mud, so a sturdy pair of boots is essential — we've had people turn up in trainers and regret it bitterly within minutes. Do bring a waterproof as well, naturally, but it's the boots we're really strict about.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 15024
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "Boots it is, then. Well, that all sounds absolutely marvellous — thank you so much for your help.",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 6600
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "It's been my pleasure entirely, Daniel. I'll pop a welcome pack in the post to you, and we'll look forward to seeing you on Thursday. Bye for now.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 9216
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the enrolment form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Fenwick Weather-Watchers Club — Enquiry Form",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Applicant's surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Ashworth"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The caller spells the surname A-S-H-W-O-R-T-H, correcting the mishearing 'Ashworthy'."
+            },
+            {
+              "number": 2,
+              "prompt": "Membership type chosen: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "family"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "He rejects the student rate and chooses the family membership because his children are also interested."
+            },
+            {
+              "number": 3,
+              "prompt": "Meetings held on: ______ evenings",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Thursday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s007"
+              ],
+              "explanation": "The meeting has moved from Tuesday to Thursday evenings this season."
+            },
+            {
+              "number": 4,
+              "prompt": "In winter, meetings move to the ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "museum"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s009"
+              ],
+              "explanation": "From October the sessions shift from the community hall to the museum because the hall is too cold."
+            },
+            {
+              "number": 5,
+              "prompt": "Monthly payment: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "eight",
+                "8"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "The monthly payment is eight pounds; ninety pounds is the annual figure and fifteen the old joining fee."
+            },
+            {
+              "number": 6,
+              "prompt": "Item to bring each week: a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "notebook"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "A notebook is insisted upon for keeping a weather log; binoculars are only optional."
+            },
+            {
+              "number": 7,
+              "prompt": "Caller's special interest: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "clouds"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "He says he has always been fascinated by clouds, not rainfall, wind or frost."
+            },
+            {
+              "number": 8,
+              "prompt": "Weather station tour date: ______ September",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "12"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "The next tour runs on the 12th of September."
+            },
+            {
+              "number": 9,
+              "prompt": "Meeting point for the tour: the ______ beside the old mill",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "car park"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "Everyone gathers at the car park beside the old mill and travels up by minibus."
+            },
+            {
+              "number": 10,
+              "prompt": "Essential item to wear on the tour: sturdy ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "boots"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s021"
+              ],
+              "explanation": "Sturdy boots are essential on the muddy, exposed site; a waterproof is merely advisable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A guide gives an introductory talk to visitors arriving at a meteorological visitor centre",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Centre guide",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Good afternoon, everyone, and welcome to the Storm Ridge Meteorological Visitor Centre. Before I set you loose to explore on your own, let me give you a short introduction to the place, along with a few pointers you'll be glad of.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 13440
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "People often assume that a centre perched this high on the moor must have started life as a tourist attraction of some sort. In truth, nothing of the kind. When it first opened, back in the nineteen-fifties, its sole purpose was to send storm warnings to ships along this stretch of coast, which was notorious for sudden and deadly gales. Only much later, once satellites had taken over that work entirely, did the building reinvent itself as the education centre you're standing in today.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 28872
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "We look after a genuinely remarkable collection of instruments here, some of them antique and some absolutely cutting-edge. Visitors frequently tell me beforehand that they expect to be most taken with our giant rainfall radar, and it is, admittedly, an impressive beast. But year after year, the exhibit that draws the biggest crowds and provokes the longest questions turns out to be the wall of historic barometers — there's just something about those gleaming brass dials that people find utterly irresistible.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 28512
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "A quick word about photography, because it comes up without fail on every tour. You are very welcome to take photographs throughout the building and out in the grounds — snap away to your heart's content. The one place we must ask you to put the camera away is the forecasting room, and it isn't a matter of secrecy at all; it's simply that the camera flash interferes with the light-sensitive screens the duty team depend on.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 23592
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "Now, we've been busy over the winter, and there are two brand-new facilities I'd like to draw your attention to. The first is a café on the ground floor — until this spring the nearest decent cup of tea was a good half-hour's drive away, so it has been enormously welcome. The second is a hands-on weather laboratory, where children can generate their very own miniature tornado inside a tank; it's been booked solid from the day it opened.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 24480
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "I should also mention what we haven't added, just to spare you any disappointment later. We're forever being asked about a gift shop — there isn't one, I'm afraid, though there's a small honesty stall by the exit if you'd like a postcard. Nor do we have an indoor picnic area; and the planetarium a few of you may have read about in the old brochure was, sadly, never actually built.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 22080
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "Right — let me talk you through the different zones around the site, so you know what to expect at each one before you set off. The radar tower is the tallest structure we have, and the views from the top are genuinely spectacular, but you can't simply wander up. Access is by guided tour only, on the hour, and you'll need to put your name down at the front desk.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 21120
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "The balloon-launch field, out to the west, is where we send weather balloons up twice a day. That area, by contrast, is open to absolutely everybody at any time, with no booking required whatsoever — do stroll out there whenever the mood takes you, though please keep well back from the launch rail at release time.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 18360
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "Our instrument garden — that's the fenced plot dotted with all the little white boxes — is where the official measurements are taken every hour. Because even a single footstep in the wrong place can skew the readings, that area is strictly staff only, so please do admire it from behind the railing rather than stepping inside.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 17736
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "The archive room, down in the basement, holds very nearly a century of handwritten weather logs, and it really is a treasure. Unfortunately the plaster down there is being repaired at the moment, so it's closed for maintenance until the autumn — I'd urge you to come back and see it properly once it reopens.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 17064
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "And finally the rooftop terrace, which has just been doubled in size thanks to a very generous grant from a local trust. It was always a bit of a squeeze up there before; now there's ample room for a whole group at once, and on a clear day you can see three counties laid out below you. That freshly expanded terrace is the jewel of the place, and I'd hate for you to miss it.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 21288
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "Well, that's the whistle-stop tour. The building can get surprisingly chilly, so do keep your coats handy, and please ask the volunteers in the blue fleeces anything at all — they know far more than I do. Enjoy your visit.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 14640
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The centre was originally built in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "attract tourists to the moor."
+                },
+                {
+                  "key": "B",
+                  "text": "send warnings to passing ships."
+                },
+                {
+                  "key": "C",
+                  "text": "measure air pollution over the coast."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "Its sole original purpose was sending storm warnings to ships; the tourist-attraction idea is the assumption the guide corrects."
+            },
+            {
+              "number": 12,
+              "prompt": "The exhibit that attracts the greatest interest is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the giant rainfall radar."
+                },
+                {
+                  "key": "B",
+                  "text": "the historic barometers."
+                },
+                {
+                  "key": "C",
+                  "text": "the forecasting screens."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s003"
+              ],
+              "explanation": "Visitors expect to love the radar, but the barometers actually draw the biggest crowds."
+            },
+            {
+              "number": 13,
+              "prompt": "Visitors are asked not to take photographs in",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the grounds."
+                },
+                {
+                  "key": "B",
+                  "text": "the forecasting room."
+                },
+                {
+                  "key": "C",
+                  "text": "the archive room."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The flash disrupts the light-sensitive screens in the forecasting room; photography is fine elsewhere."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO facilities have been newly added this year?",
+          "options": [
+            {
+              "key": "A",
+              "text": "a café"
+            },
+            {
+              "key": "B",
+              "text": "a gift shop"
+            },
+            {
+              "key": "C",
+              "text": "a hands-on weather laboratory"
+            },
+            {
+              "key": "D",
+              "text": "a planetarium"
+            },
+            {
+              "key": "E",
+              "text": "an indoor picnic area"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s005",
+            "p2_s006"
+          ],
+          "explanation": "The two new facilities are the café and the weather laboratory; the gift shop, planetarium and picnic area are all things the centre explicitly lacks."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the guide say about each area of the centre? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "open to all at any time"
+            },
+            {
+              "key": "B",
+              "text": "access by guided tour only"
+            },
+            {
+              "key": "C",
+              "text": "closed for maintenance"
+            },
+            {
+              "key": "D",
+              "text": "staff only"
+            },
+            {
+              "key": "E",
+              "text": "best visited in the morning"
+            },
+            {
+              "key": "F",
+              "text": "recently expanded"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the radar tower",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "The tower can only be reached on a guided tour booked at the desk."
+            },
+            {
+              "number": 17,
+              "prompt": "the balloon-launch field",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "It is open to everybody at any time with no booking required."
+            },
+            {
+              "number": 18,
+              "prompt": "the instrument garden",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "It is strictly staff only, viewed from behind the railing, to protect the readings."
+            },
+            {
+              "number": 19,
+              "prompt": "the archive room",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "It is closed for maintenance until the autumn while the plaster is repaired."
+            },
+            {
+              "number": 20,
+              "prompt": "the rooftop terrace",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "It has just been doubled in size, so it has been recently expanded."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan a local microclimate field study",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Maya",
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Callum",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, Maya, Callum — let's nail down this microclimate project before you head out with the sensors. Talk me through where you've actually got to so far.",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 9888
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "So, the big idea is to map how temperature and humidity vary right across town within quite a small area. We were originally going to compare the coast with the town centre, but honestly that's far too spread out to walk, so we've narrowed it down to contrasting the town park with the high street.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 17808
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "Good — a tight, walkable contrast is far more manageable, and far easier to defend in your write-up. And how are you actually planning to capture the data itself?",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 10296
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "Well, we debated borrowing the department's fixed weather station, but it's frankly too bulky to lug around. So instead we'll each carry a handheld sensor and take readings at fixed points along a set route, entirely on foot.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 14808
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "A mobile transect — very sensible. And what's giving you the most trouble at this stage of the planning?",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 6984
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "Honestly, it's the timing that worries me. To compare the sites fairly we really need the readings taken at more or less the same moment, and there are only two of us doing the walking, so by the time Callum reaches his last point the conditions may well have shifted underneath us.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 16536
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "That's the classic headache with any walking survey. Here's my suggestion, then: rather than trying to recruit more people, borrow a couple of the automatic loggers and leave them fixed at your two key sites. They'll record continuously all the while, and you can use them afterwards to correct for any drift over the course of the walk.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 19296
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "Oh, that's clever — so the loggers basically give us a baseline to adjust everything else against.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 6936
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Exactly that. Now, shall we go through your list of locations one by one and decide precisely what each one is there to do?",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 8520
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "B",
+          "text": "Please, yes. First up is the town park — that's really meant to be the heart of the whole thing.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 6984
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Then treat the park as your main comparison site; absolutely everything else gets measured against it. Put your best and most reliable logger there and leave it running throughout.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 10920
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "Next on the list is the multi-storey car park. We thought all that concrete might trap a surprising amount of heat, actually.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 8352
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "It very well might, but honestly the access there is a nightmare — it's privately owned, and you'd spend the entire term chasing permissions that never come. My firm advice is to drop it from the study altogether and not look back.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 13584
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "B",
+          "text": "Fair enough, we'll let that one go. Then there's the canal towpath, which runs right through the middle of our area.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 7800
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "The towpath is ideal for one thing in particular — it acts as a natural wind corridor, funnelling the air, so use it specifically for your wind readings and don't fret too much about temperature along there.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 11544
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "C",
+          "text": "After that we've got the school playground. The caretaker's perfectly happy for us to come in, but only outside actual lesson times.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 8976
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "So the playground needs permission to access — nothing insurmountable, clearly, but you must book your slot with the school office in advance every single time, or you'll be turned away at the gate.",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 10920
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "B",
+          "text": "Then there's the hilltop just above the town — quite a hike to get up there, but a lovely open spot with nothing around it.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 7344
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "A",
+          "text": "The hilltop is exposed and well away from any buildings, which makes it perfect as your control — somewhere the town itself has almost no effect at all. Measure it exactly the same way as you do the park, for a clean comparison.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 13488
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "C",
+          "text": "And last of all is the shopping precinct, right in the centre of everything.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 5016
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "A",
+          "text": "The precinct's interesting, no doubt, but you simply won't have the time to do it justice on every walk, so measure it only once, on a single representative day, and note it clearly as a one-off snapshot rather than a proper series.",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 13152
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "B",
+          "text": "That gives us a genuinely clear plan at last. Thank you — I feel enormously better about the whole thing now.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 7728
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "A",
+          "text": "Good. Write it all up as a one-page protocol and email it across to me by Friday, and then you can get out there and start collecting properly.",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 9096
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The students have decided to compare",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the coast and the town centre."
+                },
+                {
+                  "key": "B",
+                  "text": "the town park and the high street."
+                },
+                {
+                  "key": "C",
+                  "text": "two different coastal sites."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "They abandon the coast-versus-centre idea as too spread out and settle on the park versus the high street."
+            },
+            {
+              "number": 22,
+              "prompt": "They will collect their data using",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a fixed weather station."
+                },
+                {
+                  "key": "B",
+                  "text": "handheld sensors on a set route."
+                },
+                {
+                  "key": "C",
+                  "text": "readings from a single location."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "The fixed station is too bulky, so they carry handheld sensors along a set route on foot."
+            },
+            {
+              "number": 23,
+              "prompt": "Maya's main concern about the method is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the cost of the equipment."
+                },
+                {
+                  "key": "B",
+                  "text": "taking readings at the same time."
+                },
+                {
+                  "key": "C",
+                  "text": "gaining access to the sites."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "She worries that with only two walkers the conditions will shift before the last readings are taken."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor recommends that they also",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "recruit more people to help."
+                },
+                {
+                  "key": "B",
+                  "text": "use fixed automatic loggers."
+                },
+                {
+                  "key": "C",
+                  "text": "shorten the walking route."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "Rather than recruiting more people, he suggests fixed loggers to give a baseline correcting for drift."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What do the students decide about each location? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "use as the main comparison site"
+            },
+            {
+              "key": "B",
+              "text": "drop it from the study"
+            },
+            {
+              "key": "C",
+              "text": "measure only once"
+            },
+            {
+              "key": "D",
+              "text": "needs permission to access"
+            },
+            {
+              "key": "E",
+              "text": "use for wind readings"
+            },
+            {
+              "key": "F",
+              "text": "use as a control"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the town park",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "The park is the main comparison site against which everything else is measured."
+            },
+            {
+              "number": 26,
+              "prompt": "the multi-storey car park",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "Because access is a permissions nightmare, the tutor advises dropping it entirely."
+            },
+            {
+              "number": 27,
+              "prompt": "the canal towpath",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "As a natural wind corridor it is used specifically for wind readings."
+            },
+            {
+              "number": 28,
+              "prompt": "the school playground",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s017"
+              ],
+              "explanation": "It needs permission — a slot must be booked with the school each time."
+            },
+            {
+              "number": 29,
+              "prompt": "the hilltop",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s019"
+              ],
+              "explanation": "Exposed and away from buildings, it serves as the control site."
+            },
+            {
+              "number": 30,
+              "prompt": "the shopping precinct",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s021"
+              ],
+              "explanation": "There is no time to do it on every walk, so it is measured only once as a snapshot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on how weather forecasting works and how storm systems form",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Today I want to demystify how a modern weather forecast is actually put together, from the very first raw measurement right through to the map you see on the evening news. It is genuinely one of the great triumphs of applied physics, and yet most people have only the haziest notion of what lies behind it.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 19056
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Everything begins with observation. Forecasters draw on a vast web of inputs, but the single most valuable source of data is now the fleet of satellites in orbit, which watch the entire planet continuously, day and night. Without them, forecasting beyond a day or two ahead would be very nearly impossible.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 20808
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "Closer to the ground, we still rely on the humble weather balloon, released twice daily from hundreds of stations worldwide. As it climbs, it radios back a detailed vertical profile of the atmosphere above the station. The instrument package it carries is called a radiosonde, and despite its considerable age the technique remains genuinely indispensable.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 22896
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "All of these measurements are then poured into an enormous computer, which runs what we call a numerical model. In essence, the model divides the whole atmosphere into a three-dimensional grid of boxes and applies the fundamental equations of physics to each one, step by step, to project the state of the air forward in time.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 20424
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "And here we run straight into the central obstacle. The atmosphere is a chaotic system, which means, in the technical sense, that a vanishingly small error in the starting conditions can balloon into a completely wrong forecast a week or so later. This extreme sensitivity is popularly known as the butterfly effect, and it sets a hard ceiling on how far ahead we can ever realistically hope to predict.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 25584
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "To cope with that chaos, forecasters have adopted a rather clever strategy. Instead of running the model just once, they run it dozens of times over, each time with very slightly different starting values. This is called ensemble forecasting, and the spread of the results tells us how confident, or how uncertain, we ought to be about any given prediction.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 23448
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Let me turn now to the systems that bring us our most dramatic weather. A great deal of the rain and wind at our latitudes is delivered by what meteorologists call a depression — essentially a large area of low pressure that spins in off the ocean. As a rule, the steeper the pressure gradient across it, the fiercer the resulting wind.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 21336
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "Within such a depression, the real action is concentrated along the boundaries between different air masses, which we call fronts. Where a mass of warm air is advancing, we speak of a warm front, which brings steady, prolonged rain; and where cold air undercuts and lifts the warm air ahead of it, a cold front sweeps through with sharp, heavy downpours and sometimes thunder.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 23352
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "The most violent storms of all, though, draw their energy from one source above all others: heat. A tropical cyclone can only form over a sea surface warmer than about twenty-six degrees, precisely because it feeds on the vast quantities of moisture that warm water evaporates into the air. That threshold is exactly why such storms are confined to the tropics and to the warmer months of the year.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 25584
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "As the warm, wet air spirals inward and rises, it releases its moisture as torrential rain, and right at the very centre a curious feature forms — a strangely calm, almost cloudless core known as the eye. Around it churns the eyewall, and it is there, in that ring, that the winds reach their absolute terrifying peak.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 20832
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "So how good have we actually become at all this? The plain truth is that a modern five-day forecast is now about as reliable as a one-day forecast was some forty years ago — which is, when you think about it, a staggering improvement. The limiting factor now, more than anything else, is simply the quality and the density of our initial observations.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 23160
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "In the seminar on Thursday we'll look closely at how these forecasts are then communicated to the public, and in particular why a stated probability of rain is so very widely misunderstood. For now, though, let's take a short break there.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 15744
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "How Weather Forecasting Works — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The single most valuable source of data is now the fleet of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "satellites"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "Satellites in orbit are named as the most valuable data source."
+            },
+            {
+              "number": 32,
+              "prompt": "The instrument package carried by a weather balloon is called a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "radiosonde"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The package carried aloft is the radiosonde."
+            },
+            {
+              "number": 33,
+              "prompt": "The computer runs a ______ model of the atmosphere.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "numerical"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "The model applied to the grid of boxes is a numerical model."
+            },
+            {
+              "number": 34,
+              "prompt": "The atmosphere behaves as a ______ system, so small errors grow.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "chaotic"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "It is described as a chaotic system, giving rise to the butterfly effect."
+            },
+            {
+              "number": 35,
+              "prompt": "Running the model many times over is called ______ forecasting.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "ensemble"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "Running the model repeatedly with varied inputs is ensemble forecasting."
+            },
+            {
+              "number": 36,
+              "prompt": "A large area of low pressure from the ocean is called a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "depression"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Meteorologists call this low-pressure system a depression."
+            },
+            {
+              "number": 37,
+              "prompt": "The boundaries between different air masses are called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "fronts"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "These boundaries are called fronts (warm and cold)."
+            },
+            {
+              "number": 38,
+              "prompt": "A tropical cyclone needs a sea surface warmer than about ______ degrees.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "twenty-six",
+                "26"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "The stated threshold is about twenty-six degrees."
+            },
+            {
+              "number": 39,
+              "prompt": "The calm, cloudless core at the centre of the storm is the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "eye"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "The calm central core is known as the eye."
+            },
+            {
+              "number": 40,
+              "prompt": "A five-day forecast is now as reliable as a one-day forecast was ______ years ago.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "forty",
+                "40"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "Today's five-day forecast matches a one-day forecast from about forty years ago."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

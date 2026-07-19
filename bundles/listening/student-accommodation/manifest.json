@@ -1,0 +1,1479 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/student-accommodation",
+  "title": "Practice Test — Student Accommodation",
+  "targetBand": "9",
+  "createdAt": "2026-07-04T14:56:31.135Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A student phones a letting agency to enquire about renting a flat",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Letting agent",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Student caller",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, Parkview Lettings, this is Rachel speaking. How can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 6048
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Oh, hello. I'm ringing because I'm looking to rent a flat, and I saw a couple of your properties advertised online.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 7008
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Lovely, you've come to the right place. Let me take a few details and then I can email you some suitable listings. Could I start with your name?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 9192
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Yes, of course. My first name is Daniel, and my surname is Whitfield.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 5448
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Could you spell the surname for me, just so I get it right on the system?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 4392
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Certainly. It's Whitfield — that's W-H-I-T-F-I-E-L-D. People sometimes leave out the T, but it's definitely in there.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 8856
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Perfect, thank you. And roughly what size of place are you after? A studio, or something a bit bigger?",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 7608
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "Well, originally I thought a one-bedroom flat would do, but my partner is going to be joining me, so in the end we'd really need two bedrooms.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 8088
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "So two bedrooms rather than one — I've made a note of that. And do you have a monthly budget in mind?",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 6528
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "We were hoping to keep it under nine hundred pounds a month. I suppose the absolute maximum we could stretch to would be a bit less than that.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 7632
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "That's very helpful. Shall I set the maximum rent at 850 pounds a month, then? That gives us a sensible ceiling to search within.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 9888
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Yes, 850 is exactly right. Ideally I'd like somewhere near the university — a friend recommended the Ashgrove area, which I think is within walking distance of campus.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 10776
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Ashgrove is a great choice; lots of students live there. Now, would you prefer the flat to be furnished, or are you bringing your own things?",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 8856
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "We don't own any furniture at all yet, so it would have to be furnished, please. Otherwise we'd be sleeping on the floor.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 7152
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "Understood, furnished it is. Is there any particular feature that's absolutely essential for you?",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 6648
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "The main thing is parking. I use a car to get to my placement, so a flat with its own parking space is really important to me.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 7512
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "Good to know — I'll only send you properties that come with parking, then. And when are you hoping to move in?",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 6624
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "Our current lease runs until the end of August, so from September onwards would be absolutely perfect for us.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 6096
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "So available from September. And are you happy with a standard tenancy? Most of our landlords ask for a minimum term.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 8352
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "That's fine. How long is the usual minimum term on these flats?",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 4512
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "For the two-bedroom places in Ashgrove the minimum tenancy is twelve months, although a handful of landlords will do six.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 7368
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "Twelve months suits us perfectly, so let's go with that.",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 3576
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "Great. You'll also need to budget for a deposit. It's normally the equivalent of five weeks' rent, and it's held in a government protection scheme.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 9192
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Right, five weeks. That's useful to know in advance so I can put the money aside.",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 5712
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "And one last thing — because you're a student, almost all of our landlords will ask you to provide a guarantor, usually a parent or close relative.",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 8448
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "That shouldn't be a problem at all; my father has already agreed to act as guarantor for me.",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 5280
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "Wonderful. I think I've got everything I need to make a start. I'll put a shortlist together and email it over this afternoon.",
+          "audio": "audio/p1_s027.mp3",
+          "durationMs": 8208
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "B",
+          "text": "Thank you so much. Would it be possible to include places where the bills are included in the rent, if there are any?",
+          "audio": "audio/p1_s028.mp3",
+          "durationMs": 6792
+        },
+        {
+          "id": "p1_s029",
+          "speaker": "A",
+          "text": "Of course, I'll flag those for you specially — it does save the hassle of setting up separate accounts for electricity and water.",
+          "audio": "audio/p1_s029.mp3",
+          "durationMs": 7224
+        },
+        {
+          "id": "p1_s030",
+          "speaker": "B",
+          "text": "That would be brilliant. And should I arrange viewings through you directly?",
+          "audio": "audio/p1_s030.mp3",
+          "durationMs": 4392
+        },
+        {
+          "id": "p1_s031",
+          "speaker": "A",
+          "text": "Yes, just reply to my email with the ones you like and I'll book the viewings in for you. Feel free to ring back any time if you have questions.",
+          "audio": "audio/p1_s031.mp3",
+          "durationMs": 8832
+        },
+        {
+          "id": "p1_s032",
+          "speaker": "B",
+          "text": "I really appreciate all your help, Rachel. I'll keep an eye on my inbox. Goodbye for now.",
+          "audio": "audio/p1_s032.mp3",
+          "durationMs": 6696
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Parkview Lettings — Enquiry Form",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Caller's surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Whitfield"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "The caller spells his surname as W-H-I-T-F-I-E-L-D, Whitfield."
+            },
+            {
+              "number": 2,
+              "prompt": "Number of bedrooms required: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "two",
+                "2"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s009"
+              ],
+              "explanation": "He revises his need from one bedroom to two bedrooms once his partner joins him."
+            },
+            {
+              "number": 3,
+              "prompt": "Maximum monthly rent: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "850"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "The agent sets the ceiling at 850 pounds a month, below his 'under nine hundred' figure."
+            },
+            {
+              "number": 4,
+              "prompt": "Preferred area: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Ashgrove"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "He wants the Ashgrove area, recommended as within walking distance of campus."
+            },
+            {
+              "number": 5,
+              "prompt": "Flat must be: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "furnished"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s014"
+              ],
+              "explanation": "As they own no furniture, the flat must be furnished."
+            },
+            {
+              "number": 6,
+              "prompt": "Essential feature: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "parking"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "Parking is the essential feature because he drives to his placement."
+            },
+            {
+              "number": 7,
+              "prompt": "Available from: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "September"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s018"
+              ],
+              "explanation": "His current lease ends in August, so he can move from September."
+            },
+            {
+              "number": 8,
+              "prompt": "Minimum tenancy: ______ months",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "twelve",
+                "12"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s021"
+              ],
+              "explanation": "The minimum tenancy on these flats is twelve months; six is only a rare alternative."
+            },
+            {
+              "number": 9,
+              "prompt": "Deposit: ______ weeks' rent",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "five",
+                "5"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "The deposit is the equivalent of five weeks' rent, held in a protection scheme."
+            },
+            {
+              "number": 10,
+              "prompt": "Student must provide a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "guarantor"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s025"
+              ],
+              "explanation": "Landlords require a guarantor, usually a parent, for student tenants."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A warden's welcome talk giving a tour of a university halls of residence",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Warden of the halls",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Good afternoon everyone, and a very warm welcome to Beaumont Halls. My name is Gordon, and I'm the warden here, which basically means I'm responsible for your safety and general wellbeing throughout your stay with us.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 12792
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "I know you're all itching to unpack and ring home, so I'll keep this welcome talk reasonably brief, and then I'll take you on a short walking tour of the site.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 8664
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "First, a little bit of history, because people are often curious. Beaumont is one of the older residences on the campus; the main block was originally put up back in 1965.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 11904
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "For a long time it was, frankly, looking rather tired and dated, but I'm delighted to tell you that the entire complex was completely refurbished in 2019, so the rooms you'll actually be living in are thoroughly modern inside.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 12528
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "Let me help you get your bearings. As you came in, you'll have walked past the main reception. Now, a lot of newcomers assume reception must be in the tall central tower, but in fact it sits on the ground floor of the east wing, just beyond the noticeboards.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 15984
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Reception is staffed from eight in the morning until eight at night, and that's the place to collect any parcels that arrive for you, as well as spare keys if you lock yourself out.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 9648
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "Now, at some point during the year something in your room will inevitably break — a light bulb will go, or a tap will start dripping. When that happens, please don't just mention it to me in the corridor, because I promise you I will forget by lunchtime.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 14616
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "In previous years students used to telephone the office, but we've now moved the whole system online. The proper way to report any maintenance issue is through the residents' app, which logs your request automatically and gives you a reference number.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 13776
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "Right, on to facilities — this is the part everybody actually came to hear about, I suspect.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 6336
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "The laundry room is down in the basement of the west wing, and, crucially, it's open right around the clock, twenty-four hours a day, so you can put a wash on at three in the morning if that's when inspiration strikes.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 12264
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "The gym is on the smaller side but it's genuinely well equipped; do bear in mind, though, that it has to close at ten o'clock each evening for insurance reasons, so no late-night workouts, I'm afraid.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 11904
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "The main study room, by contrast, never shuts at all — it's accessible twenty-four hours a day with your key card, which turns out to be an absolute lifesaver during the exam period.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 10896
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "The common room, with its television and games consoles, closes its doors at midnight, and the little on-site shop keeps fairly ordinary daytime hours, roughly nine until six.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 10848
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "Now let me quickly run through the individual residential blocks, because each one really does have its own distinct character and atmosphere.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 7896
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "Ashwood Block is by far our quietest; it's a designated silent-study residence, with rules about noise, so it tends to be popular with postgraduates who need real peace to concentrate on their work.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 11640
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "Beech Block, right next door, is very much the opposite — it's easily our most social block, with a packed calendar of events organised by the student committee almost every week.",
+          "audio": "audio/p2_s016.mp3",
+          "durationMs": 10272
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "Cedar Block is the one nearest to the sports centre, so if you happen to be here on a sports scholarship, that's almost always where you'll find yourself placed.",
+          "audio": "audio/p2_s017.mp3",
+          "durationMs": 8904
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "Downing Block is the newest addition to the site, added only last year, and it's been designed to be fully accessible from top to bottom, with lifts and adapted rooms throughout the building.",
+          "audio": "audio/p2_s018.mp3",
+          "durationMs": 10464
+        },
+        {
+          "id": "p2_s019",
+          "speaker": "A",
+          "text": "And finally there's Elm Block, which is set the furthest back from the road; for that reason it's the one we always recommend to anyone who's a light sleeper and really values peace and quiet at night.",
+          "audio": "audio/p2_s019.mp3",
+          "durationMs": 10704
+        },
+        {
+          "id": "p2_s020",
+          "speaker": "A",
+          "text": "Right, that's the overview done. Please do grab a printed map from the table by the door, and then follow me out to the courtyard for the walking tour itself. Any questions, hold on to them until the very end.",
+          "audio": "audio/p2_s020.mp3",
+          "durationMs": 13248
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The main block of Beaumont Halls was",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "built in 2019."
+                },
+                {
+                  "key": "B",
+                  "text": "refurbished in 2019."
+                },
+                {
+                  "key": "C",
+                  "text": "demolished in 1965."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The block dates from 1965 but was completely refurbished in 2019; 1965 is the build-date distractor."
+            },
+            {
+              "number": 12,
+              "prompt": "The reception desk is located",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "in the central tower."
+                },
+                {
+                  "key": "B",
+                  "text": "on the ground floor of the east wing."
+                },
+                {
+                  "key": "C",
+                  "text": "in the west-wing basement."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "Despite the common assumption about the tower, reception is on the ground floor of the east wing."
+            },
+            {
+              "number": 13,
+              "prompt": "Maintenance problems should be reported",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "by telephoning the office."
+                },
+                {
+                  "key": "B",
+                  "text": "in person to the warden."
+                },
+                {
+                  "key": "C",
+                  "text": "using the residents' app."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "Reporting is now done through the residents' app; phoning the office is the old method, and telling the warden is discouraged."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO facilities are open twenty-four hours a day?",
+          "options": [
+            {
+              "key": "A",
+              "text": "the laundry room"
+            },
+            {
+              "key": "B",
+              "text": "the gym"
+            },
+            {
+              "key": "C",
+              "text": "the study room"
+            },
+            {
+              "key": "D",
+              "text": "the common room"
+            },
+            {
+              "key": "E",
+              "text": "the on-site shop"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s010",
+            "p2_s011",
+            "p2_s012",
+            "p2_s013"
+          ],
+          "explanation": "The laundry room and the study room are both open twenty-four hours; the gym closes at ten, the common room at midnight, and the shop keeps daytime hours."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the warden say about each residential block? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "recommended for light sleepers"
+            },
+            {
+              "key": "B",
+              "text": "the most social block"
+            },
+            {
+              "key": "C",
+              "text": "reserved for silent study"
+            },
+            {
+              "key": "D",
+              "text": "closest to the sports centre"
+            },
+            {
+              "key": "E",
+              "text": "fully accessible"
+            },
+            {
+              "key": "F",
+              "text": "the oldest on campus"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "Ashwood Block",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "Ashwood is a designated silent-study residence."
+            },
+            {
+              "number": 17,
+              "prompt": "Beech Block",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s016"
+              ],
+              "explanation": "Beech is described as the most social block, with frequent events."
+            },
+            {
+              "number": 18,
+              "prompt": "Cedar Block",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s017"
+              ],
+              "explanation": "Cedar is nearest the sports centre and used for sports scholars."
+            },
+            {
+              "number": 19,
+              "prompt": "Downing Block",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s018"
+              ],
+              "explanation": "Downing is newest and fully accessible with lifts and adapted rooms."
+            },
+            {
+              "number": 20,
+              "prompt": "Elm Block",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s019"
+              ],
+              "explanation": "Elm is furthest from the road and recommended for light sleepers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "Two students plan a survey on student housing costs with their tutor",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Priya (student)",
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "id": "C",
+          "role": "Tom (student)",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, Priya, Tom — thanks for coming in. This is really your chance to firm up the design of your housing-costs survey before you start collecting any data. So, where have you got to?",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 12504
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "Well, we've been going back and forth quite a bit. Initially we just wanted to look at how much students spend on rent overall across the city.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 9000
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "C",
+          "text": "But that felt far too broad, so we've narrowed it right down. The real aim now is to find out whether students who live further from campus actually save money once you factor in their travel costs.",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 12216
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "A",
+          "text": "That's a much sharper question, and I like it a lot. So it's really about the trade-off between rent and commuting, rather than just rent considered in isolation.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 9696
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "B",
+          "text": "Exactly. Our suspicion is that the savings people make on cheaper rent further out get more or less eaten up by what they then spend on transport.",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 9456
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "A",
+          "text": "That's a nice clear hypothesis. Now, how are you actually planning to gather your data? Were you thinking of sitting down for face-to-face interviews?",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 10152
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "C",
+          "text": "We did consider interviews, but honestly they'd take forever for the sort of numbers we want. So in the end we've settled firmly on an online questionnaire that we can circulate through the various student groups.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 12384
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "A",
+          "text": "That's sensible given your timescale — a questionnaire will let you reach far more people quickly. My one real worry, though, isn't the method itself at all.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 10008
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "B",
+          "text": "Let me guess — is it the response rate?",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 3168
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "A",
+          "text": "Precisely that. Online surveys are notorious; they get sent out to hundreds of people and only a handful ever bother to reply. A low response rate is the single thing most likely to undermine your conclusions, so you need to plan for it right now.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 15912
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "C",
+          "text": "We had wondered about that. Do you think we should offer some kind of incentive to boost the numbers?",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 6528
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "A",
+          "text": "A small prize draw can help a little, yes, but honestly the biggest single lever you have is simply keeping the questionnaire short. If it takes someone more than about five minutes, they'll abandon it halfway through.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 12552
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "B",
+          "text": "Noted — we'll keep it really tight, then. In terms of who we actually survey, we were planning to target first-year undergraduates specifically.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 9600
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "A",
+          "text": "Any particular reason for choosing first-years rather than, say, the whole student body?",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 5592
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "B",
+          "text": "They're the group most likely to be choosing where to live for the very first time, so the whole cost trade-off is most immediately relevant to them.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 8232
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "A",
+          "text": "That's a solid justification, I'm happy with that. Right, let's talk about who does what, because you'll need to divide this project up really clearly between you.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 10080
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "C",
+          "text": "Well, the literature review is basically finished already — I pulled all of that together over the summer break, so it's done.",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 8592
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "B",
+          "text": "Yes, that part's genuinely done. Now, I'll take responsibility for actually designing the questionnaire itself, since I've used the survey software before and I'm comfortable with it.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 11832
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "C",
+          "text": "And I'll handle the statistical analysis once the responses start coming in; crunching numbers is much more my kind of thing than writing.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 8328
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "Good, that plays to your strengths. Now don't forget the ethics side — because you're collecting personal financial information, the consent form will absolutely have to be approved by the ethics committee before you send a single questionnaire out.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 14280
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "B",
+          "text": "Right, so the consent form goes off to the committee first. And what should we do about the final presentation?",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 7296
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "A",
+          "text": "I'd leave the presentation slides right until the very end, once you actually know what your findings are. There's genuinely no point polishing slides before you have any results to put on them.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 11256
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "C",
+          "text": "That makes sense. And what about the introduction section of the report?",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 5616
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "A",
+          "text": "The introduction still needs a fair bit more reading before you attempt to write it, so I'd hold off on that one too for now and circle back to it later.",
+          "audio": "audio/p3_s024.mp3",
+          "durationMs": 8496
+        },
+        {
+          "id": "p3_s025",
+          "speaker": "A",
+          "text": "Overall, though, this is shaping up very nicely indeed. Send me the draft questionnaire by Friday and we'll go through it together.",
+          "audio": "audio/p3_s025.mp3",
+          "durationMs": 8640
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The main aim of the students' survey is to find out whether students who live far from campus",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "prefer quieter areas."
+                },
+                {
+                  "key": "B",
+                  "text": "save money once travel is included."
+                },
+                {
+                  "key": "C",
+                  "text": "have longer journeys to lectures."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s003"
+              ],
+              "explanation": "They want to know if living further out saves money once travel costs are factored in."
+            },
+            {
+              "number": 22,
+              "prompt": "They have decided to collect their data using",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "face-to-face interviews."
+                },
+                {
+                  "key": "B",
+                  "text": "an online questionnaire."
+                },
+                {
+                  "key": "C",
+                  "text": "a travel diary."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "Interviews are rejected as too slow; they settle on an online questionnaire."
+            },
+            {
+              "number": 23,
+              "prompt": "The tutor is most concerned about",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the cost of running the study."
+                },
+                {
+                  "key": "B",
+                  "text": "the low response rate."
+                },
+                {
+                  "key": "C",
+                  "text": "the choice of software."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "The tutor says a low response rate is the thing most likely to undermine their conclusions."
+            },
+            {
+              "number": 24,
+              "prompt": "To improve the response rate, the tutor says the most important thing is to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "offer a prize draw."
+                },
+                {
+                  "key": "B",
+                  "text": "keep the questionnaire short."
+                },
+                {
+                  "key": "C",
+                  "text": "send several reminders."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "A prize draw helps a little, but keeping the questionnaire short is described as the biggest lever."
+            },
+            {
+              "number": 25,
+              "prompt": "They have decided to survey",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "first-year undergraduates."
+                },
+                {
+                  "key": "B",
+                  "text": "postgraduate students."
+                },
+                {
+                  "key": "C",
+                  "text": "the whole student body."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "They target first-year undergraduates as the group most likely choosing where to live for the first time."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What is the current status of each task? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "already completed"
+            },
+            {
+              "key": "B",
+              "text": "Priya's responsibility"
+            },
+            {
+              "key": "C",
+              "text": "Tom's responsibility"
+            },
+            {
+              "key": "D",
+              "text": "needs ethics committee approval"
+            },
+            {
+              "key": "E",
+              "text": "to be left until the end"
+            },
+            {
+              "key": "F",
+              "text": "needs more reading first"
+            }
+          ],
+          "items": [
+            {
+              "number": 26,
+              "prompt": "the literature review",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s017"
+              ],
+              "explanation": "Tom pulled the literature review together over the summer, so it is already done."
+            },
+            {
+              "number": 27,
+              "prompt": "designing the questionnaire",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "Priya will design the questionnaire as she knows the software."
+            },
+            {
+              "number": 28,
+              "prompt": "the statistical analysis",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s019"
+              ],
+              "explanation": "Tom will handle the statistical analysis once responses arrive."
+            },
+            {
+              "number": 29,
+              "prompt": "the consent form",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s020"
+              ],
+              "explanation": "The consent form must be approved by the ethics committee before data collection."
+            },
+            {
+              "number": 30,
+              "prompt": "the presentation slides",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s022"
+              ],
+              "explanation": "The slides are to be left until the very end, once findings are known."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the history of social and urban housing",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "In today's lecture I want to trace the history of social housing in Britain, taking us from the notorious slums of the nineteenth century right through to the tower blocks of the twentieth.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 10992
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "To understand why social housing became necessary at all, we really have to go back to the early nineteenth century and the process of rapid urbanisation that was reshaping the country.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 11664
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "As factories opened their gates, enormous numbers of people moved from the countryside into the growing industrial cities, and this migration happened far faster than anyone could possibly build decent homes to accommodate it.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 13680
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "The inevitable result was appalling overcrowding. Whole families were crammed into a single room, often with no clean running water and no proper drainage of any kind.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 11520
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "These insanitary living conditions had truly deadly consequences. In particular, repeated outbreaks of cholera swept through the crowded districts, killing many thousands of people in a matter of weeks.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 13440
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "It was partly the sheer fear of cholera, a disease which did not politely respect class boundaries, that finally pushed a reluctant government into taking action.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 9936
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "The first serious legislation came in the form of a series of public health reforms. The most important of these was the Public Health Act, passed in 1875, which set out minimum standards for new housing and for the sewers beneath it.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 15432
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "Alongside government action, a number of wealthy philanthropists decided to build better housing themselves, partly out of conscience and partly as a practical demonstration of what was actually possible.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 12720
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "The most celebrated examples of this were the so-called model villages. Just outside Birmingham, for instance, the chocolate manufacturer Cadbury built the model village of Bournville for the families of its factory workers.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 14280
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "Bournville offered spacious cottages, generous gardens and plenty of open green space — a whole world away from the city slums — and it proved beyond doubt that good, affordable housing need not be unhealthy.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 13704
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "These practical experiments fed directly into an influential new set of ideas that emerged at the turn of the century, ideas we now group together under the label of the garden city movement.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 11832
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "The movement's founder was a visionary thinker called Ebenezer Howard, who argued passionately that the best of town and the best of countryside should be deliberately combined within carefully planned settlements.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 12312
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "Howard did not merely write about his ideas in the abstract; he actually raised the money to build a real, working example, and the very first garden city was Letchworth, which was begun in 1903.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 13008
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "Letchworth was soon followed by a second town at Welwyn, and the underlying garden city principles went on to influence town planners right across the world for decades afterwards.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 11112
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "After the First World War, the state itself finally took centre stage in housing. The wartime government had made a very public promise to returning soldiers that they would come home to something better.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 13104
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "That promise was neatly captured in a famous political slogan of the day: the country, it was declared, would build homes fit for heroes to live in.",
+          "audio": "audio/p4_s016.mp3",
+          "durationMs": 9288
+        },
+        {
+          "id": "p4_s017",
+          "speaker": "A",
+          "text": "In order actually to deliver these homes fit for heroes, the practical responsibility was handed down to local government rather than kept in Whitehall.",
+          "audio": "audio/p4_s017.mp3",
+          "durationMs": 9576
+        },
+        {
+          "id": "p4_s018",
+          "speaker": "A",
+          "text": "For the very first time, large numbers of houses were built and then rented out directly by local councils, and this really marks the true beginning of what we now routinely call council housing.",
+          "audio": "audio/p4_s018.mp3",
+          "durationMs": 11712
+        },
+        {
+          "id": "p4_s019",
+          "speaker": "A",
+          "text": "Between the two wars, and then especially after 1945, councils built vast sprawling estates of houses, each with its own garden, out on the green edges of the towns and cities.",
+          "audio": "audio/p4_s019.mp3",
+          "durationMs": 12600
+        },
+        {
+          "id": "p4_s020",
+          "speaker": "A",
+          "text": "By the 1960s, however, planners had become convinced that they could house people far more efficiently by building upwards instead of outwards, and so the fashionable solution of the decade became the high-rise tower block.",
+          "audio": "audio/p4_s020.mp3",
+          "durationMs": 13320
+        },
+        {
+          "id": "p4_s021",
+          "speaker": "A",
+          "text": "For a while these towers were genuinely seen as modern, clean and exciting, but public confidence collapsed almost overnight after the partial collapse of a London tower block called Ronan Point in 1968.",
+          "audio": "audio/p4_s021.mp3",
+          "durationMs": 13176
+        },
+        {
+          "id": "p4_s022",
+          "speaker": "A",
+          "text": "After the disaster at Ronan Point, popular enthusiasm for high-rise living drained away remarkably quickly, and by the 1980s many of those very same towers were already being pulled down again.",
+          "audio": "audio/p4_s022.mp3",
+          "durationMs": 13104
+        },
+        {
+          "id": "p4_s023",
+          "speaker": "A",
+          "text": "So, over roughly a century and a half, we travel from unregulated slums, through private philanthropy and planned garden cities, to state-built estates and finally the troubled tower blocks. Next week we'll look closely at what came along to replace them.",
+          "audio": "audio/p4_s023.mp3",
+          "durationMs": 16752
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "The History of Social Housing — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The nineteenth century saw a period of rapid ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "urbanisation"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "The lecturer attributes the housing crisis to rapid urbanisation."
+            },
+            {
+              "number": 32,
+              "prompt": "Repeated outbreaks of ______ killed thousands in the crowded districts.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cholera"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Repeated outbreaks of cholera swept through overcrowded areas."
+            },
+            {
+              "number": 33,
+              "prompt": "The Public Health Act was passed in ______.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "1875"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "The Public Health Act was passed in 1875."
+            },
+            {
+              "number": 34,
+              "prompt": "Near Birmingham, Cadbury built the model village of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Bournville"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "Cadbury built the model village of Bournville for its workers."
+            },
+            {
+              "number": 35,
+              "prompt": "The garden city movement was founded by Ebenezer ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Howard"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "The movement's founder was Ebenezer Howard."
+            },
+            {
+              "number": 36,
+              "prompt": "The very first garden city was ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Letchworth"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s013"
+              ],
+              "explanation": "The first garden city was Letchworth, begun in 1903."
+            },
+            {
+              "number": 37,
+              "prompt": "After the war the government promised homes fit for ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "heroes"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s016"
+              ],
+              "explanation": "The slogan promised homes fit for heroes."
+            },
+            {
+              "number": 38,
+              "prompt": "The new houses were built and rented out by local ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "councils"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s018"
+              ],
+              "explanation": "Houses were rented out directly by local councils, the origin of council housing."
+            },
+            {
+              "number": 39,
+              "prompt": "In the 1960s the fashionable solution was the high-rise ______ block.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "tower"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s020"
+              ],
+              "explanation": "The 1960s solution was the high-rise tower block."
+            },
+            {
+              "number": 40,
+              "prompt": "Confidence collapsed after the failure of a tower called ______.",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "Ronan Point"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s021"
+              ],
+              "explanation": "Public confidence collapsed after the partial collapse of Ronan Point in 1968."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

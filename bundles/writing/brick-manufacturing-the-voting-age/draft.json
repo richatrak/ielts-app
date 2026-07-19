@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Brick Manufacturing & the Voting Age",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "writing",
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The diagram below shows the process by which bricks are manufactured for the building industry, from digging the clay to delivery.\n\nSummarise the information by selecting and reporting the main features, and describe the stages of the process.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "process",
+        "title": "The manufacturing of clay bricks (8 stages)",
+        "description": "Stage 1 — Digging: raw clay is dug from the ground by a large mechanical digger and transported to the factory. Stage 2 — Screening and crushing: the clay is passed over a metal grid to filter out stones and large lumps, then falls onto a roller which crushes it into a fine, even consistency. Stage 3 — Mixing: sand and water are added to the crushed clay to form a workable mixture. Stage 4 — Shaping (two alternative methods): the mixture is either forced through a wire cutter, which slices it into individual bricks, or pressed into moulds to give each brick its rectangular shape. Stage 5 — Drying: the shaped bricks are placed in a drying oven for 24 to 48 hours to remove excess moisture. Stage 6 — Firing: the dried bricks pass through two kilns in succession — first a kiln at a moderate temperature of 200–980°C, then a second kiln at a high temperature of 870–1300°C, which hardens them fully. Stage 7 — Cooling: the fired bricks are moved to a cooling chamber, where they remain for 48 to 72 hours. Stage 8 — Packaging and delivery: once cooled, the finished bricks are packaged onto pallets and delivered by lorry to building sites and customers."
+      },
+      "guidance": "Give an overview identifying the number of stages and the start and end points (raw clay to delivered bricks), sequence the stages with appropriate linkers and passive forms, mention the alternative shaping methods, and include the key temperatures and timings at the drying, firing and cooling stages."
+    },
+    {
+      "task": 2,
+      "prompt": "In some countries it has been suggested that the minimum voting age should be lowered to sixteen.\n\nTo what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Take a clear position and sustain it, weighing arguments such as young people's maturity and political knowledge against their stake in long-term decisions, and address the main counterargument (e.g. susceptibility to influence, or the inconsistency of other legal age limits)."
+    }
+  ]
+}

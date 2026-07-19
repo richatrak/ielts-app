@@ -1,0 +1,1305 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/careers-employment",
+  "title": "Practice Test — Careers & Employment",
+  "targetBand": "9",
+  "createdAt": "2026-07-04T14:29:36.232Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A recent graduate registers by phone with the Meridian recruitment agency",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Recruitment consultant",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Graduate",
+          "voice": "en-US-JennyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good afternoon, Meridian Recruitment, Callum speaking. How can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 6432
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Hi there. I graduated this summer, and I've been applying for jobs directly for a couple of months now without much luck, so I've decided to try a different approach. A friend suggested I register with an agency rather than keep firing off applications into the void. Is that something you can help me with?",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 19464
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Absolutely, that's exactly what we do. Let me set up a candidate profile for you now, and once you're on our books we'll start matching you to vacancies. Can I take your name to begin with?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 12240
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Sure. It's Hannah Fitzgerald. The surname is F-I-T-Z-G-E-R-A-L-D — everybody wants to spell it with a J or leave the T out, so I always dictate it letter by letter.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 12312
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Fitzgerald, F-I-T-Z, got it. And what did you study? Employers always ask about the degree first.",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 8664
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "I very nearly did law, and I dabbled in politics in my first year, but in the end my degree was in economics. That's what's on the certificate.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 10008
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Economics, excellent — always in demand. And which university was that at?",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 6264
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "I did my undergraduate degree at Leeds. I know a lot of people assume I went to Leicester because I mention the East Midlands, but no, it was definitely Leeds.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 10296
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Leeds, noted. Now, do you have a particular field in mind? It helps enormously to know which direction you're aiming for.",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 9288
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "I thought about going into finance, since that's the obvious route for an economist, but honestly what excites me is marketing. That's the sector I'd really like to break into.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 11112
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "Marketing, lovely — a growing area for us. And is there anywhere in particular you'd like to be based? We cover the whole of the north.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 9600
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Well, I'm in Sheffield at the moment, but my partner's job is moving, so ideally I'd like to be in Manchester. That's where we're planning to settle.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 9552
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Manchester, perfect — we've a strong client base there. When would you actually be free to start? Some employers want people almost immediately.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 10368
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "I've a bit of travelling booked over the summer, so I couldn't begin until September. After that I'm completely free.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 7512
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "September's fine, that gives us a clear runway. Let me ask about salary — do you have a minimum figure in mind? I don't want to send you roles you'd turn down.",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 11160
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "I've done my research on graduate rates. I'd been hoping for thirty thousand, but I'm realistic, so I'd accept anything from 28,000 upwards for the right role.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 10656
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "Twenty-eight thousand as your floor, understood. That's very sensible for a first marketing post. Now, anything that makes you stand out — languages, software, that kind of thing?",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 12648
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "I'm fluent in Spanish — I spent a year in Madrid — which I gather is handy for firms with clients abroad. I'm competent with the usual analytics tools too, but the Spanish is the real selling point.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 12336
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "The Spanish is gold dust, I'll flag that prominently. Right, to complete your file I'll need a couple of documents from you before we can put you forward.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 9528
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "Of course. What do you need — my CV, I imagine?",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 5184
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "We've got your CV from the online form, thank you. What we still need are your references — two of them, ideally one academic and one from any part-time work. Could you email those across?",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 13128
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "No problem, I'll send the references over tonight. My old tutor has already agreed to be one.",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 6744
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "Brilliant. And just for our records, you mentioned a friend earlier — is that how you heard about us, word of mouth?",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 8064
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Actually, thinking about it, it wasn't really my friend who pointed me here — I first found Meridian through your website when I was searching online. My friend just nudged me to go ahead and sign up.",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 11808
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "The website, I'll put that down. Well, Hannah, that's your profile set up. Send the references over and I'll be in touch the moment something in Manchester marketing lands on my desk. Thanks for calling Meridian.",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 14832
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the candidate registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Meridian Recruitment — Candidate Registration",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Fitzgerald"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "She dictates the surname Fitzgerald letter by letter."
+            },
+            {
+              "number": 2,
+              "prompt": "Degree subject: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "economics"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "She considered law and politics but her degree was in economics."
+            },
+            {
+              "number": 3,
+              "prompt": "University attended: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Leeds"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "She studied at Leeds, not Leicester."
+            },
+            {
+              "number": 4,
+              "prompt": "Preferred sector: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "marketing"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "She rejects finance in favour of marketing."
+            },
+            {
+              "number": 5,
+              "prompt": "Preferred location: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Manchester"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "She is in Sheffield now but wants to settle in Manchester."
+            },
+            {
+              "number": 6,
+              "prompt": "Available to start from: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "September"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s014"
+              ],
+              "explanation": "She has travel booked and cannot begin until September."
+            },
+            {
+              "number": 7,
+              "prompt": "Minimum salary: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "28,000",
+                "28000"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "She hoped for thirty thousand but would accept 28,000 upwards."
+            },
+            {
+              "number": 8,
+              "prompt": "Key language skill: fluent ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Spanish"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s018"
+              ],
+              "explanation": "She is fluent in Spanish after a year in Madrid."
+            },
+            {
+              "number": 9,
+              "prompt": "Documents still to send: two ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "references"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s021"
+              ],
+              "explanation": "The CV is on file; she still needs to send two references."
+            },
+            {
+              "number": 10,
+              "prompt": "First heard about the agency via the ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "website"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s024"
+              ],
+              "explanation": "She corrects herself: she found Meridian through the website, not the friend."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "An HR officer gives an induction talk to new interns at a technology company",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "HR officer",
+          "voice": "en-GB-SoniaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Morning, everyone, and a very warm welcome to Aldergate Technologies. I'm Nadia from the people team, and it's my job to get you properly settled in over the next hour or so, before your team leaders come and whisk you away to your desks. I know the first day can feel a little overwhelming, so please don't try to memorise everything — it's all in the handbook on your desk as well. Grab yourself a coffee, get comfortable, and let's run through the essentials together.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 26856
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "First, let me clear up how long you're with us, because there's often confusion. Your contracts say twelve weeks, but I want to stress that this internship is explicitly designed as a route into a permanent job. Roughly two thirds of last year's cohort were offered full-time posts at the end, so treat every day as an extended interview.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 20040
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "That said, don't misunderstand me — the aim is genuinely to develop you, not to squeeze cheap labour out of you. You'll be given real, meaningful projects, not the photocopying and coffee-runs that interns dread. We take that promise seriously here.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 15624
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Now, the single most important thing I can tell you this morning is about your mentor. Every one of you has been paired with an experienced member of staff, and that person, not me and not your team leader, is your first port of call for absolutely anything — a technical problem, a worry, a question about the culture. Lean on them.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 19176
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "People sometimes assume they should bring every little issue to HR, or bottle it up until the weekly team meeting. Please don't. The mentor relationship only works if you actually use it, so message them the moment you're stuck.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 13776
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "A word on hours, since I can see one or two anxious faces. We operate flexibly. There's no need to be at your desk at some rigid hour; what matters is that you're present for the core hours, which here means eleven till three, when meetings are scheduled. Around that, you arrange your day as suits you.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 18576
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "Dress is another thing new starters fret about far too much. The honest answer is that we're relaxed — smart-casual is absolutely fine day to day. The only exception is when you're meeting a client, and on those days we'd ask you to dress more formally.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 15072
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "One change from previous years worth flagging: we've moved lunch. The subsidised canteen that used to be on the ground floor has closed, and instead you'll each receive a daily allowance loaded onto your staff card to spend at the local cafés. Most people prefer it, actually.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 16608
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "Right, let me point you towards the people and places you'll need over the coming weeks, because a big building like this can be bewildering at first.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 8184
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "If your laptop won't start, your login fails, or the wifi drops — anything technical of that sort — you head for the IT desk on the second floor. Don't email; just go up and they'll sort it on the spot.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 12192
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "Anything to do with money — when you'll be paid, expenses, a query on your payslip — is dealt with by the finance office, which is tucked away on the ground floor next to reception. They keep short hours, so go early.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 12840
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "For your swipe card and building access, and if you ever lose it, that's the security lodge at the main entrance. They also handle visitor passes, so if you're expecting someone, let security know in advance.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 12888
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "If at any point you feel unwell, or you simply need a quiet moment, there's a well-being room on the third floor — soft chairs, no screens, and a first-aider on call. It's there to be used, so please don't feel you have to soldier on at your desk.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 14568
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "And for the social side — and it matters more than you'd think for settling in — talk to the interns' committee. They organise the Friday get-togethers and the weekend trips, and they're the quickest way to actually make friends here rather than just colleagues.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 13464
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "That's the whistle-stop tour. Your team leaders are waiting outside to collect you, your mentors will introduce themselves before lunch, and my door — well, my inbox — is always open if all else fails. Welcome aboard, and I hope these twelve weeks are the start of something long.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 16608
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The speaker says the internship is mainly intended to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "lead to a permanent job."
+                },
+                {
+                  "key": "B",
+                  "text": "provide cheap short-term labour."
+                },
+                {
+                  "key": "C",
+                  "text": "test academic knowledge."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "It is explicitly designed as a route into a permanent job, with most of last year's cohort taken on."
+            },
+            {
+              "number": 12,
+              "prompt": "For any problem, interns should first contact their",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "team leader."
+                },
+                {
+                  "key": "B",
+                  "text": "mentor."
+                },
+                {
+                  "key": "C",
+                  "text": "HR officer."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The mentor, not HR or the team leader, is the first port of call for anything."
+            },
+            {
+              "number": 13,
+              "prompt": "Regarding working hours, interns must be present",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "from a fixed early start."
+                },
+                {
+                  "key": "B",
+                  "text": "during core hours only."
+                },
+                {
+                  "key": "C",
+                  "text": "for exactly eight hours."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "Hours are flexible provided interns are there for core hours, eleven till three."
+            },
+            {
+              "number": 14,
+              "prompt": "Formal dress is expected only when interns are",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "meeting a client."
+                },
+                {
+                  "key": "B",
+                  "text": "attending team meetings."
+                },
+                {
+                  "key": "C",
+                  "text": "presenting to HR."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "Smart-casual is normal; formal dress applies only on client-meeting days."
+            },
+            {
+              "number": 15,
+              "prompt": "A change this year is that lunch is now",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "served in the canteen."
+                },
+                {
+                  "key": "B",
+                  "text": "covered by a daily allowance."
+                },
+                {
+                  "key": "C",
+                  "text": "provided free at the desk."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "The canteen has closed and interns get a daily allowance for local cafés."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "matching",
+          "instruction": "Where should interns go for each need? Choose from the list A–F. You may use any letter once only.",
+          "options": [
+            {
+              "key": "A",
+              "text": "the IT desk"
+            },
+            {
+              "key": "B",
+              "text": "the finance office"
+            },
+            {
+              "key": "C",
+              "text": "the security lodge"
+            },
+            {
+              "key": "D",
+              "text": "the well-being room"
+            },
+            {
+              "key": "E",
+              "text": "the interns' committee"
+            },
+            {
+              "key": "F",
+              "text": "the reception desk"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "a laptop that will not start",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "Technical faults are handled by the IT desk on the second floor."
+            },
+            {
+              "number": 17,
+              "prompt": "a query about a payslip",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "Anything to do with money is dealt with by the finance office."
+            },
+            {
+              "number": 18,
+              "prompt": "a lost swipe card",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "Swipe cards and access are handled at the security lodge."
+            },
+            {
+              "number": 19,
+              "prompt": "feeling unwell during the day",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "The well-being room on the third floor is for those who feel unwell."
+            },
+            {
+              "number": 20,
+              "prompt": "joining social activities",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "The interns' committee organises the social events."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students discuss a student's work-placement report",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Ravi",
+          "voice": "en-NZ-MitchellNeural"
+        },
+        {
+          "id": "C",
+          "role": "Chloe",
+          "voice": "en-US-AriaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Come in, both of you. So, Ravi, this is your feedback session on the placement report, and I've asked Chloe to sit in because she's just been through the same process and her perspective might help. I've read the draft twice now, and there's a great deal to praise, though a few things need reworking before you submit the final version.",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 21864
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "Thanks. I was honestly quite nervous about it — it's the longest thing I've ever written — so I'd rather hear the criticisms straight than have them sugar-coated.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 10512
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "Fair enough, I'll be direct. Let's start with the placement itself. You spent your six months at an accountancy firm, didn't you? What did you feel you gained most from it?",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 13200
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "B",
+          "text": "You'd expect me to say the technical accounting skills, and those did improve. But if I'm honest, the biggest thing I took away was confidence — learning to speak up in meetings full of people far senior to me. That surprised me most.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 15312
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "That's a genuinely mature reflection, and it's exactly the sort of insight examiners reward. Now, the report opens with your account of the company. Chloe, you read that section — what did you make of it?",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 14328
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "C",
+          "text": "It's beautifully written, but I thought it was far too long. Pages and pages on the firm's history when the brief clearly asks you to focus on your own role. I'd cut it down hard.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 12000
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "I agree entirely. The company background should be a page at most; the reader wants you, not a corporate brochure. So that opening section is your priority — trim it right down before anything else.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 14736
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "B",
+          "text": "That's fair. I did get a bit carried away because they gave me so much material. What about the middle section, where I describe the actual projects I worked on?",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 11376
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "That part is the strongest, actually. It's detailed, it's specific, and you evidence every claim. I wouldn't touch it. If anything, it shows the rest of the report what good looks like.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 14352
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "C",
+          "text": "I'd second that. When I read your projects section I could picture exactly what you did each day. That's rare and you should be proud of it.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 9912
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Now, the analysis chapter, where you're supposed to link your experience to the theories from the course — that's where I have real concerns. At the moment it's almost entirely descriptive. You tell me what happened, but you don't interrogate why, or connect it to anything we studied.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 18552
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "B",
+          "text": "I did wonder about that. I found the theory hard to weave in without it feeling forced.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 6144
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "Then that's the section to rethink most deeply. Don't bolt the theory on at the end; use it as a lens. That's the difference between a good report and a distinction. Take your time over it.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 14280
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "C",
+          "text": "That's exactly what my tutor said to me last year. Once I reframed my analysis around two or three key models, it suddenly hung together. Happy to show you my old draft if it helps.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 12984
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "B",
+          "text": "That would be brilliant, thank you. And the conclusion — is that all right as it stands?",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 6888
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "A",
+          "text": "The conclusion is fine in substance, but it's premature to finalise it. Once you've overhauled the analysis, the conclusion will have to shift to match, so leave that one alone until everything above it is settled.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 14352
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "B",
+          "text": "Understood. And the appendices — I've stuck all my weekly logs and a couple of the reports I produced at the back.",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 8064
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "A",
+          "text": "Ah, now the appendices need care of a different kind. Some of those documents contain the firm's confidential figures, and you simply cannot publish those. Go through them and remove or black out anything commercially sensitive before you hand it in.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 16680
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "C",
+          "text": "That caught me out too. I had to email my old manager to check which figures I was allowed to include. Worth doing early — they can be slow to reply.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 10968
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "Very good advice, Chloe. Right, Ravi, you've got a clear plan: trim the opening, protect the projects section, rebuild the analysis, hold off on the conclusion, and clean up those appendices. Come back to me in a fortnight with the revised draft, and I think you'll have something you can be genuinely proud of.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 21624
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "Ravi says he gained most from his placement in terms of",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "technical accounting skills."
+                },
+                {
+                  "key": "B",
+                  "text": "personal confidence."
+                },
+                {
+                  "key": "C",
+                  "text": "professional contacts."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "Though his technical skills improved, he says confidence was the biggest thing he took away."
+            },
+            {
+              "number": 22,
+              "prompt": "Chloe's main criticism of the opening section is that it is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "too long."
+                },
+                {
+                  "key": "B",
+                  "text": "poorly written."
+                },
+                {
+                  "key": "C",
+                  "text": "factually inaccurate."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "She finds it well written but far too long, with too much company history."
+            },
+            {
+              "number": 23,
+              "prompt": "The tutor's main concern about the analysis chapter is that it is too",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "theoretical."
+                },
+                {
+                  "key": "B",
+                  "text": "descriptive."
+                },
+                {
+                  "key": "C",
+                  "text": "brief."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "It is almost entirely descriptive and fails to link experience to course theory."
+            },
+            {
+              "number": 24,
+              "prompt": "To improve the analysis, the tutor suggests Ravi should",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "use theory as a lens throughout."
+                },
+                {
+                  "key": "B",
+                  "text": "add more examples."
+                },
+                {
+                  "key": "C",
+                  "text": "shorten the chapter."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "He advises using theory as a lens rather than bolting it on at the end."
+            },
+            {
+              "number": 25,
+              "prompt": "Chloe warns that checking the appendices with a former manager should be done",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "early."
+                },
+                {
+                  "key": "B",
+                  "text": "at the last minute."
+                },
+                {
+                  "key": "C",
+                  "text": "by phone."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s019"
+              ],
+              "explanation": "She says it is worth doing early because managers can be slow to reply."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What does the tutor advise about each section of the report? Choose from the list A–F. You may use any letter once only.",
+          "options": [
+            {
+              "key": "A",
+              "text": "shorten it considerably"
+            },
+            {
+              "key": "B",
+              "text": "leave it unchanged"
+            },
+            {
+              "key": "C",
+              "text": "rewrite it most deeply"
+            },
+            {
+              "key": "D",
+              "text": "finalise it only later"
+            },
+            {
+              "key": "E",
+              "text": "remove sensitive material"
+            },
+            {
+              "key": "F",
+              "text": "combine it with another section"
+            }
+          ],
+          "items": [
+            {
+              "number": 26,
+              "prompt": "the company background",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "The opening should be trimmed right down to a page at most."
+            },
+            {
+              "number": 27,
+              "prompt": "the projects section",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s009"
+              ],
+              "explanation": "It is the strongest part and the tutor would not touch it."
+            },
+            {
+              "number": 28,
+              "prompt": "the analysis chapter",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "It is the section to rethink most deeply, using theory as a lens."
+            },
+            {
+              "number": 29,
+              "prompt": "the conclusion",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "It should be left until the analysis is settled, as it will have to shift."
+            },
+            {
+              "number": 30,
+              "prompt": "the appendices",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "Confidential company figures must be removed or blacked out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the future of remote and hybrid work",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good morning. In today's lecture I want to examine what the last few years have done to the way we work, and where the evidence suggests we are heading. Few areas of organisational life have changed so fast, or provoked such heated disagreement, as the question of where work actually happens.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 16176
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Let me set out the landscape. Before the pandemic, fully remote work was a fringe arrangement, offered by a handful of firms. What has emerged since is not, however, a wholesale flight from the office. Instead, the dominant model that has settled into place is what we now call hybrid — a deliberate blend of days at home and days in the workplace.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 20064
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "Why has hybrid won out over either extreme? Largely because it appears to capture the benefits of both while blunting the drawbacks of each. And to understand it properly, we need to weigh those benefits and drawbacks honestly, because the popular debate rarely does.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 14928
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "Start with the case for working from home. The evidence here is genuinely striking. Contrary to what many managers feared, study after study has found that, for tasks requiring focus, individual productivity actually rose when people worked remotely. Freed from the constant interruptions of the open-plan office, employees got more done.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 19896
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "There is a second, very tangible gain, and it is one employees value enormously. Remote work abolishes the daily commute. When you total up the hours previously lost travelling to and from work, the amount of time handed back to people is substantial, and much of it is reinvested in rest, family, or, encouragingly, in the job itself.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 19992
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "But the picture darkens when we turn to the human costs, and the first of these is the one raised most often by workers themselves. Cut off from casual contact with colleagues, many home workers report a deep sense of isolation. That loneliness is not a trivial complaint; it corrodes both well-being and, over time, loyalty to the organisation.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 19680
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "The second casualty of full remote work is harder to measure but arguably more serious for the firm. The spontaneous, unplanned exchanges — the corridor conversation, the overheard problem, the idea sparked at the coffee machine — largely vanish. In short, collaboration suffers, and with it the creativity that depends on people bumping into one another.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 20424
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "This is precisely why the office refuses to die, and why hybrid has prevailed. The emerging consensus is that focused, solitary work is often best done at home, whereas the office should be reserved for what it does uniquely well — bringing people together for the collaborative, relational work that screens handle so poorly.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 17616
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Making hybrid succeed, however, demands something many managers find deeply uncomfortable, and this is the crux of the whole shift. It requires them to abandon the habit of judging effort by physical presence and instead extend genuine trust — to accept that an employee they cannot see is nonetheless working.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 17088
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "Where that trust is granted, and workers are given real autonomy over how and when they complete their tasks, the results are consistently good. Autonomy, the freedom to shape your own working day, turns out to be one of the strongest predictors of engagement we have.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 14160
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "Where trust is absent, by contrast, organisations tend to reach for technology to fill the gap, and this brings us to a troubling trend. Some firms have installed software that tracks keystrokes, screenshots and activity — a form of digital surveillance that treats employees as suspects. The research is unambiguous: such monitoring destroys the very trust that hybrid work depends upon.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 22632
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "There is a further danger we must confront, one that operates at the level of society rather than the individual firm. Remote and hybrid options are far more available to well-paid office professionals than to the nurses, drivers and shop workers whose jobs cannot be done from a sofa. Left unchecked, this threatens to widen the existing inequality between different kinds of workers.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 20688
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "So what should a thoughtful organisation do? The firms getting this right share a common approach. They do not dictate a rigid formula from above; rather, they set clear goals and then grant their teams the flexibility to decide together how best to meet them. It is that adaptable, negotiated arrangement, more than any fixed number of office days, that marks out the successful employers.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 21672
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "Let me draw the threads together. The future of work is almost certainly hybrid, but hybrid is not a single fixed thing; it is a spectrum of choices that each organisation must navigate. Get the balance wrong and you inherit the isolation of remote work with none of its focus.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 15600
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "Get it right, though, and you may capture the best of both worlds — productive, contented, and loyal staff. In next week's seminar we'll turn from the theory to the practicalities, examining how you would actually design a hybrid policy for a workplace of your own.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 14952
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "layout": "notes",
+          "title": "The Future of Remote and Hybrid Work — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The dominant model that has emerged is called ______ work.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "hybrid"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "The dominant model is hybrid, a blend of home and office days."
+            },
+            {
+              "number": 32,
+              "prompt": "For focused tasks, individual ______ rose when people worked remotely.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "productivity"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "Studies found individual productivity rose for tasks requiring focus."
+            },
+            {
+              "number": 33,
+              "prompt": "Remote work abolishes the daily ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "commute"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "It abolishes the daily commute, handing time back to workers."
+            },
+            {
+              "number": 34,
+              "prompt": "Many home workers report a sense of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "isolation"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "Cut off from colleagues, home workers report a deep sense of isolation."
+            },
+            {
+              "number": 35,
+              "prompt": "With full remote work, ______ between colleagues suffers.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "collaboration"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Spontaneous exchanges vanish, so collaboration suffers."
+            },
+            {
+              "number": 36,
+              "prompt": "Managers must abandon judging by presence and extend ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "trust"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "Hybrid requires managers to extend genuine trust rather than judge by presence."
+            },
+            {
+              "number": 37,
+              "prompt": "Giving workers ______ over their day predicts engagement.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "autonomy"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Autonomy is one of the strongest predictors of engagement."
+            },
+            {
+              "number": 38,
+              "prompt": "Tracking software is a form of digital ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "surveillance"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "Keystroke and screenshot tracking is a form of digital surveillance."
+            },
+            {
+              "number": 39,
+              "prompt": "Unequal access to remote work may widen ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "inequality"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "Remote options favour office professionals, threatening to widen inequality."
+            },
+            {
+              "number": 40,
+              "prompt": "Successful firms set clear goals and grant teams ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "flexibility"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s013"
+              ],
+              "explanation": "They grant teams the flexibility to decide how to meet clear goals."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

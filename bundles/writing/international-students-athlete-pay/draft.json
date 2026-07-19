@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — International Students & Athlete Pay",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "writing",
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The line chart below shows the numbers of international students hosted by three English-speaking countries between 2000 and 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "chart_description",
+        "title": "International students hosted by the USA, the UK and Australia, 2000–2023 (thousands)",
+        "description": "A line chart with three lines plots the number of international students (in thousands) enrolled in the United States, the United Kingdom and Australia at the same seven points from 2000 to 2023: 2000, 2005, 2010, 2015, 2019, 2021 and 2023. The United States line starts highest at 475,000 in 2000, climbs steadily to 565,000 in 2005, 690,000 in 2010 and 975,000 in 2015, and peaks at 1,095,000 in 2019 before dropping sharply to 915,000 in 2021 during the pandemic; it then recovers to 1,060,000 in 2023, remaining the clear leader throughout. The United Kingdom line begins at 225,000 in 2000, roughly half the US figure, and rises more gradually through 320,000 in 2005, 405,000 in 2010 and 435,000 in 2015 to 490,000 in 2019; unlike the other two countries it continues upward through the pandemic, reaching 550,000 in 2021 and 680,000 in 2023 — three times its 2000 level and the fastest growth of the three after 2015. The Australia line is the lowest for the whole period: it starts at 105,000 in 2000, rises to 170,000 in 2005, more than doubles its 2000 figure to 240,000 by 2010, reaches 295,000 in 2015 and peaks at 420,000 in 2019, then falls steeply to 305,000 in 2021 — proportionally the largest pandemic decline — before rebounding to 440,000 in 2023, when it almost matches the UK's 2015 figure of 435,000 but stays well below both other countries."
+      },
+      "guidance": "Give an overview (all three countries host far more students in 2023 than in 2000, with the US always highest), group the trends (steady US dominance, uninterrupted UK growth, Australia's sharp pandemic dip and rebound), and quote selected figures rather than every data point."
+    },
+    {
+      "task": 2,
+      "prompt": "Top sports stars often earn far more money than people working in vital professions such as nursing. Some people believe these enormous salaries are justified by the athletes' rare talent and short careers, while others argue that pay should reflect a job's value to society.\n\nDiscuss both these views and give your own opinion.",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Present both positions with developed support — market forces, entertainment revenue and career brevity on one side; social value, skill shortages and fairness on the other — then state and justify a clear personal opinion."
+    }
+  ]
+}

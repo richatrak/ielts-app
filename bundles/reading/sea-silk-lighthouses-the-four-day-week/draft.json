@@ -1,0 +1,768 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Sea Silk, Lighthouses & the Four-day Week",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Sea Silk: the Rarest Textile and the Last Weavers of Byssus",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Of all the fibres that humans have ever spun into cloth, none is rarer or stranger than sea silk. It is not drawn from a plant, nor is it shorn from the coat of an animal, nor is it reeled from the cocoon of a moth. Instead it is gathered from the sea itself — from the fine, glossy filaments that a large Mediterranean mollusc secretes in order to anchor itself to the seabed. Woven, these threads produce a fabric so light that it can be folded into a walnut shell, and so lustrous that in the right light it seems to glow like burnished gold. For at least two thousand years sea silk numbered among the most coveted materials of the ancient world, yet today the knowledge of how to gather and weave it survives in the hands of a mere handful of people scattered along a single stretch of coast."
+        },
+        {
+          "id": "B",
+          "text": "The source of the fibre is Pinna nobilis, the noble pen shell or fan mussel, one of the largest bivalves in the world. Anchored upright in underwater meadows of seagrass, it can grow to more than a metre in length, its wedge-shaped shell buried point-down in the sand. To hold itself steady against currents and storms, the animal spins a tuft of tough, silky threads known as byssus, secreting a protein-rich liquid from a gland in its foot that hardens on contact with seawater into strands finer than a human hair. Many molluscs produce byssus — the common mussel that clings to a harbour wall is held there by exactly the same mechanism — but only the long, fine beard of the pen shell has ever been spun into thread of any real value."
+        },
+        {
+          "id": "C",
+          "text": "Exactly when people first learned to weave these filaments is uncertain, but references to a shimmering golden cloth appear across the ancient Mediterranean. Roman writers described a fabric of extraordinary fineness reserved for the wealthy, and later Byzantine and Arab sources mention gloves and caps so delicate that they could be drawn through a signet ring. Because the material was scarce and fiendishly difficult to work, it was never a commodity traded in bulk like wool or flax; it remained a curiosity of the elite, exchanged as a diplomatic gift or passed down as an heirloom. Its very rarity bred confusion, and over the centuries sea silk was repeatedly mistaken for other luxury fibres, its true origin in the depths of the water forgotten or simply disbelieved by those who admired it."
+        },
+        {
+          "id": "D",
+          "text": "Gathering byssus has always been laborious and, for the diver, distinctly uncomfortable. The beard cannot be cut from a shell lying in a market; it must be taken from a living animal on the seabed, traditionally by free-divers who descended several metres to trim the exposed tuft with a knife without uprooting the mollusc. A single pen shell yields only a pinch of usable fibre, perhaps a couple of grams, and it takes the harvest of dozens of animals to accumulate enough for even a small piece of cloth. Once brought ashore, the raw byssus is a matted, salt-encrusted clump that must be washed many times in fresh water, dried, and painstakingly disentangled by hand before any spinning can begin. Nothing about the process rewards haste."
+        },
+        {
+          "id": "E",
+          "text": "The cleaned fibre is then combed and spun into a thread so fine that it is almost invisible against the skin. In its natural state the filament is a dull brown, and the celebrated golden colour is not present until the very end of the process. Traditional workers treated the finished thread in a bath that included lemon juice together with other closely guarded ingredients, a preparation that brightened the drab fibre into its characteristic metallic sheen. The transformation is chemical rather than the work of a dye: nothing is added to stain the thread, and the gold is coaxed out of the fibre itself. Worked in this way, a few grams of byssus can be spun into several metres of gleaming thread, which explains how so tiny a harvest could be made to go so far."
+        },
+        {
+          "id": "F",
+          "text": "For most of the twentieth century sea silk was believed to have died out as a craft, its practitioners gone and its techniques irretrievably lost. On the small Sardinian island of Sant'Antioco, however, a single family kept the tradition alive, handing the skill down from mother to daughter across the generations. The best known of the surviving weavers regards the fibre as sacred: she has sworn an oath never to sell anything made from it, accepting only that her work may be given away or put on display, and she teaches the craft freely to anyone genuinely willing to learn. Her insistence that sea silk must never be bought or sold has kept the material well clear of the marketplace, but it has also meant that the whole tradition now rests on the devotion of a very few individuals."
+        },
+        {
+          "id": "G",
+          "text": "The future of sea silk is bound up entirely with the fate of the creature that produces it. Pinna nobilis is now a strictly protected species, and diving to harvest its byssus is largely prohibited, so that even those who still know how to weave the fibre can rarely obtain it by lawful means. Worse, a devastating epidemic caused by a parasite has in recent years swept through Mediterranean populations, killing the great majority of pen shells across their range and driving the species towards extinction. A craft that survived two thousand years of shifting fashion may therefore be undone not by any lack of interest but by the sheer disappearance of its raw material. Should the pen shell vanish, sea silk will become something that can only be read about, never again made."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "Sea silk — how it is made",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "The pen shell produces byssus from a gland in its ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "foot"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the animal secretes the liquid 'from a gland in its foot'."
+            },
+            {
+              "number": 2,
+              "prompt": "The mollusc lives anchored in underwater meadows of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "seagrass"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: it is 'anchored upright in underwater meadows of seagrass'."
+            },
+            {
+              "number": 3,
+              "prompt": "Divers remove the beard from a living shell using a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "knife"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: free-divers 'trim the exposed tuft with a knife'."
+            },
+            {
+              "number": 4,
+              "prompt": "Before spinning, the raw fibre is repeatedly washed in fresh ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "water"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the clump 'must be washed many times in fresh water'."
+            },
+            {
+              "number": 5,
+              "prompt": "The golden colour is brought out in a bath containing ______ juice.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lemon"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the bath 'included lemon juice together with other closely guarded ingredients'."
+            },
+            {
+              "number": 6,
+              "prompt": "The change of colour is ______ rather than the result of a dye.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "chemical"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'The transformation is chemical rather than the work of a dye.'"
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Sea silk is obtained from the cocoon of a moth.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A states it is 'not reeled from the cocoon of a moth' but gathered from a mollusc's filaments."
+            },
+            {
+              "number": 8,
+              "prompt": "The pen shell is among the biggest bivalve molluscs in existence.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B describes Pinna nobilis as 'one of the largest bivalves in the world'."
+            },
+            {
+              "number": 9,
+              "prompt": "In ancient times sea silk was traded in large quantities like wool.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C says it 'was never a commodity traded in bulk like wool or flax'."
+            },
+            {
+              "number": 10,
+              "prompt": "Articles of sea silk were sometimes presented as gifts between rulers.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the material was 'exchanged as a diplomatic gift'."
+            },
+            {
+              "number": 11,
+              "prompt": "One pen shell provides enough fibre to weave a complete garment.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: a single shell 'yields only a pinch of usable fibre', needing dozens of animals for even a small cloth."
+            },
+            {
+              "number": 12,
+              "prompt": "The weaver on Sant'Antioco makes a living by selling her sea-silk work.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: she 'has sworn an oath never to sell anything made from it'."
+            },
+            {
+              "number": 13,
+              "prompt": "The number of people who once wove sea silk worldwide has been precisely recorded.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "The passage never gives any count of past practitioners beyond noting how few remain today."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "Lighthouses and the Engineering of Coastal Safety",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "For as long as ships have carried cargo along dangerous coasts, mariners have needed some way of knowing where the land lies in the dark. A lighthouse answers that need with the simplest of signals: a fixed light, raised high above the water, marking a hazard or guiding a vessel towards safe passage. Yet the apparent simplicity of the idea conceals centuries of exceptionally difficult engineering. To be of any use, a light must stand exactly where the danger is — on an exposed headland, a shifting sandbank, or a rock barely visible at high tide — and it must survive the very storms that make the place perilous in the first place. The history of the lighthouse is therefore, in large part, a history of building in the least forgiving conditions that human beings have ever set out to master."
+        },
+        {
+          "id": "B",
+          "text": "The most celebrated lighthouse of the ancient world stood at the entrance to the harbour of Alexandria in Egypt. Completed in the third century BC and rising, by some accounts, to well over a hundred metres, the Pharos was among the tallest structures of antiquity and was counted a wonder of the world. A fire burned at its summit through the night, and it is thought that a polished mirror may have been used to project the light out to sea and, during the day, to reflect the rays of the sun. The tower endured for some sixteen centuries before a series of earthquakes finally reduced it to rubble, but its name lived on: in several languages the word for the building derives directly from Pharos, so that the structure quite literally gave the lighthouse its name."
+        },
+        {
+          "id": "C",
+          "text": "Building on solid ground was one thing; building on a rock in open water was quite another. The notorious Eddystone reef, lying across the shipping lanes off the south-west coast of England, wrecked vessels for generations before anyone dared to raise a light upon it. The first tower, an ornate wooden structure erected at the very end of the seventeenth century by Henry Winstanley, was swept away complete with its builder in a great storm only a few years after it was first lit. A second, timber-clad tower lasted rather longer but eventually burned to the ground. The reef seemed to defeat every attempt made upon it, and each failure drove home the same harsh lesson: on such a site, timber and ornament were fatal weaknesses that the sea would sooner or later expose."
+        },
+        {
+          "id": "D",
+          "text": "The breakthrough came in the 1750s with the engineer John Smeaton, who modelled his new Eddystone tower on the shape of an oak tree — broad and heavy at the base, tapering as it rose, so that the force of the sea's blows was carried down into the rock rather than resisted head-on. Instead of relying on the sheer mass of loose stone, Smeaton cut his granite blocks so that each one dovetailed into its neighbours and into the bedrock beneath, locking the whole tower into a single interlocking mass. He also revived a form of hydraulic lime, a mortar that would set hard even under water. Smeaton's tower stood for well over a century and became the template that lighthouse builders across the world would go on to follow."
+        },
+        {
+          "id": "E",
+          "text": "Raising a tower was only half of the problem; the thing also had to shine. The earliest lights were open fires of wood or coal — smoky, dim, hungry for fuel and easily mistaken for a bonfire on the shore. The first genuine improvement was the Argand lamp, an oil lamp with a circular wick and a glass chimney that burned far more brightly and far more steadily than any candle or open flame. The decisive advance, however, was an optical one. Early in the nineteenth century the French physicist Augustin Fresnel designed a lens built up from concentric rings of prisms; it gathered light that would otherwise have scattered uselessly in all directions and bent it into a single concentrated beam. A Fresnel lens could throw its light dozens of kilometres out to sea, and it remained the standard for well over a hundred years."
+        },
+        {
+          "id": "F",
+          "text": "Life for the keepers who tended these lights was one of isolation and unremitting routine. On a rock station, two or three men might be confined together for weeks on end inside a cramped tower, hauling up fuel, trimming wicks, winding the clockwork that turned the lens, and keeping the light burning without fail from dusk until dawn. The work was monotonous yet utterly unforgiving, for a single lapse could cost lives at sea. Through the twentieth century machinery gradually took over these duties: automatic bulb-changers, electric power and remote monitoring meant that a station could be run with no resident crew at all. One by one the keepers were withdrawn, and by the closing years of the century the manned lighthouse had, almost everywhere, become a thing of the past."
+        },
+        {
+          "id": "G",
+          "text": "Some now ask whether lighthouses are needed at all. A modern ship can fix its position anywhere on earth to within a few metres using satellite navigation, and a captain need never glimpse a coastline to know precisely where the rocks lie. And yet the lights have not been switched off. Electronic systems fail, and a beam of light asks nothing whatever of the vessel that sees it — no receiver, no power supply, no signal that might be jammed or spoofed. Many old towers have been preserved as much for their place in the coastal landscape and in local memory as for navigation, and a surprising number of them still turn faithfully every night. The lighthouse endures, in the end, because a light in the darkness remains the most direct message that one human structure can send to another."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A light that could be seen far out to sea"
+            },
+            {
+              "key": "ii",
+              "text": "The disappearance of the human keeper"
+            },
+            {
+              "key": "iii",
+              "text": "A wonder that gave the lighthouse its name"
+            },
+            {
+              "key": "iv",
+              "text": "Repeated failures on a deadly reef"
+            },
+            {
+              "key": "v",
+              "text": "Whether the lights are still needed at all"
+            },
+            {
+              "key": "vi",
+              "text": "A design borrowed from a tree"
+            },
+            {
+              "key": "vii",
+              "text": "The high cost of importing fuel"
+            },
+            {
+              "key": "viii",
+              "text": "Warning ships with bells and horns"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B describes the Pharos of Alexandria, whose name passed into several languages as the word for a lighthouse."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C recounts how the Eddystone reef destroyed successive towers before a light could be maintained."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "vi",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D explains that Smeaton modelled his tower on the shape of an oak tree."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E traces the optics, culminating in the Fresnel lens that threw light far out to sea."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F describes how automation removed the resident keepers from lighthouses."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "Henry Winstanley's first Eddystone tower came to an end when it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "burned to the ground."
+                },
+                {
+                  "key": "B",
+                  "text": "was destroyed in a storm."
+                },
+                {
+                  "key": "C",
+                  "text": "was abandoned as unsafe."
+                },
+                {
+                  "key": "D",
+                  "text": "was replaced by a stone tower."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the first, wooden tower 'was swept away complete with its builder in a great storm'; it was the second that burned."
+            },
+            {
+              "number": 20,
+              "prompt": "Smeaton designed his Eddystone tower to resemble",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the hull of a ship."
+                },
+                {
+                  "key": "B",
+                  "text": "an oak tree."
+                },
+                {
+                  "key": "C",
+                  "text": "a church spire."
+                },
+                {
+                  "key": "D",
+                  "text": "a stack of loose stones."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: he 'modelled his new Eddystone tower on the shape of an oak tree'."
+            },
+            {
+              "number": 21,
+              "prompt": "According to the passage, the Fresnel lens improved lighthouses chiefly by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "burning oil more cleanly than earlier lamps."
+                },
+                {
+                  "key": "B",
+                  "text": "gathering scattered light into one strong beam."
+                },
+                {
+                  "key": "C",
+                  "text": "allowing the light to rotate automatically."
+                },
+                {
+                  "key": "D",
+                  "text": "cutting the amount of fuel a light consumed."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the lens gathered light that would otherwise scatter and 'bent it into a single concentrated beam'."
+            },
+            {
+              "number": 22,
+              "prompt": "The writer suggests lighthouses remain valuable today mainly because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "satellite navigation is banned near coasts."
+                },
+                {
+                  "key": "B",
+                  "text": "their light demands nothing of the ships that see it."
+                },
+                {
+                  "key": "C",
+                  "text": "they are cheaper to run than electronic systems."
+                },
+                {
+                  "key": "D",
+                  "text": "modern ships no longer carry navigation equipment."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: a beam 'asks nothing whatever of the vessel that sees it — no receiver, no power supply'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: building and lighting the towers",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "The famous ancient lighthouse stood at the harbour of ______ in Egypt.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Alexandria"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the Pharos 'stood at the entrance to the harbour of Alexandria in Egypt'."
+            },
+            {
+              "number": 24,
+              "prompt": "Smeaton locked together blocks of ______ to give his tower its strength.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "granite"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: he 'cut his granite blocks so that each one dovetailed into its neighbours'."
+            },
+            {
+              "number": 25,
+              "prompt": "As a mortar he used a form of hydraulic ______ that set under water.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lime"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: he revived 'a form of hydraulic lime, a mortar that would set hard even under water'."
+            },
+            {
+              "number": 26,
+              "prompt": "The very first lights were open fires burning wood or ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "coal"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'The earliest lights were open fires of wood or coal.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "The Four-day Working Week",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Few ideas about the future of work have travelled quite as fast as the four-day week. The proposal is beguilingly simple: employees work four days instead of five, for the same pay, and in return the organisation supposedly enjoys staff who are happier, healthier and no less productive than before. A string of well-publicised trials, from Iceland to the United Kingdom, has been reported almost universally as proof that the idea works, and its enthusiasts now speak of the five-day week as an accident of industrial history that is ripe for abolition. I am sympathetic to the ambition behind the movement, and I strongly suspect that a great many workplaces would indeed benefit from shorter hours. But the confidence with which the four-day week is currently being sold has, it seems to me, run some considerable distance ahead of the evidence that is supposed to support it."
+        },
+        {
+          "id": "B",
+          "text": "The strongest evidence comes from a series of coordinated trials in which participating companies cut working time while holding pay constant. In the largest of these, conducted across dozens of British firms, most of the organisations reported that output held steady or even rose, that staff took fewer sick days, and that self-reported levels of stress and burnout fell appreciably. Crucially, none of the firms reported that their customers had noticed any decline in the quality of what they received. At the end of the trial the overwhelming majority of the companies chose to keep the shorter week rather than return to their former schedule. Supporters treat this near-unanimous verdict as decisive: if firms that actually tried the arrangement refused to abandon it, then surely, they argue, it must genuinely work."
+        },
+        {
+          "id": "C",
+          "text": "There are, to be fair, good reasons why fewer hours need not translate into less work done. Much of a typical office week is swallowed up by activity that produces nothing of value — overlong meetings, needless emails, and the low, distracted hum of a workplace that quietly assumes time is unlimited. Faced with a hard deadline of only four days, teams in the trials cut these losses ruthlessly, shortening or scrapping meetings altogether and fiercely protecting blocks of uninterrupted, focused time. The economist's old observation that work expands to fill the time available for it, on this reading, cuts both ways: compress the time, the argument runs, and the padding simply disappears while the essential tasks remain. Seen in that light, the fifth day was never truly productive to begin with."
+        },
+        {
+          "id": "D",
+          "text": "Yet I remain unconvinced that these trial results can simply be scaled up to the economy as a whole. The firms that volunteer for such experiments are self-selected: they are disproportionately small, white-collar, and already warmly sympathetic to the idea, and their very enthusiasm may itself help to manufacture the encouraging outcomes. When a company has publicly staked its reputation on a trial succeeding, neither its managers nor its employees have much incentive to report that it failed. Nor do the headline findings tell us how many organisations quietly considered the change, tried it without fanfare, and abandoned it. A result drawn from willing volunteers cannot safely be assumed to hold for a reluctant factory or an overstretched hospital that adopts the identical policy under political pressure or mere fashion."
+        },
+        {
+          "id": "E",
+          "text": "The deeper difficulty is that not all work is alike. In a software company, output can plausibly be sustained by trimming waste, but a hospital ward, a classroom, a bus route or a shop counter cannot simply be run for four days instead of five without either hiring additional people or serving fewer members of the public. In such settings a four-day week does not squeeze out waste at all; it removes a day of a service that people genuinely need, and the missing day has to be paid for somehow. The benefits of the movement, in other words, may flow largely to those who already hold comfortable professional jobs, while the workers whose hours are longest, hardest and least autonomous are precisely the ones least able to take part in it."
+        },
+        {
+          "id": "F",
+          "text": "None of this amounts to a defence of the status quo. The five-day week is not sacred, and the evidence that many office workers could accomplish their jobs in less time without any loss of output is genuinely persuasive. My objection is not to shorter hours in themselves but to the way in which a promising yet deeply uneven reform is being marketed as a universal cure. The sensible course is neither to dismiss the four-day week as a passing fad nor to impose it everywhere by decree, but rather to let it spread where it demonstrably works, while remaining honest that large parts of the economy will require quite different solutions. A good idea oversold too soon has an unfortunate habit of discrediting itself, and the four-day week deserves rather better than that."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "Interest in the four-day week has spread unusually quickly.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'Few ideas about the future of work have travelled quite as fast as the four-day week.'"
+            },
+            {
+              "number": 28,
+              "prompt": "The idea has been promoted with more confidence than the evidence warrants.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the confidence 'has run some considerable distance ahead of the evidence'."
+            },
+            {
+              "number": 29,
+              "prompt": "Most firms in the large British trial went back to a five-day week afterwards.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'the overwhelming majority of the companies chose to keep the shorter week' — the reverse of the statement."
+            },
+            {
+              "number": 30,
+              "prompt": "The writer regards lengthy meetings as generally a good use of time.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C treats 'overlong meetings' as activity that 'produces nothing of value'."
+            },
+            {
+              "number": 31,
+              "prompt": "The four-day week appeals more to younger workers than to older ones.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The passage never compares the appeal of the idea across different age groups."
+            },
+            {
+              "number": 32,
+              "prompt": "Results from volunteer firms can be applied confidently to the whole economy.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the writer is 'unconvinced that these trial results can simply be scaled up to the economy as a whole'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "Why, according to the writer, need fewer hours not reduce a firm's output?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Employees work harder when they are better paid."
+                },
+                {
+                  "key": "B",
+                  "text": "Much office time is wasted and can be cut away."
+                },
+                {
+                  "key": "C",
+                  "text": "Technology now handles most routine tasks."
+                },
+                {
+                  "key": "D",
+                  "text": "Deadlines make staff work late on the other days."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C argues that much of the week is 'swallowed up by activity that produces nothing of value', which teams then cut."
+            },
+            {
+              "number": 34,
+              "prompt": "The writer's main worry about the firms that join such trials is that they",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "are representative of the wider economy."
+                },
+                {
+                  "key": "B",
+                  "text": "are mostly large manufacturers."
+                },
+                {
+                  "key": "C",
+                  "text": "are unrepresentative and inclined to report success."
+                },
+                {
+                  "key": "D",
+                  "text": "refuse to publish their results at all."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: such firms are 'self-selected', already sympathetic, and have little incentive to report failure."
+            },
+            {
+              "number": 35,
+              "prompt": "The writer argues that the gains of the four-day week are most likely to reach",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "workers in hospitals and shops."
+                },
+                {
+                  "key": "B",
+                  "text": "those already in comfortable professional jobs."
+                },
+                {
+                  "key": "C",
+                  "text": "part-time and temporary employees."
+                },
+                {
+                  "key": "D",
+                  "text": "workers with the least control over their hours."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the benefits 'may flow largely to those who already hold comfortable professional jobs'."
+            },
+            {
+              "number": 36,
+              "prompt": "What is the writer's overall conclusion about the four-day week?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It should be adopted everywhere by law."
+                },
+                {
+                  "key": "B",
+                  "text": "The five-day week should be protected as a standard."
+                },
+                {
+                  "key": "C",
+                  "text": "It should be allowed to spread only where it clearly works."
+                },
+                {
+                  "key": "D",
+                  "text": "It is a passing fad that should be ignored."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the sensible course is to 'let it spread where it demonstrably works', neither imposing nor dismissing it."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "In the British trial, staff reportedly took fewer ______ days.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "sick"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'staff took fewer sick days'."
+            },
+            {
+              "number": 38,
+              "prompt": "An economist observed that work ______ to fill the time available for it.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "expands"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C cites the observation that 'work expands to fill the time available for it'."
+            },
+            {
+              "number": 39,
+              "prompt": "The writer calls the four-day week a promising yet uneven ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "reform"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: a 'promising yet deeply uneven reform is being marketed as a universal cure'."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer warns that a good idea ______ too soon can discredit itself.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "oversold"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'A good idea oversold too soon has an unfortunate habit of discrediting itself.'"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

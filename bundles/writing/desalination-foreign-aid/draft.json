@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Desalination & Foreign Aid",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "writing",
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The diagram below shows how a reverse-osmosis desalination plant turns seawater into drinking water.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "process",
+        "title": "Producing drinking water from seawater by reverse osmosis",
+        "description": "The process consists of eight numbered stages. Stage 1 (Intake): seawater is drawn from the ocean through a screened intake pipe located below the surface, where coarse screens block seaweed, debris and marine life. Stage 2 (Pre-treatment filtration): the raw seawater passes through sand and cartridge filters that remove suspended particles, silt and algae. Stage 3 (Chemical dosing): small amounts of anti-scalant and coagulant are added to prevent mineral scale and to clump any remaining fine particles for removal. Stage 4 (High-pressure pumping): pumps raise the pressure of the treated seawater to roughly 60 bar, the force needed to overcome natural osmotic pressure. Stage 5 (Reverse-osmosis membranes): the pressurised water is forced through semi-permeable membrane modules; pure water molecules pass through while dissolved salts are held back, splitting the flow into fresh water (about 45 per cent of the intake) and concentrated brine (the remaining 55 per cent). Stage 6 (Energy recovery): the rejected brine, still under high pressure, spins an energy-recovery turbine that returns power to the high-pressure pumps before the brine is diluted and discharged back to the sea through a diffuser. Stage 7 (Post-treatment): the fresh water is remineralised with lime and carbon dioxide to restore healthy mineral content and is disinfected with a small dose of chlorine. Stage 8 (Storage and distribution): the finished drinking water is held in a covered storage reservoir and then pumped into the municipal supply network for homes and businesses."
+      },
+      "guidance": "Give an overview (a linear, man-made process turning seawater into drinking water, with brine returned to the sea), then describe the stages in sequence using passive voice and clear linkers, noting the 45/55 split and the energy-recovery loop."
+    },
+    {
+      "task": 2,
+      "prompt": "Some people believe that wealthy countries have a moral duty to give aid to poorer countries.\n\nTo what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Take a clear position on the moral obligation, develop two or three reasons (e.g. shared humanity, historical responsibility, global interdependence) with examples, and engage with the strongest counterargument (e.g. aid dependency or domestic priorities)."
+    }
+  ]
+}

@@ -1,0 +1,783 @@
+{
+  "schemaVersion": 2,
+  "section": "reading",
+  "id": "reading/giant-sequoias-the-tea-trade-open-plan-offices",
+  "title": "Practice Test — Giant Sequoias, the Tea Trade & Open-plan Offices",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:18.799Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "passages": [
+    {
+      "passage": 1,
+      "title": "The Giant Sequoia and Its Dependence on Fire",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "The giant sequoia (Sequoiadendron giganteum) is among the most imposing living things on the planet, yet its range is astonishingly narrow. Confined to a scattering of groves on the western slopes of California's Sierra Nevada, the species grows nowhere else in the wild. Visitors who crane their necks at its rust-coloured trunks often assume that such a giant must be delicate, the product of an unusually gentle climate. The truth is almost the opposite. The giant sequoia is a creature of hardship, shaped over millions of years by drought, poor soils and, above all, by fire. Far from being an enemy to be kept at bay, periodic burning is the very process on which the tree's survival depends, and a grove from which fire is banished is a grove in slow decline."
+        },
+        {
+          "id": "B",
+          "text": "The dimensions of a mature sequoia are difficult to grasp from photographs. The largest individuals exceed eighty metres in height and eleven metres in diameter at the base, and the most massive of all, a tree known as General Sherman, is reckoned by volume to be the biggest single organism on Earth. Such bulk is accumulated slowly across an immense lifespan; the oldest known sequoias have stood for more than three thousand years. A tree of that age has endured centuries of storms and dozens, perhaps hundreds, of wildfires, and it bears the scars to prove it. Blackened cavities at the base of ancient trunks are not the marks of a dying tree but a written record of fires survived, each one a chapter the tree has outlived."
+        },
+        {
+          "id": "C",
+          "text": "Reproduction, by contrast, hinges on structures no larger than a hen's egg. The sequoia's cones are compact and woody, and a single mature tree may carry tens of thousands of them at once. Remarkably, many of these cones stay green and tightly closed for as long as twenty years, hoarding their seeds in reserve rather than shedding them each autumn as most conifers do. The seeds themselves are minuscule, flat flakes, hundreds of which would scarcely fill a teaspoon. For most of the year they remain locked away inside the sealed cones, and it takes a specific trigger — most often the heat of a passing fire — to prise the scales apart and release them onto the ground below."
+        },
+        {
+          "id": "D",
+          "text": "When a fire sweeps through a grove, its heat dries the woody scales of the closed cones, which then spring open and scatter their contents. The timing could hardly be more fortunate. Fire clears away the thick blanket of needles and undergrowth that normally carpets the forest floor, exposing the bare mineral soil in which sequoia seeds germinate best. It also thins the canopy overhead, letting sunlight reach the seedlings, and releases a sudden flush of nutrients from the ash. A sequoia seed that lands on shaded, unburned ground, smothered by litter, has almost no chance of taking root; the very same seed falling onto freshly burned earth may find near-ideal conditions. Fire, in short, prepares the nursery at precisely the moment the seeds arrive."
+        },
+        {
+          "id": "E",
+          "text": "The adult tree is protected from the flames that serve its offspring. Mature sequoias develop a spongy, fibrous bark that can be more than half a metre thick and that contains almost no resin to catch alight. This layer insulates the living tissue beneath from the heat of a ground fire, and where flames do burn through, the tree can gradually seal and grow over the wound. The lowest branches of a tall sequoia are frequently far above the reach of ordinary flames, so that fire moving along the ground passes harmlessly beneath the crown. Together these defences explain how a single tree can survive scores of fires across three millennia while thinner-barked competitors around it are killed outright."
+        },
+        {
+          "id": "F",
+          "text": "For much of the twentieth century, the accepted policy in America's forests was to extinguish every fire as quickly as possible. In the sequoia groves this well-meaning approach proved quietly disastrous. Without regular light fires to consume it, the forest floor accumulated a deep, unbroken layer of dead needles, fallen branches and crowded young firs. Meanwhile almost no sequoia seedlings appeared, because the cones were not opening and the mineral soil they needed lay buried beneath the debris. Researchers who surveyed the groves noticed that whole generations of young sequoias were simply missing, and that the very tree the policy was meant to safeguard was, paradoxically, failing to reproduce under such protection."
+        },
+        {
+          "id": "G",
+          "text": "The remedy, once understood, was to return fire to the forest deliberately. Since the 1960s, managers have set carefully controlled fires, known as prescribed burns, to consume the accumulated fuel and reopen the ground to sequoia seeds. The results have largely vindicated the strategy: burned plots sprout dense carpets of seedlings, and the built-up fuel that might otherwise feed a catastrophic blaze is greatly reduced. Yet the task has grown both more urgent and more delicate. A warming climate has produced hotter, drier summers, and several recent wildfires have burned with an intensity capable of killing even ancient sequoias that had shrugged off fire for thousands of years. Protecting the groves now means not banishing fire but restoring the gentler flames under which the species first evolved."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "layout": "notes",
+          "title": "The giant sequoia — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "In the wild the tree grows only on the western slopes of the Sierra ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Nevada"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the species is 'Confined to a scattering of groves on the western slopes of California's Sierra Nevada'."
+            },
+            {
+              "number": 2,
+              "prompt": "By volume, General Sherman is thought to be the largest single ______ on Earth.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "organism"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: General Sherman 'is reckoned by volume to be the biggest single organism on Earth'."
+            },
+            {
+              "number": 3,
+              "prompt": "Many cones stay tightly closed for up to ______ years.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "twenty",
+                "20"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: many cones 'stay green and tightly closed for as long as twenty years'."
+            },
+            {
+              "number": 4,
+              "prompt": "Fire clears the litter and exposes the bare mineral ______ that seeds need.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "soil"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: fire exposes 'the bare mineral soil in which sequoia seeds germinate best'."
+            },
+            {
+              "number": 5,
+              "prompt": "The tree's thick, resin-free ______ insulates the living tissue from heat.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bark"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the fibrous bark 'insulates the living tissue beneath from the heat of a ground fire'."
+            },
+            {
+              "number": 6,
+              "prompt": "Since the 1960s, managers have restored fire using controlled fires called ______ burns.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "prescribed"
+              ],
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: managers set controlled fires 'known as prescribed burns'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Wild giant sequoias can be found in several regions outside California.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A states the species 'grows nowhere else in the wild' beyond the Sierra Nevada groves."
+            },
+            {
+              "number": 8,
+              "prompt": "General Sherman is the tallest tree ever measured.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "The passage calls it the largest by volume but never claims it is the tallest tree."
+            },
+            {
+              "number": 9,
+              "prompt": "Burnt hollows at the base of an old trunk show that the tree is dying.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says such cavities are 'not the marks of a dying tree but a written record of fires survived'."
+            },
+            {
+              "number": 10,
+              "prompt": "A seed that falls on shaded, litter-covered ground is unlikely to survive.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: a seed on shaded, unburned ground 'has almost no chance of taking root'."
+            },
+            {
+              "number": 11,
+              "prompt": "The bark of a mature sequoia is rich in resin.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E says the bark 'contains almost no resin to catch alight'."
+            },
+            {
+              "number": 12,
+              "prompt": "Suppressing all fires in the twentieth century increased the number of young sequoias.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F reports that under fire suppression 'almost no sequoia seedlings appeared'."
+            },
+            {
+              "number": 13,
+              "prompt": "Some recent wildfires have been fierce enough to kill even very old sequoias.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: recent fires have burned 'with an intensity capable of killing even ancient sequoias'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "From Canton to the Clipper: The Global Tea Trade",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "For much of the eighteenth and nineteenth centuries, tea was among the most valuable commodities moving across the world's oceans, and almost all of it came from a single country. China grew, processed and sold the leaf, and for decades permitted foreigners to buy it in only one place: the southern port of Canton, known today as Guangzhou. There European and, later, American merchants were confined to a narrow strip of warehouses along the river, forbidden to enter the walled city or to learn the closely guarded secrets of how tea was cured. Through this deliberate bottleneck flowed a commerce that reshaped national economies, financed empires and, in time, drove the design of some of the fastest sailing ships the world had ever seen."
+        },
+        {
+          "id": "B",
+          "text": "The arrangement at Canton was tightly controlled on both sides. The Chinese authorities channelled all foreign commerce through a guild of licensed merchants, the Hong, who alone were permitted to deal with outsiders and who stood surety for their good behaviour to the state. Trade was seasonal and hedged about with rules: foreigners arrived when the winds allowed the ships to sail, conducted their business under close supervision, and departed once the season closed. For the Chinese state the system kept troublesome foreigners at arm's length while yielding a dependable stream of customs revenue. For the visiting merchants it was frustrating yet enormously profitable, and none was more deeply committed to it than the British East India Company."
+        },
+        {
+          "id": "C",
+          "text": "There was, however, a persistent difficulty at the heart of the trade: Europe wanted a great deal from China, while China wanted very little in return. Chinese sellers insisted on being paid in silver, and year after year the metal drained steadily eastward to settle the bills for tea, porcelain and silk. Anxious to stem this outflow, British traders cast about for a commodity that the Chinese market would accept in place of bullion. The answer they eventually settled on was opium, grown cheaply in British India and smuggled into China in ever greater quantities. The drug reversed the flow of silver and poisoned relations between the two states, culminating in wars that forced China to open further ports and fatally weakened the old Canton monopoly."
+        },
+        {
+          "id": "D",
+          "text": "Once a cargo of tea reached a European or American port, its value depended partly on freshness, and the first consignments of a new season's crop reliably commanded the highest prices. This created a powerful incentive to sail home as quickly as the elements allowed. Merchants advertised the arrival of the season's first tea in the newspapers, and a ship that could shave even a few days off the long haul from China might earn its owners a handsome premium. Speed, once a minor virtue in a merchant vessel, had become a commercial weapon, and shipbuilders began for the first time to design their hulls for sheer velocity rather than for maximum carrying capacity."
+        },
+        {
+          "id": "E",
+          "text": "The result was the clipper, a slender, sharp-hulled sailing ship crowded with an enormous spread of canvas. Where an older merchantman was built broad and deep to swallow the largest possible load, the clipper sacrificed some of that capacity for a hull shaped to slice cleanly through the water. Driven hard by ambitious captains, the finest of these ships could cover more than three hundred nautical miles in a single day. The most celebrated races were run from Chinese waters home to London, and in 1866 three clippers that had left port within hours of one another arrived on the same tide after ninety-nine days at sea, a contest followed avidly by readers who had wagered on the outcome."
+        },
+        {
+          "id": "F",
+          "text": "The clipper's reign was dazzling but brief. The opening of the Suez Canal in 1869 created a short cut between Europe and Asia that sailing ships, dependent on fickle winds, could not easily exploit but that suited the steamship perfectly. Steamers, unglamorous and at first slower over the open ocean, could now take the far shorter route and keep to a reliable timetable regardless of the weather. Within a handful of years the bulk of the tea trade had passed to steam, and the great clippers were relegated to longer routes, sold off, or left to rot at their moorings. Their moment of glory had lasted little more than two decades."
+        },
+        {
+          "id": "G",
+          "text": "Yet the legacy of the tea trade long outlived the ships that had carried it. The habit of tea drinking, once an exotic and costly luxury, had woven itself into the daily life of whole nations, and the plant itself had escaped China's grip: British planters laid out vast estates in India and Ceylon, breaking the Canton monopoly for good. The elegant lines of the clipper, meanwhile, continued to influence naval architects long after the vessels themselves had vanished, and a handful survive today in museums as monuments to a brief, extraordinary age when the taste for a hot drink could set the fastest ships in the world racing halfway across the globe."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A system of tightly regulated commerce"
+            },
+            {
+              "key": "ii",
+              "text": "How tea leaves were grown and processed"
+            },
+            {
+              "key": "iii",
+              "text": "A drug used to reverse the flow of silver"
+            },
+            {
+              "key": "iv",
+              "text": "Why arriving first commanded the highest prices"
+            },
+            {
+              "key": "v",
+              "text": "A new type of vessel designed for speed"
+            },
+            {
+              "key": "vi",
+              "text": "The dangers faced by early merchants at sea"
+            },
+            {
+              "key": "vii",
+              "text": "A short cut that ended an era"
+            },
+            {
+              "key": "viii",
+              "text": "The spread of tea cultivation beyond China"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B describes the closely regulated Canton system, with the Hong guild and seasonal, supervised trade."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C explains how opium was adopted to reverse the eastward drain of silver."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D sets out why the first, freshest cargoes fetched the highest prices, making speed valuable."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E introduces the clipper, a hull shaped and rigged for velocity."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "vii",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F explains how the Suez Canal short cut handed the trade to steamships and ended the clipper era."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "At Canton, foreign traders were",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "required to learn Chinese methods of curing tea."
+                },
+                {
+                  "key": "B",
+                  "text": "allowed to move freely within the walled city."
+                },
+                {
+                  "key": "C",
+                  "text": "confined to riverside warehouses and kept out of the city."
+                },
+                {
+                  "key": "D",
+                  "text": "permitted to trade at any time throughout the year."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: merchants were 'confined to a narrow strip of warehouses along the river, forbidden to enter the walled city'."
+            },
+            {
+              "number": 20,
+              "prompt": "British traders began selling opium in China chiefly in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "meet a growing demand among Chinese consumers."
+                },
+                {
+                  "key": "B",
+                  "text": "reverse the eastward flow of silver."
+                },
+                {
+                  "key": "C",
+                  "text": "satisfy the Hong merchants' guild."
+                },
+                {
+                  "key": "D",
+                  "text": "raise money to build additional ports."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: opium was adopted to stem the silver outflow, and it 'reversed the flow of silver'."
+            },
+            {
+              "number": 21,
+              "prompt": "Clipper ships differed from older merchant vessels mainly in that they",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "could carry considerably larger cargoes."
+                },
+                {
+                  "key": "B",
+                  "text": "had broad, deep hulls for stability."
+                },
+                {
+                  "key": "C",
+                  "text": "were shaped to cut through the water at some cost to capacity."
+                },
+                {
+                  "key": "D",
+                  "text": "were driven by early steam engines."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the clipper 'sacrificed some of that capacity for a hull shaped to slice cleanly through the water'."
+            },
+            {
+              "number": 22,
+              "prompt": "The opening of the Suez Canal affected the tea trade by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "enabling sailing clippers to travel faster."
+                },
+                {
+                  "key": "B",
+                  "text": "giving a decisive advantage to steamships."
+                },
+                {
+                  "key": "C",
+                  "text": "forcing the immediate closure of Canton."
+                },
+                {
+                  "key": "D",
+                  "text": "improving the freshness of imported tea."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the canal 'suited the steamship perfectly', and the trade soon 'passed to steam'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: a trade that reshaped the seas",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "All foreign trade at Canton had to pass through a guild of licensed merchants called the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Hong"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: commerce was channelled 'through a guild of licensed merchants, the Hong'."
+            },
+            {
+              "number": 24,
+              "prompt": "Chinese sellers demanded payment in ______, which steadily drained eastward.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "silver"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: sellers 'insisted on being paid in silver', which 'drained steadily eastward'."
+            },
+            {
+              "number": 25,
+              "prompt": "To replace bullion, British traders smuggled ______ from India into China.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "opium"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the commodity they settled on 'was opium... smuggled into China'."
+            },
+            {
+              "number": 26,
+              "prompt": "In 1869 the opening of the Suez ______ shifted the trade to steamships.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Canal"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'The opening of the Suez Canal in 1869' handed the advantage to steam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "The Open-plan Office Under Scrutiny",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Few workplace fashions have spread as rapidly, or been defended as confidently, as the open-plan office. Over the past few decades, walls and private rooms have been swept away in favour of long rows of shared desks, on the promise that removing the physical barriers between people would remove the barriers between their minds. Employees, it was argued, would bump into one another, trade ideas in passing and forge the spontaneous collaborations from which innovation is supposed to spring. Managers, for their part, liked the lower cost of housing more people in less space, and designers admired the clean, egalitarian look of an unbroken floor. I confess that I myself began as a cautious admirer of the idea. The weight of evidence that has since accumulated, however, has obliged me to change my mind."
+        },
+        {
+          "id": "B",
+          "text": "The central claim made on behalf of the open plan is that visibility breeds communication. There is undeniably a grain of truth in this. Casual, unplanned encounters do matter to organisations, and a great deal of useful knowledge travels by conversation rather than by memorandum. Studies of research laboratories have found that scientists whose benches sit close together are markedly more likely to collaborate, and that a chance remark beside the coffee machine can seed an entire project. If open-plan offices genuinely multiplied such encounters, their defenders would have a formidable case. The awkward difficulty is that the most careful evidence now available suggests they achieve something close to the opposite of what was promised."
+        },
+        {
+          "id": "C",
+          "text": "When two researchers tracked the staff of large firms before and after a move to open-plan floors, fitting employees with sensors that logged their interactions, they expected face-to-face conversation to rise. Instead it fell sharply — by around seventy per cent — while messaging and email climbed to fill the vacated space. Deprived of walls, workers had not grown more sociable; they had retreated behind headphones and screens, manufacturing for themselves the privacy that the architecture now denied them. The very openness meant to draw people together appeared instead to drive their exchanges onto the keyboard. It is a striking demonstration of how a design can produce the exact reverse of its stated intention."
+        },
+        {
+          "id": "D",
+          "text": "The mechanism behind this retreat is not difficult to identify. Human attention is easily hijacked, and an open floor is in effect a machine for generating interruption: ringing telephones, half-overheard conversations, colleagues passing constantly behind one's chair. Each intrusion is trivial in itself, but the cost of regaining deep concentration after a break is well documented and surprisingly steep. Work that demands sustained thought — writing, analysis, the design of software — suffers the most, and it is precisely such work that many modern organisations most need from their people. Noise, in particular, has been linked in numerous studies to raised stress and to poorer performance on complex tasks. The open plan, in short, optimises the environment for the wrong kind of activity."
+        },
+        {
+          "id": "E",
+          "text": "None of this justifies a wholesale return to the corridor lined with closed doors. Private offices are expensive; they can isolate junior staff from the everyday learning that comes of watching more experienced colleagues at close quarters; and they make flexible, fast-changing teams far harder to accommodate. I would not argue that every worker requires a room of their own, nor that all open space is a blunder. Some tasks genuinely thrive on proximity, and a start-up of six people crammed around a single table may collaborate all the better for the crush. The error lies not in openness as such, but in applying it uniformly, as though every kind of work made the same demands on its surroundings."
+        },
+        {
+          "id": "F",
+          "text": "The more sensible response, and the one that a growing number of employers are now adopting, is variety. Rather than seating everyone in identical rows, such offices offer a range of settings: open areas for tasks that benefit from easy contact, alongside quiet rooms and enclosed booths into which people can withdraw when they need to concentrate. The guiding principle is that workers should be free to choose the environment that best suits the job in hand, rather than being forced into a single compromise that suits none of their tasks perfectly. Early evidence suggests that employees granted such choice report both greater satisfaction and higher productivity than those confined to a fixed desk."
+        },
+        {
+          "id": "G",
+          "text": "The open-plan office was sold to a generation of managers as a scientific improvement, yet for most of its history it rested on assertion rather than on evidence, and the evidence, when it finally arrived, has proved largely unkind to it. That does not render open space worthless; it renders it a tool, well suited to some purposes and actively damaging to others. The lesson is a modest but important one. An office is not merely a container for workers, nor a symbol of a company's values; it is an instrument that shapes the way people think, and it ought to be designed, like any other instrument, around the work it is genuinely meant to do."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "One reason managers welcomed open-plan offices was that they were cheaper.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'Managers... liked the lower cost of housing more people in less space.'"
+            },
+            {
+              "number": 28,
+              "prompt": "The writer disapproved of open-plan offices from the outset.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A says the writer 'began as a cautious admirer of the idea' before changing his mind."
+            },
+            {
+              "number": 29,
+              "prompt": "The claim that visibility encourages communication has no truth in it whatsoever.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B concedes 'There is undeniably a grain of truth in this.'"
+            },
+            {
+              "number": 30,
+              "prompt": "In the sensor study, face-to-face talk increased after the move to open plan.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C reports that face-to-face conversation 'fell sharply — by around seventy per cent'."
+            },
+            {
+              "number": 31,
+              "prompt": "Open-plan layouts lower a building's heating and lighting costs.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The writer mentions the cost of space but never discusses heating or lighting expenses."
+            },
+            {
+              "number": 32,
+              "prompt": "Open space can be appropriate for certain kinds of work.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'Some tasks genuinely thrive on proximity', and the writer denies that all open space is a blunder."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "What did the sensor study described in paragraph C reveal?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Email use declined after the move to open plan."
+                },
+                {
+                  "key": "B",
+                  "text": "Face-to-face talk dropped while electronic messaging rose."
+                },
+                {
+                  "key": "C",
+                  "text": "Workers became noticeably more sociable in person."
+                },
+                {
+                  "key": "D",
+                  "text": "Overall productivity improved sharply."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Face-to-face conversation fell about seventy per cent 'while messaging and email climbed to fill the vacated space'."
+            },
+            {
+              "number": 34,
+              "prompt": "According to the writer, open floors are especially harmful to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "routine administrative duties."
+                },
+                {
+                  "key": "B",
+                  "text": "casual social conversation."
+                },
+                {
+                  "key": "C",
+                  "text": "work that requires sustained concentration."
+                },
+                {
+                  "key": "D",
+                  "text": "the training of junior employees."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'Work that demands sustained thought... suffers the most.'"
+            },
+            {
+              "number": 35,
+              "prompt": "Why does the writer say private offices are not the answer?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "They cannot be built in modern buildings."
+                },
+                {
+                  "key": "B",
+                  "text": "They are costly and can cut junior staff off from everyday learning."
+                },
+                {
+                  "key": "C",
+                  "text": "They always reduce a worker's productivity."
+                },
+                {
+                  "key": "D",
+                  "text": "Employees generally dislike working alone."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: private offices 'are expensive' and 'can isolate junior staff from the everyday learning'."
+            },
+            {
+              "number": 36,
+              "prompt": "What is the writer's main conclusion about office design?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Open-plan offices should be abandoned altogether."
+                },
+                {
+                  "key": "B",
+                  "text": "Office layout has little real effect on how people work."
+                },
+                {
+                  "key": "C",
+                  "text": "An office should be designed around the specific work done in it."
+                },
+                {
+                  "key": "D",
+                  "text": "Private rooms should replace shared desks everywhere."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: an office 'ought to be designed... around the work it is genuinely meant to do'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "As face-to-face talk fell, ______ and email rose to take its place.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "messaging"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'messaging and email climbed to fill the vacated space'."
+            },
+            {
+              "number": 38,
+              "prompt": "The writer describes an open floor as a machine for generating ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "interruption"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: an open floor is 'a machine for generating interruption'."
+            },
+            {
+              "number": 39,
+              "prompt": "______ in particular is linked to greater stress and worse performance on complex tasks.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Noise",
+                "noise"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'Noise, in particular, has been linked... to raised stress and to poorer performance on complex tasks.'"
+            },
+            {
+              "number": 40,
+              "prompt": "In flexible offices, workers can choose the ______ that best suits each task.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "environment"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: workers should be free 'to choose the environment that best suits the job in hand'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

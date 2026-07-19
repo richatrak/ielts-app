@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "section": "writing",
+  "id": "writing/library-use-primary-school-homework",
+  "title": "Practice Test — Library Use & Primary-school Homework",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:21.214Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The table below shows annual physical visits to public libraries and annual digital loans in one country in 2012, 2017 and 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "table",
+        "title": "Public library use in one country (millions), 2012–2023",
+        "columns": [
+          "Measure (millions)",
+          "2012",
+          "2017",
+          "2023"
+        ],
+        "rows": [
+          [
+            "Physical visits to libraries",
+            "312",
+            "268",
+            "205"
+          ],
+          [
+            "Physical book loans",
+            "245",
+            "198",
+            "142"
+          ],
+          [
+            "E-book loans",
+            "6",
+            "41",
+            "88"
+          ],
+          [
+            "Audiobook loans",
+            "2",
+            "15",
+            "57"
+          ],
+          [
+            "Total loans (all formats)",
+            "253",
+            "254",
+            "287"
+          ]
+        ]
+      },
+      "guidance": "Contrast the steady decline in physical visits and physical loans with the sharp rise in e-book and audiobook borrowing, and highlight that total loans held level to 2017 before growing overall as digital formats offset the physical fall."
+    },
+    {
+      "task": 2,
+      "prompt": "Some people believe that homework should be abolished in primary schools because it places unnecessary pressure on young children.\n\nTo what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "State a clear position, develop two or three reasons with examples (e.g. children's wellbeing and play versus consolidation of learning and study habits), and engage directly with the strongest counterargument before restating the stance."
+    }
+  ]
+}

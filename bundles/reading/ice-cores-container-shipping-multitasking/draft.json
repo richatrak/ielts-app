@@ -1,0 +1,765 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Ice Cores, Container Shipping & Multitasking",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Reading Climate History in Antarctic Ice",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Antarctica is the coldest, driest and windiest of the continents, yet its apparent emptiness conceals the most detailed climate archive the planet possesses. Snow that falls on the high polar plateau almost never melts. Each year's fall settles upon the last, and the accumulating layers are slowly compressed under the weight of later snowfalls. Fresh snow first becomes a granular intermediate material known as firn, and after several decades of burial the firn is squeezed into solid glacial ice. Crucially, the transformation is never complete: minute pockets of air are sealed inside the ice as bubbles, each one a miniature sample of the atmosphere as it existed when the snow originally fell. Drill deep enough, and it is possible to hold in one's hand air that circulated above the Earth long before human civilisation began."
+        },
+        {
+          "id": "B",
+          "text": "Recovering this archive is a formidable engineering exercise. Scientists establish drilling camps on the interior of the ice sheet, where even summer temperatures rarely climb above minus twenty-five degrees Celsius, and lower a hollow drill on a cable to cut cylinders of ice roughly ten centimetres across and several metres long. The cylinders are raised in strict sequence, logged and sawn into sections for transport, and a single deep core can occupy a team for several seasons. The work also demands delicacy, because at depths of roughly six hundred to twelve hundred metres the ice becomes notoriously brittle: gas trapped at high pressure makes cores from this zone liable to shatter on the drill floor. Sections recovered from it are therefore frequently left at the site for months to relax before being shipped, in refrigerated containers held well below freezing, to laboratories on the other side of the world."
+        },
+        {
+          "id": "C",
+          "text": "What makes ice cores unique among climate records is that the trapped air is not indirect evidence but the thing itself. Tree rings, ocean sediments and cave formations all register past climate through proxies whose interpretation can be disputed; an ice core, by contrast, yields actual samples of the ancient atmosphere. In the laboratory, technicians crush or melt the ice inside sealed chambers and draw off the liberated gases for analysis. The resulting measurements reveal, with a directness no other archive can match, how concentrations of carbon dioxide and methane have risen and fallen across hundreds of thousands of years, and how far beyond that natural range the atmosphere of the industrial era has now moved."
+        },
+        {
+          "id": "D",
+          "text": "The frozen water itself carries a second message, written into the chemistry of its molecules. Oxygen atoms occur in a common light form and a rarer heavy one, and the ratio between the two in falling snow varies with the temperature at which the snow formed: when the climate cools, proportionally less of the heavy form completes the journey to the polar interior, and when it warms, more of it arrives. By measuring this ratio down the length of a core, researchers can reconstruct temperature far into the past, in effect reading the ice as a natural thermometer. A parallel signal preserved in hydrogen behaves in the same way, allowing the two records to be checked against one another."
+        },
+        {
+          "id": "E",
+          "text": "None of these chemical signals would mean much without reliable dates. Near the surface, the seasons leave visible traces: summer and winter snow differ subtly in texture and chemistry, producing annual bands that can be counted downwards from the top in much the way a forester counts tree rings. At greater depths, where the slow flow of the ice sheet has stretched the layers too thin to distinguish, other clocks take over. Great volcanic eruptions hurl sulphur compounds and fine ash into the upper atmosphere, and this fallout settles onto the ice sheet within a year or two, leaving a sharp chemical horizon. Where the date of an eruption is known from historical records, the layer containing its ash anchors the whole chronology around it."
+        },
+        {
+          "id": "F",
+          "text": "The rewards have been extraordinary. A core completed at Dome C, high on the East Antarctic plateau, provides a continuous record stretching back roughly 800,000 years — eight complete cycles of ice age and warm interlude — and shows greenhouse-gas concentrations and temperature moving in step throughout. Yet the archive has limits: near the bedrock, heat rising from below and the slow churning of the ice destroy the oldest layers. The search is now under way for a site where ice more than a million years old survives intact, a prize that would illuminate a mysterious change in the rhythm of the ice ages that occurred around that time. Whatever is found, one conclusion is already secure: nowhere else on Earth is the atmosphere's own history stored so faithfully, or read so directly."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "layout": "notes",
+          "title": "Antarctic ice cores — how the archive works",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Buried snow passes through a grainy stage called ______ before turning into solid ice",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "firn"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'Fresh snow first becomes a granular intermediate material known as firn.'"
+            },
+            {
+              "number": 2,
+              "prompt": "Tiny pockets of ancient air are sealed inside the ice as ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bubbles"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'minute pockets of air are sealed inside the ice as bubbles.'"
+            },
+            {
+              "number": 3,
+              "prompt": "Drills cut ice cylinders about ______ centimetres in diameter",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "ten",
+                "10"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'cylinders of ice roughly ten centimetres across and several metres long.'"
+            },
+            {
+              "number": 4,
+              "prompt": "Between about 600 and 1,200 metres down, the ice is dangerously ______ because of pressurised gas",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "brittle"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'at depths of roughly six hundred to twelve hundred metres the ice becomes notoriously brittle.'"
+            },
+            {
+              "number": 5,
+              "prompt": "Oxygen ratios allow the ice to be read as a natural ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "thermometer"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'in effect reading the ice as a natural thermometer.'"
+            },
+            {
+              "number": 6,
+              "prompt": "Deep layers can be dated from the sulphur and ______ deposited by major eruptions",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "ash"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: eruptions 'hurl sulphur compounds and fine ash into the upper atmosphere', leaving a datable horizon."
+            },
+            {
+              "number": 7,
+              "prompt": "The Dome C core reaches back about ______ years",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "800,000",
+                "800000"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'a continuous record stretching back roughly 800,000 years.'"
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 8,
+              "prompt": "Like ocean sediments, ice cores record the ancient atmosphere only indirectly.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C contrasts proxy records with ice cores, which yield 'actual samples of the ancient atmosphere' — the air 'is not indirect evidence but the thing itself'."
+            },
+            {
+              "number": 9,
+              "prompt": "Antarctic drilling camps receive their supplies chiefly by aircraft.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B describes the camps and the drilling procedure but never mentions how supplies reach them."
+            },
+            {
+              "number": 10,
+              "prompt": "Ice from the brittle zone may remain at the drilling site for some time before it is transported.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: brittle-zone sections are 'frequently left at the site for months to relax before being shipped'."
+            },
+            {
+              "number": 11,
+              "prompt": "During colder periods, a smaller share of heavy oxygen arrives in the Antarctic interior.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'when the climate cools, proportionally less of the heavy form completes the journey to the polar interior.'"
+            },
+            {
+              "number": 12,
+              "prompt": "Debris from a large volcanic eruption takes several decades to settle onto the ice sheet.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E states the fallout 'settles onto the ice sheet within a year or two', not decades."
+            },
+            {
+              "number": 13,
+              "prompt": "Scientists have already obtained a continuous ice record covering more than a million years.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F says the longest continuous record reaches roughly 800,000 years and the search for million-year-old ice is still under way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "The Box That Shrank the World",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "In the early 1950s, moving goods across an ocean was conducted much as it had been in the age of sail. Cargo arrived at the quayside in sacks, barrels, bales and crates, and gangs of dockworkers carried, winched and stacked each item into the ship's hold by hand, wedging awkward loads with timber and rope. Loading a mid-sized vessel could take a week or more, and a ship might spend as long tied up in port as it did at sea, earning nothing while wages and harbour dues mounted. The system was not only slow but leaky: goods sitting on open wharves were routinely spoiled by weather and depleted by theft, to the point where insurers simply treated the losses as an ordinary cost of doing business."
+        },
+        {
+          "id": "B",
+          "text": "The man who broke this pattern was not a shipping magnate but an outsider from road haulage. Malcom McLean, the owner of a large American trucking company, had spent years watching his drivers idle at congested piers and concluded that the true product of transport was not the sea voyage itself but the uninterrupted movement of goods from door to door. His answer was disarmingly simple: pack the cargo once, into a strong steel box of fixed size, and thereafter lift the whole box between lorry, ship and train without ever opening it. In 1956 his converted tanker, the Ideal X, carried fifty-eight such boxes from Newark to Houston, and the cost of loading a ton of cargo fell from nearly six dollars to around sixteen cents."
+        },
+        {
+          "id": "C",
+          "text": "The idea's compelling logic did not make its adoption smooth. Dockworkers' unions understood immediately that the box would eliminate most of the jobs their members performed, and they resisted it in almost every major port, in some cities for more than a decade. Port authorities that had sunk fortunes into finger piers, transit sheds and cargo hooks saw that investment being rendered worthless. Railways and regulators, wedded to tariff schedules that charged by the commodity carried rather than by the box that carried it, generated obstacles of their own. Containerisation ultimately spread not because everyone welcomed it, but because the operators who embraced it could undercut those who refused."
+        },
+        {
+          "id": "D",
+          "text": "There was also a quieter struggle: the box itself had to be standardised. A container is useful only if any crane, any ship's cell, any lorry chassis and any port on Earth can handle it, so through the 1960s manufacturers, shipping lines and the International Organization for Standardization argued their way towards common dimensions, eventually settling on standard lengths of twenty and forty feet. Just as important were the fittings. Reinforced corner castings on every box engage with devices called twistlocks, allowing containers to be gripped, hoisted and stacked many units high with a security that ropes and nets never offered. That unglamorous agreement converted one firm's clever idea into a universal public system."
+        },
+        {
+          "id": "E",
+          "text": "The geography of trade was redrawn within a generation. Container ships needed deep water, vast flat storage yards and towering cranes rather than armies of labourers, and celebrated urban waterfronts — London's upriver docks, Manhattan's crowded piers — fell silent as traffic migrated to purpose-built terminals in places such as Felixstowe, Rotterdam's outer harbour and Oakland across the bay from San Francisco. Communities that had lived from dock work for generations watched the jobs move to sites chosen for geometry and road access rather than for history. Several of the busiest ports in the world today scarcely registered on trade maps before the box arrived."
+        },
+        {
+          "id": "F",
+          "text": "The deepest change, however, was to manufacturing itself. As handling costs collapsed, ocean freight became so cheap that distance almost ceased to matter commercially. A factory could now source components from suppliers thousands of miles away as casually as from the next town, and firms reorganised production into global chains in which parts cross oceans several times before final assembly. Reliable, scheduled sailings meant that goods could be summoned to arrive just as they were needed, reducing dependence on enormous warehouses full of idle stock. Economists who had once explained the pattern of world trade almost entirely through tariffs found they now had to reckon with the vanishing price of simply moving things."
+        },
+        {
+          "id": "G",
+          "text": "It is tempting to measure the container revolution in statistics: many thousands of ships, hundreds of millions of box movements a year, freight rates a small fraction of their former level. Yet the most telling evidence may be its sheer invisibility. The box is now so ubiquitous, stacked behind ports and rumbling along motorways, that it has vanished from public notice, and hardly anyone watching a laden vessel slide past reflects that its cargo would once have demanded ten ships and a thousand dockers. Innovations that succeed completely tend to become mundane, and by that exacting standard the humble container ranks among the most successful innovations of the twentieth century."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A trucker's answer to a shipping problem"
+            },
+            {
+              "key": "ii",
+              "text": "Agreeing on a box the whole world could handle"
+            },
+            {
+              "key": "iii",
+              "text": "The environmental price of bigger ships"
+            },
+            {
+              "key": "iv",
+              "text": "Opposition from those with the most to lose"
+            },
+            {
+              "key": "v",
+              "text": "Old harbours eclipsed, new ones invented"
+            },
+            {
+              "key": "vi",
+              "text": "Production rebuilt around near-free transport"
+            },
+            {
+              "key": "vii",
+              "text": "A revolution hidden by its own success"
+            },
+            {
+              "key": "viii",
+              "text": "How containers are tracked at sea"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B introduces McLean, a road-haulage owner, and his container solution to the port bottleneck."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C covers resistance from unions, port authorities, railways and regulators — the groups threatened by the box."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D describes the struggle to standardise dimensions and fittings so equipment anywhere could handle any container."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E contrasts declining historic waterfronts with purpose-built new terminals."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "vi",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F explains how collapsing freight costs let firms reorganise manufacturing into global supply chains."
+            },
+            {
+              "number": 19,
+              "prompt": "Paragraph G",
+              "answer": "vii",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G argues the revolution's most telling evidence is its invisibility — total success has made it mundane."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 20,
+              "prompt": "According to the writer, ships in the early 1950s spent long periods in port chiefly because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "harbour authorities imposed lengthy inspections."
+                },
+                {
+                  "key": "B",
+                  "text": "every item of cargo had to be handled individually."
+                },
+                {
+                  "key": "C",
+                  "text": "there were too few dockworkers available."
+                },
+                {
+                  "key": "D",
+                  "text": "vessels had to wait for favourable weather."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: gangs of dockworkers 'carried, winched and stacked each item into the ship's hold by hand', so loading took a week or more."
+            },
+            {
+              "number": 21,
+              "prompt": "McLean's key insight was that the real product of the transport industry was",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the speed of the ocean crossing."
+                },
+                {
+                  "key": "B",
+                  "text": "the security of goods against theft."
+                },
+                {
+                  "key": "C",
+                  "text": "the seamless movement of goods from origin to destination."
+                },
+                {
+                  "key": "D",
+                  "text": "the efficient employment of drivers and dockers."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: he concluded the true product was 'the uninterrupted movement of goods from door to door', not the voyage itself."
+            },
+            {
+              "number": 22,
+              "prompt": "Why, according to the passage, was international standardisation of the container essential?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It reassured insurers that boxes would not be stolen."
+                },
+                {
+                  "key": "B",
+                  "text": "It allowed governments to tax containers uniformly."
+                },
+                {
+                  "key": "C",
+                  "text": "It reduced the cost of manufacturing the boxes themselves."
+                },
+                {
+                  "key": "D",
+                  "text": "It meant equipment anywhere in the world could handle any box."
+                }
+              ],
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: a container is useful only if 'any crane, any ship's cell, any lorry chassis and any port on Earth can handle it'."
+            },
+            {
+              "number": 23,
+              "prompt": "The writer mentions economists in paragraph F in order to show that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "cheap freight forced a rethink of how trade patterns are explained."
+                },
+                {
+                  "key": "B",
+                  "text": "tariffs remained the main barrier to world trade."
+                },
+                {
+                  "key": "C",
+                  "text": "the container's economic effects were initially exaggerated."
+                },
+                {
+                  "key": "D",
+                  "text": "academic theory drove the adoption of containerisation."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: economists who explained trade through tariffs 'now had to reckon with the vanishing price of simply moving things'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 24,
+              "prompt": "Before containers, cargo left on open wharves was frequently reduced by ______ as well as damaged by weather.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "theft"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: goods were 'routinely spoiled by weather and depleted by theft'."
+            },
+            {
+              "number": 25,
+              "prompt": "Corner castings on each box connect with devices known as ______, so containers can be lifted and stacked securely.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "twistlocks"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'Reinforced corner castings on every box engage with devices called twistlocks.'"
+            },
+            {
+              "number": 26,
+              "prompt": "Dependable sailing schedules allowed firms to hold less idle stock in large ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "warehouses"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: scheduled sailings reduced 'dependence on enormous warehouses full of idle stock'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "The Case Against Multitasking",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Job advertisements demand it, digital devices are engineered to encourage it, and many people list it on their CVs with evident pride: multitasking has become one of the signature virtues of modern working life. We answer messages during meetings, glance at dashboards while drafting reports, and feel vaguely guilty whenever our attention is occupied by only one thing at a time. The habit rests on a flattering assumption — that a capable mind can run several demanding activities in parallel, much as a computer runs programs. I want to argue that this assumption is false, and that the sensation of productive multitasking is largely an illusion. What we describe as doing two things at once is, for the most part, a technique for doing several things badly while feeling impressively busy."
+        },
+        {
+          "id": "B",
+          "text": "The neuroscience is unusually blunt on this point. For activities that require conscious attention, the brain does not run tasks side by side; it alternates between them, suspending one in order to attend to the other. Each alternation carries a price that psychologists call a switch cost: a measurable delay, typically a fraction of a second, during which the mind must disengage from one set of rules and load another. Such delays sound trivial, and in isolation they are. But a person who toggles between a report and a message window hundreds of times a day accumulates them into a substantial tax, and experiments consistently show that the same work completed in alternating fragments takes longer, and contains more errors, than work completed in sequence. The people who feel most efficient while switching are frequently the very ones measured to be slowest."
+        },
+        {
+          "id": "C",
+          "text": "Worse, the habit may erode the faculties it claims to exercise. In a widely discussed series of experiments, researchers compared people who routinely consumed several media streams at once with those who seldom did, expecting the practised multitaskers to display some compensating strength. They found the opposite. The heavy multitaskers were poorer at ignoring irrelevant information, poorer at organising material in memory and — most strikingly — poorer at switching between tasks, the very skill they rehearsed every day. Related research on office behaviour identified a phenomenon its author named attention residue: after an interruption, part of the mind remains occupied with the previous task, so that the new one receives only a fraction of full capacity. On this account we do not really switch our attention at all; we smear it."
+        },
+        {
+          "id": "D",
+          "text": "Two honest concessions are needed before the argument hardens into dogma. First, genuinely automatic activities pair harmlessly with demanding ones: most adults can walk, fold laundry or wash dishes while holding a serious conversation, because well-practised movements make almost no claim on conscious attention. The trouble begins only when both activities compete for the same deliberate faculties of language, calculation and judgement. Second, a small number of roles, from air-traffic control to intensive-care nursing, unavoidably involve monitoring several streams of information at once — and it is telling that skilled practitioners in those fields rely on strict routines and checklists precisely because they know unaided attention cannot be trusted. Neither concession rescues everyday multitasking; both, in fact, underline how exceptional the conditions must be before it works."
+        },
+        {
+          "id": "E",
+          "text": "The costs are easiest to observe in the modern workplace, which often seems expressly designed to prevent sustained thought. Observational studies find that office workers are interrupted, or interrupt themselves, every few minutes, and that returning to a demanding task after a significant interruption can require twenty minutes or more of gradual re-immersion. Open-plan layouts, praised for encouraging collaboration, ensure that every conversation becomes someone else's distraction, while the notifications streaming from workplace software convert each colleague's passing thought into an immediate claim on everyone else's attention. Error rates climb, complex work is exiled to evenings and weekends, and — most corrosively — people begin to lose the habit of depth itself, choosing shallow tasks because their days no longer contain an interval long enough for anything more ambitious."
+        },
+        {
+          "id": "F",
+          "text": "The remedy is neither exotic nor expensive; it is mostly a matter of permission. Individuals can work in focused blocks with communication channels closed, deal with messages at fixed times rather than continuously, and gather small chores into a single dedicated session — a practice sometimes called batching — instead of letting them puncture the day at random. Organisations can do more: protect meeting-free mornings, judge staff by their output rather than by the speed of their replies, and treat an unbroken hour of concentration as a resource to be budgeted rather than an eccentricity to be tolerated. None of this requires heroism. It requires only the recognition that attention is finite, that switching squanders it, and that in an economy which increasingly pays for thought, the undivided mind is not a nostalgic indulgence but a competitive advantage."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "The widespread belief that people can carry out several demanding activities simultaneously is mistaken.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The writer calls the assumption of parallel processing 'false' and the sensation of productive multitasking 'largely an illusion'."
+            },
+            {
+              "number": 28,
+              "prompt": "Those who switch between tasks most often tend to judge their own efficiency accurately.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says the people who feel most efficient while switching 'are frequently the very ones measured to be slowest'."
+            },
+            {
+              "number": 29,
+              "prompt": "Regularly consuming several media streams at once strengthens the ability to move between tasks.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C reports that heavy media multitaskers were poorer at switching between tasks — 'the very skill they rehearsed every day'."
+            },
+            {
+              "number": 30,
+              "prompt": "The capacity to multitask deteriorates as people grow older.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "The research discussed compares heavy and light multitaskers; the effect of age is never mentioned anywhere in the passage."
+            },
+            {
+              "number": 31,
+              "prompt": "Certain occupations cannot avoid requiring attention to more than one stream of information.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D concedes that roles such as air-traffic control and intensive-care nursing 'unavoidably involve monitoring several streams of information at once'."
+            },
+            {
+              "number": 32,
+              "prompt": "Adopting the writer's proposed remedies calls for exceptional personal effort.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F states the remedy is 'neither exotic nor expensive' and that 'None of this requires heroism'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "The experiments comparing heavy and light media multitaskers surprised researchers because the heavy group",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "performed worst at the skill they practised most."
+                },
+                {
+                  "key": "B",
+                  "text": "showed unusually strong powers of memory."
+                },
+                {
+                  "key": "C",
+                  "text": "refused to complete the switching tests."
+                },
+                {
+                  "key": "D",
+                  "text": "improved rapidly once trained to focus."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Researchers expected 'some compensating strength' but found heavy multitaskers were poorer at switching — the skill they rehearsed daily."
+            },
+            {
+              "number": 34,
+              "prompt": "The term 'attention residue' refers to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the fatigue that builds up over a full day of interruptions."
+                },
+                {
+                  "key": "B",
+                  "text": "the part of the mind that stays engaged with an earlier task."
+                },
+                {
+                  "key": "C",
+                  "text": "the memory loss caused by consuming several media at once."
+                },
+                {
+                  "key": "D",
+                  "text": "the delay in loading the rules of a new activity."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: after an interruption 'part of the mind remains occupied with the previous task'."
+            },
+            {
+              "number": 35,
+              "prompt": "The writer accepts that combining two activities can be harmless when",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "both tasks are equally demanding."
+                },
+                {
+                  "key": "B",
+                  "text": "the person involved is highly experienced."
+                },
+                {
+                  "key": "C",
+                  "text": "one of the activities is largely automatic."
+                },
+                {
+                  "key": "D",
+                  "text": "checklists are used to monitor both tasks."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D concedes that 'genuinely automatic activities pair harmlessly with demanding ones' because they claim little conscious attention."
+            },
+            {
+              "number": 36,
+              "prompt": "In the final paragraph, the writer suggests that organisations should assess employees according to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the speed with which they answer messages."
+                },
+                {
+                  "key": "B",
+                  "text": "the number of hours they spend in meetings."
+                },
+                {
+                  "key": "C",
+                  "text": "what they actually produce."
+                },
+                {
+                  "key": "D",
+                  "text": "their willingness to collaborate openly."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: organisations should 'judge staff by their output rather than by the speed of their replies'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "The writer maintains that the feeling of productive multitasking is largely an ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "illusion"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'the sensation of productive multitasking is largely an illusion'."
+            },
+            {
+              "number": 38,
+              "prompt": "The phrase 'attention ______' describes how part of the mind stays with a task after an interruption.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "residue"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: a researcher 'named attention residue' the phenomenon of the mind remaining occupied with the previous task."
+            },
+            {
+              "number": 39,
+              "prompt": "Workplace software produces ______ that turn colleagues' passing thoughts into demands on others' attention.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "notifications"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'the notifications streaming from workplace software convert each colleague's passing thought into an immediate claim'."
+            },
+            {
+              "number": 40,
+              "prompt": "Gathering minor jobs into one dedicated session is sometimes known as ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "batching"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: grouping small chores into a single session is 'a practice sometimes called batching'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1152 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/travel-environment",
+  "title": "Practice Test — Travel & Environment (Band 9)",
+  "targetBand": "9",
+  "createdAt": "2026-07-04T13:39:31.442Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "Booking a coach day-trip by phone",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Booking agent",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Customer",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Northern Coaches, good morning — booking line, how can I help?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 4440
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Morning. I'd like to reserve places on one of your day excursions.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 5424
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Certainly. Could I start with the lead name?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 3384
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "It's Whitlock. W, H, I, T, L, O, C, K. Two words' worth of trouble, that name.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 12456
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "W-H-I-T-L-O-C-K, lovely. And where are we heading?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 5208
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "We'd half planned York, but we've all seen it, so we've switched to Durham.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 5064
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Durham's a super day out. Which date?",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 3336
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "The 12th of April — the 12, a Saturday, if you've got it.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 5280
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "We do. How many seats?",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 2664
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "I'd said five earlier, but my brother's in now, so make it six.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 5160
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "Six it is. The coach pulls out at 7.45 sharp, so please don't be late.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 6216
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Where do we board?",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 2016
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Not the market square, as people expect — we leave from Gilesgate, by the old depot.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 5808
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "And the price?",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 1872
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "It's 29 pounds a head this year; it was 25 last season, but fuel's pushed it up.",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 6168
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "A",
+          "text": "The fare does include entry to the cathedral, which usually charges, so that's a saving.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 5568
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "B",
+          "text": "Any way to bring the cost down?",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 2616
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "A",
+          "text": "If anyone holds a railcard, show it when boarding and I'll knock a bit off.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 4728
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Once you've paid, we'll text you the pick-up details the night before.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 4344
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the booking form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Northern Coaches — Day-Trip Booking",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Lead name: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Whitlock"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "Spelled W-H-I-T-L-O-C-K."
+            },
+            {
+              "number": 2,
+              "prompt": "Destination: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Durham"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "Switched from York to Durham."
+            },
+            {
+              "number": 3,
+              "prompt": "Date: ______ April",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "12"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "The 12th of April."
+            },
+            {
+              "number": 4,
+              "prompt": "Number of seats: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "six",
+                "6"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "Changed from five to six."
+            },
+            {
+              "number": 5,
+              "prompt": "Departure time: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "7.45"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "The coach leaves at 7.45."
+            },
+            {
+              "number": 6,
+              "prompt": "Boarding point: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Gilesgate"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "Leaves from Gilesgate, not the square."
+            },
+            {
+              "number": 7,
+              "prompt": "Price per person: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "29"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "29 this year, up from 25."
+            },
+            {
+              "number": 8,
+              "prompt": "Fare includes entry to the ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cathedral"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "Includes cathedral entry."
+            },
+            {
+              "number": 9,
+              "prompt": "Reduction for holders of a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "railcard"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s018"
+              ],
+              "explanation": "A railcard gets a reduction."
+            },
+            {
+              "number": 10,
+              "prompt": "Pick-up details sent by ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "text"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "They will text the details."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "An induction talk for new nature-reserve volunteers",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Reserve warden",
+          "voice": "en-US-JennyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Welcome aboard, everyone — a few essentials before we let you loose on Ashdown Reserve.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 5712
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "People arrive expecting butterflies and wildflowers, and we have those, but what we're internationally known for is our breeding waders — the birds, in other words.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 9912
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "Timekeeping matters here. The gate briefing is at nine sharp; roll in at half past and you'll have missed the safety notices.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 8448
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "There's nowhere to buy food, and the nearest shop is a fair drive, so the sensible thing is to pack your own lunch.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 7056
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "Two non-negotiables on kit: the ground is boggy year-round, so proper boots are a must, and you'll dehydrate faster than you think, so carry plenty of water.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 9768
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Let me run through the areas. The north hide is where the serious birdwatchers head — the best sightlines by a mile.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 7872
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "The wildflower meadow went under the plough last month for reseeding, so it's bare earth for now.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 5688
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "The main pond brims over every winter, so tread carefully down there when it's wet.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 5568
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "The woodland loop is roped off at present — the contractors are still resurfacing it.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 5376
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "And the visitor centre has shut its doors to the public this month while we rewire the place.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 5520
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The reserve is internationally known for its",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "birds."
+                },
+                {
+                  "key": "B",
+                  "text": "butterflies."
+                },
+                {
+                  "key": "C",
+                  "text": "wildflowers."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "Known for breeding waders (birds)."
+            },
+            {
+              "number": 12,
+              "prompt": "Volunteers should arrive by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "9.00."
+                },
+                {
+                  "key": "B",
+                  "text": "9.30."
+                },
+                {
+                  "key": "C",
+                  "text": "10.00."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s003"
+              ],
+              "explanation": "Briefing at nine; half past is too late."
+            },
+            {
+              "number": 13,
+              "prompt": "For food, volunteers are advised to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "bring their own."
+                },
+                {
+                  "key": "B",
+                  "text": "use the on-site café."
+                },
+                {
+                  "key": "C",
+                  "text": "order in advance."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "No food on site; pack your own lunch."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO items are essential to bring?",
+          "options": [
+            {
+              "key": "A",
+              "text": "walking boots"
+            },
+            {
+              "key": "B",
+              "text": "gloves"
+            },
+            {
+              "key": "C",
+              "text": "binoculars"
+            },
+            {
+              "key": "D",
+              "text": "drinking water"
+            },
+            {
+              "key": "E",
+              "text": "a notebook"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "D"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s005"
+          ],
+          "explanation": "Proper boots and plenty of water are the two non-negotiables."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the warden say about each area? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "shut to the public"
+            },
+            {
+              "key": "B",
+              "text": "recently reseeded"
+            },
+            {
+              "key": "C",
+              "text": "best for birdwatching"
+            },
+            {
+              "key": "D",
+              "text": "being resurfaced"
+            },
+            {
+              "key": "E",
+              "text": "floods in winter"
+            },
+            {
+              "key": "F",
+              "text": "newly opened"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the north hide",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "Best sightlines for birdwatchers."
+            },
+            {
+              "number": 17,
+              "prompt": "the wildflower meadow",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "Ploughed for reseeding."
+            },
+            {
+              "number": 18,
+              "prompt": "the main pond",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "Brims over every winter."
+            },
+            {
+              "number": 19,
+              "prompt": "the woodland loop",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "Roped off; being resurfaced."
+            },
+            {
+              "number": 20,
+              "prompt": "the visitor centre",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "Shut to the public for rewiring."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "Two students discuss a field report on coastal erosion",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Maya",
+          "voice": "en-AU-NatashaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Josh",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Let's take stock of the coastal field report. What's the central thrust?",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 5664
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We weighed up tourism impacts and even pollution, but the report is really about erosion of the cliffs — that's where the striking data was.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 8592
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "And the driving cause, as you read it?",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 3048
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "Everything points to the winter storms hammering the cliff foot; it's not the gradual weathering people assume.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 6336
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "How did you capture the retreat?",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 2544
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "We flew a drone and measured the cliff face from the images, rather than clambering about with tapes.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 6528
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "One weakness leaps out at me — the argument leans on very few citations. Shore that up.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 6816
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "Noted. Should we go through the sources we drew on?",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 4632
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "B",
+          "text": "The council's records had gaps — whole years were simply missing from the file.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 5448
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "C",
+          "text": "The archive photographs, though, earned their keep — invaluable for showing change over the decades.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 5784
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "B",
+          "text": "The tide tables we can vouch for completely; not a figure out of place.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 5136
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "The residents' interviews made colourful reading but had next to no bearing on erosion rates.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 5544
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "B",
+          "text": "The specialist geology report was a nightmare to lay hands on — weeks of chasing before it arrived.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 6816
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "C",
+          "text": "And the satellite feed we'd banked on had been decommissioned for our stretch of coast.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 5040
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "A clear-eyed review. Add the references and it'll hold up.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 4896
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The report is chiefly about",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "tourism."
+                },
+                {
+                  "key": "B",
+                  "text": "coastal erosion."
+                },
+                {
+                  "key": "C",
+                  "text": "pollution."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "Really about cliff erosion."
+            },
+            {
+              "number": 22,
+              "prompt": "The main cause of the erosion is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "winter storms."
+                },
+                {
+                  "key": "B",
+                  "text": "gradual weathering."
+                },
+                {
+                  "key": "C",
+                  "text": "human activity."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "Winter storms at the cliff foot."
+            },
+            {
+              "number": 23,
+              "prompt": "They measured the cliff retreat using",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "drone images."
+                },
+                {
+                  "key": "B",
+                  "text": "tape measures."
+                },
+                {
+                  "key": "C",
+                  "text": "old maps."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "Measured from drone images."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor says the report needs more",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "citations."
+                },
+                {
+                  "key": "B",
+                  "text": "diagrams."
+                },
+                {
+                  "key": "C",
+                  "text": "data."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "It leans on too few citations."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What do the students conclude about each source? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "completely reliable"
+            },
+            {
+              "key": "B",
+              "text": "no longer available"
+            },
+            {
+              "key": "C",
+              "text": "difficult to obtain"
+            },
+            {
+              "key": "D",
+              "text": "invaluable"
+            },
+            {
+              "key": "E",
+              "text": "largely irrelevant"
+            },
+            {
+              "key": "F",
+              "text": "full of gaps"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the council's records",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s009"
+              ],
+              "explanation": "Whole years missing — full of gaps."
+            },
+            {
+              "number": 26,
+              "prompt": "the archive photographs",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "Invaluable for showing change."
+            },
+            {
+              "number": 27,
+              "prompt": "the tide tables",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "Completely reliable."
+            },
+            {
+              "number": 28,
+              "prompt": "the residents' interviews",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "Little bearing on erosion rates."
+            },
+            {
+              "number": 29,
+              "prompt": "the geology report",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "A nightmare to obtain."
+            },
+            {
+              "number": 30,
+              "prompt": "the satellite feed",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "Decommissioned for their coast."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on plastic in the oceans",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-GB-LibbyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Today's topic is ocean plastic — a problem whose scale and origins are widely misunderstood, even by those who care about it.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 8976
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Start with a myth-buster: the popular image is of waste dumped from ships, yet roughly four-fifths of ocean plastic actually originates on land, carried out by rivers and drains.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 11952
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "Once at sea, sunlight and waves shatter larger debris into fragments under five millimetres across, the particles we label microplastics.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 9888
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "Persistence is the crux of it. A single bottle may take up to 500 years to break down, meaning almost every piece ever made is still with us.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 10536
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "The toll on marine wildlife is by now well documented, from entangled seals to seabirds whose stomachs are full of fragments.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 8616
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "One source punches above its weight: abandoned fishing nets, so-called ghost gear, which keep trapping animals long after they're lost.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 9336
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Currents concentrate the debris into gyres; the most notorious accumulation sits in the Pacific, between California and Hawaii.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 8904
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "And it doesn't stay out there — microplastics work their way up the food chain and onto our own plates.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 7248
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Solutions are less glamorous than the problem. The unglamorous truth is that we simply have to recycle far more of what we produce.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 9432
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "Policy is starting to bite, too — a growing list of countries has now banned the flimsy single-use bags that once blew everywhere.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 8880
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "At the individual level, the highest-impact habit is dull but effective: choosing reusable containers over disposable ones.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 8784
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "So the story is neither hopeless nor simple — the levers exist, but they sit with all of us, not somewhere offshore.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 7800
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "Plastic in the Oceans — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "About four-fifths of ocean plastic originates on ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "land"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "Roughly 80% originates on land."
+            },
+            {
+              "number": 32,
+              "prompt": "Fragments under 5 mm are called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "microplastics"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "Called microplastics."
+            },
+            {
+              "number": 33,
+              "prompt": "A bottle may take up to ______ years to break down.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "500"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "Up to 500 years."
+            },
+            {
+              "number": 34,
+              "prompt": "There is a well-documented toll on marine ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "wildlife"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Toll on marine wildlife."
+            },
+            {
+              "number": 35,
+              "prompt": "Abandoned fishing ______ keep trapping animals.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "nets"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "Abandoned fishing nets (ghost gear)."
+            },
+            {
+              "number": 36,
+              "prompt": "The most notorious accumulation is in the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Pacific"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "In the Pacific."
+            },
+            {
+              "number": 37,
+              "prompt": "Microplastics move up the food ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "chain"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "Up the food chain."
+            },
+            {
+              "number": 38,
+              "prompt": "The key solution is to ______ far more.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "recycle"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "Recycle far more."
+            },
+            {
+              "number": 39,
+              "prompt": "Many countries have banned single-use ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bags"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Banned single-use bags."
+            },
+            {
+              "number": 40,
+              "prompt": "Individuals should choose ______ containers.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "reusable"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "Choose reusable containers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

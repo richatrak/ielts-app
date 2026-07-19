@@ -1,0 +1,1230 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "title": "Practice Test — Arts & Media",
+  "targetBand": "9",
+  "promptVersion": "1.0",
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A caller books passes for a community arts festival by phone",
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the festival booking form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Meadowfield Arts Festival — Booking Form",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Customer surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Halloran"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The caller spells the name H-A-double-L-O-R-A-N, correcting the misheard Halloway."
+            },
+            {
+              "number": 2,
+              "prompt": "Type of pass chosen: ______ pass",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "weekend"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "She chooses the weekend pass covering all three days rather than day tickets."
+            },
+            {
+              "number": 3,
+              "prompt": "Number of passes required: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "three",
+                "3"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "There will be three people, so three passes are booked."
+            },
+            {
+              "number": 4,
+              "prompt": "Price per pass: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "twenty-eight",
+                "28"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "Each weekend pass costs twenty-eight pounds; eighty-four is the total for three."
+            },
+            {
+              "number": 5,
+              "prompt": "Festival opening night: ______ July",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "twelfth",
+                "12"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "The opening night is the twelfth, not the tenth printed on the early flyers."
+            },
+            {
+              "number": 6,
+              "prompt": "Workshop booked: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "printmaking"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "The most popular workshop, printmaking, is booked."
+            },
+            {
+              "number": 7,
+              "prompt": "Item to bring to the workshop: an ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "apron"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "Participants must bring their own apron because of the ink."
+            },
+            {
+              "number": 8,
+              "prompt": "Discount available for: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "members"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "There is a discount for current members of the arts centre, which applies to the caller."
+            },
+            {
+              "number": 9,
+              "prompt": "Entry given at the desk: a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "wristband"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s021"
+              ],
+              "explanation": "Each person collects a wristband as their entry for the whole weekend."
+            },
+            {
+              "number": 10,
+              "prompt": "Main venue is on ______ Street",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Marlow"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "The main venue is the old corn exchange on Marlow Street."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Box office assistant",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Caller",
+          "voice": "en-US-JennyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good afternoon, you've reached the Meadowfield Arts Festival box office, this is Owen speaking. How can I help you today?"
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Oh, hi there, yes — I'd love to book some passes for this year's festival, and I've got a couple of questions about the different options too, if that's alright with you."
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Absolutely, fire away, that's what I'm here for. Let me just start a fresh booking and take a few of your details as we go. Could I have your surname to begin with, please?"
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "It's Halloran — that's H-A-double-L-O-R-A-N. It quite often gets shortened or misheard as Halloway, but it's definitely Halloran, ending in R-A-N, if you don't mind."
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Halloran, got it, with the double L — that's noted down. Now, are you after a single day ticket, or would you prefer one of our multi-day passes instead?"
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Do you know, I'm honestly not sure yet — could you talk me through them quickly? I don't really understand what the difference is between the two."
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Of course. A day ticket simply gets you into everything on one single chosen day. The weekend pass, on the other hand, covers all three days, Friday right through to Sunday, and works out much better value if you're planning on coming more than once."
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "Ah, in that case it's easy — we're coming for the whole thing, the entire weekend, so let's definitely go with the weekend pass rather than separate day tickets. That sounds far more sensible."
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Great choice, and I think you'll get much more out of it that way. And how many of the weekend passes would you like me to put down for you?"
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "Let me think — there'll be three of us altogether, myself and two friends, so that's three passes, please, all for the full weekend."
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "Three weekend passes, lovely. Each one of those is twenty-eight pounds, so that will come to a grand total of eighty-four pounds for the three of you, which you can settle when you collect them."
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Twenty-eight each, yes, that's completely fine and within our budget. Oh, and remind me — when does the festival actually start this year?"
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "The opening night is the twelfth of July. I know some of the early flyers that went out said the tenth, but the dates were pushed back a little by the council, so it really is the twelfth now, just so you're not caught out."
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "The twelfth of July, I've written that down. I also saw online that there are some hands-on workshops running — can I sign up for one of those over the phone right now?"
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "You certainly can, and I'd encourage it. The most sought-after one by an absolute mile is the printmaking workshop; it genuinely tends to fill up within just a day or two of bookings opening, so I wouldn't wait around."
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "Ooh, printmaking sounds perfect, exactly my kind of thing — put me down for that one, please. Is there anything in particular I need to remember to bring along with me?"
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "All the materials themselves are provided, so don't worry about that side of things, but the printing ink does get absolutely everywhere, so we do ask everyone taking part to bring an apron of their own."
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "An apron, right, I can definitely manage that. And while I've got you — are there any discounts going that I might be able to take advantage of?"
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "There are a couple, yes. There's a reduction for under-eighteens, and then a completely separate discount for members of the arts centre, as long as your membership happens to be current and hasn't lapsed."
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "Oh, well, I've actually been a paid-up member of the arts centre for years now, so that discount for members should apply to me, shouldn't it? That's a nice little bonus."
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "It absolutely should, yes, and we'll happily knock that off the total when you come in to collect. On the day itself, just come to the front desk and we'll give each of you a wristband — that's your entry for the whole weekend, so whatever you do, don't lose it."
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "A wristband each, understood, I'll guard it with my life. And just so I know where I'm heading — whereabouts is the main venue for it all?"
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "Everything is centred on the old corn exchange building, which is on Marlow Street, right in the heart of town. You honestly can't miss it — it's the big grey stone building with all the colourful banners hanging outside."
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Marlow Street, brilliant, I know roughly where that is. I think that's genuinely everything I needed to sort out. Thank you so much for all your help with this."
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "You're very welcome indeed, it's been no trouble at all. We'll look forward to seeing all three of you on the twelfth. Do enjoy the festival, Ms Halloran, and take care."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A talk introducing a volunteer-run community radio station",
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "Radio Meadowfield was originally set up in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "give local bands a platform."
+                },
+                {
+                  "key": "B",
+                  "text": "broadcast information during a flood."
+                },
+                {
+                  "key": "C",
+                  "text": "train local media students."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The station began broadcasting emergency updates during the 2015 floods; the local music came later."
+            },
+            {
+              "number": 12,
+              "prompt": "The station is now funded mainly by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "advertising revenue."
+                },
+                {
+                  "key": "B",
+                  "text": "council funding."
+                },
+                {
+                  "key": "C",
+                  "text": "listener donations."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "Donations are described as the backbone; there is no advertising and the council no longer funds it."
+            },
+            {
+              "number": 13,
+              "prompt": "Before presenting, all new volunteers must",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "complete a training course."
+                },
+                {
+                  "key": "B",
+                  "text": "pass an audition."
+                },
+                {
+                  "key": "C",
+                  "text": "buy their own equipment."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "Everyone must complete the two-evening induction and training course; there is no audition and equipment is provided."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO types of volunteer does the station most need at present?",
+          "options": [
+            {
+              "key": "A",
+              "text": "presenters"
+            },
+            {
+              "key": "B",
+              "text": "fundraisers"
+            },
+            {
+              "key": "C",
+              "text": "sound engineers"
+            },
+            {
+              "key": "D",
+              "text": "graphic designers"
+            },
+            {
+              "key": "E",
+              "text": "drivers"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s016",
+            "p2_s017",
+            "p2_s018"
+          ],
+          "explanation": "The priorities are fundraisers and sound engineers; there are plenty of presenters, and designers and drivers are already covered."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What is each room used for? Choose from the list A–G.",
+          "options": [
+            {
+              "key": "A",
+              "text": "broadcasting live shows"
+            },
+            {
+              "key": "B",
+              "text": "recording and editing"
+            },
+            {
+              "key": "C",
+              "text": "storing music and archives"
+            },
+            {
+              "key": "D",
+              "text": "planning and meetings"
+            },
+            {
+              "key": "E",
+              "text": "making tea"
+            },
+            {
+              "key": "F",
+              "text": "public tours"
+            },
+            {
+              "key": "G",
+              "text": "storing equipment"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the main studio",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s020"
+              ],
+              "explanation": "The main studio is where live shows are broadcast."
+            },
+            {
+              "number": 17,
+              "prompt": "the small booth",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s021"
+              ],
+              "explanation": "The small booth is used only for recording and editing."
+            },
+            {
+              "number": 18,
+              "prompt": "the room with shelves",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s022"
+              ],
+              "explanation": "The room with shelves is the music library and broadcast archive."
+            },
+            {
+              "number": 19,
+              "prompt": "the upstairs space",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s023"
+              ],
+              "explanation": "The upstairs open-plan space is for planning and meetings."
+            },
+            {
+              "number": 20,
+              "prompt": "the little kitchen",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s024"
+              ],
+              "explanation": "The kitchen is officially for making tea, though ideas are hatched there too."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Station manager",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Hello and welcome, everyone. Thanks so much for giving up your evening to come along and find out about Radio Meadowfield, our little community station. I'm Carys, the station manager — though 'manager' is rather a grand word for someone who also makes most of the tea."
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "Let me start by telling you how we actually got going, because it's honestly not quite what most people assume when they first hear about us."
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "Most newcomers guess that we were originally set up to give local bands and musicians a platform, and it's true, we do play an awful lot of local music these days. But that side of things really came along much later."
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "In truth, the station was born during the terrible floods of 2015, when large parts of the town were completely cut off and there was simply no reliable way to get urgent information out to residents. A handful of volunteers rigged up a transmitter to broadcast emergency updates, and, well, we simply never stopped afterwards."
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "So our real roots are in keeping the whole community properly informed, and that public-service instinct still runs right through everything that we choose to do on air today."
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "People are always terribly curious about the money side of things, so let me be completely open and upfront with you about how it all works."
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "We carry no advertising whatsoever — it's very much a point of principle for us, and, frankly, the particular broadcasting licence for a small station like ours restricts it heavily anyway, so it's not really an option."
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "The council did give us a small start-up grant years and years ago, but they certainly don't fund us these days. What genuinely keeps us on air is a mixture of listener donations and the occasional arts grant that we manage to apply for. But the donations are really the backbone of it all."
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "Which is a rather roundabout way of saying: if you do value what we do, please do chip in when you can, because the finances are a good deal tighter than they might look from the outside."
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "Now, I know a lot of you are here this evening precisely because you'd quite like to volunteer with us, so let me explain how that whole process actually works in practice."
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "You don't need any experience at all — genuinely, none whatsoever. But before you go anywhere near a live microphone, absolutely everyone has to complete our short induction and training course first. It runs over two evenings, and it covers the legal side of broadcasting just as much as the technical stuff."
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "There's no audition to worry about, I promise, and you certainly don't need to rush out and buy any equipment of your own — we provide every bit of that here. The course really is simply about learning to do things safely and legally on air."
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "Once you've done that initial course, there's honestly a role for very nearly everyone, whatever your particular skills or interests happen to be."
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "Now, I'll be really honest with you about exactly where we're stretched the thinnest at the moment, because that's precisely where a new pair of hands can make the biggest possible difference to us."
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "We've already got plenty of lovely people who want to present shows — no shortage of talkers around here, believe me. What we are absolutely crying out for is help on two particular fronts."
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "First, we desperately need fundraisers — people who can organise events and chase up the grants I mentioned a moment ago — because without any money coming in, there's very simply no station left to run at all."
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "And second, we're really rather short of sound engineers, the clever folk who keep the mixing desk running smoothly and calmly fix things when they inevitably break down mid-broadcast. Those two roles are honestly our absolute priority right now."
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "We're actually perfectly fine for graphic designers and for drivers just at the moment, lovely and generous as those offers always are, so do please try to focus your energy on the two roles I've just flagged up."
+        },
+        {
+          "id": "p2_s019",
+          "speaker": "A",
+          "text": "Right, let me quickly show you round the building itself now, so that you know roughly what's where before you sign anything."
+        },
+        {
+          "id": "p2_s020",
+          "speaker": "A",
+          "text": "The room straight ahead of us, the one with the little red light above the door, is our main studio — that's where all the live shows go out to air, so please never, ever walk in when that light happens to be on."
+        },
+        {
+          "id": "p2_s021",
+          "speaker": "A",
+          "text": "The much smaller booth just to the left is used only for recording and careful editing — podcasts, pre-recorded interviews, and that sort of thing. Nothing live ever goes out from in there, so it's a nice calm space to learn in."
+        },
+        {
+          "id": "p2_s022",
+          "speaker": "A",
+          "text": "The room right at the back, the one with all the shelves, is our music library. Every single track we own is properly catalogued in there, and it also doubles up rather usefully as our archive of old broadcasts going back years."
+        },
+        {
+          "id": "p2_s023",
+          "speaker": "A",
+          "text": "Upstairs, that big open-plan space is where the volunteers sit down to plan out the weekly schedule and hold all our meetings — think of it as the newsroom and the main office rolled together into one."
+        },
+        {
+          "id": "p2_s024",
+          "speaker": "A",
+          "text": "And the little kitchen just off the corridor is, officially at least, only for tea and biscuits, but honestly, between you and me, it's where most of our very best programme ideas actually end up getting hatched."
+        },
+        {
+          "id": "p2_s025",
+          "speaker": "A",
+          "text": "Right — that really is the whole tour done. The sign-up sheets are all by the door on your way out, the training dates are chalked up on the board, and I'll be around all evening if you fancy a proper chat about any of it."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan a film-studies presentation",
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The group has finally chosen to present on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the French New Wave."
+                },
+                {
+                  "key": "B",
+                  "text": "German Expressionism."
+                },
+                {
+                  "key": "C",
+                  "text": "Italian neorealism."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s003"
+              ],
+              "explanation": "They keep returning to Italian neorealism and make it their final choice; the others were only early ideas."
+            },
+            {
+              "number": 22,
+              "prompt": "They will build their analysis around the film",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Rome, Open City."
+                },
+                {
+                  "key": "B",
+                  "text": "Bicycle Thieves."
+                },
+                {
+                  "key": "C",
+                  "text": "La Dolce Vita."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s005"
+              ],
+              "explanation": "They debate Rome, Open City but anchor the analysis to Bicycle Thieves."
+            },
+            {
+              "number": 23,
+              "prompt": "They plan to deliver the presentation using",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "slides full of bullet points."
+                },
+                {
+                  "key": "B",
+                  "text": "short clips and live discussion."
+                },
+                {
+                  "key": "C",
+                  "text": "a written essay read aloud."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s008"
+              ],
+              "explanation": "They will show short clips and discuss them live rather than reading off slides."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor warns them to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "keep the film clips short."
+                },
+                {
+                  "key": "B",
+                  "text": "choose an older film."
+                },
+                {
+                  "key": "C",
+                  "text": "add more slides."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "The tutor warns that clips must be short, about thirty seconds, or there will be no time to analyse."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What has been decided about each task? Choose from the list A–G.",
+          "options": [
+            {
+              "key": "A",
+              "text": "already completed"
+            },
+            {
+              "key": "B",
+              "text": "still to be decided"
+            },
+            {
+              "key": "C",
+              "text": "assigned to Priya"
+            },
+            {
+              "key": "D",
+              "text": "assigned to Leo"
+            },
+            {
+              "key": "E",
+              "text": "left until the end"
+            },
+            {
+              "key": "F",
+              "text": "planned for the night before"
+            },
+            {
+              "key": "G",
+              "text": "given to the tutor"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the historical context",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "Leo wrote up the historical context over the weekend, so it is already complete."
+            },
+            {
+              "number": 26,
+              "prompt": "choosing the clips",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "The final clips still need to be decided from a shortlist."
+            },
+            {
+              "number": 27,
+              "prompt": "editing the clips",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "Priya knows the editing software, so cutting the clips is assigned to her."
+            },
+            {
+              "number": 28,
+              "prompt": "the audience handout",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s017"
+              ],
+              "explanation": "Leo will prepare the one-page handout of key terms."
+            },
+            {
+              "number": 29,
+              "prompt": "the bibliography",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s019"
+              ],
+              "explanation": "The references are left until the very end."
+            },
+            {
+              "number": 30,
+              "prompt": "the timing rehearsal",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s020"
+              ],
+              "explanation": "A full timing rehearsal is planned for the night before."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Leo (student)",
+          "voice": "en-NZ-MitchellNeural"
+        },
+        {
+          "id": "C",
+          "role": "Priya (student)",
+          "voice": "en-US-AriaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, let's finally sort out your film-studies presentation, shall we? You've had a whole week to mull it over — so, what topic have you actually settled on in the end?"
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We went round in circles a fair bit, if I'm honest. We were quite tempted by the French New Wave for a while, and Priya made a really good case for German Expressionism early on in the discussion."
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "C",
+          "text": "But we kept coming back to Italian neorealism, again and again — there's just so much genuinely interesting to say about it, and it links beautifully to this module's central themes. So that's our final, definite choice now."
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "A",
+          "text": "Italian neorealism — an excellent and very teachable topic, I must say. So which single film are you planning to build the whole analysis around? You obviously can't hope to cover the entire movement properly in just fifteen minutes."
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "B",
+          "text": "We did debate using Rome, Open City for a good while, but in the end we've decided the clearest example for the particular argument we want to make is Bicycle Thieves. That's the film we'll anchor absolutely everything else to."
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "A",
+          "text": "A very wise pick indeed — it's endlessly rich to analyse, and most of your audience will already know it reasonably well. So how exactly are you planning to deliver the presentation itself on the day?"
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "C",
+          "text": "Well, we really didn't want it to be just slide after slide after slide of dull bullet points — that sort of thing sends absolutely everyone in the room straight to sleep within minutes."
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "B",
+          "text": "So instead we're going to show a few short film clips and then talk around them together as a live discussion, rather than simply reading off the slides. We want the clips themselves to do most of the heavy lifting for us."
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "I like that approach a very great deal, actually, but a quick word of warning, because students almost always fall straight into this one particular trap without fail."
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "A",
+          "text": "Do keep the clips genuinely short — thirty seconds each is honestly plenty for your purposes. If you go and play three whole minutes of film, you'll simply run out of time and you won't have any space left to actually analyse a single thing."
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "C",
+          "text": "That's really, really helpful to know, thank you. We'll be sure to keep each individual clip to well under a minute, then, and leave ourselves plenty of room to talk."
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "A",
+          "text": "Do, please. It's always far better to say a great deal about one tiny fragment than to say almost nothing at all about a very long one. Right then, how are you planning on splitting up all the work between you?"
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "B",
+          "text": "Well, the historical context — all the background on post-war Italy and the conditions the movement grew out of — is basically done already. I wrote that whole section up over the weekend, so we can happily tick it off the list."
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "C",
+          "text": "Choosing which specific clips we're actually going to use, though, still very much needs deciding. We've drawn up a rough shortlist between us, but we honestly haven't managed to agree on the final ones yet."
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "And who among you is actually going to be editing all those clips together, once you've finally chosen which ones you want to use?"
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "B",
+          "text": "Oh, that's very much Priya's department — she's the only one of us who really knows the editing software properly, so cutting all the clips together is firmly her job to sort out."
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "C",
+          "text": "Yes, I'm perfectly happy to take that on. And meanwhile Leo's going to prepare the handout for the audience — you know, the one-page summary sheet with all the key terms and definitions printed on it."
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "A",
+          "text": "Good, that all sounds sensible. And what about the bibliography? Even a presentation like this still needs proper, careful referencing at the end of it, remember."
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "C",
+          "text": "We've decided to leave the references right until the very end, once we know for certain exactly which sources and quotations we've actually ended up using in the final version."
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "B",
+          "text": "And we thought we'd do a proper full timing rehearsal the night before the presentation, just to make absolutely certain we come in comfortably under the fifteen-minute limit."
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "A",
+          "text": "A rehearsal is genuinely essential, yes — most groups overrun quite badly without one. And there's one more thing I'll absolutely insist on: do send me your final clip list, so I can quickly check the copyright side of things for you."
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "C",
+          "text": "We'll get all the clip choices over to you by this coming Friday, then, so you've got time to look through them."
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "A",
+          "text": "Perfect, that works nicely for me. Just do remember the golden rule throughout: your real job here is to illuminate the film for people, not simply to summarise its plot from beginning to end. Trust your audience to keep up with you."
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "B",
+          "text": "Understood, that makes complete sense. We'll focus firmly on the analysis and let those carefully chosen clips speak for themselves as much as possible. Thanks ever so much for all of this."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the history of photography",
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "layout": "notes",
+          "title": "The History of Photography — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "Niépce's first photograph used ______ on a pewter plate.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bitumen"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The earliest surviving photograph used a light-sensitive form of bitumen."
+            },
+            {
+              "number": 32,
+              "prompt": "The 1839 process was called the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "daguerreotype"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Daguerre's 1839 process was called the daguerreotype."
+            },
+            {
+              "number": 33,
+              "prompt": "Talbot's process produced a paper ______ for making prints.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "negative"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Talbot created a paper negative from which many prints could be made."
+            },
+            {
+              "number": 34,
+              "prompt": "The wet-plate process coated glass with ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "collodion"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "The wet-plate process coated glass with a substance called collodion."
+            },
+            {
+              "number": 35,
+              "prompt": "Eastman named his company ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Kodak"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "Eastman named his company Kodak, a made-up word."
+            },
+            {
+              "number": 36,
+              "prompt": "The slogan said the customer only had to press the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "button"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s013"
+              ],
+              "explanation": "The slogan was 'You press the button, we do the rest.'"
+            },
+            {
+              "number": 37,
+              "prompt": "Practical colour arrived with the ______ plate.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "autochrome"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s014"
+              ],
+              "explanation": "Practical colour came with the autochrome plate of 1907."
+            },
+            {
+              "number": 38,
+              "prompt": "The ______ popularised 35mm film in a small camera.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Leica"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s016"
+              ],
+              "explanation": "The German-made Leica pioneered 35-millimetre film in a compact camera."
+            },
+            {
+              "number": 39,
+              "prompt": "The ______ camera produced instant photographs.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Polaroid"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s018"
+              ],
+              "explanation": "The Polaroid camera delivered a finished photograph within a minute."
+            },
+            {
+              "number": 40,
+              "prompt": "The final shift was to ______ sensors, replacing film.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "digital"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s020"
+              ],
+              "explanation": "The final shift was to digital sensors, replacing chemical film."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good morning, everyone. Today's lecture traces the history of photography, all the way from a single smudged image on a metal plate to the many billions of pictures now being taken on phones every single day around the world."
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "It's a story of chemistry and human ambition in roughly equal measure, and as we go, I want you to notice carefully how each successive breakthrough tends to solve the very problem that was left behind by the last one."
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "We begin back in the 1820s, in France, with a man named Nicéphore Niépce. The earliest surviving photograph that we have was produced by coating a pewter plate with a light-sensitive form of bitumen and then exposing it, quite extraordinarily, for many long hours on end."
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "That early use of bitumen gave him a permanent but desperately faint image, and the sheer length of the exposure time made it completely useless for portraits of people — but, crucially, it did prove the underlying principle could work at all."
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "The very first process to really seize the public imagination came along in 1839, developed by Niépce's former partner, Louis Daguerre. It was called the daguerreotype, and it produced a genuinely stunning, sharp image on a silvered copper plate."
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "The daguerreotype had one really significant drawback, however: each and every one of them was completely unique. There was simply no way at all to make copies of it, because, quite fundamentally, there was no negative involved in the process."
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Over in England, almost exactly simultaneously, a man called William Henry Fox Talbot managed to solve precisely that problem. His clever process created a paper negative instead, from which any number of positive prints could then be made afterwards."
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "That single idea of a reproducible negative — one original giving you many identical prints — is really the entire foundation of virtually all the photography that followed, right the way up until the digital era finally arrived."
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "The next great leap forward, in the 1850s, was the so-called wet-plate process. By carefully coating a sheet of glass with a sticky, syrupy substance called collodion, photographers finally got both wonderful sharpness and full reproducibility at the same time."
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "The catch with collodion, though, was frankly brutal: the plate had to be coated, exposed, and then fully developed while it was still wet, all within a few short minutes, so landscape photographers of the day ended up hauling entire portable darkrooms out into the field with them."
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "Photography, at this particular stage, was still very much the exclusive preserve of dedicated professionals and wealthy, committed enthusiasts. The one man who truly changed all of that, and put a camera into ordinary people's hands, was an American called George Eastman."
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "In 1888, Eastman launched a beautifully simple box camera, pre-loaded with flexible roll film, and he named his new company Kodak — which was, incidentally, a completely made-up word, chosen quite deliberately because it was short, memorable, and impossible to mispronounce in any language."
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "His real stroke of genius, though, was the advertising slogan: 'You press the button, we do the rest.' The customer literally just had to press the button, and then simply post the entire camera back to the factory for the film inside to be developed for them."
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "For several decades after that, photography remained resolutely black and white. Practical colour finally arrived with the autochrome plate, introduced by the Lumière brothers back in 1907, which cleverly used dyed grains of ordinary potato starch to filter the incoming light."
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "The autochrome was undeniably beautiful, but it was also frustratingly slow and rather fragile; a truly convenient, everyday colour film would actually take several more decades yet to perfect and bring to the mass market."
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "Meanwhile, the cameras themselves were steadily shrinking in size. In the 1920s, the German-made Leica pioneered the use of compact 35-millimetre film, and its remarkably small size let photographers work quickly, quietly, and unobtrusively out on the street."
+        },
+        {
+          "id": "p4_s017",
+          "speaker": "A",
+          "text": "The Leica, in a great many ways, effectively invented modern photojournalism as we know it, simply by being small and light enough to genuinely carry everywhere, all of the time, ready for the decisive moment."
+        },
+        {
+          "id": "p4_s018",
+          "speaker": "A",
+          "text": "After the Second World War came yet another kind of impatience entirely — the growing desire not to have to wait for prints at all. In 1948, the Polaroid camera cleverly delivered a fully finished photograph within about a minute of the shutter closing."
+        },
+        {
+          "id": "p4_s019",
+          "speaker": "A",
+          "text": "Polaroid's instant image genuinely felt like pure magic to people at the time, and it comfortably dominated its own particular niche for years, until, of course, the ground eventually shifted entirely beneath everyone's feet once more."
+        },
+        {
+          "id": "p4_s020",
+          "speaker": "A",
+          "text": "That final great shift, from the late twentieth century onwards, was of course the move to digital sensors, which replaced chemical film with pure electronics and turned the humble photograph into a simple file that could be copied endlessly and sent instantly anywhere on earth."
+        },
+        {
+          "id": "p4_s021",
+          "speaker": "A",
+          "text": "And so we arrive right back where we first started this lecture — with the camera sitting in your pocket. Next week, we'll go on to examine how digital images have quietly changed what we're actually willing to trust a photograph to tell us."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,764 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Monarch Migration, Elevators & Boredom",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "The Long Road South: The Multi-Generation Migration of the Monarch Butterfly",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Each autumn one of the most extraordinary journeys in the natural world unfolds across North America, and its traveller weighs less than a gram. The monarch butterfly, instantly recognisable by its stained-glass pattern of orange panels and black veins, abandons the cooling meadows of Canada and the northern United States and sets off for a handful of forested mountains in central Mexico. The distance is staggering. A single insect may cover more than four thousand kilometres, riding thermal currents and favourable winds towards a destination it has never seen. What makes the feat truly astonishing, however, is not merely the distance but the fact that no individual butterfly ever completes the round trip. The monarch that leaves Mexico in spring is separated from the one that returns the following autumn by several intervening generations, so that the creatures arriving at the wintering grounds are the great-grandchildren of those that left."
+        },
+        {
+          "id": "B",
+          "text": "The monarch's year is best pictured as a relay race run by short-lived runners. The butterflies that breed during the warm months live only two to six weeks; they mate, lay their eggs on milkweed, and die, and it is their offspring that carry the population a little further north. Three or four such fleeting generations may pass over the course of a single summer, each pushing the range towards Canada as fresh milkweed greens the landscape. Then, as the days shorten and temperatures fall in late summer, something changes. The final generation of the season emerges in an altered physiological state and, instead of breeding at once, it prepares for an epic voyage. These autumn monarchs can live for eight months or more, roughly ten times longer than their parents, a longevity that biologists attribute to a suspension of reproduction known as diapause. It is this long-lived cohort, and only this one, that undertakes the great flight south."
+        },
+        {
+          "id": "C",
+          "text": "How a creature with a brain smaller than a pinhead finds a forest it has never visited has occupied researchers for decades. The answer appears to lie in a pair of internal compasses. On sunny days the monarch reads the position of the sun, using specialised photoreceptors together with an internal clock housed, remarkably, in its antennae rather than in its brain; the clock corrects for the sun's steady movement across the sky, so that a southerly heading can be maintained from morning through to afternoon. When cloud obscures the sun, a back-up system takes over: the butterflies are sensitive to the Earth's magnetic field and can orient themselves using its inclination. Neither mechanism is learned from other individuals. The information is inherited, written into an insect that will die long before its own descendants complete the cycle it has begun."
+        },
+        {
+          "id": "D",
+          "text": "The goal of the journey is a cluster of oyamel fir forests perched between two and three thousand metres up in the mountains of central Mexico. There the monarchs gather in almost unimaginable numbers, so densely that the branches sag and bend beneath their collective weight and whole trees appear to turn orange. The choice of habitat is exacting. At these altitudes the air is cool enough to slow the insects' metabolism, conserving the fat reserves on which they must survive until spring, yet only rarely cold enough to freeze them outright. The forest canopy serves as both blanket and umbrella, trapping warmth on clear nights and sheltering the roosting butterflies from rain. A shift of only a few degrees in temperature, or a thinning of the trees that lets the heat escape, can prove fatal to many millions of animals at once."
+        },
+        {
+          "id": "E",
+          "text": "Central to the whole enterprise is a single group of plants: the milkweeds. Female monarchs lay their eggs almost exclusively on these plants, and the emerging caterpillars will eat nothing else. Milkweed tissue is laced with bitter toxins called cardenolides, which would sicken most animals, but the monarch caterpillar not only tolerates the poison, it stores the compounds in its own tissues. The accumulated toxins persist into adulthood and render the butterfly distasteful, and even dangerous, to birds and other would-be predators, which quickly learn to associate the insect's bold orange warning colours with an unpleasant meal. The arrangement illustrates a bargain struck over evolutionary time: the plant is eaten, yet the herbivore that consumes it becomes, in effect, an unwitting bodyguard against other grazers, and it gains chemical protection in return."
+        },
+        {
+          "id": "F",
+          "text": "For all its apparent resilience, the migration is fragile, and its scale has contracted alarmingly within living memory. The forests where the monarchs overwinter have been thinned by illegal logging, which opens the protective canopy and exposes the roosts to killing frosts. Across the breeding grounds to the north, the milkweed on which the entire system depends has been stripped from vast tracts of farmland by herbicides, leaving migrating females with nowhere to lay their eggs. Add to this the disruptions of a warming climate, which can trigger departures at the wrong moment or dry out the nectar sources the travellers rely on for fuel, and the pressures multiply. Conservationists are careful to stress that the monarch as a species is not close to extinction; what is genuinely endangered is the migration itself, a behaviour so improbable that, once broken, it might never be reassembled."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "The monarch migration — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "The autumn generation delays breeding through a state known as ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "diapause"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the long life of autumn monarchs is attributed to 'a suspension of reproduction known as diapause'."
+            },
+            {
+              "number": 2,
+              "prompt": "The monarch's internal clock is located in its ______, not its brain.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "antennae"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the clock is 'housed, remarkably, in its antennae rather than in its brain'."
+            },
+            {
+              "number": 3,
+              "prompt": "When the sun is hidden, monarchs orient using the Earth's magnetic ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "field"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the butterflies are 'sensitive to the Earth's magnetic field'."
+            },
+            {
+              "number": 4,
+              "prompt": "The butterflies spend the winter in forests of ______ fir in central Mexico.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "oyamel"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the destination is 'a cluster of oyamel fir forests'."
+            },
+            {
+              "number": 5,
+              "prompt": "Caterpillars absorb bitter toxins called ______ from the milkweed.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cardenolides"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: milkweed contains 'bitter toxins called cardenolides' that the caterpillar stores."
+            },
+            {
+              "number": 6,
+              "prompt": "The wintering forests have been thinned by illegal ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "logging"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the forests 'have been thinned by illegal logging'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "A single monarch flies from the wintering grounds to Canada and back again.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A states that 'no individual butterfly ever completes the round trip'."
+            },
+            {
+              "number": 8,
+              "prompt": "The summer-breeding monarchs live longer than the generation that migrates south.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: autumn migrants live about ten times longer than the two-to-six-week summer generations."
+            },
+            {
+              "number": 9,
+              "prompt": "Monarchs acquire their sense of direction by copying other butterflies.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'Neither mechanism is learned from other individuals'; the navigation is inherited."
+            },
+            {
+              "number": 10,
+              "prompt": "The monarch is the only butterfly known to travel such long distances.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The passage never compares the monarch's range with that of other butterfly species."
+            },
+            {
+              "number": 11,
+              "prompt": "The number of monarchs making the migration has declined in recent times.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the migration's 'scale has contracted alarmingly within living memory'."
+            },
+            {
+              "number": 12,
+              "prompt": "Birds come to avoid eating monarchs because the butterflies taste unpleasant.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: stored toxins make the butterfly 'distasteful' and predators learn to associate its colours with 'an unpleasant meal'."
+            },
+            {
+              "number": 13,
+              "prompt": "Experts believe the monarch as a species is on the verge of dying out.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: conservationists stress the species 'is not close to extinction'; it is the migration that is endangered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "Going Up: The Elevator and the Rise of the Vertical City",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "The skylines that define the modern metropolis — the clustered towers of Manhattan, Shanghai or Dubai — are usually credited to advances in steel and reinforced concrete. Yet a city cannot truly rise until people are able to move up and down inside its buildings with ease, and for most of history that was an insurmountable problem. A structure of more than six storeys was simply impractical, because the upper floors could be reached only by an exhausting climb. Rents told the story plainly: the higher the floor, the lower the rent, and the cheapest, least desirable rooms in any building were those closest to the sky, reserved for servants and the poor. The device that inverted this hierarchy, and with it the shape of cities, was neither steel nor concrete but the passenger lift."
+        },
+        {
+          "id": "B",
+          "text": "Machines for lifting loads were nothing new. Hoists powered by human muscle, by animals or by water had raised building materials and cargo since antiquity, and by the early nineteenth century steam-driven versions were serving mines and factories across the industrialising world. But no sensible person would agree to ride in one of them. The reason was brutally simple: if the rope or cable that carried the platform happened to fail, the platform and everyone standing on it plunged to the bottom of the shaft. Hoists were therefore reserved for goods, which could not be injured in any way that mattered to their owners, while the vertical movement of human beings remained the business of the staircase. What was missing from the technology was not lifting power, which already existed in abundance, but any guarantee of safety."
+        },
+        {
+          "id": "C",
+          "text": "That guarantee arrived in 1853, when an American mechanic named Elisha Otis demonstrated his invention at a New York exposition. Otis had devised a safety brake: a spring-loaded mechanism that, the instant the hoisting rope went slack, snapped a set of toothed bars outward into notched guide rails and locked the platform firmly in place. To convince a sceptical public, he staged a piece of pure theatre. Standing on an open platform hoisted high above the crowd, he ordered an assistant to sever the supporting rope with an axe. The platform dropped only a few centimetres and then held fast. 'All safe, gentlemen, all safe,' Otis is reported to have called down. His achievement had not been to make the lift rise any higher than existing hoists could; it had been to make it trustworthy enough for passengers."
+        },
+        {
+          "id": "D",
+          "text": "The consequences unfolded over the following decades. Once people would willingly step into a lift, height ceased to be a penalty and became a prize. The upper floors, now reached in seconds and blessed with better light, quieter air and a commanding view, began to command the highest rents, while the ground floor was surrendered to shops and lobbies. Architects, freed at last from the tyranny of the staircase, began to imagine buildings of ten, twenty and eventually a hundred storeys. The lift did not merely accompany the skyscraper; it made the skyscraper conceivable in the first place. Cities that had previously been forced to sprawl outward across ever more expensive land could now grow upward instead, packing far more usable floor space onto a single valuable plot in the centre of town."
+        },
+        {
+          "id": "E",
+          "text": "Otis's earliest lifts were driven by steam or by hydraulics, the latter relying on a piston pushed by water pressure that could be sluggish and, in very tall buildings, impractically long. The decisive refinement was the electric motor, introduced to lifts in the 1880s, which made fast, precise and economical vertical travel possible in structures of virtually any height. Later came the gearless traction machine, sliding automatic doors and, most significantly of all, control systems sophisticated enough to dispense with the human operator. The uniformed attendant who had once announced each floor and worked the lever by hand gradually disappeared, replaced by a simple panel of buttons that passengers were expected to press themselves — a small revolution in trust that an entire generation had to be gently coaxed into accepting."
+        },
+        {
+          "id": "F",
+          "text": "The lift reshaped social life quite as thoroughly as it reshaped architecture. It created a wholly new kind of shared space — the small, silent box in which strangers stand pressed uncomfortably together, studiously avoiding one another's eyes — and it introduced fresh anxieties about status, since who rode with whom, and who stepped out first, carried a quiet social meaning. It also transformed the daily rhythm of the city, allowing tens of thousands of office workers to be delivered to their desks each morning and swept back down to the street each evening in tightly coordinated waves. Without the lift, the dense downtown core, with its concentration of commerce and its predictable rush-hour tides of commuters, simply could not exist in anything resembling its present form."
+        },
+        {
+          "id": "G",
+          "text": "Today the lift is among the safest and most heavily used forms of transport on earth, and yet it is so thoroughly woven into the fabric of the built environment that its passengers scarcely register that they are travelling at all. That very invisibility is a mark of its success. A contrivance that began its life as a piece of showmanship above a New York crowd has become the quiet circulatory system of the vertical city, and the towers that we admire today for their soaring height are, in a real sense, monuments to a humble mechanical brake."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for each of paragraphs B–F from the list of headings below. Write the correct number, i–viii.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A public performance that overcame fear"
+            },
+            {
+              "key": "ii",
+              "text": "Lifting machines that people dared not ride"
+            },
+            {
+              "key": "iii",
+              "text": "The environmental cost of building tall"
+            },
+            {
+              "key": "iv",
+              "text": "How rising floors reversed their value"
+            },
+            {
+              "key": "v",
+              "text": "New technology removes the operator"
+            },
+            {
+              "key": "vi",
+              "text": "Reshaping the social life of the city"
+            },
+            {
+              "key": "vii",
+              "text": "The earliest designs for the staircase"
+            },
+            {
+              "key": "viii",
+              "text": "A machine confined to mines and factories"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B explains that hoists existed but no one would ride them because a cable failure was fatal, so they carried only goods."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C describes Otis's staged demonstration, cutting the rope before a crowd to prove the lift was safe."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D explains how, once lifts were trusted, the upper floors gained rather than lost value."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E traces refinements, culminating in control systems that dispensed with the human operator."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "vi",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F is about the lift's effect on social life and the rhythm of the city."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "Before the passenger lift existed, the top-floor rooms of a building were",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the cheapest and least sought-after."
+                },
+                {
+                  "key": "B",
+                  "text": "reserved for wealthy tenants."
+                },
+                {
+                  "key": "C",
+                  "text": "used mainly for storing goods."
+                },
+                {
+                  "key": "D",
+                  "text": "prized for their light and views."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the cheapest, least desirable rooms were those closest to the sky, reserved for servants and the poor."
+            },
+            {
+              "number": 20,
+              "prompt": "Why were early hoists not used to carry people?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "They moved far too slowly to be useful."
+                },
+                {
+                  "key": "B",
+                  "text": "A broken cable would drop the platform and kill its occupants."
+                },
+                {
+                  "key": "C",
+                  "text": "They could not reach the upper floors of tall buildings."
+                },
+                {
+                  "key": "D",
+                  "text": "Passengers were legally forbidden from riding them."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: if the rope failed, the platform and everyone on it plunged to the bottom of the shaft."
+            },
+            {
+              "number": 21,
+              "prompt": "What did Otis's 1853 demonstration set out to prove?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "That his lift could rise higher than any rival."
+                },
+                {
+                  "key": "B",
+                  "text": "That the electric motor was superior to steam."
+                },
+                {
+                  "key": "C",
+                  "text": "That his brake would hold the platform if the rope was cut."
+                },
+                {
+                  "key": "D",
+                  "text": "That a lift could operate without any attendant."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: with the rope severed, the platform dropped only a few centimetres and held, showing the brake made it trustworthy."
+            },
+            {
+              "number": 22,
+              "prompt": "According to the passage, the electric motor mattered because it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "made hydraulic lifts cheaper to install."
+                },
+                {
+                  "key": "B",
+                  "text": "allowed fast, economical travel in buildings of any height."
+                },
+                {
+                  "key": "C",
+                  "text": "removed the need for a safety brake."
+                },
+                {
+                  "key": "D",
+                  "text": "reduced the social tensions inside the lift."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the electric motor 'made fast, precise and economical vertical travel possible in structures of virtually any height'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: how the lift was made safe and useful",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "The heart of Otis's invention was a safety ______ that gripped the guide rails.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "brake"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: Otis 'had devised a safety brake'."
+            },
+            {
+              "number": 24,
+              "prompt": "Early hydraulic lifts used a piston driven by water ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pressure"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: hydraulics relied on 'a piston pushed by water pressure'."
+            },
+            {
+              "number": 25,
+              "prompt": "From the 1880s the ______ motor allowed travel in buildings of any height.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "electric"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'the electric motor, introduced to lifts in the 1880s'."
+            },
+            {
+              "number": 26,
+              "prompt": "Instead of being forced to sprawl ______, cities could now grow upward.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "outward"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: cities once 'forced to sprawl outward' could now grow upward."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "In Praise of Empty Time: The Value of Boredom",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Boredom has a thoroughly bad reputation. We treat it as a void to be filled, an itch to be scratched, and the modern world offers an all but inexhaustible supply of scratching posts: a phone in every pocket, a screen on every wall, a feed that refreshes itself the instant our attention begins to flag. To be bored now feels not merely unpleasant but almost unnecessary, a small failure of resourcefulness on the part of anyone who allows it to happen. I want to argue very nearly the opposite. Boredom, far from being time simply wasted, is a productive mental state in its own right, and a life carefully engineered to eliminate it altogether may quietly impoverish the person who lives it. Empty time, I shall try to show, more than earns its keep."
+        },
+        {
+          "id": "B",
+          "text": "It helps first to say clearly what boredom actually is. Psychologists describe it not as the mere absence of anything to do but as a peculiar and uncomfortable combination: we find ourselves unable to engage with our present situation, and yet we actively crave engagement. It is this restless dissatisfaction, rather than plain idleness, that defines the state. A monk sitting in silent contemplation is not bored; a commuter staring at a delayed departure board very much is. The distinction matters, because it reveals boredom to be a signal rather than a defect. Like hunger or thirst, it is telling us something worth hearing — that our current circumstances are failing to meet some need of ours — and it is prompting us, none too gently, to go and do something about it."
+        },
+        {
+          "id": "C",
+          "text": "What boredom prompts, at its best, is a search for meaning. A number of researchers now argue that boredom functions as a kind of spur, an internal pressure that pushes us out of unrewarding situations and towards more valuable ones. In one well-known experiment, people who were first asked to perform a deadly dull task — copying numbers out of a telephone directory — afterwards produced markedly more inventive ideas than a comparison group who had gone straight to the same creative challenge. The tedium, it appears, had sent their minds wandering off in search of something more stimulating, and that very wandering proved to be the seedbed of invention. Boredom, on this account, is not the enemy of creativity at all but one of its reluctant and unglamorous parents."
+        },
+        {
+          "id": "D",
+          "text": "The underlying mechanism seems to involve what neuroscientists call the brain's default mode network, a set of regions that becomes active precisely when we are not focused on the outside world. Far from switching itself off, the unoccupied mind turns inward, replaying old memories, rehearsing future scenarios and drawing unexpected connections between the two. This is the mental territory in which we plan, reflect and imagine, and it is difficult to enter while our attention is trained on a task or a screen. A mind that is never once permitted to idle is a mind never quite allowed to visit it. When every spare moment in a queue or a waiting room is immediately annexed by a device, we may be trading away exactly those unstructured interludes in which our most useful thinking quietly gets done."
+        },
+        {
+          "id": "E",
+          "text": "I have no wish to romanticise the condition. Chronic, inescapable boredom is genuinely corrosive: it is reliably associated with poor mental health, with reckless risk-taking, and with the particular misery of work that offers neither stimulation nor any prospect of an end. The tedium of an under-stimulating job, or of a long confinement, is emphatically not a gift, and it would be glib in the extreme to tell someone trapped inside it that they ought to feel grateful for the creative opportunity. My claim is a good deal narrower than that, and I think correspondingly more defensible. It is ordinary, everyday boredom — the flat quarter of an hour with nothing in particular to do — that we have grown far too eager to abolish, and that we might do well to let ourselves feel a little more often."
+        },
+        {
+          "id": "F",
+          "text": "The practical implication is not that we should set about manufacturing misery for ourselves, but that we might learn to treat our small empty moments with a great deal more respect. To resist the reflex of reaching for a device, and to let a dull stretch of time simply remain dull, is to leave a door propped open through which reflection and imagination can quietly enter. This is not a call to abolish entertainment, nor to glorify tedium for its own sake; it is merely a plea to stop treating every last unfilled minute as a problem urgently in need of solving. The person who can sit with boredom, rather than instantly flee from it, keeps hold of a resource that the perpetually distracted have unwittingly signed away. Empty time, handled with a little care, turns out not to be empty at all."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the claims of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "Present-day technology makes boredom easier to avoid than in earlier eras.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A describes the modern abundance of phones, screens and refreshing feeds that fill every idle moment."
+            },
+            {
+              "number": 28,
+              "prompt": "Boredom is best understood as simply having nothing to occupy oneself with.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B defines boredom not as the absence of things to do but as a restless craving for engagement one cannot achieve."
+            },
+            {
+              "number": 29,
+              "prompt": "The writer regards every form of boredom as beneficial.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E states that chronic, inescapable boredom is 'genuinely corrosive', so not all boredom is good."
+            },
+            {
+              "number": 30,
+              "prompt": "In the telephone-directory experiment, the bored participants were afterwards more creative.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: those first given the dull copying task produced markedly more inventive ideas than the comparison group."
+            },
+            {
+              "number": 31,
+              "prompt": "Children today experience more boredom than children did in the past.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The passage never compares the boredom of children across different generations."
+            },
+            {
+              "number": 32,
+              "prompt": "People ought deliberately to create dull, unpleasant situations for themselves.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F expressly says the aim is 'not that we should set about manufacturing misery'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "According to the writer, what distinguishes boredom from ordinary idleness?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "A desire to be engaged combined with an inability to engage."
+                },
+                {
+                  "key": "B",
+                  "text": "The complete absence of any task to perform."
+                },
+                {
+                  "key": "C",
+                  "text": "A feeling of calm rather than restlessness."
+                },
+                {
+                  "key": "D",
+                  "text": "The presence of too many competing demands."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: boredom is being unable to engage with one's situation while actively craving engagement."
+            },
+            {
+              "number": 34,
+              "prompt": "The writer compares boredom to hunger and thirst in order to suggest that it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "is a physical rather than a mental experience."
+                },
+                {
+                  "key": "B",
+                  "text": "is a useful signal about an unmet need rather than a fault."
+                },
+                {
+                  "key": "C",
+                  "text": "can be satisfied only by consuming something."
+                },
+                {
+                  "key": "D",
+                  "text": "grows steadily worse the longer it is ignored."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: like hunger or thirst, boredom is a signal that some need is unmet, not a defect."
+            },
+            {
+              "number": 35,
+              "prompt": "What role does the default mode network play in the writer's argument?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It proves that the brain shuts down when unoccupied."
+                },
+                {
+                  "key": "B",
+                  "text": "It shows that idle minds do valuable inward work."
+                },
+                {
+                  "key": "C",
+                  "text": "It explains why boredom damages mental health."
+                },
+                {
+                  "key": "D",
+                  "text": "It demonstrates that screens improve concentration."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D uses the network to show the unoccupied mind turns inward to plan, reflect and imagine."
+            },
+            {
+              "number": 36,
+              "prompt": "What is the writer's main purpose in the final paragraph?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "To urge readers to give up entertainment altogether."
+                },
+                {
+                  "key": "B",
+                  "text": "To recommend seeking out genuinely miserable experiences."
+                },
+                {
+                  "key": "C",
+                  "text": "To encourage tolerating small empty moments instead of filling them."
+                },
+                {
+                  "key": "D",
+                  "text": "To argue that imagination cannot be trained."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F pleads that we stop treating every unfilled minute as a problem and instead sit with dull moments."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "The writer argues that boredom is a ______ rather than a defect.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "signal"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: boredom is 'a signal rather than a defect'."
+            },
+            {
+              "number": 38,
+              "prompt": "Researchers describe boredom as a kind of ______ that pushes us towards more valuable situations.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "spur"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: boredom 'functions as a kind of spur' pushing us towards more valuable situations."
+            },
+            {
+              "number": 39,
+              "prompt": "The inward-turning brain regions are called the default ______ network.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "mode"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D names 'the brain's default mode network'."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer accepts that chronic boredom can be ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "corrosive"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: chronic, inescapable boredom is 'genuinely corrosive'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

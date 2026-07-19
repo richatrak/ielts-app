@@ -1,0 +1,1281 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/theatre-drama",
+  "title": "Practice Test — Theatre & Drama",
+  "targetBand": "9",
+  "createdAt": "2026-07-06T00:01:30.975Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A customer telephones a theatre box office to buy a season pass",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Box office assistant",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Customer",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good afternoon, Riverside Playhouse box office — Eleanor speaking. How can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 7632
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Oh, hi there. I've been meaning to sort this out for absolutely ages — I'd like to buy one of your season passes for the coming year, if you've still got any left.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 9672
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "We certainly have — you've caught us just in time, actually, as they sell out fast. Let me set up a new membership for you. Could I start with your surname, please?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 12264
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Sure, it's Brennan — let me spell it: B-R-E-N-N-A-N. There are two n's in the middle, and then it ends in a single n, not a double one.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 9216
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Lovely — Brennan, got it. Now, we offer the season pass at two tiers. There's the Silver, which covers all the main-house drama, and the Gold, which adds the musicals and the touring shows on top of that. Which one appeals to you?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 16944
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Hmm, I think I'll push the boat out and go for the Gold — I really don't want to miss the musicals this year.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 5712
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "An excellent choice. So, the Gold pass gets you into eight productions across the whole season — oh, sorry, let me correct myself there, it's actually six this year, because we've a much longer run of the pantomime. So that's six performances in total.",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 17976
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "Six is plenty for me, honestly. Now, whereabouts would my seats actually be? I'd really rather not be stuck right up in the gods.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 9912
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Well, you can choose your zone. Passes are available for the balcony right at the top, the dress circle in the middle, or the stalls down at the very front. Given what you've just said, I'd suggest the stalls.",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 14712
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "Yes, let's go with the stalls — I do like being nice and close to the stage where I can see the actors' faces.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 5976
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "Perfect. And can I just ask, do you qualify for any of our reduced rates? We offer concessions for the over-sixties, for the unwaged, and for anyone currently in full-time education.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 14352
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "I do, as it happens — I'm still studying at the moment, so I'd be booking as a student, if that's allowed.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 6408
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Absolutely, the student rate it is — that'll save you a fair bit of money. Now, let me tell you a little about the dates, because the new season doesn't open until the autumn this time.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 12528
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "A",
+          "text": "The opening shows were originally pencilled in for late August, but the whole programme has shifted since then, and the season now begins in September, with a brand-new production of a Chekhov play.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 12000
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "B",
+          "text": "September works really nicely for me, actually. And what's the damage, then, once the student discount has been applied to it all?",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 9000
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "A",
+          "text": "So, the standard Gold pass would normally be a hundred and twenty pounds. With the student concession knocked off, your total comes to £84. That's for all six shows, which works out very reasonable indeed per ticket.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 16032
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "B",
+          "text": "84 pounds for six shows — honestly, that's a real bargain. And when would the very first performance I'm coming to actually be?",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 8376
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "A",
+          "text": "Let me check the calendar for you… the opening night of the Chekhov is on the 14th of October. There's a preview on the 12th, but your pass properly starts you off from the 14.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 11880
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "B",
+          "text": "The 14th of October, noted down. And how do I actually get hold of my tickets once everything's booked?",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 7512
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "A",
+          "text": "We don't post the passes out any more, I'm afraid — too many went astray. You'll collect your tickets in person from the foyer on the night, so just give your name at the desk as you come in.",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 13008
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "B",
+          "text": "Collect them from the foyer, right, I've got that. Will I be getting some kind of confirmation from you in the meantime, though?",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 8112
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "A",
+          "text": "Yes, of course — I can send that to you either by email or by text message. Which of the two would you prefer?",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 8472
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "B",
+          "text": "By text, please — it's just far easier for me to find quickly on my phone when I'm standing at the desk in a queue.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 6480
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "A",
+          "text": "By text it is, then. Right, that's your Gold season pass all set up, Mr Brennan — six shows in the stalls, starting on the 14th of October, £84 on the student rate, with confirmation by text. Is there anything else at all I can help with?",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 18888
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "B",
+          "text": "No, that's honestly everything — you've been really helpful. Thank you very much indeed, Eleanor.",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 7104
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "A",
+          "text": "It's been my pleasure entirely. We'll very much look forward to seeing you in October. Do enjoy the season, and goodbye for now.",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 10032
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the booking form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Riverside Playhouse — Season Pass Booking",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Brennan"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The customer gives his surname as Brennan, ending in a single 'n'."
+            },
+            {
+              "number": 2,
+              "prompt": "Pass tier chosen: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Gold"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "He chooses the Gold pass rather than the Silver so as not to miss the musicals."
+            },
+            {
+              "number": 3,
+              "prompt": "Number of productions included: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "6",
+                "six"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s007"
+              ],
+              "explanation": "The assistant corrects herself from eight to six performances this year."
+            },
+            {
+              "number": 4,
+              "prompt": "Seating area: the ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "stalls"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "He selects the stalls, wanting to be close to the stage."
+            },
+            {
+              "number": 5,
+              "prompt": "Concession type: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "student"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "He is still studying, so he books at the student rate."
+            },
+            {
+              "number": 6,
+              "prompt": "Season begins in: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "September"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s014"
+              ],
+              "explanation": "The season now begins in September, not the originally planned August."
+            },
+            {
+              "number": 7,
+              "prompt": "Total price: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "84"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "With the student discount the total is £84, down from £120."
+            },
+            {
+              "number": 8,
+              "prompt": "First performance: ______ October",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "14"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s018"
+              ],
+              "explanation": "The pass starts from the 14th of October, not the preview on the 12th."
+            },
+            {
+              "number": 9,
+              "prompt": "Collect tickets from the ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "foyer"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s020"
+              ],
+              "explanation": "Tickets are collected in person from the foyer on the night."
+            },
+            {
+              "number": 10,
+              "prompt": "Confirmation sent by: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "text"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "He asks for confirmation by text rather than by email."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A guide gives an introductory talk before a backstage theatre tour",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tour guide",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Morning, everyone, and a very warm welcome to the Regent Theatre. My name's Fran, and I'll be taking you behind the scenes today for a proper look at how this place works. Before we set off, though, just a few quick bits of housekeeping to run through.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 17040
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "The tour normally runs for a full ninety minutes from start to finish. I should mention that the leaflet you picked up outside still quotes forty-five minutes, but that's rather out of date now — we've extended the route considerably, so do please allow yourselves the full ninety.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 16704
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "A word on safety, because we will be heading into some genuine working areas of the building. You'll notice a rack of hard hats by the door, but you won't actually need those today unless we go right up to the fly gallery, which we're not doing on this particular tour.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 16368
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "The one rule I really must insist on is this: please stay with me as a single group at every point along the way. There's heavy machinery moving in some of these spaces, and it genuinely isn't safe to go wandering off on your own, so do keep together at all times.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 17784
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "Photographs, by the way, are absolutely fine right the way through — snap away to your heart's content — so there's no need to worry on that particular score at all.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 10776
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Now, the thing that makes this stage genuinely special. Many older theatres have a stage that tilts very slightly down towards the audience — that's what's called a rake. Ours, interestingly, doesn't. What ours has instead, and very few theatres do, is a revolve — the entire central section of the stage physically turns, which lets whole scenes change over right in front of your eyes.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 26208
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "People very often ask me what the real highlight of the tour is. For some it's the costume store up on the top floor, and that genuinely is spectacular to see. But year after year, the part that visitors rate most highly of all is the trap room, directly beneath the stage, where the old Victorian machinery for making actors appear as if by magic still works to this day.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 23808
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "Right — let me give you a quick sense of the various departments we'll be passing through on our way round, because each and every one of them has its own story to tell you.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 10080
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "We'll start off at the wardrobe department. Now, I'm sorry to say it's off-limits this particular morning — they're right in the middle of fittings for the new production — so we'll only be able to glance in from the doorway rather than actually go inside.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 15432
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "From there we head straight on to the scenery workshop, which has just had a complete overhaul — new tools, a new dust-extraction system, the whole lot. It was refurbished only last spring, so it's absolutely gleaming at the moment.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 14952
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "Then we'll pause and look down into the orchestra pit. Now, this is genuinely the part of the building that's been here the longest — it dates right the way back to the original theatre of the 1890s, when almost everything else around it has since been rebuilt.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 16464
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "The green room, where the actors relax between their scenes, is an interesting case. The whole thing is kept running entirely by a dedicated team of volunteers — retired front-of-house staff give up their time to look after it, with no paid staff involved in it at all.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 17424
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "The lighting box, tucked high up at the back of the auditorium, is on the move. They've simply outgrown it, and so the whole control room is due to be shifted along to a much bigger space next door over the coming summer.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 14328
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "And I think you'll all really enjoy the prop store, because that's the one single place on the tour where I'm actually allowed to let you get hands-on — you'll be able to pick up and handle some of the very props we use out on the stage, which everybody always loves.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 14976
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "So that's the plan for today — wardrobe, workshop, pit, green room, lighting box and props, all packed into about ninety minutes. Stick close to me, enjoy yourselves, and let's head on backstage. If you'd all like to follow me through the double doors just here.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 18408
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The tour will last approximately",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "forty-five minutes."
+                },
+                {
+                  "key": "B",
+                  "text": "ninety minutes."
+                },
+                {
+                  "key": "C",
+                  "text": "two hours."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "The tour now runs a full ninety minutes; the leaflet's forty-five is out of date."
+            },
+            {
+              "number": 12,
+              "prompt": "The guide insists that visitors must",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "wear hard hats throughout."
+                },
+                {
+                  "key": "B",
+                  "text": "stay together as a group."
+                },
+                {
+                  "key": "C",
+                  "text": "refrain from taking photographs."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The firm rule is to stay together, as machinery is moving; hard hats and photos are not restricted today."
+            },
+            {
+              "number": 13,
+              "prompt": "This theatre's stage is unusual because it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "revolves."
+                },
+                {
+                  "key": "B",
+                  "text": "is tilted towards the audience."
+                },
+                {
+                  "key": "C",
+                  "text": "can be raised and lowered."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "The stage has a revolve; it does not have the rake that tilts other stages."
+            },
+            {
+              "number": 14,
+              "prompt": "Visitors rate the highlight of the tour as",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the costume store."
+                },
+                {
+                  "key": "B",
+                  "text": "the trap room."
+                },
+                {
+                  "key": "C",
+                  "text": "the fly gallery."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "Year after year the trap room is rated most highly, above the costume store."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "matching",
+          "instruction": "What does the guide say about each area? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is closed to visitors today."
+            },
+            {
+              "key": "B",
+              "text": "It has recently been modernised."
+            },
+            {
+              "key": "C",
+              "text": "It is the oldest part of the building."
+            },
+            {
+              "key": "D",
+              "text": "It is run entirely by volunteers."
+            },
+            {
+              "key": "E",
+              "text": "It is about to be relocated."
+            },
+            {
+              "key": "F",
+              "text": "Visitors can handle items there."
+            }
+          ],
+          "items": [
+            {
+              "number": 15,
+              "prompt": "the wardrobe department",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "The wardrobe department is off-limits today because of fittings."
+            },
+            {
+              "number": 16,
+              "prompt": "the scenery workshop",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "The scenery workshop was refurbished only last spring."
+            },
+            {
+              "number": 17,
+              "prompt": "the orchestra pit",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "The orchestra pit dates back to the 1890s and is the oldest part."
+            },
+            {
+              "number": 18,
+              "prompt": "the green room",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "The green room is kept running entirely by volunteers."
+            },
+            {
+              "number": 19,
+              "prompt": "the lighting box",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "The lighting box is due to be shifted to a bigger space in summer."
+            },
+            {
+              "number": 20,
+              "prompt": "the prop store",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "The prop store is where visitors are allowed to handle the props."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan a student drama production",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Priya",
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "id": "C",
+          "role": "Tom",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, you two — let's talk about the student production. You've got the studio theatre booked for the last week of term, so now let's turn all your ideas into an actual, workable plan. What are you thinking of putting on?",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 14424
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "Well, we went back and forth on it quite a bit. Tom really wanted us to do a Shakespeare, and I floated the idea of a modern comedy, but in the end we've decided to create our own devised piece — to build it up from scratch in rehearsal rather than use an existing script at all.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 16536
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "Ambitious — devising is genuinely hard to pull off, but it's also the most rewarding when it works. So, what's the one thing you're most nervous about at this stage?",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 10488
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "Honestly? I thought at first it'd be finding enough people to act, and money's always tight of course, but the real headache is the space itself — the studio is tiny, and fitting both an audience and a set into it is going to be far and away our biggest challenge.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 14112
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "The studio is snug, yes, no getting around that. Speaking of money, though, how are you actually fixed for a budget on this?",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 8832
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "That's the other big worry, to be honest — we've only got a fairly small grant from the student union to work with, and it really won't stretch very far at all once we start spending.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 10536
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "Then let me give you the single most useful piece of advice I can. Don't spend a single penny on costumes. The wardrobe department here will lend you almost anything you like completely free if you just ask them nicely — borrowing your costumes will save you the biggest chunk of that budget in one go.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 17568
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "Oh, that's a huge relief to hear. We were honestly about to blow half the grant on outfits alone.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 6384
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Now, how long are you actually planning to run the show for? Just a single night, or are you thinking of something a bit longer than that?",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 8304
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "B",
+          "text": "We did debate just doing the one night to keep it all nice and simple, and someone even suggested a whole week, but in the end we've settled on three nights — the Thursday, Friday and Saturday. That felt genuinely manageable and still gives everyone a proper chance to come along.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 16776
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Three nights is very sensible indeed. Right — let's sort out exactly who's doing what, because a production really lives or dies on having clear, agreed roles from the very start.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 11496
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "B",
+          "text": "I'll direct it. I've assisted on two shows now, and I really want to take the lead on this particular one, so directing is definitely going to be mine.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 9840
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "C",
+          "text": "And I'll design and build the set — I'm doing the design module this year anyway, so it fits together perfectly. So the set is very much my job.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 8856
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "A",
+          "text": "Good, good. Now, costumes — even borrowed ones still need sorting out and fitting to people. Can the two of you realistically manage all that between you as well?",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 11136
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "B",
+          "text": "We're honestly a bit stretched already. Could the second-years possibly help us out there? A couple of them did offer the other day.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 8856
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "A",
+          "text": "That's a good idea — I'll ask the second-years to take charge of the costumes, then; they're keen as anything, and it'll be really good experience for them into the bargain.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 9528
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "C",
+          "text": "What about the sound and lighting side of things, though? Neither of us really knows our way around the desk at all.",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 6600
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "A",
+          "text": "That's specialist, and I honestly don't want you two fumbling about in the dark on opening night. I'll bring in a hired technician to handle the sound and lighting — the department keeps a small fund aside for precisely that sort of thing.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 13488
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "B",
+          "text": "That's brilliant, thank you. But who keeps an eye on all the money, though? Neither of us is remotely good with spreadsheets.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 8856
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "Leave the budget entirely with me. I'll personally oversee the finances and sign off on any spending, so that absolutely nothing runs away from the two of you unexpectedly.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 10824
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "C",
+          "text": "That just leaves someone to actually run things on the night — the cueing, keeping the whole thing on track from backstage.",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 6336
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "C",
+          "text": "Actually, I can happily do that as well — I'm glad to stage-manage on top of the set, since I'm going to be back there the whole time anyway.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 7680
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "A",
+          "text": "Perfect. So, to recap it all: Priya directs, Tom's on the set and the stage management, the second-years handle costumes, we hire someone in for the sound and lighting, and I'll hold the purse strings. Get me a rough rehearsal schedule by Monday and you two are well away.",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 17256
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "For their production, the students decide to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "stage a Shakespeare play."
+                },
+                {
+                  "key": "B",
+                  "text": "perform a modern comedy."
+                },
+                {
+                  "key": "C",
+                  "text": "create a devised piece."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "They choose to devise their own piece rather than do Shakespeare or a modern comedy."
+            },
+            {
+              "number": 22,
+              "prompt": "The biggest challenge they anticipate is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the size of the venue."
+                },
+                {
+                  "key": "B",
+                  "text": "recruiting enough actors."
+                },
+                {
+                  "key": "C",
+                  "text": "the limited budget."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "The tiny studio space is the biggest challenge, above casting or money."
+            },
+            {
+              "number": 23,
+              "prompt": "The tutor advises them to save money by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "borrowing costumes."
+                },
+                {
+                  "key": "B",
+                  "text": "reducing the cast."
+                },
+                {
+                  "key": "C",
+                  "text": "shortening the run."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "The tutor advises borrowing costumes for free rather than buying them."
+            },
+            {
+              "number": 24,
+              "prompt": "The production will run for",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "one night."
+                },
+                {
+                  "key": "B",
+                  "text": "three nights."
+                },
+                {
+                  "key": "C",
+                  "text": "a full week."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "They settle on three nights, rejecting both a single night and a whole week."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who will take responsibility for each task? Choose from the list A–E.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tom"
+            },
+            {
+              "key": "B",
+              "text": "Priya"
+            },
+            {
+              "key": "C",
+              "text": "the tutor"
+            },
+            {
+              "key": "D",
+              "text": "the second-years"
+            },
+            {
+              "key": "E",
+              "text": "a hired technician"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "directing the play",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "Priya takes the lead as director."
+            },
+            {
+              "number": 26,
+              "prompt": "designing the set",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "Tom will design and build the set as part of his design module."
+            },
+            {
+              "number": 27,
+              "prompt": "sorting out the costumes",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "The tutor assigns the costumes to the keen second-years."
+            },
+            {
+              "number": 28,
+              "prompt": "the sound and lighting",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "A hired technician will handle the specialist sound and lighting."
+            },
+            {
+              "number": 29,
+              "prompt": "managing the budget",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s020"
+              ],
+              "explanation": "The tutor will oversee the finances and sign off spending."
+            },
+            {
+              "number": 30,
+              "prompt": "stage-managing on the night",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s022"
+              ],
+              "explanation": "Tom offers to stage-manage as well, since he will be backstage anyway."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the history of theatre and stagecraft",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good afternoon. Over the next fifty minutes or so, I'd like to trace the long history of Western theatre, and in particular how the physical stage itself — the machinery, the buildings, the whole craft that we call stagecraft — has shaped what audiences down the centuries have actually been able to see.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 19800
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "We begin, as of course we must, in ancient Greece. Theatre there wasn't primarily entertainment in the way we'd understand it today; it was fundamentally a religious event. The great drama competitions held in Athens took place as part of a festival honouring the god Dionysus, the deity of wine and fertility, and to attend was very nearly a civic duty for citizens.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 23856
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "The Greek performance had one feature that we've very largely lost since. Alongside the individual actors there stood a group of performers, the chorus, who sang and chanted a running commentary on the unfolding action, guiding the audience's emotional response — a kind of collective narrator, if you like.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 19776
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "When the Romans in turn took up the dramatic form, they changed its architecture quite profoundly. The Greeks had simply scooped their seating out of a convenient hillside; the Romans, by contrast, built free-standing theatres of stone on entirely level ground, engineering the whole structure from scratch, which is precisely why so many Roman theatres are still standing for us to visit today.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 24360
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "After the fall of Rome, theatre across Europe went largely quiet for several centuries, and when it did eventually revive, it did so inside the Church itself. By the medieval period, biblical stories were being dramatised, and these religious dramas — the so-called mystery plays — were performed on wheeled wagons that trundled from one part of a town to the next.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 23784
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "We now leap forward to the Elizabethan playhouse — the world of Shakespeare and of the famous Globe. These were quite remarkable buildings: roughly circular, timber-framed, and, crucially, wide open to the elements, for the central yard had no roof over it at all, and the plays were staged by daylight in the open air.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 21456
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "The audience was very sharply divided by wealth. Those who could pay a little more sat up in the covered galleries, while the very poorest spectators paid just a single penny to stand in the yard around the stage — and these standing spectators were known as the groundlings, packed in tightly, shoulder to shoulder.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 18888
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "The next great revolution was one of light. For centuries, indoor performances had struggled along by the flickering light of candles, but in the nineteenth century theatres were fitted with gas, and the stage could suddenly be lit far more brightly and, more importantly still, dimmed at will — the darkened auditorium we all now take completely for granted actually dates from that single innovation.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 25080
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Architecturally, the defining feature of the modern theatre also took firm hold during this same period: the proscenium, that great arch which frames the opening of the stage rather like a living picture frame, neatly separating the imagined world of the play from the real world of the watching audience.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 18216
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "And behind that frame, the scenery grew ever more elaborate and sophisticated. Much of it relied then, and still relies now, on flats — large, lightweight wooden frames covered over in painted canvas, which can be slid smoothly on and off to suggest a wall, a forest, a grand palace, or whatever else a particular scene happens to demand.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 24024
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "Just to give you some sense of the sheer scale of these places, they were not at all the intimate spaces we might imagine. The original Globe, at the very height of its popularity, is estimated to have packed in as many as 3,000 spectators for a single afternoon performance — an absolutely enormous crowd by any standard, whether ancient or thoroughly modern.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 22824
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "So, across some two and a half thousand years, we move from a hillside sacred to Dionysus all the way to the framed, brightly lit, machine-driven stage of the present day. Each of these shifts, notice, was as much a matter of engineering and technology as of art, and the two have always advanced hand in hand. Next week, we'll look closely at how twentieth-century directors deliberately set about tearing down that very proscenium arch, in a determined effort to bring actor and audience back together once more.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 32976
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "A History of Theatre & Stagecraft — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "Greek drama was performed at a festival honouring the god ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Dionysus"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "The Athenian drama competitions honoured the god Dionysus."
+            },
+            {
+              "number": 32,
+              "prompt": "A group called the ______ provided commentary on the action.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "chorus"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The chorus sang and chanted commentary on the action."
+            },
+            {
+              "number": 33,
+              "prompt": "Roman theatres were free-standing and built of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "stone"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "The Romans built free-standing theatres of stone on level ground."
+            },
+            {
+              "number": 34,
+              "prompt": "Medieval religious dramas were called ______ plays.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "mystery"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "The medieval religious dramas were the so-called mystery plays."
+            },
+            {
+              "number": 35,
+              "prompt": "The Globe's central yard had no ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "roof"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "The central yard had no roof, so plays were staged in daylight."
+            },
+            {
+              "number": 36,
+              "prompt": "The poorest standing spectators were known as ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "groundlings"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "The penny-paying spectators who stood in the yard were the groundlings."
+            },
+            {
+              "number": 37,
+              "prompt": "In the nineteenth century, stages were newly lit by ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "gas"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "Theatres were fitted with gas, replacing candlelight and allowing dimming."
+            },
+            {
+              "number": 38,
+              "prompt": "The arch framing the modern stage is called the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "proscenium"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "The proscenium arch frames the opening of the modern stage."
+            },
+            {
+              "number": 39,
+              "prompt": "Painted scenery relied on canvas-covered frames called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "flats"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Scenery relied on flats, canvas-covered wooden frames slid on and off."
+            },
+            {
+              "number": 40,
+              "prompt": "The Globe could hold as many as ______ spectators.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "3,000",
+                "3000"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "The Globe is estimated to have held as many as 3,000 spectators."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1049 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/museum-heritage-and-storytelling",
+  "title": "IELTS Practice — Museum Heritage and Storytelling",
+  "targetBand": "8.5-9.0",
+  "createdAt": "2026-07-04T15:24:48.079Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A visitor enquiry about museum tours",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Museum guide",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Visitor",
+          "voice": "en-GB-LibbyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, this is the heritage discussion for today, and I would like to begin with a short overview of the main issues.",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 6984
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "A",
+          "text": "The context is important because the heritage debate has changed quickly over the past few years and many people now expect a more detailed explanation.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 8856
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "The tour venue was mentioned clearly in the latest briefing, and the accepted value was East Gallery.",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 6072
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "A",
+          "text": "The group size was mentioned clearly in the latest briefing, and the accepted value was twenty.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 5832
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "The tour length was mentioned clearly in the latest briefing, and the accepted value was 90 minutes.",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 6168
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "A",
+          "text": "The start point was mentioned clearly in the latest briefing, and the accepted value was foyer.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 5928
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "The special exhibit was mentioned clearly in the latest briefing, and the accepted value was bronze.",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 6168
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "A",
+          "text": "The accessibility note was mentioned clearly in the latest briefing, and the accepted value was lift.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 6384
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "The booking method was mentioned clearly in the latest briefing, and the accepted value was online.",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 6024
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "A",
+          "text": "The discount was mentioned clearly in the latest briefing, and the accepted value was student.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 5808
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "The guide name was mentioned clearly in the latest briefing, and the accepted value was Elena.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 5712
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "A",
+          "text": "The suggested arrival time was mentioned clearly in the latest briefing, and the accepted value was 10.15.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 7320
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Some of the material may sound slightly repetitive, but that is deliberate because real conversations often restate key facts several times before a final decision is made.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 10248
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "A",
+          "text": "If you are making notes, remember that the most useful information often comes near the end of each exchange, when the speaker summarises the main point.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 8688
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "Part 1 Notes",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Tour venue: ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "East Gallery"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s003"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 2,
+              "prompt": "Group size: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "twenty"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 3,
+              "prompt": "Tour length: ______",
+              "maxWords": 2,
+              "allowNumbers": true,
+              "answers": [
+                "90 minutes"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s005"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 4,
+              "prompt": "Start point: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "foyer"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 5,
+              "prompt": "Special exhibit: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bronze"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s007"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 6,
+              "prompt": "Accessibility note: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lift"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 7,
+              "prompt": "Booking method: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "online"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s009"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 8,
+              "prompt": "Discount: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "student"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 9,
+              "prompt": "Guide name: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Elena"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 10,
+              "prompt": "Suggested arrival time: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "10.15"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A talk on preserving historical buildings",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Conservation officer",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Good morning, this is the heritage discussion for today, and I would like to begin with a short overview of the main issues.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 7080
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "The context is important because the heritage debate has changed quickly over the past few years and many people now expect a more detailed explanation.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 8640
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "The main objective was mentioned clearly in the latest briefing, and the accepted value was preservation.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 6240
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "The original material was mentioned clearly in the latest briefing, and the accepted value was timber.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 6288
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "The common threat was mentioned clearly in the latest briefing, and the accepted value was damp.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 5760
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "The repair method was mentioned clearly in the latest briefing, and the accepted value was grouting.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 6048
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "The monitoring tool was mentioned clearly in the latest briefing, and the accepted value was camera.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 6000
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "The funding source was mentioned clearly in the latest briefing, and the accepted value was heritage fund.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 6360
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "The visitor route was mentioned clearly in the latest briefing, and the accepted value was courtyard.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 6096
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "The risk period was mentioned clearly in the latest briefing, and the accepted value was winter.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 5976
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "The restoration phase was mentioned clearly in the latest briefing, and the accepted value was second.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 6240
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "The project cost was mentioned clearly in the latest briefing, and the accepted value was £850,000.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 7416
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "Some of the material may sound slightly repetitive, but that is deliberate because real conversations often restate key facts several times before a final decision is made.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 10008
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "If you are making notes, remember that the most useful information often comes near the end of each exchange, when the speaker summarises the main point.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 8496
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "Part 2 Notes",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "Main objective: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "preservation"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s003"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 12,
+              "prompt": "Original material: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "timber"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 13,
+              "prompt": "Common threat: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "damp"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 14,
+              "prompt": "Repair method: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "grouting"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 15,
+              "prompt": "Monitoring tool: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "camera"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 16,
+              "prompt": "Funding source: ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "heritage fund"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 17,
+              "prompt": "Visitor route: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "courtyard"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 18,
+              "prompt": "Risk period: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "winter"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 19,
+              "prompt": "Restoration phase: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "second"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 20,
+              "prompt": "Project cost: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "£850,000"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "Students planning an exhibition",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Luca",
+          "voice": "en-AU-NatashaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Sana",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Good morning, this is the heritage discussion for today, and I would like to begin with a short overview of the main issues.",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 6984
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "A",
+          "text": "The context is important because the heritage debate has changed quickly over the past few years and many people now expect a more detailed explanation.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 8616
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "The the exhibition theme is was mentioned clearly in the latest briefing, and the accepted value was migration.",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 6336
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "A",
+          "text": "The the first source was was mentioned clearly in the latest briefing, and the accepted value was letters.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 6000
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "The the second source was was mentioned clearly in the latest briefing, and the accepted value was photographs.",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 6240
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "A",
+          "text": "The the challenge was was mentioned clearly in the latest briefing, and the accepted value was bias.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 5736
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "The the display style was was mentioned clearly in the latest briefing, and the accepted value was timeline.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 6264
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "A",
+          "text": "The the label length should be was mentioned clearly in the latest briefing, and the accepted value was short.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 6144
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "The the tutor suggested was mentioned clearly in the latest briefing, and the accepted value was audio.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 5952
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "A",
+          "text": "The the launch date is was mentioned clearly in the latest briefing, and the accepted value was Friday.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 5904
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "The the venue is was mentioned clearly in the latest briefing, and the accepted value was school hall.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 5928
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "A",
+          "text": "The the audience includes was mentioned clearly in the latest briefing, and the accepted value was families.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 6216
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "Some of the material may sound slightly repetitive, but that is deliberate because real conversations often restate key facts several times before a final decision is made.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 10104
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "A",
+          "text": "If you are making notes, remember that the most useful information often comes near the end of each exchange, when the speaker summarises the main point.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 8520
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "Part 3 Notes",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The exhibition theme is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "migration"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s003"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 22,
+              "prompt": "The first source was: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "letters"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 23,
+              "prompt": "The second source was: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "photographs"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s005"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 24,
+              "prompt": "The challenge was: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bias"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 25,
+              "prompt": "The display style was: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "timeline"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 26,
+              "prompt": "The label length should be: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "short"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s008"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 27,
+              "prompt": "The tutor suggested: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "audio"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s009"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 28,
+              "prompt": "The launch date is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Friday"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 29,
+              "prompt": "The venue is: ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "school hall"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 30,
+              "prompt": "The audience includes: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "families"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A lecture on oral history methods",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-US-JennyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good morning, this is the heritage discussion for today, and I would like to begin with a short overview of the main issues.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 7152
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "The context is important because the heritage debate has changed quickly over the past few years and many people now expect a more detailed explanation.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 9000
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "The the main record is was mentioned clearly in the latest briefing, and the accepted value was interview.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 6456
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "The the narrator is asked about was mentioned clearly in the latest briefing, and the accepted value was childhood.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 6864
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "The the researcher should note was mentioned clearly in the latest briefing, and the accepted value was silence.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 6696
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "The the best setting is was mentioned clearly in the latest briefing, and the accepted value was quiet room.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 6672
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "The the ethical concern is was mentioned clearly in the latest briefing, and the accepted value was consent.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 6912
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "The the archive uses was mentioned clearly in the latest briefing, and the accepted value was catalogue.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 6600
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "The the difficult topic is was mentioned clearly in the latest briefing, and the accepted value was war.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 6552
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "The the final recommendation is was mentioned clearly in the latest briefing, and the accepted value was reflection.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 7176
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "The the lecture closed with was mentioned clearly in the latest briefing, and the accepted value was examples.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 6840
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "The the next reading is was mentioned clearly in the latest briefing, and the accepted value was chapter.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 6576
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "Some of the material may sound slightly repetitive, but that is deliberate because real conversations often restate key facts several times before a final decision is made.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 10248
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "If you are making notes, remember that the most useful information often comes near the end of each exchange, when the speaker summarises the main point.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 9192
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "Part 4 Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The main record is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "interview"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 32,
+              "prompt": "The narrator is asked about: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "childhood"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 33,
+              "prompt": "The researcher should note: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "silence"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 34,
+              "prompt": "The best setting is: ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "quiet room"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 35,
+              "prompt": "The ethical concern is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "consent"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 36,
+              "prompt": "The archive uses: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "catalogue"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 37,
+              "prompt": "The difficult topic is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "war"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 38,
+              "prompt": "The final recommendation is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "reflection"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 39,
+              "prompt": "The lecture closed with: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "examples"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 40,
+              "prompt": "The next reading is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "chapter"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

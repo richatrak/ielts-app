@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Cinema Attendance & Space Spending",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "writing",
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The table below shows the average number of cinema visits per person per year in four countries in 2005, 2015 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "table",
+        "title": "Average annual cinema visits per person in four countries, 2005–2024",
+        "columns": [
+          "Country",
+          "2005",
+          "2015",
+          "2024"
+        ],
+        "rows": [
+          [
+            "United States",
+            "4.7",
+            "3.8",
+            "2.4"
+          ],
+          [
+            "South Korea",
+            "2.9",
+            "4.3",
+            "2.5"
+          ],
+          [
+            "France",
+            "2.9",
+            "3.3",
+            "3.0"
+          ],
+          [
+            "India",
+            "0.9",
+            "1.6",
+            "2.1"
+          ]
+        ]
+      },
+      "guidance": "Contrast the overall directions (the US's steady halving, South Korea's rise-then-collapse, France's stability, India's continuous growth from the lowest base) and note the 2024 convergence, with France finishing highest despite starting mid-table."
+    },
+    {
+      "task": 2,
+      "prompt": "Some people say that the money governments spend on space exploration would be better spent on solving problems here on Earth, such as poverty and disease.\n\nTo what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "State a clear position, weigh the opportunity cost against space programmes' practical returns (satellite technology, climate monitoring, medical spin-offs), and engage directly with the strongest opposing argument rather than dismissing it."
+    }
+  ]
+}

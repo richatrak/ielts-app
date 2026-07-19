@@ -1,0 +1,765 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Glaciers, Fountain Pens & Brainstorming",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Monitoring Alpine Glaciers",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "High mountain glaciers are often described as water towers, because they store winter snowfall as ice and release it gradually through the summer, sustaining rivers precisely when lowland rainfall is scarce. Hundreds of millions of people, from the Alps to the Andes and the Himalaya, depend to some degree on this frozen reservoir for drinking water, irrigation and hydroelectric power. Glaciers are also among the most sensitive indicators of a changing climate: unlike a thermometer, which records a single moment, a glacier integrates decades of temperature and precipitation into one visible tongue of ice. Documenting how these bodies of ice are behaving — and how quickly many of them are wasting away — has therefore become one of the more urgent tasks in the environmental sciences."
+        },
+        {
+          "id": "B",
+          "text": "The classical technique, still regarded as the benchmark, is the direct measurement of mass balance: the difference between the snow a glacier gains in a year and the ice it loses. In spring, researchers dig pits in the snowpack to record its depth and density, layer by layer. To track summer melting, they drill long aluminium stakes several metres into the ice; as the surface melts away, more of each stake is exposed, and the difference between visits reveals exactly how much ice has vanished. The method is simple, laborious and remarkably durable. On the Claridenfirn in Switzerland, observers have maintained such measurements continuously since 1914, producing the longest unbroken record of glacier mass balance anywhere on Earth."
+        },
+        {
+          "id": "C",
+          "text": "Fieldwork of this kind, however, has obvious limits. Crevasses, avalanches and sudden storms make glaciers dangerous places to work, and repeat expeditions are costly, so only a few hundred of the world's roughly two hundred thousand glaciers are measured directly, and fewer than fifty have records longer than half a century. The monitored sites are concentrated in accessible, well-funded regions such as the European Alps and Scandinavia, whereas the vast ice fields of the Karakoram and Patagonia remain comparatively neglected. Scientists must therefore extrapolate from a small and unrepresentative sample to the entire planet — a procedure that introduces uncertainties every bit as troublesome as the crevasses."
+        },
+        {
+          "id": "D",
+          "text": "Remote sensing has transformed this picture. By comparing satellite images taken years apart, researchers can map changes in a glacier's area and the position of its snout without leaving the office. More revealing still are elevation models built from stereo photographs or from laser instruments flown on aircraft, which record the height of the ice surface to within a few centimetres; subtracting one survey from another converts the missing height into a volume of lost ice. Since 2002, pairs of satellites have even weighed the planet's ice from orbit, by detecting the minute changes in the Earth's gravitational pull that occur as a region sheds mass. Together these tools extend monitoring from a handful of glaciers to virtually all of them."
+        },
+        {
+          "id": "E",
+          "text": "On the ice itself, automation is filling the gaps between expeditions. Automatic weather stations bolted to rock outcrops transmit temperature, wind and radiation data all year round, while time-lapse cameras photograph the glacier every few hours, capturing the growth of meltwater lakes and the sudden collapse of ice cliffs. Positioning receivers fixed to the surface record how quickly the ice is flowing downhill, and ground-penetrating radar towed on sledges measures the thickness of the ice, revealing the shape of the hidden valley floor beneath. Some teams have gone further still, burying seismometers that listen for the crack of opening crevasses and the roar of water moving through channels deep inside the glacier."
+        },
+        {
+          "id": "F",
+          "text": "The message emerging from all these instruments is bleakly consistent. The reference glaciers tracked by the World Glacier Monitoring Service have lost mass in every single year since 1988, and the pace of loss has roughly doubled within two decades. The consequences reach well beyond mountaineering: as glaciers shrink, summer river flows first rise and then fall away, unstable slopes are laid bare, and new lakes form behind fragile dams of rubble, which can burst without warning and flood valleys far below. Monitoring cannot halt any of this, but it can tell communities how much water to expect in future, which hazards are ripening above their heads, and how fast the frozen water towers are draining."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "layout": "notes",
+          "title": "How glaciers are measured",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "In spring, researchers dig ______ in the snowpack to record its depth and density",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pits"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'researchers dig pits in the snowpack to record its depth and density'."
+            },
+            {
+              "number": 2,
+              "prompt": "Summer melting is tracked using aluminium ______ drilled into the ice",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "stakes"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'they drill long aluminium stakes several metres into the ice'."
+            },
+            {
+              "number": 3,
+              "prompt": "Measurements on the Claridenfirn have continued without interruption since ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "1914"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'observers have maintained such measurements continuously since 1914'."
+            },
+            {
+              "number": 4,
+              "prompt": "Laser instruments carried on ______ record the height of the ice surface very precisely",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "aircraft"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'laser instruments flown on aircraft, which record the height of the ice surface to within a few centimetres'."
+            },
+            {
+              "number": 5,
+              "prompt": "Time-lapse ______ capture meltwater lakes growing and ice cliffs collapsing",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cameras"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'time-lapse cameras photograph the glacier every few hours'."
+            },
+            {
+              "number": 6,
+              "prompt": "Radar pulled across the surface measures the ______ of the ice",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "thickness"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'ground-penetrating radar towed on sledges measures the thickness of the ice'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "A glacier's condition reflects changes in temperature alone.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A says a glacier integrates decades of temperature AND precipitation, so temperature alone contradicts the text."
+            },
+            {
+              "number": 8,
+              "prompt": "No glacier anywhere has a longer continuous series of mass-balance observations than the Claridenfirn.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B calls the Claridenfirn series 'the longest unbroken record of glacier mass balance anywhere on Earth'."
+            },
+            {
+              "number": 9,
+              "prompt": "The majority of the world's glaciers are measured directly in the field.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C states that only a few hundred of roughly two hundred thousand glaciers are measured directly."
+            },
+            {
+              "number": 10,
+              "prompt": "Glaciers in Patagonia have attracted more direct monitoring than those in the European Alps.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C says monitoring is concentrated in the Alps and Scandinavia while Patagonia remains comparatively neglected."
+            },
+            {
+              "number": 11,
+              "prompt": "The satellites that measure changes in gravity were built by Swiss engineers.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D mentions the gravity satellites but says nothing about who designed or built them."
+            },
+            {
+              "number": 12,
+              "prompt": "Certain buried instruments can pick up the sound of water flowing within a glacier.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: buried seismometers 'listen for... the roar of water moving through channels deep inside the glacier'."
+            },
+            {
+              "number": 13,
+              "prompt": "In basins where glaciers are shrinking, the volume of summer meltwater ultimately decreases.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'summer river flows first rise and then fall away' as glaciers shrink."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "The Fountain Pen: Taming Ink for the Pocket",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "For most of the history of writing, the pen was little more than a delivery device that ran dry within a line or two. A scribe using a goose quill or a steel dip pen had to interrupt the flow of thought every few words, return to the inkwell, and coax a fresh drop onto the nib without spattering the page. Ink itself was a household hazard, sold in bottles that tipped over in bags and stained fingers, desks and clothing. The dream of a pen that carried its own supply — one that could be slipped into a pocket and trusted to write on demand — is therefore almost as old as ink, and for the better part of a thousand years it defeated everyone who pursued it."
+        },
+        {
+          "id": "B",
+          "text": "The earliest documented attempt dates from the year 953, when al-Mu'izz, the caliph of Egypt, demanded a pen that would not stain his hands or robes, and was duly presented with an instrument holding ink in an internal reservoir. Centuries later, Leonardo da Vinci's notebooks contain drawings of what appear to be reservoir pens, and by the seventeenth and eighteenth centuries metal pens with ink chambers were being made in small numbers across Europe. All of them shared a fatal weakness. Their makers did not understand the physics of the problem, and the pens either withheld their ink entirely or released it in ruinous floods, sometimes doing both on the same page."
+        },
+        {
+          "id": "C",
+          "text": "The man credited with finally solving the puzzle was Lewis Waterman, an American insurance salesman. According to the story his company told for decades afterwards, Waterman lost a major contract in 1883 when his pen dumped its contents across the document at the moment of signing, and the furious client took his business to a rival. The tale is probably embellished, but the invention it decorates was real enough. Waterman's patent of 1884 described a feed — the black channel beneath the nib — cut with fine fissures that used capillary action to draw ink steadily towards the paper, while simultaneously admitting air into the reservoir to replace what had been written out. This exchange of ink for air in equal measure was the secret: flow became steady, predictable and, at long last, trustworthy."
+        },
+        {
+          "id": "D",
+          "text": "With the flow tamed, attention turned to convenience and durability. Nibs of ordinary steel corroded within weeks, because the iron-gall inks of the period were strongly acidic, so serious manufacturers made their nibs of gold and tipped them with iridium, an almost indestructible metal, casing the whole pen in hard rubber. Early fountain pens still had to be filled with an eyedropper, an operation scarcely less messy than the inkwell they were meant to replace; the industry answered with a wave of self-filling designs, of which the most successful was the lever filler introduced by Walter Sheaffer in 1912, which squeezed an internal rubber sac flat and drew ink up through the nib in seconds."
+        },
+        {
+          "id": "E",
+          "text": "The decades between the world wars were the fountain pen's golden age. Manufacturers such as Parker, Sheaffer, Waterman and Montblanc competed through relentless advertising and constant novelty, and the pen became one of the first mass-produced goods to be sold as a personal statement rather than a mere tool. Parker's oversized Duofold, launched in flamboyant orange at a time when pens were uniformly black, doubled the company's fortunes almost overnight, and the arrival of celluloid soon allowed pens in marbled blues, jades and pearls. A good pen was a standard graduation gift, carried for decades, repaired rather than replaced, and often handed on to the next generation."
+        },
+        {
+          "id": "F",
+          "text": "The instrument that ended this supremacy was patented by László Bíró, a Hungarian journalist who had noticed that the ink used to print newspapers dried almost instantly. His pen, fed by a paste-like ink and tipped with a minute rotating ball, went on sale to the American public in New York in 1945 amid extraordinary scenes: five thousand shoppers were reportedly waiting when the doors of Gimbels department store opened. Early ballpoints were expensive and unreliable, but they improved rapidly and became astonishingly cheap. Within a generation, a pen that needed neither filling nor blotting had turned the fountain pen from an everyday necessity into an apparent anachronism."
+        },
+        {
+          "id": "G",
+          "text": "Yet the fountain pen refused to die. From the 1980s onwards, manufacturers repositioned it as a luxury object — closer to a wristwatch or a piece of jewellery than to stationery — and collectors began paying serious sums for vintage models. More recently, the instrument has found an unexpected second audience among younger writers, who cite the ritual pleasure of filling from a bottle, the reduction in plastic waste compared with disposables, and the simple fact that a nib glides where a ballpoint must be pressed. A technology can survive its own obsolescence, it turns out, so long as it offers an experience that its replacement cannot."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "Early efforts that could not control the flow"
+            },
+            {
+              "key": "ii",
+              "text": "A legendary accident and a lasting solution"
+            },
+            {
+              "key": "iii",
+              "text": "The rise of a cheap and convenient rival"
+            },
+            {
+              "key": "iv",
+              "text": "Better materials and easier filling"
+            },
+            {
+              "key": "v",
+              "text": "Colour, competition and mass appeal"
+            },
+            {
+              "key": "vi",
+              "text": "How modern inks are manufactured"
+            },
+            {
+              "key": "vii",
+              "text": "The decline of handwriting in schools"
+            },
+            {
+              "key": "viii",
+              "text": "Legal battles over pen patents"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B surveys a millennium of reservoir pens that withheld ink or flooded because their makers did not grasp the physics."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C pairs the embellished tale of Waterman's ruined contract with his genuine 1884 feed patent."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D covers gold and iridium nibs, hard rubber casings and the lever-filling mechanism — materials and filling."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E describes the interwar golden age of advertising rivalry, coloured celluloid pens and mass-market status."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F recounts the ballpoint's arrival, its falling price and its displacement of the fountain pen."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "According to the writer, reservoir pens made before the 1880s failed because their makers",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "could not obtain suitably pure inks."
+                },
+                {
+                  "key": "B",
+                  "text": "lacked an understanding of how ink flow works."
+                },
+                {
+                  "key": "C",
+                  "text": "used metals that reacted with the ink."
+                },
+                {
+                  "key": "D",
+                  "text": "were forbidden to copy the caliph's design."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'Their makers did not understand the physics of the problem', so the pens withheld or flooded ink."
+            },
+            {
+              "number": 20,
+              "prompt": "The crucial principle behind Waterman's 1884 patent was that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "ink leaving the pen must be balanced by air entering it."
+                },
+                {
+                  "key": "B",
+                  "text": "the reservoir should be sealed completely from the outside."
+                },
+                {
+                  "key": "C",
+                  "text": "a thicker ink would flow more predictably."
+                },
+                {
+                  "key": "D",
+                  "text": "the nib should be positioned above the ink supply."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the feed drew ink out by capillary action 'while simultaneously admitting air into the reservoir' — an exchange in equal measure."
+            },
+            {
+              "number": 21,
+              "prompt": "Why did quality manufacturers stop using ordinary steel for nibs?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Steel nibs were too rigid for elegant handwriting."
+                },
+                {
+                  "key": "B",
+                  "text": "Customers regarded steel as a cheap material."
+                },
+                {
+                  "key": "C",
+                  "text": "The acidic inks of the time destroyed steel quickly."
+                },
+                {
+                  "key": "D",
+                  "text": "Steel could not be tipped with iridium."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: steel nibs 'corroded within weeks, because the iron-gall inks of the period were strongly acidic'."
+            },
+            {
+              "number": 22,
+              "prompt": "In the final paragraph, the writer concludes that an old technology can endure if it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "is protected by collectors and museums."
+                },
+                {
+                  "key": "B",
+                  "text": "provides an experience its successor cannot match."
+                },
+                {
+                  "key": "C",
+                  "text": "becomes cheaper than the product that replaced it."
+                },
+                {
+                  "key": "D",
+                  "text": "is redesigned to imitate its modern rival."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: a technology survives obsolescence 'so long as it offers an experience that its replacement cannot'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: from leaky curiosity to icon",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "Waterman's feed was cut with fine fissures that used ______ action to move ink towards the paper.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "capillary"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'fine fissures that used capillary action to draw ink steadily towards the paper'."
+            },
+            {
+              "number": 24,
+              "prompt": "The most successful self-filling design was the ______ filler of 1912, which flattened a rubber sac inside the barrel.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lever"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'the most successful was the lever filler introduced by Walter Sheaffer in 1912'."
+            },
+            {
+              "number": 25,
+              "prompt": "The arrival of ______ allowed makers to offer pens in marbled colours.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "celluloid"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'the arrival of celluloid soon allowed pens in marbled blues, jades and pearls'."
+            },
+            {
+              "number": 26,
+              "prompt": "Bíró had noticed that newspaper ink dried almost ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "instantly"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'the ink used to print newspapers dried almost instantly'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "Does Brainstorming Actually Work?",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Few rituals of modern working life are as widely practised, or as rarely questioned, as brainstorming. The technique was codified in 1953 by Alex Osborn, a partner in a New York advertising agency, whose book Applied Imagination promised that the creative output of any team could be multiplied if its meetings followed four rules: produce as many ideas as possible, welcome the wildest suggestions, build on the contributions of others, and — above all — defer judgement, because criticism, Osborn insisted, strangles imagination in its cradle. The formula was seductive, cheap to implement and flattering to everyone in the room, and it spread from advertising into boardrooms, laboratories, classrooms and government agencies around the world. It is therefore slightly awkward to report what six decades of research have shown with unusual clarity: as a method of generating ideas, brainstorming does not work."
+        },
+        {
+          "id": "B",
+          "text": "The awkwardness began early. In 1958, a mere five years after Osborn's book appeared, psychologists at Yale University set brainstorming groups a series of creative problems and compared their output with that of so-called nominal groups — the same number of people working entirely by themselves, whose ideas were simply pooled afterwards. The solitary thinkers produced roughly twice as many ideas as the interacting groups, and independent judges rated those ideas as more original into the bargain. Far from being an anomaly, this result has been replicated so many times, with students and engineers and managers alike, that reviewers now treat it as one of the most reliable findings in social psychology: on almost every measure that matters, four people working alone outperform the same four people brainstorming around a table."
+        },
+        {
+          "id": "C",
+          "text": "Why should company be so costly? Researchers point to three mechanisms. The first is production blocking: in a meeting only one person can speak at a time, and while participants queue for their turn, half-formed thoughts decay, are forgotten, or come to seem too trivial to be worth mentioning. The second is evaluation apprehension — the fear of looking foolish in front of colleagues — which persists stubbornly even when a facilitator repeats that no criticism is allowed; people censor themselves long before anyone else has the chance to. The third is social loafing: because individual contributions blur into a collective product, effort becomes invisible, and some members quietly coast on the labour of the rest."
+        },
+        {
+          "id": "D",
+          "text": "If the technique fails so consistently, its persistence demands an explanation, and here the research findings verge on comedy. Members of brainstorming groups reliably believe they have been exceptionally productive, an effect known as the illusion of group effectiveness. Part of the explanation is that people misremember ideas they merely heard as ideas they personally produced, so everyone leaves the room privately convinced of having been the star. Sessions are also simply enjoyable — sociable, low-risk and a welcome break from routine — and managers value them for reasons that have little to do with ideas: they signal that decisions are shared and that every voice has been heard. None of these benefits is trivial. My objection is not that brainstorming has no value, but that its value is ceremonial, and a ceremony should not be mistaken for a machine for producing thought."
+        },
+        {
+          "id": "E",
+          "text": "What, then, should an organisation that genuinely wants ideas do instead? The evidence favours structures that keep the stimulation of company while stripping out its costs. In brainwriting, participants write their ideas down in silence before any discussion begins, so nobody's thinking is blocked while another person holds the floor; pooled afterwards, the written ideas prove both more numerous and more diverse. Electronic systems, in which contributions are typed simultaneously and anonymously, remove blocking and apprehension at a stroke, and their advantage — uniquely — grows as the group gets bigger. Most subversively of all, the psychologist Charlan Nemeth found that groups explicitly instructed to debate and criticise one another's suggestions produced more ideas, not fewer, than groups following Osborn's no-criticism rule. The prohibition at the very heart of brainstorming, it appears, was the wrong rule all along."
+        },
+        {
+          "id": "F",
+          "text": "The lesson I draw is not that collaboration is the enemy of creativity; it is that unstructured talk is a poor container for it. Groups are unrivalled at combining perspectives, spotting flaws and building on half-good ideas, but the delicate first act of generation seems to happen best in solitude. The sensible design is therefore a rhythm: individuals think alone, the group convenes to argue honestly about what its members have brought, and then everyone separates again to refine the survivors. Organisations that adopt such hybrid arrangements get measurably more, and measurably better, ideas than those that gather everyone in a room and instruct them to be imaginative on command. Osborn was right that imagination can be managed; he was simply wrong about how."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "Putting Osborn's rules into practice was costly for organisations.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The writer describes the formula as 'cheap to implement', which contradicts the statement."
+            },
+            {
+              "number": 28,
+              "prompt": "People generating ideas separately have repeatedly proved more prolific than brainstorming groups.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: solitary thinkers produced roughly twice as many ideas, a result replicated many times."
+            },
+            {
+              "number": 29,
+              "prompt": "Brainstorming sessions strengthen friendships between colleagues in the long term.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "The writer calls sessions sociable and enjoyable but says nothing about long-term friendships."
+            },
+            {
+              "number": 30,
+              "prompt": "Participants sometimes remember other people's ideas as their own.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'people misremember ideas they merely heard as ideas they personally produced'."
+            },
+            {
+              "number": 31,
+              "prompt": "The benefit of electronic idea-sharing systems diminishes as groups become larger.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E states the opposite: their advantage 'grows as the group gets bigger'."
+            },
+            {
+              "number": 32,
+              "prompt": "Working with others is harmful at every stage of the creative process.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F says groups are 'unrivalled at combining perspectives, spotting flaws and building on half-good ideas'; only initial generation is best done alone."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "The term 'production blocking' describes the way in which",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "facilitators prevent participants from criticising ideas."
+                },
+                {
+                  "key": "B",
+                  "text": "ideas are lost while people wait for a chance to speak."
+                },
+                {
+                  "key": "C",
+                  "text": "senior staff dominate discussion in meetings."
+                },
+                {
+                  "key": "D",
+                  "text": "groups generate more ideas than can be recorded."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: while participants queue for their turn, 'half-formed thoughts decay, are forgotten, or come to seem too trivial'."
+            },
+            {
+              "number": 34,
+              "prompt": "According to the writer, one reason brainstorming remains popular is that participants",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "overestimate how much they personally contributed."
+                },
+                {
+                  "key": "B",
+                  "text": "are unaware of the academic research on the method."
+                },
+                {
+                  "key": "C",
+                  "text": "receive rewards for attending creative sessions."
+                },
+                {
+                  "key": "D",
+                  "text": "prefer any meeting to their normal duties."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "People misattribute heard ideas to themselves, so 'everyone leaves the room privately convinced of having been the star'."
+            },
+            {
+              "number": 35,
+              "prompt": "The writer calls Nemeth's finding 'subversive' because it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "showed electronic systems to be a waste of money."
+                },
+                {
+                  "key": "B",
+                  "text": "was produced without the consent of the participants."
+                },
+                {
+                  "key": "C",
+                  "text": "overturned the rule on which brainstorming is founded."
+                },
+                {
+                  "key": "D",
+                  "text": "suggested that group size has no effect on creativity."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Encouraging debate and criticism increased idea output, so Osborn's central no-criticism prohibition 'was the wrong rule all along'."
+            },
+            {
+              "number": 36,
+              "prompt": "Which of the following best summarises the writer's final position?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Organisations should abandon group work in favour of solitude."
+                },
+                {
+                  "key": "B",
+                  "text": "Idea generation belongs to individuals, with groups used to test and refine."
+                },
+                {
+                  "key": "C",
+                  "text": "Brainstorming works once its four rules are properly enforced."
+                },
+                {
+                  "key": "D",
+                  "text": "Creativity cannot be managed by any organisational design."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F recommends a rhythm of thinking alone, arguing together and refining separately, rather than abandoning collaboration."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "Osborn's most important rule instructed participants to defer ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "judgement",
+                "judgment"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the fourth rule was 'above all — defer judgement'."
+            },
+            {
+              "number": 38,
+              "prompt": "The fear of appearing foolish in front of colleagues is known as evaluation ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "apprehension"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'evaluation apprehension — the fear of looking foolish in front of colleagues'."
+            },
+            {
+              "number": 39,
+              "prompt": "In ______, people record their ideas silently before any discussion takes place.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "brainwriting"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'In brainwriting, participants write their ideas down in silence before any discussion begins'."
+            },
+            {
+              "number": 40,
+              "prompt": "Nemeth's most successful groups were told to ______ and criticise each other's suggestions.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "debate"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: groups 'explicitly instructed to debate and criticise one another's suggestions produced more ideas'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

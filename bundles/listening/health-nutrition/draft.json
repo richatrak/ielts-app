@@ -1,0 +1,1196 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "title": "Practice Test — Health & Nutrition",
+  "targetBand": "9",
+  "promptVersion": "1.0",
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A new patient registers at a community health clinic",
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "New Patient — Registration Form",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Delgado"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "The patient spells his surname D-E-L-G-A-D-O, i.e. Delgado."
+            },
+            {
+              "number": 2,
+              "prompt": "Date of birth: ______ of March",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "12",
+                "twelfth"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "He was born on the twelfth of March."
+            },
+            {
+              "number": 3,
+              "prompt": "House number: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "47"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "Post once went to 40 by mistake, but the address is 47."
+            },
+            {
+              "number": 4,
+              "prompt": "Street: ______ Street",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Hazel"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "He lives at 47 Hazel Street."
+            },
+            {
+              "number": 5,
+              "prompt": "Occupation: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "teacher"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "He is a teacher at the local secondary school."
+            },
+            {
+              "number": 6,
+              "prompt": "Registration type: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "temporary"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s014"
+              ],
+              "explanation": "Because his contract is only a year, he registers as temporary, not permanent."
+            },
+            {
+              "number": 7,
+              "prompt": "Reason for visit: recurring ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "headaches"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "The reason for the visit is recurring headaches."
+            },
+            {
+              "number": 8,
+              "prompt": "Allergic to: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "penicillin"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s020"
+              ],
+              "explanation": "He is allergic to penicillin."
+            },
+            {
+              "number": 9,
+              "prompt": "Previous clinic: ______ practice",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Oakfield"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s022"
+              ],
+              "explanation": "He was previously a patient at the Oakfield practice."
+            },
+            {
+              "number": 10,
+              "prompt": "Appointment day: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Wednesday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s027"
+              ],
+              "explanation": "He turns down the Monday locum slot and takes the Wednesday appointment with Doctor Ramsey."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Receptionist",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Patient",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, welcome to the Brookvale Community Health Clinic. Are you here to register as a new patient with us?"
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Yes, that's right. I've just moved into the area and I need to sign up with a local practice."
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "No problem at all, I can do that for you now. I'll just work through the registration form on screen. Could I take your surname to begin with?"
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "It's Delgado."
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Could you spell that for me, just to be sure I've got it down correctly?"
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Of course. Delgado — that's D-E-L-G-A-D-O."
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Thank you. And could I have your date of birth, please?"
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "I was born on the twelfth of March, nineteen ninety-one."
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Lovely, the twelfth of March. Now, what's your current home address here in the area?"
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "I'm at 47 Hazel Street. For a while my post was going to number 40 by mistake, but it's definitely 47."
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "47 Hazel Street, noted. And could you tell me your occupation for our records?"
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "I'm a teacher — I've just started at the secondary school on the far side of the park."
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Wonderful. Now, are you looking to register permanently, or is this a temporary arrangement while you're in the area?"
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Well, my contract is only for a year at this stage, so for now I'd better register as a temporary patient rather than a permanent one."
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "That's fine, I'll tick temporary, and we can always change it later if your circumstances change. Now, is there a particular reason bringing you in today, or is this purely to get registered?"
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "There is something, actually. I've been getting rather bad headaches over the last few weeks, and I'd like someone to take a look."
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "I'm sorry to hear that. I'll make a note that the reason for the visit is recurring headaches, so the doctor sees it straight away."
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "Thank you, I'd appreciate that. They've been bad enough to keep me awake, so I'm quite keen to get to the bottom of them."
+        },
+        {
+          "id": "p1_s033",
+          "speaker": "A",
+          "text": "Absolutely, and the doctor may want to check a few simple things like your blood pressure at the same time. While I've got you, could I take a contact number and an emergency contact as well?"
+        },
+        {
+          "id": "p1_s034",
+          "speaker": "B",
+          "text": "Sure. My mobile is the best number, and my emergency contact would be my sister, who lives just a few streets away. I'll write her number on the form if that's easier."
+        },
+        {
+          "id": "p1_s035",
+          "speaker": "A",
+          "text": "That's perfect, thank you. It's always reassuring to have someone local on file. And is there a particular pharmacy you'd like your prescriptions sent to electronically?"
+        },
+        {
+          "id": "p1_s036",
+          "speaker": "B",
+          "text": "Yes, there's a chemist right next to the school where I work, so that one would be the most convenient for picking things up on my way home."
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Just a few medical details for your file. Do you have any allergies we ought to know about?"
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "Yes, one important one — I'm allergic to penicillin. It came up when I was a child and I've had to avoid it ever since."
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "That's a crucial one, so I'll flag penicillin clearly at the top of your record in red. Were you registered with a clinic before you moved?"
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "I was, yes. I used to be a patient at the Oakfield practice, over on the coast where I grew up."
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "The Oakfield practice — I'll request that your notes be transferred across from there, which usually takes a couple of weeks."
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "That would be great, thank you. And could I possibly see a doctor about these headaches fairly soon?"
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "Let me have a look at the diary. I could squeeze you in on Monday, but that slot is with a locum who doesn't know the area yet."
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "I'd rather see a regular doctor if I can, even if it means waiting a day or two longer."
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "In that case, Doctor Ramsey has a free appointment on Wednesday at a quarter past nine in the morning. Would that suit you?"
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "B",
+          "text": "Wednesday at nine fifteen is perfect. I don't start teaching until the afternoon that day, so the timing couldn't be better."
+        },
+        {
+          "id": "p1_s029",
+          "speaker": "A",
+          "text": "Excellent, I've booked you in with Doctor Ramsey for Wednesday. Do bring some photo identification and a note of any medication you're currently taking."
+        },
+        {
+          "id": "p1_s030",
+          "speaker": "B",
+          "text": "Will do. Thank you so much for sorting all of that out for me."
+        },
+        {
+          "id": "p1_s031",
+          "speaker": "A",
+          "text": "You're very welcome. Here's a leaflet about the clinic's opening hours and our out-of-hours number, and we'll see you on Wednesday."
+        },
+        {
+          "id": "p1_s032",
+          "speaker": "B",
+          "text": "Brilliant. Thanks again, and see you then."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A coordinator gives a talk about a community healthy-cooking programme",
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The programme is aimed mainly at",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "families with young children."
+                },
+                {
+                  "key": "B",
+                  "text": "elderly residents."
+                },
+                {
+                  "key": "C",
+                  "text": "young professionals."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "Assumptions about elderly residents and professionals are corrected: it targets families with young children."
+            },
+            {
+              "number": 12,
+              "prompt": "The practical classes are held in",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the community hall."
+                },
+                {
+                  "key": "B",
+                  "text": "a primary school kitchen."
+                },
+                {
+                  "key": "C",
+                  "text": "the community garden."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The community hall lacks equipment, so sessions use the primary school's fitted kitchen."
+            },
+            {
+              "number": 13,
+              "prompt": "The programme's running costs are now paid for by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the local council."
+                },
+                {
+                  "key": "B",
+                  "text": "a supermarket."
+                },
+                {
+                  "key": "C",
+                  "text": "a local charity."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "The council only helped at the start; a local charity now covers the costs."
+            },
+            {
+              "number": 14,
+              "prompt": "Participants are asked to bring their own",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "ingredients."
+                },
+                {
+                  "key": "B",
+                  "text": "aprons."
+                },
+                {
+                  "key": "C",
+                  "text": "containers."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "Ingredients and aprons are provided; only containers must be brought, to take food home."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "matching",
+          "instruction": "What does the coordinator say about each session? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "focuses on budgeting"
+            },
+            {
+              "key": "B",
+              "text": "is already fully booked"
+            },
+            {
+              "key": "C",
+              "text": "is held outdoors"
+            },
+            {
+              "key": "D",
+              "text": "demonstrates quick meals"
+            },
+            {
+              "key": "E",
+              "text": "is for beginners only"
+            },
+            {
+              "key": "F",
+              "text": "includes a guest chef"
+            }
+          ],
+          "items": [
+            {
+              "number": 15,
+              "prompt": "the first session",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "It is an introduction suitable for beginners only."
+            },
+            {
+              "number": 16,
+              "prompt": "the second session",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "Its whole focus is on budgeting and stretching money."
+            },
+            {
+              "number": 17,
+              "prompt": "the weekend session",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "It is held outdoors in the community garden."
+            },
+            {
+              "number": 18,
+              "prompt": "the children's session",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "It includes a guest chef from a television programme."
+            },
+            {
+              "number": 19,
+              "prompt": "the online session",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "It concentrates on quick meals made in twenty minutes."
+            },
+            {
+              "number": 20,
+              "prompt": "the final session",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "The celebration meal is already fully booked."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Programme coordinator",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Hello everyone, and thank you for coming along this evening to hear about our new community healthy-cooking programme. I'm the coordinator, and I'll run through who it's for, where it happens and how you can get involved."
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "Let me start by clearing up a common misunderstanding about who the programme is aimed at. When we launched, a lot of people assumed it was mainly for elderly residents living alone, and others thought it was pitched at busy young professionals. In reality, our funding is targeted specifically at families with young children, because that's where the local health data showed the greatest need."
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "That doesn't mean anyone else is turned away, of course — grandparents and single people are all welcome — but families are our priority, and the recipes are designed with fussy little ones in mind."
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Now, where do the classes take place? This is another point people get wrong. Because we advertised in the community hall, everyone expects the cooking itself to happen there, but the hall simply doesn't have the equipment. Instead, all the practical sessions are held in the fully fitted kitchen at the primary school just around the corner, which the head teacher kindly lets us use in the evenings."
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "A quick word on money, because people are often pleasantly surprised. You might assume a programme like this is paid for by the local council, and it's true the council helped us at the very beginning. However, the running costs are now covered entirely by a local charity, the Greenfields Trust, which means the classes are completely free for everyone who takes part."
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "There are just a couple of practical things to remember when you come along. You don't need to bring ingredients, because we provide all of those, and you don't need to bring an apron, as we've plenty to lend. The one thing we do ask is that you bring your own containers, so you can carry home whatever you cook and enjoy it the next day."
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "Right, let me talk you through the different sessions we're offering this term, because each one has its own character and I want you to choose the right one for you."
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "The first session is very much an introduction. It assumes you can barely boil an egg, so it's suitable for beginners only — if you're already a confident cook you'd find it far too slow, and I'd steer you towards something later in the series."
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "The second session takes a different angle altogether. Its whole focus is on budgeting — how to feed a family of four a nourishing meal for the price of a takeaway coffee. We look at cheap cuts, seasonal vegetables and clever use of leftovers, so it's all about stretching your money."
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "The weekend session is our most unusual one. Weather permitting, it's held outdoors in the community garden, where we cook over fire pits and use herbs and salad leaves picked fresh from the beds a few steps away. Do wrap up warmly for that one."
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "The children's session is designed to be great fun for the little ones, and this term we've got a real treat: it includes a guest chef, a well-known face from a television cookery programme, who's giving her time for free to inspire the next generation."
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "For those who can't easily get out in the evenings, there's also an online session you can follow from your own kitchen. It concentrates on quick meals — dishes you can put together in twenty minutes flat after a long day at work, with a shopping list sent to you in advance."
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "And finally, the final session of the term is our celebration meal, where everyone cooks together and shares the results. I'm afraid I have to tell you it's already fully booked — it filled up within hours of being announced — but do put your name on the waiting list in case a place comes free."
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "So that's the programme in a nutshell. Sign-up sheets are on the table by the door, and you're welcome to put your name down for as many sessions as you like, though we do ask that you cancel in good time if you can't make one, so someone on the waiting list can take your place. The kettle's on, there are recipe cards to take away, and I'm very happy to answer any questions you might have. Thank you all again for coming along this evening."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students discuss a student nutrition survey project",
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The survey will investigate students'",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "breakfast habits."
+                },
+                {
+                  "key": "B",
+                  "text": "snacking between lectures."
+                },
+                {
+                  "key": "C",
+                  "text": "water intake."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s003"
+              ],
+              "explanation": "Snacking and water intake are discarded ideas; they settle on breakfast habits."
+            },
+            {
+              "number": 22,
+              "prompt": "They will recruit participants in the",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "library."
+                },
+                {
+                  "key": "B",
+                  "text": "halls of residence."
+                },
+                {
+                  "key": "C",
+                  "text": "sports centre."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "The library and sports centre are rejected; they will recruit in the halls of residence."
+            },
+            {
+              "number": 23,
+              "prompt": "The tutor warns them above all to avoid",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "leading questions."
+                },
+                {
+                  "key": "B",
+                  "text": "a small sample."
+                },
+                {
+                  "key": "C",
+                  "text": "open questions."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s009"
+              ],
+              "explanation": "He acknowledges sample size but singles out leading questions as the main danger."
+            },
+            {
+              "number": 24,
+              "prompt": "They will analyse the results using",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "pen and paper."
+                },
+                {
+                  "key": "B",
+                  "text": "statistical software."
+                },
+                {
+                  "key": "C",
+                  "text": "a hand tally."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "Tallying by hand is dismissed in favour of statistical software."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who is responsible for each task, or what is its status? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "it is Mei's job"
+            },
+            {
+              "key": "B",
+              "text": "it is Liam's job"
+            },
+            {
+              "key": "C",
+              "text": "the two students will share it"
+            },
+            {
+              "key": "D",
+              "text": "it has already been done"
+            },
+            {
+              "key": "E",
+              "text": "it has been dropped from the plan"
+            },
+            {
+              "key": "F",
+              "text": "it needs the tutor's approval"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "designing the questions",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "The tutor asks both students to design the questions together."
+            },
+            {
+              "number": 26,
+              "prompt": "the pilot study",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s017"
+              ],
+              "explanation": "The pilot study was run on flatmates a fortnight ago, so it is already done."
+            },
+            {
+              "number": 27,
+              "prompt": "the ethics approval",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s019"
+              ],
+              "explanation": "The ethics form needs the tutor's approval before any data is collected."
+            },
+            {
+              "number": 28,
+              "prompt": "the data entry",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s021"
+              ],
+              "explanation": "Meticulous Mei is asked to take charge of the data entry alone."
+            },
+            {
+              "number": 29,
+              "prompt": "writing the introduction",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s024"
+              ],
+              "explanation": "Liam is assigned the introduction."
+            },
+            {
+              "number": 30,
+              "prompt": "the poster",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s026"
+              ],
+              "explanation": "The poster is dropped from the plan since only a written report is required."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Mei",
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "id": "C",
+          "role": "Liam",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Come in, Mei, Liam. Let's use this session to nail down the design of your nutrition survey before you start collecting any data. Talk me through what you've decided the survey is actually about."
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "Well, we kicked around a few ideas. At one point we wanted to look at students' snacking between lectures, and Liam was quite interested in daily water intake."
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "C",
+          "text": "But we kept coming back to breakfast. So we've settled on investigating students' breakfast habits — whether they eat one at all, what they eat, and how it links to how they feel by mid-morning."
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "A",
+          "text": "Breakfast habits is a nicely focused topic, and there's plenty of published work to compare yourselves against. Where are you going to find your respondents?"
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "B",
+          "text": "We debated setting up a table in the library, but people there are trying to work and don't want to be bothered."
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "C",
+          "text": "And the sports centre would give us a very skewed sample — people who exercise probably eat differently. So we're going to recruit our participants in the halls of residence, catching students in the shared kitchens first thing in the morning."
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "The halls make sense, and you'll reach people at exactly the moment breakfast is on their minds. Now, a word of caution about your questionnaire itself. What's the biggest trap you need to avoid?"
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "B",
+          "text": "Is it having too small a sample? We were worried we might not get enough responses to say anything meaningful."
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Sample size matters, yes, but that's not what I'd single out. The thing to avoid above all is leading questions — wording that nudges people towards a particular answer, like asking 'Don't you agree that skipping breakfast is unhealthy?' Phrase things neutrally, or your data is worthless."
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "C",
+          "text": "That's a really good point. We'll go through every question and strip out anything that hints at the answer we expect."
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Do. And once the responses are in, how are you planning to analyse them?"
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "B",
+          "text": "We thought about just tallying everything by hand on paper, but with a few hundred responses that would take forever and we'd make mistakes."
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "C",
+          "text": "So we're going to analyse the results using proper statistical software — the package the department already has a licence for — which will handle the cross-tabulations for us."
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "A",
+          "text": "Sensible. It'll also make your charts look far more professional. Right, let's allocate the jobs so you both know exactly what you're responsible for."
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "First, designing the actual questions. That's the heart of the whole project, so I don't want it resting on one person's shoulders. I'd like the two of you to work on designing the questions together, bouncing drafts off each other until you're both happy."
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "B",
+          "text": "That suits us — we think better when we argue it out. What about testing the questionnaire before we launch it?"
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "Ah, the pilot study. Actually, you can relax on that front — the pilot study has already been done. You ran it on your flatmates a fortnight ago and wrote it up, remember, so that box is ticked."
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "C",
+          "text": "Oh, of course, I'd lost track. And the ethics side of things?"
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "A",
+          "text": "The ethics approval is the one thing you cannot skip. You'll draft the ethics form, but it needs the tutor's approval before you collect a single response — so bring it to me and I'll sign it off once I'm satisfied."
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "B",
+          "text": "Understood. We'll get that to you by Friday. Who's doing the data entry once the forms come back?"
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "A",
+          "text": "The data entry is fiddly and needs one careful, consistent person rather than two. Mei, you're meticulous with spreadsheets, so would you take charge of the data entry on your own?"
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "B",
+          "text": "Happy to — I'd honestly rather do it myself than have to reconcile two people's typing."
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "C",
+          "text": "Which leaves the write-up. Shall I make a start on the introduction while Mei's keying in the data?"
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "A",
+          "text": "Yes, Liam, you take on writing the introduction — set out the background and the research question so it's ready for the results to slot in."
+        },
+        {
+          "id": "p3_s025",
+          "speaker": "C",
+          "text": "Great, I'll have a first draft of the introduction next week. Oh — weren't we also going to make a poster?"
+        },
+        {
+          "id": "p3_s026",
+          "speaker": "A",
+          "text": "You were, but on reflection I think the poster should be dropped from the plan altogether. The module only requires a written report this year, and a poster as well would spread you too thin, so let's abandon that idea."
+        },
+        {
+          "id": "p3_s027",
+          "speaker": "B",
+          "text": "That's a relief, honestly — it frees up a lot of time."
+        },
+        {
+          "id": "p3_s028",
+          "speaker": "A",
+          "text": "Good. So, questions shared, pilot done, ethics with me, data entry to Mei, introduction to Liam, and no poster. Anything unclear?"
+        },
+        {
+          "id": "p3_s029",
+          "speaker": "C",
+          "text": "No, that's beautifully clear. Thank you."
+        },
+        {
+          "id": "p3_s030",
+          "speaker": "A",
+          "text": "Then get that ethics form to me first, because nothing else can start until it's approved. Well done, both of you."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the science of dietary fibre",
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "The Science of Dietary Fibre — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "Fibre is a type of ______ the body cannot digest.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "carbohydrate"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "Fibre is a type of carbohydrate that human enzymes cannot break down."
+            },
+            {
+              "number": 32,
+              "prompt": "Two categories: ______ fibre and insoluble fibre.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "soluble"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "Fibre is divided into soluble and insoluble types."
+            },
+            {
+              "number": 33,
+              "prompt": "In water, soluble fibre forms a thick ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "gel"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "Soluble fibre dissolves to form a thick gel."
+            },
+            {
+              "number": 34,
+              "prompt": "It is fermented by bacteria in the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "colon"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "It is fermented by the bacteria that live in the colon."
+            },
+            {
+              "number": 35,
+              "prompt": "Fermentation produces short-chain fatty ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "acids"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "The bacteria produce short-chain fatty acids."
+            },
+            {
+              "number": 36,
+              "prompt": "Soluble fibre helps to lower blood ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cholesterol"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Soluble fibre has been shown to lower blood cholesterol."
+            },
+            {
+              "number": 37,
+              "prompt": "Insoluble fibre adds ______ to the stool.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bulk"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "Insoluble fibre absorbs water and adds bulk to the stool."
+            },
+            {
+              "number": 38,
+              "prompt": "Rich sources: wholegrains, beans and ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "vegetables"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "The richest sources are wholegrains, beans and vegetables."
+            },
+            {
+              "number": 39,
+              "prompt": "Adults should aim for about ______ grams a day.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "30",
+                "thirty"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "A reasonable daily target for an adult is around thirty grams."
+            },
+            {
+              "number": 40,
+              "prompt": "Increasing fibre too fast can cause ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bloating"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "A sudden increase can cause uncomfortable bloating and wind."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Today I want to talk about a part of our diet that rarely gets the attention it deserves, and yet is quietly essential to our health — dietary fibre. For a long time it was dismissed as mere roughage, something that passed straight through us and did nothing useful, but the science of the last few decades has completely overturned that view."
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Let's begin with what fibre actually is. Chemically speaking, fibre is a type of carbohydrate, but unlike sugars and starches it is one that the human body cannot digest with its own enzymes. That indigestibility, far from being a flaw, is precisely what makes it so valuable, as we shall see."
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "Broadly, we divide fibre into two categories according to how it behaves in water. There is soluble fibre and there is insoluble fibre, and although most plant foods contain a mixture of the two, the balance varies enormously from one food to the next."
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "Take soluble fibre first. As its name suggests, it dissolves in the watery contents of the gut, and as it does so it forms a thick gel, rather like the way porridge oats thicken a pan of milk. That gel slows down the passage of food and has some remarkable knock-on effects."
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "One of the most important things about soluble fibre is what happens to it further down. It reaches the large intestine largely intact, where it is fermented by the trillions of bacteria that live in the colon. This fermentation is not waste; it is a thriving chemical factory that feeds and shapes our gut microbiome."
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "The products of that fermentation are fascinating. The bacteria break the fibre down into short-chain fatty acids, small molecules that nourish the cells lining the intestine and send signals throughout the body that help regulate inflammation and appetite."
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "I can't stress enough how significant this microbial angle is. We now understand that we are not really feeding ourselves alone when we eat fibre; we are feeding an entire ecosystem of microbes that in turn manufacture vitamins, train our immune systems and even influence our mood. A diet poor in fibre starves that community, and researchers increasingly link such a starved microbiome to a whole range of modern illnesses, from bowel disease to type-two diabetes. So when I talk about fibre, I am really talking about tending a hidden garden inside you."
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Soluble fibre has another well-documented benefit. Because its gel traps fats and bile in the gut, it has been shown in trial after trial to lower blood cholesterol, which is one reason doctors urge patients with heart concerns to eat more oats and beans."
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "Insoluble fibre works quite differently. It does not dissolve or form a gel; instead it acts almost like a sponge, absorbing water and adding bulk to the stool. That extra bulk keeps everything moving smoothly through the digestive tract and helps prevent constipation."
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "So where do we get all this from? The richest sources are unrefined plant foods — wholegrains, beans and vegetables provide the lion's share, along with fruit, nuts and seeds. The more processed a food is, the more of its natural fibre tends to have been stripped away, which is why white bread has so much less than wholemeal."
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "How much should we be eating? The recommendations vary between countries, but a reasonable target for an adult is around thirty grams a day. The uncomfortable truth is that most people in the industrialised world eat barely half of that, and the shortfall shows up in our health statistics."
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "One word of warning, though, if you decide to act on this lecture. If you suddenly increase your fibre intake overnight, the bacteria we spoke about go into overdrive and you may experience uncomfortable bloating and wind. The answer is to build up gradually over a couple of weeks and to drink plenty of water alongside it, because without enough fluid a high-fibre diet can actually make matters worse rather than better. It's also worth remembering that fibre supplements in a tub are no substitute for the real thing; whole plant foods deliver their fibre wrapped up with vitamins, minerals and countless other compounds that a spoonful of powder simply cannot match. We'll look next time at the closely related question of how fibre influences blood-sugar control and the feeling of fullness after a meal."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,773 @@
+{
+  "schemaVersion": 2,
+  "section": "reading",
+  "id": "reading/locust-swarms-barcodes-learning-styles",
+  "title": "Practice Test — Locust Swarms, Barcodes & Learning Styles",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:19.179Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "passages": [
+    {
+      "passage": 1,
+      "title": "How Desert Locusts Turn from Loners into Swarms",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "The desert locust, Schistocerca gregaria, leads a curious double life. For most of the time it is an unremarkable grasshopper, drab and shy, that avoids its own kind and does little harm to the sparse vegetation of the deserts it inhabits. Yet under the right conditions the very same insect can transform into something feared across two continents: a gregarious, brightly coloured creature that gathers in enormous groups and strips farmland bare. For a long time the two forms were thought to belong to separate species, so different are they in colour, shape and behaviour. Only in the twentieth century did scientists establish that they are in fact one animal wearing, in effect, two different costumes, and that either form can give rise to the other depending on the crowd around it."
+        },
+        {
+          "id": "B",
+          "text": "The switch between these forms is known as phase change, and its trigger is surprisingly simple: crowding. When rain brings a flush of green growth to the desert, locusts breed rapidly, and their offspring are forced together onto the shrinking patches of vegetation that remain as the land dries out. The crucial signal, researchers eventually discovered, is repeated touching of the hind legs. When a solitary locust is jostled by its neighbours, sensory hairs on the outer face of its back legs are stimulated again and again, and within a couple of hours the insect begins to change its behaviour, seeking out others rather than fleeing them. The chemical messenger behind this rapid shift is serotonin, the very substance that helps regulate mood in human beings."
+        },
+        {
+          "id": "C",
+          "text": "Once the behavioural switch has been thrown, the body follows. Solitary desert locusts are a muted green or brown that blends into the background, but gregarious ones develop a bold pattern of black and yellow that makes them highly conspicuous. Their bodies alter shape too: the gregarious form has a shorter thorax and larger wings, better suited to sustained flight. These changes do not appear overnight. The colour of the young hoppers shifts within a single generation, but the full suite of gregarious features accumulates only over successive generations, so that the descendants of crowded parents are born already primed for a swarming life. In this way a population can slide from harmless to dangerous over a matter of months rather than years."
+        },
+        {
+          "id": "D",
+          "text": "The young locusts, or hoppers, cannot yet fly, but in the gregarious phase they band together and march across the ground in vast columns, devouring plants as they go. When they finally moult into winged adults, the marching bands become flying swarms. A swarm is not a fixed thing: it can contain tens of billions of insects and stretch over hundreds of square kilometres, drifting downwind in search of food. Crucially, the swarm largely follows the wind, which in many regions carries it towards areas where rain has recently fallen and fresh vegetation is beginning to grow — the very places where the locusts can breed again and multiply their numbers still further."
+        },
+        {
+          "id": "E",
+          "text": "The appetite of a swarm is difficult to grasp. A single locust eats roughly its own weight in vegetation every day, a modest amount on its own, but a swarm of average size consumes in a single day the same quantity of food as tens of thousands of people. Historically, plagues of desert locusts have caused famine across Africa, the Middle East and parts of Asia, and they remain a serious threat to the food security of some of the world's poorest regions. An outbreak in 2020 in East Africa, the worst seen in the region for decades, destroyed crops and pasture across several countries and required an urgent and expensive international response."
+        },
+        {
+          "id": "F",
+          "text": "Because swarms travel with the wind and breed after rain, their movements can to some extent be anticipated. International monitoring organisations track weather, vegetation and locust sightings to forecast where the next outbreak is likely to appear, and they concentrate their control efforts on the early gregarious bands, when the insects are still on the ground and easier to reach. The main weapon remains chemical pesticide, sprayed from vehicles or aircraft, though this carries environmental costs. Researchers are therefore investigating gentler alternatives, including a biological pesticide based on a naturally occurring fungus that kills locusts but spares other wildlife. The hope is to halt an upsurge before it swells into a full plague, since prevention is far cheaper than fighting a mature invasion."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "Desert locusts — from solitary to swarming",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "The two forms were once thought to belong to different ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "species"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the two forms 'were thought to belong to separate species'."
+            },
+            {
+              "number": 2,
+              "prompt": "The transformation between the two forms is called ______ change.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "phase"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'The switch between these forms is known as phase change.'"
+            },
+            {
+              "number": 3,
+              "prompt": "The simple trigger for the switch is ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "crowding"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'its trigger is surprisingly simple: crowding.'"
+            },
+            {
+              "number": 4,
+              "prompt": "The chemical messenger that drives the rapid change is ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "serotonin"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'The chemical messenger behind this rapid shift is serotonin.'"
+            },
+            {
+              "number": 5,
+              "prompt": "Wingless hoppers form columns and ______ across the ground eating plants.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "march"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the hoppers 'march across the ground in vast columns, devouring plants'."
+            },
+            {
+              "number": 6,
+              "prompt": "One gentler control method uses a biological pesticide based on a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "fungus"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'a biological pesticide based on a naturally occurring fungus'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Scientists have understood since the 1800s that the two forms are a single species.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A says it was 'only in the twentieth century' that scientists established the two forms are one animal."
+            },
+            {
+              "number": 8,
+              "prompt": "A solitary locust begins to alter its behaviour within a few hours of being jostled.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'within a couple of hours the insect begins to change its behaviour'."
+            },
+            {
+              "number": 9,
+              "prompt": "The fungus-based pesticide is cheaper to produce than chemical sprays.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "The passage compares the cost of prevention with that of fighting a plague, but never compares the production cost of the two pesticides."
+            },
+            {
+              "number": 10,
+              "prompt": "All the physical features of the gregarious form appear within one generation.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the full suite of gregarious features 'accumulates only over successive generations'."
+            },
+            {
+              "number": 11,
+              "prompt": "A locust swarm generally travels in the same direction as the wind.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'the swarm largely follows the wind'."
+            },
+            {
+              "number": 12,
+              "prompt": "A single locust eats considerably more than its own body weight in food each day.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E states a locust eats 'roughly its own weight' each day, not considerably more."
+            },
+            {
+              "number": 13,
+              "prompt": "The 2020 outbreak in East Africa was the most severe there for many years.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E describes it as 'the worst seen in the region for decades'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "The Invention and Spread of the Barcode",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "The barcode is one of those inventions so thoroughly woven into daily life that it has become almost invisible. Every time a packet of biscuits is swept across a supermarket scanner and a cheerful beep confirms the price, a technology that took decades to mature is quietly at work. Printed on almost every manufactured product on the planet, the barcode is scanned billions of times a day, yet few shoppers ever give the little block of stripes a second thought. Its story is one of a clever idea that arrived years before the world was ready for it, and of the patient engineering and commercial co-operation that were finally needed before it could change the way we shop and move goods."
+        },
+        {
+          "id": "B",
+          "text": "The idea was born in the late 1940s. A graduate student named Bernard Silver overheard the president of a food chain asking a college to devise a way of automatically reading product information at the checkout. Silver mentioned the problem to his friend Norman Joseph Woodland, who became fascinated by it. The often-repeated story is that Woodland, sitting on a beach in Florida, idly drew the dots and dashes of Morse code in the sand and then pulled his fingers downwards, stretching the dots and dashes into thin and thick lines. From that gesture came the crucial insight that information could be encoded in the widths of parallel lines. Their first design, patented in 1952, was not the familiar row of stripes but a set of concentric circles, a pattern nicknamed the bullseye, which could be read from any direction."
+        },
+        {
+          "id": "C",
+          "text": "The invention, however, was ahead of its time. Reading the pattern reliably required a bright, precise beam of light and a means of interpreting the reflected signal, and in the early 1950s neither was cheaply available. The technology that would eventually solve the problem, the laser, was not demonstrated until 1960, and affordable computers capable of looking up a code and returning a price did not yet exist. For nearly two decades the patent gathered dust; Woodland and Silver sold their rights for a modest sum, and Silver died before the idea he had helped to create was ever put to commercial use. Only as lasers and computing grew steadily cheaper towards the end of the 1960s did the barcode begin to look genuinely practical."
+        },
+        {
+          "id": "D",
+          "text": "What finally brought the barcode to life was not a single inventor but an industry agreement. In the early 1970s, American grocery executives, desperate to speed up their checkouts and reduce labour costs, formed a committee to choose a single standard that all manufacturers and retailers could adopt. Several designs were submitted, and the winner, developed by an engineer at IBM named George Laurer, abandoned the bullseye in favour of a rectangle of vertical bars. Laurer's design printed more reliably and was less likely to be smeared or distorted as it passed the scanner. Adopted in 1973, it became the Universal Product Code, or UPC, the black-and-white rectangle still seen on groceries the world over today."
+        },
+        {
+          "id": "E",
+          "text": "The system made its public debut on the twenty-sixth of June 1974, in a supermarket in Troy, Ohio. The first item ever scanned at a checkout was a packet of chewing gum, chosen partly to prove that even a small, light product could be handled cleanly by the equipment. That historic packet is now preserved in a museum. The early years were slow, however: scanners were expensive, and the system only paid for itself once a large proportion of products carried the code, so manufacturers and retailers each waited warily for the other to move first. Once the balance finally tipped, adoption became unstoppable, and within a generation the striped rectangle was everywhere."
+        },
+        {
+          "id": "F",
+          "text": "From the supermarket the barcode spread almost everywhere. Warehouses used it to track goods through the supply chain, airlines printed it on luggage tags, hospitals attached it to patients' wristbands to guard against errors in medication, and libraries relied on it to manage their collections. The humble stripes turned out to be a general-purpose tool for linking a physical object to a record in a database, quickly, cheaply and with very few mistakes. Studies of data entry have found that a trained human keying in numbers makes an error roughly once in every few hundred characters, whereas a barcode scanner may misread only once in many millions — a leap in accuracy that quietly transformed the management of inventory."
+        },
+        {
+          "id": "G",
+          "text": "The original barcode does have limits. It holds only a small amount of information, essentially a number that points to a database entry, and it must be more or less flat and clean to be read at all. Newer codes, such as the square QR code, store far more data and can be read by an ordinary smartphone camera, opening the door to uses the original designers never imagined, from website links to contactless payment. Yet the striped ancestor has proved remarkably durable. Decades after that first packet of gum, it remains the cheapest and most reliable way to identify a product at the point of sale, and it shows no real sign of disappearing."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "An idea sketched in the sand"
+            },
+            {
+              "key": "ii",
+              "text": "The environmental impact of packaging"
+            },
+            {
+              "key": "iii",
+              "text": "A concept waiting for its technology"
+            },
+            {
+              "key": "iv",
+              "text": "Agreement on a common design"
+            },
+            {
+              "key": "v",
+              "text": "How the first scanners were built"
+            },
+            {
+              "key": "vi",
+              "text": "The technology's public debut"
+            },
+            {
+              "key": "vii",
+              "text": "Adoption across many industries"
+            },
+            {
+              "key": "viii",
+              "text": "Fears about privacy and tracking"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B recounts Woodland drawing Morse code in the beach sand, the origin of the striped-line idea."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C explains the barcode was 'ahead of its time', awaiting the laser and cheap computers."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D describes the grocery committee agreeing on a single standard, the UPC."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "vi",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E covers the first public scan of a packet of gum in Ohio in 1974."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "vii",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F lists uses spreading to warehouses, airlines, hospitals and libraries."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "Woodland's key insight was that information could be stored in",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the colour of a set of lines."
+                },
+                {
+                  "key": "B",
+                  "text": "the widths of parallel lines."
+                },
+                {
+                  "key": "C",
+                  "text": "a pattern of concentric circles."
+                },
+                {
+                  "key": "D",
+                  "text": "the dots and dashes of Morse code."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'information could be encoded in the widths of parallel lines'."
+            },
+            {
+              "number": 20,
+              "prompt": "The barcode could not be used commercially in the 1950s mainly because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "shops saw no need to speed up checkouts."
+                },
+                {
+                  "key": "B",
+                  "text": "the necessary laser and cheap computers did not yet exist."
+                },
+                {
+                  "key": "C",
+                  "text": "the original patent had already expired."
+                },
+                {
+                  "key": "D",
+                  "text": "the bullseye pattern could not be printed."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the laser was not demonstrated until 1960 and affordable computers did not yet exist."
+            },
+            {
+              "number": 21,
+              "prompt": "George Laurer's rectangular design was preferred to the bullseye because it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "could be read from any direction."
+                },
+                {
+                  "key": "B",
+                  "text": "held much more information."
+                },
+                {
+                  "key": "C",
+                  "text": "printed more reliably and resisted smearing."
+                },
+                {
+                  "key": "D",
+                  "text": "was cheaper for manufacturers to license."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: Laurer's design 'printed more reliably and was less likely to be smeared'."
+            },
+            {
+              "number": 22,
+              "prompt": "A packet of chewing gum was chosen as the first item to be scanned because it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "was the cheapest product in the shop."
+                },
+                {
+                  "key": "B",
+                  "text": "showed the system could handle a small, light product."
+                },
+                {
+                  "key": "C",
+                  "text": "belonged to the store's owner."
+                },
+                {
+                  "key": "D",
+                  "text": "was the only product then carrying a code."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the gum was chosen 'to prove that even a small, light product could be handled'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: from beach sketch to global standard",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "Woodland's first patented design used concentric circles and was nicknamed the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bullseye"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'a pattern nicknamed the bullseye, which could be read from any direction'."
+            },
+            {
+              "number": 24,
+              "prompt": "The standard adopted in 1973 was called the Universal Product ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Code"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'it became the Universal Product Code, or UPC'."
+            },
+            {
+              "number": 25,
+              "prompt": "The first product scanned in Ohio was a packet of chewing ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "gum"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'The first item ever scanned... was a packet of chewing gum'."
+            },
+            {
+              "number": 26,
+              "prompt": "Hospitals put barcodes on patients' ______ to reduce medication errors.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "wristbands"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: hospitals 'attached it to patients' wristbands to guard against errors in medication'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "The Myth of Learning Styles",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Ask a room full of teachers whether people learn in different ways and almost every hand will go up. Press a little further and many will name the category they believe they belong to: some say they are visual learners who need to see information as diagrams or pictures, others that they are auditory learners who absorb ideas best by listening, and still others that they are kinaesthetic learners who must do something with their hands. The belief that each of us has a fixed learning style, and that teaching works best when it is matched to that style, is among the most widespread ideas in modern education. It is also, I shall argue, almost certainly false — and clinging to it does real and measurable damage."
+        },
+        {
+          "id": "B",
+          "text": "The most popular version sorts learners into visual, auditory and kinaesthetic types, often abbreviated to VAK, though rival schemes offer anywhere from three to more than seventy categories. The idea has spawned a thriving industry of questionnaires, workshops and glossy teaching guides, and repeated surveys suggest that the overwhelming majority of teachers around the world believe in it. Its appeal is easy to understand. It flatters both teacher and pupil with the promise that difficulty is not a matter of effort or of teaching quality but simply of a mismatch that can be corrected, and it fits the comfortable intuition that every child is unique and therefore deserves wholly individual treatment."
+        },
+        {
+          "id": "C",
+          "text": "To be worth anything, however, the theory must make a testable claim, and it does. It predicts what psychologists call meshing: that pupils will learn more when instruction is delivered in their preferred style than when it is not, so that visual learners taught visually should outperform the same visual learners taught by listening. This is a precise prediction, and it is exactly the right one to test. Merely showing that people have preferences, or that they differ from one another, proves nothing at all; almost everyone prefers some ways of receiving information to others. The real question is whether matching the teaching to those preferences actually improves how much is learned."
+        },
+        {
+          "id": "D",
+          "text": "When researchers have run the necessary experiments — sorting learners by their supposed style, teaching some of them in their preferred mode and others in a different mode, and then testing everyone on the same material — the predicted advantage has stubbornly failed to appear. A widely cited review of the field concluded that there was no adequate evidence to support the meshing hypothesis, and that the few studies which did meet a reasonable standard of design generally produced negative results. What does reliably predict how well someone learns a given topic is not their so-called style at all but their prior knowledge of the subject and the sheer quality of the teaching itself."
+        },
+        {
+          "id": "E",
+          "text": "If the evidence is so unfavourable, why does the belief endure? Part of the answer is that it contains a grain of truth, dressed up far beyond what it can bear. People genuinely do differ — in their interests, in their background knowledge, in their ability — and some material really is better suited to one medium than another: a map is best shown visually, a piece of music best heard. It is dangerously easy to slide from these sensible observations to the very different claim that each learner has a single sensory channel through which every subject is best taught. The belief also survives because it is rarely tested in the classroom, where a teacher who trusts it and then sees a pupil improve will naturally credit the method rather than anything else."
+        },
+        {
+          "id": "F",
+          "text": "None of this would matter very much if the myth were merely useless. My real concern is that it is actively harmful. Labelling a child an auditory learner may quietly discourage that child, and the teacher, from persevering with the reading and the diagrams that the child in fact most needs to master. Time and money are diverted into questionnaires and matched materials that could be spent on approaches already known to work. Worst of all, the language of fixed styles nudges everyone towards a view of ability as something innate and unchangeable, the very opposite of the more hopeful message that effort and good teaching can move almost anyone forward."
+        },
+        {
+          "id": "G",
+          "text": "There is no shortage of genuinely effective techniques to put in the myth's place, and they are not in the least mysterious. Spreading study out over time rather than cramming, testing oneself instead of merely rereading, and mixing related topics together have all been shown, across a great many experiments, to strengthen memory and understanding for learners of every supposed type. These methods share one inconvenient feature: they require effort, and they often feel harder than the comfortable illusion of studying in one's favourite style. That, perhaps, is the deepest reason the learning-styles myth survives. It tells people what they would like to hear, and the truth about learning, as so often, turns out to be more demanding."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "The great majority of teachers accept the idea of fixed learning styles.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'the overwhelming majority of teachers around the world believe in it'."
+            },
+            {
+              "number": 28,
+              "prompt": "The writer thinks the theory of learning styles is probably true.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the writer argues the belief 'is also, I shall argue, almost certainly false'."
+            },
+            {
+              "number": 29,
+              "prompt": "The various schemes all propose the same number of learning-style categories.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says rival schemes offer 'anywhere from three to more than seventy categories'."
+            },
+            {
+              "number": 30,
+              "prompt": "Learning-style questionnaires are used more in primary schools than in universities.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "The passage describes the popularity of the questionnaires but never compares their use across educational levels."
+            },
+            {
+              "number": 31,
+              "prompt": "Well-designed studies have generally confirmed the meshing hypothesis.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D reports that the better-designed studies 'generally produced negative results'."
+            },
+            {
+              "number": 32,
+              "prompt": "A learner's existing knowledge of a topic predicts success better than their style does.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: what reliably predicts learning is 'their prior knowledge of the subject and the sheer quality of the teaching'."
+            },
+            {
+              "number": 33,
+              "prompt": "Belief in learning styles can do genuine harm to pupils.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the writer argues the myth 'is actively harmful' and can discourage children."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 34,
+              "prompt": "The meshing hypothesis specifically predicts that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "everyone has a preferred way of receiving information."
+                },
+                {
+                  "key": "B",
+                  "text": "pupils learn more when taught in their preferred style."
+                },
+                {
+                  "key": "C",
+                  "text": "visual material is suitable for every subject."
+                },
+                {
+                  "key": "D",
+                  "text": "learning preferences change over time."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: meshing predicts 'pupils will learn more when instruction is delivered in their preferred style'."
+            },
+            {
+              "number": 35,
+              "prompt": "According to the writer, what most reliably predicts how well someone learns a topic?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Their particular sensory learning style."
+                },
+                {
+                  "key": "B",
+                  "text": "The strength of their motivation."
+                },
+                {
+                  "key": "C",
+                  "text": "Their prior knowledge and the quality of the teaching."
+                },
+                {
+                  "key": "D",
+                  "text": "The number of categories they seem to fit."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D names prior knowledge and the quality of teaching as the reliable predictors."
+            },
+            {
+              "number": 36,
+              "prompt": "The writer suggests the belief persists partly because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "it has never been tested in any way."
+                },
+                {
+                  "key": "B",
+                  "text": "it contains a limited truth that is then exaggerated."
+                },
+                {
+                  "key": "C",
+                  "text": "governments require teachers to use it."
+                },
+                {
+                  "key": "D",
+                  "text": "it is strongly supported by brain imaging."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the belief 'contains a grain of truth, dressed up far beyond what it can bear'."
+            },
+            {
+              "number": 37,
+              "prompt": "What is the writer's central objection to the learning-styles myth?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Its questionnaires are expensive to administer."
+                },
+                {
+                  "key": "B",
+                  "text": "It makes lessons less enjoyable for pupils."
+                },
+                {
+                  "key": "C",
+                  "text": "It harms learners and diverts resources from methods that work."
+                },
+                {
+                  "key": "D",
+                  "text": "It confuses teachers about their own preferred style."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the myth is 'actively harmful' and diverts time and money from approaches known to work."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 38,
+              "prompt": "The most popular scheme divides learners into visual, auditory and ______ types.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "kinaesthetic"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: learners are sorted into 'visual, auditory and kinaesthetic types'."
+            },
+            {
+              "number": 39,
+              "prompt": "One effective technique is spreading study over time rather than ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cramming"
+              ],
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: 'Spreading study out over time rather than cramming'."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer says the myth endures because it tells people what they would like to ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "hear"
+              ],
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: 'It tells people what they would like to hear'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

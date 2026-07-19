@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "section": "writing",
+  "id": "writing/life-expectancy-university-subject-choice",
+  "title": "Practice Test — Life Expectancy & University Subject Choice",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:21.295Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The table below shows life expectancy at birth in four regions of the world in 1970 and 2020, and the change over the period.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "table",
+        "title": "Life expectancy at birth (years), 1970 and 2020",
+        "columns": [
+          "Region",
+          "1970",
+          "2020",
+          "Change (years)"
+        ],
+        "rows": [
+          [
+            "Western Europe",
+            "71.4",
+            "82.1",
+            "+10.7"
+          ],
+          [
+            "North America",
+            "70.9",
+            "78.9",
+            "+8.0"
+          ],
+          [
+            "East Asia",
+            "59.3",
+            "78.5",
+            "+19.2"
+          ],
+          [
+            "Sub-Saharan Africa",
+            "44.8",
+            "61.6",
+            "+16.8"
+          ]
+        ]
+      },
+      "guidance": "Report the universal rise, contrast the largest gains (East Asia, Sub-Saharan Africa) with the smaller gains in already high-ranking regions, and note that East Asia nearly closed the gap with North America while Sub-Saharan Africa remained well behind despite rapid improvement."
+    },
+    {
+      "task": 2,
+      "prompt": "Some people believe that university students should study whatever they like, while others think they should only study subjects that will be useful for future employment.\n\nTo what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Take a clear position, weigh the value of intellectual freedom and personal fulfilment against graduate employability and economic need, and address the strongest counterargument to your view."
+    }
+  ]
+}

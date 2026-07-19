@@ -1,0 +1,1248 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/astronomy-space",
+  "title": "Practice Test — Astronomy & Space",
+  "targetBand": "9",
+  "createdAt": "2026-07-05T23:20:27.410Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A caller books an evening stargazing session by phone and enquires about observatory membership",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Booking officer",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Caller",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good evening, Greenhill Observatory and Planetarium, Fiona speaking. What can I do for you this evening?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 8208
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Hi there. I'd like to book tickets for one of your evening stargazing sessions, and while I've got you I was also wondering about becoming a member — I seem to be coming along every other month at this point, so it might make sense.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 12504
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Absolutely, I can sort out both of those for you. Let me take your details first, if I may. Could I have your surname, please?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 10512
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Sure, it's Brennan. That's B-R-E-N-N-A-N. People quite often drop one of the letters and write it as Brenan with a single N, but there really are two — a double N right in the middle.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 12120
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Two Ns, understood — Brennan, I've got it. And which of our sessions were you particularly interested in this time?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 8520
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Well, I had a look at the general dome show, but I think I'd actually prefer the guided telescope session, the one where you get to look through the big instrument yourselves rather than just watching a projection.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 10536
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "An excellent choice — that's the one the real enthusiasts always come back for. Now, we run those on Fridays and on Saturdays. Which sort of date were you thinking of?",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 13032
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "Could we do Saturday the 22 — the 22nd of November? It's meant to be a birthday treat, so a weekend really works best for us.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 8808
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "The 22nd of November — let me just check the diary. Yes, there's availability that night. There are actually two sittings, one at half past seven and a later one at nine o'clock. Which would you prefer?",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 15960
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "Oh, the earlier one, please — half past seven suits us much better with the youngsters along.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 5592
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "The 7:30 sitting it is, lovely. And how many will there be in your party altogether?",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 6792
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "There'll be six of us in total — four adults and two teenagers, if that matters for the pricing.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 5712
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Six in the party, noted. It does matter, as it happens. The telescope session is normally fourteen pounds a head, but for any group of six or more it drops to eleven pounds each, so you'll qualify for that group rate automatically.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 16992
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Eleven pounds each — that's a nice little saving. Is there anything in particular we ought to bring along on the night?",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 7488
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "The viewing gallery is completely unheated and it will be November, so the main thing is to wrap up really warmly. Beyond that, I'd strongly suggest a torch to find your footing, but it absolutely must be a red one — ordinary white light ruins everybody's night vision, so a red torch is genuinely the thing to bring.",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 21192
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "A red torch — right, I'll make quite sure of that. And where do we actually go when we first arrive?",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 6792
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "Now, don't head for the main entrance, because that'll be locked up by that time of the evening. Instead, come round to the north gate, where one of our guides will be waiting to walk you up to the dome. It is signposted, but just remember the north gate is the one you want.",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 18120
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "The north gate — understood. Now, coming back to that membership question — what does it actually give me?",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 7152
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Members get quite a range of perks, but the one people consistently value most is free parking on every single visit, which would otherwise set you back five pounds a time. On top of that there's priority booking for the popular events and a rather good quarterly magazine.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 17088
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "The parking alone would pay for itself, the rate I visit. And is there any reduction on the membership fee itself, do you know?",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 8400
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "There is, yes — we offer a concession for students, who pay exactly half the standard annual rate. So if any of your party happen to be studying, just bring along an enrolment card and we'll apply it for you on the night.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 15048
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "Brilliant — that's all incredibly helpful. I think that really is everything. Thank you so much for your time.",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 8280
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "It's my pleasure entirely, Mr Brennan. So you're booked in for the 7:30 telescope session on the 22nd. Clear skies, and we'll see you then. Goodbye now.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 13128
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the booking form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Greenhill Observatory — Booking Form",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Caller's surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Brennan"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "He spells it B-R-E-N-N-A-N, stressing the double N against the misspelling 'Brenan'."
+            },
+            {
+              "number": 2,
+              "prompt": "Session chosen: the guided ______ session",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "telescope"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "He picks the guided telescope session over the general dome show."
+            },
+            {
+              "number": 3,
+              "prompt": "Date of session: ______ November",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "22"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "He books Saturday the 22nd of November."
+            },
+            {
+              "number": 4,
+              "prompt": "Time of sitting: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "7:30",
+                "7.30"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "He chooses the earlier 7:30 sitting rather than the nine o'clock one."
+            },
+            {
+              "number": 5,
+              "prompt": "Number in party: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "six",
+                "6"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "There are six people in total in the party."
+            },
+            {
+              "number": 6,
+              "prompt": "Group rate: £______ per person",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "eleven",
+                "11"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "A group of six or more pays eleven pounds each, not the standard fourteen."
+            },
+            {
+              "number": 7,
+              "prompt": "Essential item to bring: a ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "red torch"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "A red torch is required; white light would ruin everyone's night vision."
+            },
+            {
+              "number": 8,
+              "prompt": "On arrival, go to the ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "north gate"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "The main entrance is locked, so visitors use the north gate."
+            },
+            {
+              "number": 9,
+              "prompt": "Most valued membership benefit: ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "free parking",
+                "parking"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "The perk members value most is free parking on every visit."
+            },
+            {
+              "number": 10,
+              "prompt": "Fee concession available for ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "students"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s021"
+              ],
+              "explanation": "Students pay half the standard membership rate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A host gives an introductory talk to visitors at an observatory open day",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Open day host",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "G'day everyone, and a very warm welcome to the annual open day here at Kestrel Hill Observatory. My name's Ben, and I'll run you through everything that's on before I let you scatter across the site.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 11088
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "A lot of visitors quietly assume that an observatory like this one must exist mainly to hunt for new planets and comets. The romantic image is very understandable, but the honest answer is that our primary job here has always been training the next generation of astronomers — this is first and foremost a teaching observatory attached to the university, and the cutting-edge research actually happens almost as a by-product of that.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 21744
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "We've got an extraordinary range of instruments for you to try tonight, and I know the question on everyone's lips is which one to queue for first. Now, our pride and joy is undoubtedly the great refractor, a beautiful old brass telescope well over a century old. But if you want my honest recommendation for this evening specifically, it has to be the new solar telescope — because for once we've got gloriously clear daytime skies, and watching the surface of the Sun boiling away in real time is something most people simply never forget.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 28224
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "One firm rule before we go any further, and I really can't stress this one enough. Please switch your phones to night mode, or better still, put them away in a pocket entirely. It isn't about the noise at all — it's that the harsh white glow of a screen destroys the dark-adaptation of everyone standing around you, and it takes the human eye a good twenty minutes to recover that. So screens off in the viewing domes, please, all evening.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 24048
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "Now, we've laid on some brand-new activities this year that I'd really encourage you to seek out. For the very first time we're running a meteorite-handling table, where you can actually pick up a lump of iron that fell to Earth from space — the children, predictably, absolutely adore it. And we've also introduced an astrophotography workshop, where our staff will help you capture a crisp image of the Moon on your very own camera or phone.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 22776
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Just so you're not left hunting around for things that aren't actually here tonight: people very often ask about the café — I'm afraid it isn't open this evening, though there is a food van parked in the car park if you get peckish. And the gift shop, sadly, closed down for good last year, so any souvenir shopping will have to be done online, I'm afraid.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 18288
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "Right, let me take you through the various viewing stations dotted around the site, so you know exactly how each one works before you wander off. The great refractor, housed in the main dome, is our real star turn, but it's delicate and enormously popular, so it's strictly by timed ticket only — do grab yourself a slot from the front desk as you go in, or you'll miss out.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 19488
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "The solar telescope, set up out on the south lawn, is the complete opposite in that respect — it's completely open, so come and go exactly as you please, all afternoon long while the Sun is still up. There's no booking and no queue whatsoever, so just wander over whenever the fancy takes you.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 16224
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "The big radio dish behind the line of trees is genuinely part of live research being conducted tonight, so I'm afraid that one is entirely off-limits to the public — you're very welcome to photograph it from the path, but you absolutely can't go inside the compound.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 13512
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "The rooftop viewing platform, up the spiral staircase, gives you far and away the widest view of the whole sky, but unfortunately the safety handrail is being replaced this very week, so it's closed for repairs, I'm sorry to say. It should reopen to visitors sometime next month, all being well.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 16296
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "And finally the children's discovery dome, over near the main entrance, has just been completely rebuilt and enlarged over the summer — it's very nearly twice the size it used to be now, with a brilliant new projector inside. So if you've got youngsters with you tonight, that freshly expanded space is honestly the best place to start your visit.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 18000
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "Well, that's the lot from me. It can get properly cold once the Sun finally goes down, so do keep a jacket handy, and our volunteers in the bright yellow caps are dotted everywhere for any questions at all. Enjoy the stars, everyone!",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 13800
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The main purpose of the observatory is to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "search for new planets and comets."
+                },
+                {
+                  "key": "B",
+                  "text": "train future astronomers."
+                },
+                {
+                  "key": "C",
+                  "text": "test newly built telescopes."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "It is first and foremost a teaching observatory; planet-hunting is only the romantic assumption the host corrects."
+            },
+            {
+              "number": 12,
+              "prompt": "For this evening, the host particularly recommends",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the great refractor."
+                },
+                {
+                  "key": "B",
+                  "text": "the solar telescope."
+                },
+                {
+                  "key": "C",
+                  "text": "the radio dish."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s003"
+              ],
+              "explanation": "Although the refractor is the pride and joy, he recommends the solar telescope because of the clear daytime skies."
+            },
+            {
+              "number": 13,
+              "prompt": "Visitors are asked to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "keep their voices down."
+                },
+                {
+                  "key": "B",
+                  "text": "keep screens off in the domes."
+                },
+                {
+                  "key": "C",
+                  "text": "leave their bags at the desk."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "Screens must be off because the glow ruins night vision; he stresses it is not about noise."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO new activities are available this year?",
+          "options": [
+            {
+              "key": "A",
+              "text": "a meteorite-handling table"
+            },
+            {
+              "key": "B",
+              "text": "a café"
+            },
+            {
+              "key": "C",
+              "text": "an astrophotography workshop"
+            },
+            {
+              "key": "D",
+              "text": "a gift shop"
+            },
+            {
+              "key": "E",
+              "text": "a planetarium film"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s005",
+            "p2_s006"
+          ],
+          "explanation": "The two new activities are the meteorite-handling table and the astrophotography workshop; the café is shut tonight and the gift shop has closed for good."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the host say about each viewing station? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "access by timed ticket only"
+            },
+            {
+              "key": "B",
+              "text": "open all afternoon, no booking"
+            },
+            {
+              "key": "C",
+              "text": "off-limits to the public"
+            },
+            {
+              "key": "D",
+              "text": "closed for repairs"
+            },
+            {
+              "key": "E",
+              "text": "recently rebuilt and enlarged"
+            },
+            {
+              "key": "F",
+              "text": "reserved for university staff"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the great refractor",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "It is strictly by timed ticket only, booked at the front desk."
+            },
+            {
+              "number": 17,
+              "prompt": "the solar telescope",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "It is completely open all afternoon with no booking or queue."
+            },
+            {
+              "number": 18,
+              "prompt": "the radio dish",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "It is off-limits to the public because of live research, though it can be photographed from the path."
+            },
+            {
+              "number": 19,
+              "prompt": "the rooftop platform",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "It is closed for repairs while the handrail is replaced."
+            },
+            {
+              "number": 20,
+              "prompt": "the children's discovery dome",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "It has just been rebuilt and enlarged to nearly twice its former size."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students discuss an exoplanet-detection coursework project",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-RyanNeural"
+        },
+        {
+          "id": "B",
+          "role": "Molly",
+          "voice": "en-NZ-MollyNeural"
+        },
+        {
+          "id": "C",
+          "role": "Sam",
+          "voice": "en-GB-ThomasNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Come in, Molly, Sam — take a seat. Let's get this exoplanet coursework properly into shape. So, where exactly have you landed on the detection method?",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 11352
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We went back and forth on this quite a bit, actually. The direct-imaging approach sounded wonderfully glamorous — literally photographing a planet next to its star — but it's completely hopeless with the modest kit we've got access to. So in the end we've settled firmly on the transit method, watching for the tiny dip in a star's brightness whenever a planet crosses in front of it.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 24480
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "A very wise call — transits are by a long way the most achievable route for undergraduates. And where exactly is your light-curve data going to come from? You're surely not proposing to do the observing yourselves from the roof?",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 13992
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "No, no. We did think seriously about booking time on the campus telescope, but honestly the weather here is far too unreliable to count on. So instead we'll download the archived data from the Kepler space telescope, which is completely free and absolutely enormous.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 16920
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "Sensible indeed. The Kepler archive is an absolute goldmine, though I warn you now it will thoroughly test your patience with its sheer size. And what do the two of you see as the single biggest hurdle ahead of you?",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 13392
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "For me, without a doubt, it's the false positives. All sorts of things can dim a star apart from a planet — a faint companion star, big star-spots, even instrument glitches — and telling a genuine planet apart from all those look-alikes is really, really hard to do reliably.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 19296
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "That's the very crux of the whole field, honestly. So here's my advice to you: don't ever try to just eyeball it. Learn to fold the data on the suspected orbital period and then check carefully that the dip repeats absolutely identically each time round — a genuine planet is metronomically regular. Master that folding technique and fully half of your false positives will simply vanish on their own.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 23808
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "That makes a lot of sense — so if it doesn't repeat cleanly each time, we just bin it and move on.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 6144
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Precisely that. Right, let's divvy up the actual workload now and agree exactly where each separate piece currently stands. Let's start with the literature review, shall we?",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 11952
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "B",
+          "text": "Oh, that one's done, thankfully — we finished all the background reading over the break, so we can happily tick it straight off the list.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 8832
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Excellent, that's one less thing hanging over you. And what about writing the actual code to detect the dips in the light curves?",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 8256
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "I'll take that one on — I'm easily the more confident programmer of the two of us, so the detection script is very much mine to write.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 7824
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "Good, that plays to your strengths. And who's producing the final, presentable light-curve graphs for the report?",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 7800
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "B",
+          "text": "That'll be me, I think — I'm rather better with the plotting software than Sam is, so he does all the code and I handle the visuals side of things.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 10176
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "A neat and sensible split. Now, the ethics form — oh, wait, you won't actually need one of those, since there are no human subjects involved. But you will still need to register your data use, and crucially that request has to come across my desk for sign-off before you download a single thing, so do hold off until I've formally approved it.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 20808
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "C",
+          "text": "Understood completely — so we won't so much as touch the Kepler archive until you've signed off the data request for us.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 7008
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "Exactly right. Then there's the section explaining the underlying physics of the transits themselves. How is that particular part looking at the moment?",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 10104
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "B",
+          "text": "Honestly? Pretty shaky. Neither of us properly understands limb-darkening yet, if I'm being truthful, so that whole part needs a great deal more reading before either of us could sensibly write it up.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 14616
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "A",
+          "text": "Fair enough, and thank you for being honest about it — flag it clearly for now and come along to my office hours next week. And what about the presentation slides for the end?",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 10488
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "C",
+          "text": "We agreed to leave those right until the very end, once all the actual results are safely in — there's simply no point polishing slides that we'll only end up having to redo from scratch.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 10368
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "A",
+          "text": "Very disciplined thinking indeed. Right, put all of that into a proper project plan and send it over to me by Monday morning, and then you two are well and truly away.",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 10704
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "B",
+          "text": "Will do, absolutely. Thank you — this has genuinely been really clarifying for both of us.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 7824
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The students have chosen to detect exoplanets using",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "direct imaging."
+                },
+                {
+                  "key": "B",
+                  "text": "the transit method."
+                },
+                {
+                  "key": "C",
+                  "text": "radial velocity."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "Direct imaging is rejected as hopeless with their kit, so they settle on the transit method."
+            },
+            {
+              "number": 22,
+              "prompt": "Their light-curve data will come from",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the campus telescope."
+                },
+                {
+                  "key": "B",
+                  "text": "the Kepler space telescope archive."
+                },
+                {
+                  "key": "C",
+                  "text": "their own rooftop observations."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "The campus telescope is ruled out by unreliable weather, so they use the free Kepler archive."
+            },
+            {
+              "number": 23,
+              "prompt": "Molly thinks the greatest difficulty will be",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "distinguishing false positives."
+                },
+                {
+                  "key": "B",
+                  "text": "downloading the data."
+                },
+                {
+                  "key": "C",
+                  "text": "writing the final report."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "She names false positives — telling genuine planets from look-alikes — as the biggest hurdle."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor advises them to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "photograph each candidate planet."
+                },
+                {
+                  "key": "B",
+                  "text": "fold the data to check the dip repeats."
+                },
+                {
+                  "key": "C",
+                  "text": "observe as many stars as possible."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "He advises folding the data on the suspected period to confirm the dip repeats identically."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What is the current status of each task? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "already completed"
+            },
+            {
+              "key": "B",
+              "text": "Sam is responsible"
+            },
+            {
+              "key": "C",
+              "text": "Molly is responsible"
+            },
+            {
+              "key": "D",
+              "text": "waiting for the tutor's approval"
+            },
+            {
+              "key": "E",
+              "text": "needs more reading"
+            },
+            {
+              "key": "F",
+              "text": "left until the end"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the literature review",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "The background reading was finished over the break, so it is already completed."
+            },
+            {
+              "number": 26,
+              "prompt": "the detection code",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "Sam, the more confident programmer, will write the detection script."
+            },
+            {
+              "number": 27,
+              "prompt": "the light-curve graphs",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "Molly is better with the plotting software, so the graphs are hers."
+            },
+            {
+              "number": 28,
+              "prompt": "the data request",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "Nothing can be downloaded until the tutor signs off the data request."
+            },
+            {
+              "number": 29,
+              "prompt": "the physics section",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "Neither student understands limb-darkening yet, so it needs more reading."
+            },
+            {
+              "number": 30,
+              "prompt": "the presentation slides",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s020"
+              ],
+              "explanation": "The slides are deliberately left until the end, once the results are in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the life cycle of stars",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-GB-SoniaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Today we're going to trace the entire life story of a star, from its quiet birth in a cloud of gas right through to its often spectacular death. It is a tale played out over many billions of years, and yet the essential physics that drives the whole thing can be captured, more or less, in a single afternoon.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 17568
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Every star begins in the very same humble way, deep inside a vast, cold cloud of gas and dust that astronomers call a nebula. Where that cloud happens to be at its densest, gravity slowly begins to draw the material together, and a small knot within it starts to contract and, in doing so, to heat up.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 18600
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "As this clump steadily collapses in on itself, its core grows hotter and hotter still, until at last a critical threshold is crossed. When the central temperature finally reaches roughly ten million degrees, hydrogen atoms begin to fuse together into helium, and the star, in effect, switches itself on. That very process, the fusing of light elements into heavier ones, is called nuclear fusion, and it is the furnace that powers every single star you can see in the night sky.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 28776
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "For the overwhelming majority of its existence, a star simply burns hydrogen steadily away in its core, holding itself in a beautifully delicate balance: the outward push of radiation exactly offsetting the relentless inward pull of gravity. We call this long, stable phase the main sequence, and our own Sun, reassuringly, is only about halfway through its own main-sequence life of some ten billion years.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 24048
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "But of course the fuel cannot possibly last forever. When the hydrogen right in the core finally starts to run low, that fine balance tips decisively. The core itself contracts, while paradoxically the outer layers swell up enormously and cool, and the whole star balloons outward into what we call a red giant — large enough, in the Sun's own case, one distant day to swallow the innermost planets whole.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 23520
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "Now, what happens next depends entirely, and I do mean entirely, on one single thing — the star's mass. This is far and away the most important factor deciding a given star's ultimate fate, and it neatly splits the rest of our story into two very different possible endings.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 16920
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "For a fairly modest star like our own Sun, the ending is relatively gentle. It gently puffs off its outer layers into a beautiful, glowing shell — rather misleadingly named a planetary nebula, even though it has absolutely nothing to do with planets — and the exposed, bare core is simply left behind. That dense, slowly cooling ember is called a white dwarf, and it will just quietly fade away over countless further billions of years.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 26280
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "For a truly massive star, though, the grand finale is anything but gentle. It fuses ever heavier and heavier elements in a whole series of nested shells, until it finally builds up a core made of iron — and here it meets an absolute wall, because fusing iron consumes energy rather than releasing any. With its furnace so suddenly failing, the core collapses catastrophically in well under a single second, and the star detonates as a supernova, briefly outshining an entire galaxy of billions of ordinary stars.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 30264
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "And that single, violent explosion is astonishingly important for us here. The heavy elements forged in that blast — the carbon in your cells, the calcium in your bones, the iron in your blood — are all flung far across space to seed the next generation of stars. In a very real and literal sense, then, we are quite genuinely made of stardust.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 20928
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "And what becomes of the crushed core left behind after the supernova? Well, once again, mass alone decides. If the remnant is only moderately heavy, it is squeezed into an object so impossibly dense that a single teaspoon of it would weigh millions of tonnes — this is a neutron star, spinning furiously on its axis and very often flashing at us like a distant lighthouse.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 22008
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "But if the remaining core is heavier still, then nothing known to physics can possibly halt its collapse. Gravity simply wins completely and utterly, and the matter is crushed right down to a single point of essentially infinite density, from which not even light itself can ever escape. This, of course, is a black hole — surely the strangest single object in the entire universe.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 22944
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "So the life of any star is ultimately a long, drawn-out war between two great adversaries — gravity forever pulling inward and pressure forever pushing outward — and its whole biography, whether it ends as a dwarf, a giant, or a black hole, is written entirely by which of the two eventually wins. Next week we'll look at how we actually measure the vast distances to all these objects.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 21840
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "The Life Cycle of Stars — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "A star begins inside a cloud of gas and dust called a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "nebula"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "The birthplace cloud is called a nebula."
+            },
+            {
+              "number": 32,
+              "prompt": "Fusion begins when the core reaches about ______ million degrees.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "ten",
+                "10"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The stated ignition temperature is roughly ten million degrees."
+            },
+            {
+              "number": 33,
+              "prompt": "The process that powers a star is called nuclear ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "fusion"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The fusing of light elements into heavier ones is nuclear fusion."
+            },
+            {
+              "number": 34,
+              "prompt": "The long, stable phase of burning hydrogen is the ______ sequence.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "main"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "This stable hydrogen-burning phase is the main sequence."
+            },
+            {
+              "number": 35,
+              "prompt": "When core hydrogen runs low, the star swells into a red ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "giant"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "The star balloons into a red giant."
+            },
+            {
+              "number": 36,
+              "prompt": "A star's ______ is the most important factor deciding its fate.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "mass"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "Mass is named as the single most important factor."
+            },
+            {
+              "number": 37,
+              "prompt": "The dense, cooling remnant of a Sun-like star is a white ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "dwarf"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "The left-behind ember of a modest star is a white dwarf."
+            },
+            {
+              "number": 38,
+              "prompt": "A massive star ends by exploding as a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "supernova"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "The collapsing massive star detonates as a supernova."
+            },
+            {
+              "number": 39,
+              "prompt": "A moderately heavy remnant becomes a ______ star.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "neutron"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "A moderately heavy core is squeezed into a neutron star."
+            },
+            {
+              "number": 40,
+              "prompt": "The heaviest cores collapse into a ______ hole.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "black"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "The heaviest remnant becomes a black hole from which no light escapes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

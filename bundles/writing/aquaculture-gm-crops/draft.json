@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Aquaculture & GM Crops",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "writing",
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The line chart below shows global seafood supply from wild catch and from fish farming (aquaculture), in million tonnes, between 1990 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "chart_description",
+        "title": "Global seafood supply by source (million tonnes), 1990–2022",
+        "description": "A line chart with two series plotted at eight-year intervals (1990, 1998, 2006, 2014 and 2022), measured in million tonnes. Series 1, 'Wild catch', remains broadly flat throughout: 86 million tonnes in 1990, edging up to 88 in 1998 and peaking at 92 in 2006, then slipping to 90 in 2014 and 89 in 2022 — an overall change of just 3 million tonnes across the whole period. Series 2, 'Fish farming (aquaculture)', climbs steeply and almost continuously: from only 13 million tonnes in 1990 (roughly one-seventh of the wild catch) to 31 in 1998, 52 in 2006 and 79 in 2014, before overtaking wild catch in around 2019 and reaching 94 million tonnes in 2022 — a more than sevenfold increase. By the end of the period, farming supplies slightly more seafood than wild catch (94 vs 89 million tonnes), and combined supply has risen from 99 million tonnes in 1990 to 183 in 2022, with virtually all of that growth coming from aquaculture."
+      },
+      "guidance": "Contrast the near-static wild catch with aquaculture's sevenfold surge, cite the crossover around 2019, and note that almost all growth in total supply came from farming."
+    },
+    {
+      "task": 2,
+      "prompt": "Genetically modified crops are essential for feeding the world's growing population.\n\nTo what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Take a clear position, weigh GM crops' yield and resilience benefits against alternatives (reducing food waste, better distribution, conventional breeding) and concerns about ecology and corporate control, and address the strongest counterargument."
+    }
+  ]
+}

@@ -1,0 +1,768 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Tardigrades, QWERTY & Rewilding",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Tardigrades: the toughest animals on Earth",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Among the most extraordinary animals on Earth is one that hardly anyone has ever seen with the naked eye. Tardigrades, popularly known as water bears or moss piglets, are microscopic invertebrates rarely more than a millimetre long, with plump, segmented bodies and four pairs of stubby legs tipped with tiny claws. Under a microscope they lumber along in a slow, ambling, bear-like gait that inspired their affectionate nickname. They were first described in 1773 by the German pastor Johann Goeze, who called them kleiner Wasserbär, or little water bear, and they have since been found on every continent, from windswept Himalayan ridges to the floor of the deep sea. Yet it is not their charm but their sheer toughness that has made them famous, for tardigrades can endure conditions that would swiftly kill almost every other form of life."
+        },
+        {
+          "id": "B",
+          "text": "The body plan of a tardigrade is deceptively simple. A blunt head is followed by four segments, each bearing a pair of legs, and the whole animal is wrapped in a flexible cuticle that it periodically moults as it grows. Most species feed by piercing plant cells, algae or smaller animals with a pair of sharp, needle-like structures called stylets, then sucking out the contents. Despite their minute dimensions, tardigrades possess a complete nervous system, a muscular tube for a gut, and a brain large enough to coordinate their deliberate movements. Zoologists have catalogued well over a thousand species, divided broadly into those that live in the sea, those that inhabit fresh water, and the terrestrial forms that make their home in the thin film of moisture clinging to mosses and lichens. It is the last group that most people, peering at a scrap of damp moss, are likely to encounter."
+        },
+        {
+          "id": "C",
+          "text": "What truly sets tardigrades apart is a survival trick known as cryptobiosis, in which the animal effectively suspends its own life. When its surroundings dry out, a tardigrade draws in its legs, expels most of the water from its body and contracts into a shrivelled, barrel-shaped form called a tun. In this state its metabolism sinks to a fraction of one per cent of the normal rate, so low that it can be genuinely difficult to tell whether the creature is alive at all. It may remain in the tun form for years, apparently lifeless, simply waiting. Then, if a drop of water arrives, the transformation reverses: within hours the animal swells, unfolds its legs and walks away as though nothing whatever had happened to it in the interval."
+        },
+        {
+          "id": "D",
+          "text": "The tun is the key to the tardigrade's legendary resilience. In laboratory experiments, and even in orbit, dried tardigrades have withstood assaults that no active animal could hope to survive. They have been chilled to within a fraction of a degree of absolute zero and heated well above the boiling point of water; they have endured pressures many times greater than those crushing the deepest ocean trench. In 2007 the European Space Agency carried tardigrades into low Earth orbit and exposed them directly to the vacuum and radiation of open space. A proportion of them survived, revived once they were returned to the laboratory, and some of these went on to lay eggs and reproduce normally. Doses of radiation hundreds of times higher than a human being could tolerate leave a fraction of these animals alive."
+        },
+        {
+          "id": "E",
+          "text": "Exactly how tardigrades achieve such feats has become a lively field of research. As they dry, many species manufacture protective compounds that take the place of lost water and hold their cellular machinery steady, effectively encasing delicate structures in a glass-like matrix until moisture eventually returns. Others rely on a unique protein, nicknamed Dsup, short for damage suppressor, which appears to wrap around their genetic material and shield it from the breaks caused by radiation. Strikingly, rather than possessing unusually powerful repair mechanisms, tardigrades seem to specialise in prevention, warding off damage before it can occur at all. Researchers hope that borrowing such molecules might one day help stabilise vaccines without refrigeration, protect crops against drought, or safeguard human cells from the radiation astronauts would meet on long voyages through space."
+        },
+        {
+          "id": "F",
+          "text": "For all their toughness, tardigrades are not indestructible, and a persistent popular myth wildly exaggerates their powers. They endure these extremes only in the dried, dormant tun state; an active, hydrated tardigrade going about its ordinary business is about as vulnerable as any other small animal, and local populations can be wiped out by mundane threats such as habitat loss. Nor do they truly flourish in harsh places so much as merely persist there, springing back to activity only when gentler conditions return. This distinction matters, because it reframes what these animals actually have to teach us. Their genius is not endurance in the everyday sense but the ability to pause life itself, and then, whenever the water comes back, to resume it entirely unharmed."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+          "layout": "notes",
+          "title": "Tardigrades — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Also called water bears or ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "moss piglets"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'popularly known as water bears or moss piglets'."
+            },
+            {
+              "number": 2,
+              "prompt": "First scientifically described in the year ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "1773"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'They were first described in 1773 by the German pastor Johann Goeze.'"
+            },
+            {
+              "number": 3,
+              "prompt": "They feed using sharp, needle-like structures called ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "stylets"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'a pair of sharp, needle-like structures called stylets'."
+            },
+            {
+              "number": 4,
+              "prompt": "When it dries out, a tardigrade contracts into a barrel-shaped form called a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "tun"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'contracts into a shrivelled, barrel-shaped form called a tun'."
+            },
+            {
+              "number": 5,
+              "prompt": "The suspension of life in this way is known as ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cryptobiosis"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'a survival trick known as cryptobiosis, in which the animal effectively suspends its own life'."
+            },
+            {
+              "number": 6,
+              "prompt": "A protein nicknamed ______ helps to shield their genetic material from radiation",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Dsup"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'a unique protein, nicknamed Dsup, short for damage suppressor'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Tardigrades can usually be watched moving about without any magnification.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A says they are microscopic, hardly ever seen with the naked eye, and observed 'under a microscope'."
+            },
+            {
+              "number": 8,
+              "prompt": "Every known species of tardigrade lives on land.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B divides them into marine, freshwater and terrestrial forms, so not all are land-dwelling."
+            },
+            {
+              "number": 9,
+              "prompt": "A tardigrade in the tun state has a drastically slowed metabolism.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: its metabolism 'sinks to a fraction of one per cent of the normal rate' — a paraphrase of drastic slowing."
+            },
+            {
+              "number": 10,
+              "prompt": "Some tardigrades were able to breed after being exposed to the conditions of open space.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: survivors revived and 'some of these went on to lay eggs and reproduce normally'."
+            },
+            {
+              "number": 11,
+              "prompt": "Tardigrades survive radiation mainly because they repair genetic damage better than other animals.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E states that rather than superior repair, they 'specialise in prevention', warding off damage before it occurs."
+            },
+            {
+              "number": 12,
+              "prompt": "Tardigrade proteins have been shown to make vaccines more effective.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E only says researchers hope such molecules might one day help stabilise vaccines without refrigeration; no claim about effectiveness is made."
+            },
+            {
+              "number": 13,
+              "prompt": "An active, water-filled tardigrade is roughly as fragile as other small creatures.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: a hydrated tardigrade is 'about as vulnerable as any other small animal'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "QWERTY: how a typewriter layout outlived the typewriter",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Look down at almost any keyboard — a laptop, a cash machine, the glass screen of a smartphone — and the top row of letters begins with the same six characters: Q, W, E, R, T and Y. The arrangement is so familiar that most people never pause to question it, yet it is neither alphabetical nor, by most measures, particularly efficient. The letters we reach for most often are scattered awkwardly across the board, and a typist's stronger hand is generally given rather less to do than the weaker one. The QWERTY layout was designed for a machine that has all but vanished from daily life, the mechanical typewriter, and its stubborn survival into the digital age has become a favourite case study for economists and historians alike, a small mystery hiding in plain sight beneath our fingertips."
+        },
+        {
+          "id": "B",
+          "text": "The layout was the work of Christopher Latham Sholes, an American newspaper editor and printer who, together with several collaborators, patented an early commercial typewriter in the late 1860s. His first machines arranged the keys alphabetically, a sensible-looking choice that soon caused trouble. In those early typewriters each key was connected to a slender metal bar, called a typebar, which swung up to strike the paper through an inked ribbon. When two neighbouring bars were struck in quick succession, they had an unfortunate tendency to collide and jam midway, forcing the frustrated typist to stop and prise them apart by hand before carrying on. For a device meant to make writing faster, this was an embarrassing and recurrent flaw."
+        },
+        {
+          "id": "C",
+          "text": "The standard explanation is that Sholes rearranged the keyboard specifically to reduce these jams. By studying which letter pairs occurred most frequently in written English, he is said to have deliberately separated common combinations so that their typebars sat far apart on the machine and were therefore less likely to clash. The result was a layout tuned not to the comfort of the fingers but to the mechanics of the apparatus. This tidy account is endlessly repeated, yet some scholars insist it is at best incomplete. They point out that the final arrangement may also have reflected the needs of the earliest heavy users, the telegraph operators, who reportedly found certain alphabetical groupings confusing when rapidly transcribing incoming Morse code."
+        },
+        {
+          "id": "D",
+          "text": "Whatever its precise origins, the layout's long-term fortunes were sealed not by engineering but by commerce. In 1873 Sholes sold the manufacturing rights to Remington, a company already established in the manufacture of firearms and sewing machines, which refined the design and marketed it with considerable energy. As Remington's typewriters spread through the offices of the world, so too did the QWERTY keyboard, and a growing industry of typing schools trained clerks and secretaries on that exact arrangement. A firm that had invested in QWERTY machines naturally wanted typists who already knew the layout; typists, for their part, learned the layout that employers demanded. Each reinforced the other, and within a single generation QWERTY had become the unquestioned standard across the English-speaking world."
+        },
+        {
+          "id": "E",
+          "text": "Not everyone was convinced that the fastest possible layout had been stumbled upon. In 1936 an American professor, August Dvorak, patented a rival arrangement built on explicitly ergonomic principles, placing the most common letters on the central home row directly beneath the resting fingers and carefully balancing the workload between the two hands. Dvorak and his supporters claimed that his design permitted faster, less tiring typing with markedly fewer errors. Later independent studies, however, were considerably more sceptical, suggesting that any real advantage was modest at best and extremely hard to disentangle from the effects of fresh training and the enthusiasm of volunteers. Yet even if Dvorak's layout was only slightly better, an obvious question lingered: why did the world not simply switch over to it?"
+        },
+        {
+          "id": "F",
+          "text": "The answer, many economists argue, lies in a phenomenon they call path dependence. Once a technology has become widely established, the collective cost of abandoning it can easily outweigh the benefit of adopting a superior alternative. Millions of people had already learned QWERTY; keyboards, teaching manuals, habits and expectations were all built around it. For any single individual, mastering a new layout meant weeks of slower, more painful work for very little personal reward, since the rest of the world would carry on typing in the old way regardless. QWERTY, on this reading, survives not because it is the finest design imaginable but because it arrived first and captured the market before any rival could establish a foothold of comparable size."
+        },
+        {
+          "id": "G",
+          "text": "That interpretation is itself far from settled. Sceptical economists counter that if a markedly better layout had genuinely existed, ordinary competitive pressure would eventually have rewarded the firms and typists bold enough to adopt it, and they question whether Dvorak's supposed gains were ever real to begin with. The debate has comfortably outlived the typewriter that started it. When touchscreens arrived, designers might have begun afresh with any arrangement they pleased, freed at last from swinging metal bars, yet almost every virtual keyboard faithfully reproduced QWERTY, right down to the placement Sholes originally chose to stop typebars from jamming. A layout shaped by the constraints of a nineteenth-century machine now sits, quite invisibly, behind the most modern devices we own."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for each of paragraphs B–F from the list of headings below. Write the correct number, i–viii.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A rival design built for comfort"
+            },
+            {
+              "key": "ii",
+              "text": "The mechanical fault that shaped the keys"
+            },
+            {
+              "key": "iii",
+              "text": "How business made the layout universal"
+            },
+            {
+              "key": "iv",
+              "text": "Why a better option failed to take over"
+            },
+            {
+              "key": "v",
+              "text": "Competing explanations for the original order"
+            },
+            {
+              "key": "vi",
+              "text": "An unexpected survival on modern screens"
+            },
+            {
+              "key": "vii",
+              "text": "The environmental cost of the typewriter"
+            },
+            {
+              "key": "viii",
+              "text": "The return of the alphabetical keyboard"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B describes how neighbouring typebars jammed, the mechanical fault behind the redesign."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C weighs the standard jam-reduction story against the alternative telegraph-operator explanation."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D explains how Remington's marketing and typing schools made QWERTY the universal standard."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E introduces Dvorak's ergonomic layout, designed for comfortable, balanced typing."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F uses path dependence to explain why the arguably better Dvorak layout never displaced QWERTY."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "On Sholes's very first typewriters, the keys were arranged",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "in alphabetical order."
+                },
+                {
+                  "key": "B",
+                  "text": "by how often each letter is used."
+                },
+                {
+                  "key": "C",
+                  "text": "to match the codes used by telegraph operators."
+                },
+                {
+                  "key": "D",
+                  "text": "in no particular order."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'His first machines arranged the keys alphabetically.'"
+            },
+            {
+              "number": 20,
+              "prompt": "According to the standard explanation, the QWERTY order was intended to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "make typing physically more comfortable."
+                },
+                {
+                  "key": "B",
+                  "text": "keep frequently paired typebars from colliding."
+                },
+                {
+                  "key": "C",
+                  "text": "help beginners memorise the keyboard."
+                },
+                {
+                  "key": "D",
+                  "text": "reduce the manufacturing cost of the machine."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: common combinations were separated 'so that their typebars sat far apart... and were therefore less likely to clash'."
+            },
+            {
+              "number": 21,
+              "prompt": "Before it made typewriters, Remington was a manufacturer of",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "newspapers and printed books."
+                },
+                {
+                  "key": "B",
+                  "text": "firearms and sewing machines."
+                },
+                {
+                  "key": "C",
+                  "text": "telegraph equipment."
+                },
+                {
+                  "key": "D",
+                  "text": "office furniture."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: Remington was 'already established in the manufacture of firearms and sewing machines'."
+            },
+            {
+              "number": 22,
+              "prompt": "Later independent research into Dvorak's layout suggested that its advantage was",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "large and consistently proven."
+                },
+                {
+                  "key": "B",
+                  "text": "entirely non-existent."
+                },
+                {
+                  "key": "C",
+                  "text": "small and hard to separate from other factors."
+                },
+                {
+                  "key": "D",
+                  "text": "confined to reducing typing errors."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: any advantage was 'modest at best and extremely hard to disentangle from the effects of fresh training'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: the rise of QWERTY",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "In early machines, each key was joined to a metal bar known as a ______, which struck the paper.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "typebar"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: each key 'was connected to a slender metal bar, called a typebar'."
+            },
+            {
+              "number": 24,
+              "prompt": "Sholes sold the manufacturing rights to ______ in 1873.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Remington"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'In 1873 Sholes sold the manufacturing rights to Remington.'"
+            },
+            {
+              "number": 25,
+              "prompt": "Dvorak placed the commonest letters on the central ______ row.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "home"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'placing the most common letters on the central home row'."
+            },
+            {
+              "number": 26,
+              "prompt": "Economists explain QWERTY's survival using the idea of path ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "dependence"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'a phenomenon they call path dependence'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "Rewilding: promise and peril",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Few ideas in modern conservation have captured the public imagination as swiftly as rewilding. In its boldest form, rewilding proposes that we step back from the intensive management which has defined nature protection for a century, and instead allow ecosystems to repair themselves — reinstating lost species, especially large predators and grazers, and then letting natural processes take their own unhurried course. Its advocates speak eloquently of landscapes that look after themselves, of forests, marshes and grasslands returning without the constant intervention of human hands. It is an undeniably appealing vision, and I confess that I share a good deal of its optimism. But enthusiasm has plainly run ahead of the evidence, and the concept deserves a closer, more sceptical examination than its more fervent champions usually seem willing to allow it."
+        },
+        {
+          "id": "B",
+          "text": "The scientific case for rewilding rests largely on the idea of the trophic cascade, the chain of consequences that ripples through an entire food web when a top predator is either added or removed. The most celebrated example is the return of grey wolves to Yellowstone National Park in the 1990s. According to a widely shared account, the wolves reduced and redistributed the elk that had been overgrazing young trees; willows and aspens duly recovered along the riverbanks, beavers and songbirds returned in their wake, and even the very courses of some streams were said to have shifted as a result. It is a genuinely stirring story, and it has arguably done more than any single research paper to make the word rewilding famous around the world."
+        },
+        {
+          "id": "C",
+          "text": "Yet the Yellowstone story is a great deal more contested among working ecologists than its popular retelling would suggest. A number of researchers argue that the recovery of the vegetation owed quite as much to a run of wetter years, the parallel return of grizzly bears, and changing patterns of human hunting as it did to the wolves themselves, and that the neat, linear cascade is a considerable oversimplification. This is no trivial quibble. If we cannot cleanly attribute even the most intensively studied case to the single predator at its centre, then we ought to be distinctly cautious about promising comparable transformations elsewhere. Ecosystems are not tidy machines fitted with predictable levers; they are tangled, historically contingent systems in which one and the same intervention may yield wildly different outcomes."
+        },
+        {
+          "id": "D",
+          "text": "That very unpredictability cuts to the heart of the rewilding debate. Reintroduced or newly introduced species do not always behave as their sponsors had hoped, and a landscape simply left to follow its own path may never return to any state it previously occupied. Instead it may drift into what ecologists call a novel ecosystem, a combination of species with no historical precedent whatsoever. Advocates sometimes treat any such result as a success, on the comfortable grounds that natural processes have at least been restored; critics retort that quietly abandoning specific, measurable goals makes the entire enterprise impossible to evaluate. If every conceivable outcome is to be counted as a victory, then the word conservation gradually begins to lose any usable meaning."
+        },
+        {
+          "id": "E",
+          "text": "There is, in addition, a human dimension that the more romantic accounts of rewilding tend badly to underplay. The lands proposed for such schemes are very rarely empty; they are farmed, grazed, hunted over and lived in, frequently by communities with deep and long-standing attachments to a particular way of life. A proposal that returns wolves or lynx to the hills may look like joyful liberation when viewed from a distant city office, and like a direct threat when viewed from a struggling upland farm. In several parts of Europe, rewilding has come to be resented as something imposed by faraway urban enthusiasts upon rural people who were never meaningfully consulted. Any honest defence of the practice must treat these objections as thoroughly legitimate, rather than dismissing them as mere obstacles standing in the way of progress."
+        },
+        {
+          "id": "F",
+          "text": "None of this, I should stress, amounts to a case against rewilding, and I certainly do not intend it as one. Where the practice is carried out with genuine care — with clearly stated aims, honest and continuous monitoring, and the real consent of the people who live there — it can restore an ecological richness that decades of costly, intensive management conspicuously failed to deliver, and often at a lower cost over the long term. My argument is a narrower one: that rewilding should be judged case by case, on the available evidence, rather than embraced wholesale as a universal creed. The danger lies not in the practice itself but in the ideology that sometimes gathers around it, mistaking a promising tool for a moral crusade and treating any hint of doubt as a simple failure of faith."
+        },
+        {
+          "id": "G",
+          "text": "In the end, rewilding is neither the outright salvation its most ardent supporters proclaim nor the reckless gamble its harshest critics fear. It is, more soberly, a set of techniques — powerful under the right conditions and quite unsuitable under others — whose ultimate value depends on the humility with which they are applied. Nature, when left entirely to itself, is under no obligation whatever to produce the particular outcomes that human beings happen to find beautiful or convenient. To recognise this plainly, and to resist the standing temptation to romanticise the wild, is not in any sense a betrayal of rewilding. It is, on the contrary, the essential precondition for ever doing it well."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "The writer is completely convinced by the arguments made for rewilding.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "In A the writer shares 'a good deal' of the optimism but insists enthusiasm has outrun the evidence, so full conviction is contradicted."
+            },
+            {
+              "number": 28,
+              "prompt": "The popular version of the Yellowstone wolves has helped make rewilding widely known.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the story 'has arguably done more than any single research paper to make the word rewilding famous'."
+            },
+            {
+              "number": 29,
+              "prompt": "The recovery of vegetation at Yellowstone can be credited to the wolves alone.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C attributes the recovery partly to wetter years, returning bears and changed hunting, contradicting a wolves-only account."
+            },
+            {
+              "number": 30,
+              "prompt": "The writer accepts that any result of a rewilding project should count as a success.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "In D the writer sides with critics, warning that if every outcome counts as victory, 'conservation' loses its meaning."
+            },
+            {
+              "number": 31,
+              "prompt": "Rewilding projects in Europe have boosted tourist income in rural areas.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E discusses rural resentment but says nothing about tourism or income effects."
+            },
+            {
+              "number": 32,
+              "prompt": "The objections of local communities to rewilding deserve to be taken seriously.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: an honest defence 'must treat these objections as thoroughly legitimate'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "The example of the Yellowstone wolves is used in the passage to illustrate",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the concept of a trophic cascade."
+                },
+                {
+                  "key": "B",
+                  "text": "the idea of a novel ecosystem."
+                },
+                {
+                  "key": "C",
+                  "text": "the failure of a rewilding scheme."
+                },
+                {
+                  "key": "D",
+                  "text": "the resentment of rural communities."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B presents the wolves as the celebrated example of a trophic cascade rippling through the food web."
+            },
+            {
+              "number": 34,
+              "prompt": "What does the writer mean by a 'novel ecosystem'?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "One that has returned to an earlier natural state."
+                },
+                {
+                  "key": "B",
+                  "text": "A mix of species with no historical precedent."
+                },
+                {
+                  "key": "C",
+                  "text": "An ecosystem managed intensively by people."
+                },
+                {
+                  "key": "D",
+                  "text": "A landscape containing no large predators."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D defines it as 'a combination of species with no historical precedent whatsoever'."
+            },
+            {
+              "number": 35,
+              "prompt": "What is the writer's main criticism of the way rewilding is often promoted?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It is too costly for most governments."
+                },
+                {
+                  "key": "B",
+                  "text": "It is treated as a universal creed rather than judged individually."
+                },
+                {
+                  "key": "C",
+                  "text": "It always relies on introducing foreign species."
+                },
+                {
+                  "key": "D",
+                  "text": "It ignores the role of large predators."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F argues rewilding 'should be judged case by case... rather than embraced wholesale as a universal creed'."
+            },
+            {
+              "number": 36,
+              "prompt": "Which statement best sums up the writer's overall position on rewilding?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It will secure the future of global biodiversity."
+                },
+                {
+                  "key": "B",
+                  "text": "It is a reckless gamble that should be abandoned."
+                },
+                {
+                  "key": "C",
+                  "text": "It is a useful tool whose success depends on careful, case-by-case use."
+                },
+                {
+                  "key": "D",
+                  "text": "It should never involve reintroducing predators."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G calls it a set of techniques 'powerful under the right conditions and quite unsuitable under others', valuable only if applied with humility."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "The chain of effects that spreads through a food web when a top predator changes is called a trophic ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cascade"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'the idea of the trophic cascade, the chain of consequences that ripples through an entire food web'."
+            },
+            {
+              "number": 38,
+              "prompt": "Grey wolves were returned to Yellowstone National Park in the ______.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "1990s"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'the return of grey wolves to Yellowstone National Park in the 1990s'."
+            },
+            {
+              "number": 39,
+              "prompt": "Critics say that dropping specific goals makes a rewilding project impossible to ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "evaluate"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: abandoning measurable goals 'makes the entire enterprise impossible to evaluate'."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer says the value of rewilding depends on the ______ with which it is applied.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "humility"
+              ],
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: its value 'depends on the humility with which they are applied'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

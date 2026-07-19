@@ -1,0 +1,765 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Sourdough, Compasses & the Attention Economy",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "The Microbiology of Sourdough Bread",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Bread is among the oldest of processed foods, yet the version that has attracted the most scientific curiosity in recent years is also one of the most ancient: sourdough. Unlike a modern loaf raised with a sachet of commercial baker's yeast, a sourdough loaf rises through the combined labour of a living community of microorganisms kept in a mixture of flour and water known as a starter. Bakers feed this starter each day with fresh flour, and in return it ferments the dough, lending the finished bread its open, airy texture, its long keeping quality and, above all, its characteristic sour tang. What looks like a simple grey paste is in fact a miniature ecosystem, and working out how that ecosystem functions has grown into a small but lively corner of microbiology, one that borrows tools from genetics, chemistry and ecology alike."
+        },
+        {
+          "id": "B",
+          "text": "At the heart of every starter are two kinds of microbe: wild yeasts and lactic acid bacteria. The yeasts, of which a species called Kazachstania humilis is among the most common, consume the sugars released as enzymes break down the flour, and as they do so they give off the gas carbon dioxide, the very gas that inflates the dough and makes it rise. The bacteria, belonging largely to a group of organisms long known as Lactobacillus, work differently: they produce acids rather than gas. The relationship between the two is a partnership rather than a competition. In a healthy, mature starter the bacteria typically outnumber the yeasts by around a hundred to one, and the two groups depend upon one another in ways that researchers are still patiently mapping, each supplying compounds the other can use."
+        },
+        {
+          "id": "C",
+          "text": "The acids the bacteria make are chiefly two. The first is lactic acid, which is mild and faintly reminiscent of yoghurt; the second is acetic acid, the sharp compound that also gives vinegar its familiar bite. The balance struck between these two decides much of a loaf's flavour, and experienced bakers learn to steer it deliberately. A wetter, warmer starter tends to encourage the production of lactic acid and a gentler, rounder taste, whereas a stiffer, cooler starter favours acetic acid and a noticeably sharper result. Temperature, the amount of water and the rhythm of feeding are thus the three levers by which a skilful baker tunes the flavour of a loaf long before the dough is ever slid into the heat of the oven."
+        },
+        {
+          "id": "D",
+          "text": "The sourness is far more than a matter of taste. By lowering the pH of the dough, the acids create conditions in which many spoilage moulds and unwanted bacteria cannot easily establish themselves, so a sourdough loaf stays edible for appreciably longer than an equivalent loaf leavened with baker's yeast alone. The same acidity quietly alters the bread's nutritional character. It partially breaks down the gluten and neutralises a substance called phytic acid, which in ordinary bread binds up minerals such as iron and zinc and carries them out of the body unused. A number of small studies further suggest that the starches in a well-fermented sourdough are released more slowly during digestion, producing a gentler rise in blood glucose than most industrial breads."
+        },
+        {
+          "id": "E",
+          "text": "A persistent piece of folklore holds that a starter draws its distinctive character from the air of the bakery in which it is kept, so that a loaf baked in one famous city could never truly be reproduced anywhere else. The reality is more prosaic. Genetic surveys of starters gathered from around the world have shown that the great majority of their microbes actually arrive on the flour itself rather than drifting in from the surrounding air, and that two starters fed the same flour on the same schedule tend to converge on a very similar community regardless of where they sit. The romantic idea of a uniquely local air was tested directly when scientists asked bakers in many different countries to raise starters from one identical batch of flour; the resulting cultures resembled one another far more closely than they resembled the cities in which they had been tended."
+        },
+        {
+          "id": "F",
+          "text": "The recent enthusiasm for sourdough is partly a reaction against industrial bread, which is generally raised in a few hours with heavy doses of commercial yeast and additives and never develops the slow ferment's depth of flavour or its resistance to going stale. Yet sourdough is not merely a nostalgic craft to be admired. Food scientists now study its starters as convenient models of how microbial communities assemble themselves and remain stable over time, questions whose relevance stretches well beyond the bakery. At the same time, commercial producers increasingly borrow the method to make loaves that will satisfy shoppers hunting for shorter, more familiar ingredient lists. The humble starter, tended on kitchen counters for thousands of years, turns out to have a surprising amount to teach both the research laboratory and the modern factory."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "layout": "notes",
+          "title": "Sourdough microbiology — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "A sourdough loaf rises through a living ______ of microorganisms.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "community"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'the combined labour of a living community of microorganisms'."
+            },
+            {
+              "number": 2,
+              "prompt": "The mixture of flour and water in which the microbes live is called a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "starter"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'a mixture of flour and water known as a starter'."
+            },
+            {
+              "number": 3,
+              "prompt": "The yeasts give off the gas carbon ______, which makes the dough rise.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "dioxide"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'they give off the gas carbon dioxide, the very gas that inflates the dough'."
+            },
+            {
+              "number": 4,
+              "prompt": "Unlike the yeasts, the bacteria produce ______ rather than gas.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "acids"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'they produce acids rather than gas'."
+            },
+            {
+              "number": 5,
+              "prompt": "In a mature starter, bacteria outnumber yeasts by about a hundred to ______.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "one",
+                "1"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'the bacteria typically outnumber the yeasts by around a hundred to one'."
+            },
+            {
+              "number": 6,
+              "prompt": "The sharp acid that also gives vinegar its bite is ______ acid.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "acetic"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'acetic acid, the sharp compound that also gives vinegar its familiar bite'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "In a typical starter, yeast cells are more numerous than the bacteria.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B states the bacteria outnumber the yeasts by about a hundred to one — the reverse of the statement."
+            },
+            {
+              "number": 8,
+              "prompt": "Lactic acid has a sharper taste than acetic acid.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C describes lactic acid as mild and yoghurt-like and acetic acid as the sharp compound, contradicting the statement."
+            },
+            {
+              "number": 9,
+              "prompt": "A cooler, stiffer starter tends to produce a more sharply flavoured loaf.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'a stiffer, cooler starter favours acetic acid and a noticeably sharper result'."
+            },
+            {
+              "number": 10,
+              "prompt": "Sourdough bread remains fit to eat for longer than bread made only with baker's yeast.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: it 'stays edible for appreciably longer than an equivalent loaf leavened with baker's yeast alone'."
+            },
+            {
+              "number": 11,
+              "prompt": "Phytic acid helps the body take up minerals such as iron and zinc.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D says phytic acid binds these minerals and carries them out of the body unused, the opposite of helping absorption."
+            },
+            {
+              "number": 12,
+              "prompt": "Sourdough loaves are more expensive to produce than industrial bread.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "The passage compares flavour and keeping quality but never discusses the relative cost of production."
+            },
+            {
+              "number": 13,
+              "prompt": "Starters raised on the same flour tend to develop similar communities of microbes.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: two starters fed the same flour 'tend to converge on a very similar community regardless of where they sit'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "The Magnetic Compass and the Age of Navigation",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "For most of history a sailor out of sight of land had only the sky to steer by. On a clear night the stars gave a reliable sense of direction, and by day the sun did the same, but beneath the overcast skies that cover the open oceans for weeks on end both vanished, and a ship could drift badly off its intended course. The instrument that eventually freed navigators from this dependence on the weather was deceptively simple: a small piece of magnetised metal, mounted so that it could turn freely, which always settled roughly along the north–south line. The magnetic compass did not make the older arts of navigation obsolete overnight, but it added a source of direction that worked equally well in fog, in cloud and in darkness, and in doing so it helped to open the long age of oceanic travel."
+        },
+        {
+          "id": "B",
+          "text": "The magnetic properties of certain rocks had been known long before anyone thought of steering by them. In China, writers of the Han period described lodestone, a naturally magnetic ore, and by the eleventh century Chinese texts record a device in which a magnetised needle was set to point towards the south, the direction that Chinese tradition treated as primary. These early instruments were at first employed less for travel across water than for aligning buildings and for geomancy, the art of arranging structures in supposed harmony with the forces of the earth. Only gradually did the needle migrate from the diviner's table to the pilot's cabin, becoming a practical aid for finding one's way across unfamiliar seas rather than a tool of ritual and divination."
+        },
+        {
+          "id": "C",
+          "text": "Exactly how the compass reached Europe is still debated among historians. Some argue that knowledge of it travelled westward along the trade routes that linked China to the Islamic world and thence to the Mediterranean; others believe that European sailors arrived at the same idea quite independently. Whatever the true route, by the late twelfth century writers in England and in France were describing a simple navigational aid: a magnetised needle thrust through a straw or a fragment of cork and floated in a bowl of water, where it would slowly swing round and come to rest pointing towards the north. Crude though it was, this floating needle was the first form of the compass that European seamen genuinely used at sea, and references to it multiply rapidly in the records of the century that followed."
+        },
+        {
+          "id": "D",
+          "text": "The floating needle had obvious shortcomings: the water slopped about in rough weather and the whole contrivance was awkward to consult. The decisive refinement, developed in the Mediterranean during the fourteenth century, was to balance the needle on a pin so that it could turn without any bath of water at all, and then to fix beneath it a printed card marked with the directions. Now the entire card revolved together with the needle, and the navigator could read off the ship's heading at a single glance. This 'dry' pivoted compass, mounted within a set of rings that kept it level however the vessel rolled, proved so effective that its essential design endured with remarkably little change for the next five hundred years."
+        },
+        {
+          "id": "E",
+          "text": "As compasses grew more precise, sailors began to notice something disturbing. The needle did not point to true north, the direction of the earth's axis, but towards a magnetic pole lying some distance away, and the size of this discrepancy differed from one place to another and even shifted slowly over time. The angle between magnetic north and true north, which came to be known as variation or declination, could throw a long voyage badly off course if it were ignored. Navigators therefore learned to measure it and to carry charts giving its value for different regions, and the systematic mapping of variation across the world's oceans became one of the great scientific undertakings of the seventeenth and eighteenth centuries, drawing in astronomers and mathematicians alongside the seafarers themselves."
+        },
+        {
+          "id": "F",
+          "text": "A second and more insidious problem arrived with the iron ship. As wooden hulls gave way to iron and then steel during the nineteenth century, the metal of the vessel itself began to tug at the compass needle, producing an error called deviation which varied with the ship's heading and could be considerably larger than the natural variation. For a time this threatened to render the compass useless at the very moment when fleets were swelling in number and size. The remedy was to surround the compass with carefully positioned masses of iron and small magnets that cancelled out the ship's own magnetic field, an arrangement still visible today as the two iron spheres flanking the compass of many an older vessel."
+        },
+        {
+          "id": "G",
+          "text": "Today a ship's position can be fixed by orbiting satellites to within a few metres, and the magnetic compass has quietly lost its old place at the very centre of navigation. Yet it has not disappeared, and it is unlikely to. Because it requires no power supply, no signal from outside and no software to keep up to date, it remains the instrument of last resort for the moment when the electronics fail, and international regulations still oblige large vessels to carry one aboard. After a thousand years, a magnetised sliver of metal that points roughly towards the north has proved remarkably difficult to better as a simple, wholly self-sufficient guide across the sea."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A refinement that made the instrument easier to use"
+            },
+            {
+              "key": "ii",
+              "text": "Ancient knowledge first put to uses away from the sea"
+            },
+            {
+              "key": "iii",
+              "text": "The threat posed by metal-hulled ships"
+            },
+            {
+              "key": "iv",
+              "text": "Uncertainty over how the device reached Europe"
+            },
+            {
+              "key": "v",
+              "text": "The discovery that the needle misses true north"
+            },
+            {
+              "key": "vi",
+              "text": "Why satellites have not made the compass obsolete"
+            },
+            {
+              "key": "vii",
+              "text": "A government programme to manufacture compasses"
+            },
+            {
+              "key": "viii",
+              "text": "Rivalry between competing compass makers"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B describes early Chinese knowledge of magnetism used first for aligning buildings and geomancy, not for sea travel."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C centres on the unresolved debate over how the compass reached Europe, plus the first floating needle used there."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D explains the dry pivoted compass with its turning card, a refinement letting the heading be read at a glance."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E is about variation — the discovery that the needle points not to true north but to a magnetic pole."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F describes the error (deviation) caused by iron and steel ships and how it was corrected."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "According to the passage, the earliest Chinese magnetic instruments were used mainly for",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "steering ships on cloudy nights."
+                },
+                {
+                  "key": "B",
+                  "text": "aligning buildings and divination."
+                },
+                {
+                  "key": "C",
+                  "text": "measuring the passage of time."
+                },
+                {
+                  "key": "D",
+                  "text": "signalling between armies."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: they were employed 'for aligning buildings and for geomancy', not initially for travel across water."
+            },
+            {
+              "number": 20,
+              "prompt": "The first compass genuinely used by European sailors consisted of",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a needle balanced on a pin above a card."
+                },
+                {
+                  "key": "B",
+                  "text": "a lodestone carried in a sealed box."
+                },
+                {
+                  "key": "C",
+                  "text": "a needle floated on cork or straw in water."
+                },
+                {
+                  "key": "D",
+                  "text": "a pair of iron spheres mounted on deck."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: a magnetised needle 'thrust through a straw or a fragment of cork and floated in a bowl of water'."
+            },
+            {
+              "number": 21,
+              "prompt": "The term 'variation' refers to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the angle between magnetic north and true north."
+                },
+                {
+                  "key": "B",
+                  "text": "the pull of a ship's metal on the needle."
+                },
+                {
+                  "key": "C",
+                  "text": "the slopping of water in a floating compass."
+                },
+                {
+                  "key": "D",
+                  "text": "the drift of a vessel caused by ocean currents."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E defines variation as 'the angle between magnetic north and true north'."
+            },
+            {
+              "number": 22,
+              "prompt": "The two iron spheres seen beside the compass of older ships were fitted in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "keep the compass level as the ship rolled."
+                },
+                {
+                  "key": "B",
+                  "text": "cancel out the magnetic field of the ship itself."
+                },
+                {
+                  "key": "C",
+                  "text": "measure the strength of the earth's magnetism."
+                },
+                {
+                  "key": "D",
+                  "text": "protect the needle from rough weather."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: iron masses and magnets 'cancelled out the ship's own magnetic field', still visible as the two spheres."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: the compass through time",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "A naturally magnetic ore known to Chinese writers was called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lodestone"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'writers of the Han period described lodestone, a naturally magnetic ore'."
+            },
+            {
+              "number": 24,
+              "prompt": "In the dry compass the needle was balanced on a ______ so it could turn without water.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pin"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'to balance the needle on a pin so that it could turn without any bath of water'."
+            },
+            {
+              "number": 25,
+              "prompt": "The error caused by a ship's own metal was called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "deviation"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'an error called deviation which varied with the ship's heading'."
+            },
+            {
+              "number": 26,
+              "prompt": "The compass survives as a backup because it needs no ______ supply, signal or software.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "power"
+              ],
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: 'it requires no power supply, no signal from outside and no software'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "Reclaiming Attention from the Attention Economy",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "We are told, with ever greater frequency, that our attention is under siege. The applications on our phones, the argument runs, are not neutral tools but finely tuned machines, engineered by some of the most talented designers alive to capture our gaze and hold it for as long as they possibly can. Every notification, every endlessly scrolling feed, every video that begins to play of its own accord is said to exploit some ancient weakness in human psychology, and the cumulative effect is a population that cannot concentrate, cannot sit quietly with its own thoughts, and cannot resist the constant pull of the screen. There is a great deal of truth in this picture, and I do not intend to dismiss it. But I want to argue against the conclusion that so many people draw from it — that we are helpless, and that the design of our devices has become our destiny."
+        },
+        {
+          "id": "B",
+          "text": "The economic logic behind the anxiety is real and worth stating plainly. Many of the largest technology companies do not charge their users a penny for their services; instead they sell those users' attention to advertisers, and their revenue rises the longer people can be kept engaged. This arrangement creates a powerful incentive to design for the maximum time spent, and the techniques involved are by now well documented: variable rewards that operate rather like a slot machine, social feedback that plays upon our fear of missing out, and default settings that quietly assume we wish to be interrupted at every moment. Metrics such as 'daily active users' and 'time on site' are not neutral measurements at all but targets, and whole armies of designers are employed to drive them relentlessly upward."
+        },
+        {
+          "id": "C",
+          "text": "From these undeniable facts a distinctly bleak philosophy has grown up. Its proponents argue that because the machines are built by experts in persuasion and backed by almost limitless resources, the ordinary user stands no real chance of resisting them; free will, on this account, is little more than a comforting illusion, and any advice merely to exercise self-control is hopelessly naive. The individual, in this view, is essentially powerless, and the only meaningful response is to wait either for governments to intervene or for the companies themselves to undergo some improbable reformation. I understand the appeal of this position — it conveniently absolves each of us of responsibility — but I am convinced that it is both mistaken in its reasoning and, in a subtle and corrosive way, positively harmful."
+        },
+        {
+          "id": "D",
+          "text": "It is mistaken because it treats human beings as passive mechanisms rather than as adaptable agents. People are not simply acted upon by the tools they use; they push back, they form new habits, and they change their behaviour once they grasp what is being done to them. Millions have switched off their notifications, moved the most distracting applications off the home screen, adopted grey-scale displays or set aside deliberately phone-free hours, and careful studies of such interventions find that they measurably reduce compulsive use. The very language of addiction, borrowed wholesale from pharmacology, tends to obscure all of this. A smartphone is not a narcotic; the analogy is rhetorically powerful but scientifically loose, and it encourages precisely the fatalism that keeps so many people from acting at all."
+        },
+        {
+          "id": "E",
+          "text": "None of this is to pretend that the playing field is anywhere near level. It plainly is not. On one side stands a lone individual with a strictly finite reserve of willpower; on the other sits a corporation armed with detailed data on that individual's every habit and with every commercial incentive to exploit them. For just this reason I part company with those who insist that the whole problem can be solved by personal discipline alone. Willpower is a limited resource, and it is unreasonable in the extreme to expect each person to win, entirely unaided, a contest that has been so deliberately and so expensively rigged against them. Sensible regulation — rules against manipulative defaults, honest disclosure of how these systems actually work, perhaps limits on the most exploitative techniques — has a genuine part to play here, just as it did with tobacco and with seatbelts."
+        },
+        {
+          "id": "F",
+          "text": "The right conclusion, then, lies somewhere between despair and complacency. Design shapes behaviour, and shapes it powerfully, but it does not finally determine it. The same ingenuity that built these systems could just as well be turned to building gentler ones, and the same users who are nudged towards distraction could equally be nudged towards focus. To announce that design is destiny is to confuse a strong influence with an iron law, and to hand the companies a victory they have not actually earned. Our attention is not simply seized from us against our will; to a degree we habitually underestimate, it is still something we give, and what can be given can also, with a measure of effort and with better rules, be reclaimed."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "Technology companies have a financial reason to keep users engaged for as long as possible.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: they sell users' attention to advertisers and 'their revenue rises the longer people can be kept engaged'."
+            },
+            {
+              "number": 28,
+              "prompt": "The writer denies that phone applications are deliberately designed to capture our attention.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "In paragraph A the writer accepts there is 'a great deal of truth' in the picture of apps engineered to hold our gaze."
+            },
+            {
+              "number": 29,
+              "prompt": "The writer believes that regulation should play a part in addressing the problem.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'Sensible regulation... has a genuine part to play here, just as it did with tobacco and with seatbelts'."
+            },
+            {
+              "number": 30,
+              "prompt": "Comparing smartphones to addictive drugs is, in the writer's view, scientifically accurate.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D calls the addiction analogy 'rhetorically powerful but scientifically loose'."
+            },
+            {
+              "number": 31,
+              "prompt": "Governments have already passed laws restricting these persuasive design techniques.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "The writer argues that regulation ought to have a role but never says any such laws have actually been enacted."
+            },
+            {
+              "number": 32,
+              "prompt": "The writer thinks design strongly influences behaviour without wholly determining it.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'Design shapes behaviour, and shapes it powerfully, but it does not finally determine it'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "The writer's main purpose in the passage is to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "prove that technology companies break the law."
+                },
+                {
+                  "key": "B",
+                  "text": "challenge the belief that users cannot resist digital design."
+                },
+                {
+                  "key": "C",
+                  "text": "explain in detail how advertising algorithms function."
+                },
+                {
+                  "key": "D",
+                  "text": "call for social media to be banned outright."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A states the writer argues against the conclusion 'that we are helpless, and that the design of our devices has become our destiny'."
+            },
+            {
+              "number": 34,
+              "prompt": "The writer considers the 'design is destiny' view harmful chiefly because it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "exaggerates the profits made by technology firms."
+                },
+                {
+                  "key": "B",
+                  "text": "discourages people from taking any action themselves."
+                },
+                {
+                  "key": "C",
+                  "text": "underestimates the power of national governments."
+                },
+                {
+                  "key": "D",
+                  "text": "ignores the influence of advertisers on design."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C says the position 'conveniently absolves each of us of responsibility', encouraging fatalism that keeps people from acting."
+            },
+            {
+              "number": 35,
+              "prompt": "The writer mentions tobacco and seatbelts in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "show that dangerous products are eventually banned."
+                },
+                {
+                  "key": "B",
+                  "text": "illustrate that regulation can legitimately change behaviour."
+                },
+                {
+                  "key": "C",
+                  "text": "compare the health effects of screens and smoking."
+                },
+                {
+                  "key": "D",
+                  "text": "argue that individual willpower is sufficient."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "In paragraph E the two examples support the claim that sensible regulation has a genuine part to play."
+            },
+            {
+              "number": 36,
+              "prompt": "Which statement best expresses the writer's overall position?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Individuals can defeat manipulative design through willpower alone."
+                },
+                {
+                  "key": "B",
+                  "text": "The problem can only be solved by government action."
+                },
+                {
+                  "key": "C",
+                  "text": "Design is a powerful influence but not an inescapable law."
+                },
+                {
+                  "key": "D",
+                  "text": "Technology companies will reform themselves given time."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: to say design is destiny 'is to confuse a strong influence with an iron law'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "Rather than charging users, many firms sell their ______ to advertisers.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "attention"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'they sell those users' attention to advertisers'."
+            },
+            {
+              "number": 38,
+              "prompt": "The variable rewards used in applications are said to work like a ______ machine.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "slot"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'variable rewards that operate rather like a slot machine'."
+            },
+            {
+              "number": 39,
+              "prompt": "The writer points out that willpower is a limited ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "resource"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'Willpower is a limited resource'."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer argues that, with effort and better rules, attention can be ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "reclaimed"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'what can be given can also, with a measure of effort and with better rules, be reclaimed'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

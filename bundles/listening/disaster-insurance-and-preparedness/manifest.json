@@ -1,0 +1,1460 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/disaster-insurance-and-preparedness",
+  "title": "Band 9 Practice Test - Disaster Insurance and Preparedness",
+  "targetBand": "9",
+  "createdAt": "2026-07-05T23:48:50.885Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "batch-q8m4tz-2026-07-05",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "Booking a preparedness planning workshop by phone",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Booking officer",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Caller",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, Risk Advice Office, this is Clara speaking. We organise specialist visits for small groups, but the details change often, so I will check the booking screen while we talk and note anything that might otherwise be misunderstood.",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 13920
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Hello. I am calling about the preparedness planning workshop. I saw two descriptions online, one for schools and one for independent groups, and I want the more detailed public version rather than the short promotional visit.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 12744
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "That is fine. The public version includes a more technical explanation and lasts most of the morning. Before I look at dates, could I take the surname for the booking? Please spell it, because similar names sometimes cause duplicate records.",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 15144
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "The surname is Tolliver. I will spell it carefully: T-o-l-l-i-v-e-r. It is not the shorter spelling that appears in some old emails, which caused confusion with another booking last year.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 11400
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Thank you. I have entered that. The first available date showing is the previous day, but the lead tutor would have to leave early, so I would not recommend that option unless your group has no flexibility.",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 12192
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "In that case, please put us down for 2 November. We had considered the following week, but 2 November is better because two members are presenting at a conference afterwards.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 10368
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "There are two starts that day. The early one is quieter, although rather severe for visitors travelling across town. The later start still avoids the busiest period and gives the guide enough time to prepare the equipment.",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 13464
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "Let us take 4.20. I wrote down 10.00 when my colleague mentioned it, but 4.20 gives everyone enough time to arrive without rushing or missing the introduction.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 11112
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "How many places should I reserve? The maximum is fifteen, though anything above ten needs an additional assistant. Numbers can be adjusted once, up to five working days before the visit.",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 12288
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "Please reserve 13 places. We originally thought there might be more, but several people now have assessment deadlines, so 13 is the confirmed number.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 9168
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "The meeting point is sometimes confused with reception. Do not wait at the front desk; the guide will start outside the main public route, beside the clearly marked feature used for group briefings.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 11736
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "So we should meet at the briefing suite, not inside reception. I will make that clear in the message because several of us tend to follow map pins too literally.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 8784
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "The standard charge is higher, but there is a reduction for weekday educational groups. It is not the student concession advertised separately; that applies only to self-guided visits without a specialist.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 12624
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Right, so the fee is 19 pounds per person. That is within the budget, and I would rather pay the correct group rate now than arrange refunds later.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 8832
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "Public parking is awkward nearby. The closest car park is partly closed, and taxis can only stop briefly, so we normally suggest a route that drops visitors two or three minutes away.",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 11592
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "We will come by coach, then. Someone suggested driving, but the coach sounds less stressful, especially if the streets are busy or temporary barriers are still in place.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 9720
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "For equipment, comfortable shoes matter more than anything, but participants also need one small item for recording observations. We provide pencils, although we no longer provide paper because so much was wasted.",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 13440
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "I will tell everyone to bring a policy. Could you also send the confirmation to updates at prepared dot org, because our shared mailbox filters attachments badly?",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 9408
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Certainly. I have added the address and requested a plain-text confirmation. The payment link expires after forty-eight hours, but the booking itself remains provisional until the office receives the deposit.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 12912
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "That is clear. If anyone asks, I will quote booking reference I44. Thank you for correcting the date and the fee; those were the details I was most likely to muddle.",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 10464
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "One final note: the guide usually includes a reflective stop near the end, so visitors should not arrange another appointment immediately afterwards. It is better to leave a margin for questions.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 11616
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "That is helpful. I will ask the group to keep the afternoon flexible, because rushed departures often make people forget the details they wanted to discuss afterwards.",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 9216
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "The confirmation will repeat the meeting point, the transport advice, and the cancellation terms. If the group changes, reply to that message rather than starting a new booking thread.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 11352
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Perfect. I will circulate it this afternoon and make sure people understand that the visit is detailed, not just a quick introduction. Thanks for your patience with all the clarifications.",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 10680
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the booking form. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Preparedness planning workshop booking",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Tolliver"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The caller gives and spells the surname Tolliver."
+            },
+            {
+              "number": 2,
+              "prompt": "Preferred date: ______",
+              "maxWords": 2,
+              "allowNumbers": true,
+              "answers": [
+                "2 November"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "The caller rejects another option and chooses 2 November."
+            },
+            {
+              "number": 3,
+              "prompt": "Start time: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "4.20"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "The caller corrects an earlier note and selects 4.20."
+            },
+            {
+              "number": 4,
+              "prompt": "Number of participants: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "13"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "The confirmed group size is 13, after a larger number is rejected."
+            },
+            {
+              "number": 5,
+              "prompt": "Meeting point: the ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "briefing suite"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "The caller repeats that the group should meet at the briefing suite."
+            },
+            {
+              "number": 6,
+              "prompt": "Fee per person: GBP ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "19"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s014"
+              ],
+              "explanation": "The reduced group fee is 19 pounds."
+            },
+            {
+              "number": 7,
+              "prompt": "Recommended transport: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "coach"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "The caller decides to come by coach after parking problems are mentioned."
+            },
+            {
+              "number": 8,
+              "prompt": "Participants should bring a ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "policy"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s018"
+              ],
+              "explanation": "The caller says everyone should bring a policy."
+            },
+            {
+              "number": 9,
+              "prompt": "Email: updates@______.org",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "prepared"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s018"
+              ],
+              "explanation": "The email domain keyword is given as prepared."
+            },
+            {
+              "number": 10,
+              "prompt": "Booking reference: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "I44"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s020"
+              ],
+              "explanation": "The caller is told to quote reference I44."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A talk introducing a household resilience advice centre",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Centre guide",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Welcome to this briefing about a household resilience advice centre. I will describe the layout, the booking rules, and a few changes that are not obvious from the leaflet, because the building has been adapted several times.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 13248
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "Please do not try to see everything in one visit. The centre was designed for repeated use, and visitors who race through the displays usually miss the practical details that make the exhibits useful rather than decorative.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 12624
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "The orientation desk is the best place to begin if you are doing serious research. Volunteers there provide expert guidance, not just directions, and they can prevent you from wasting time in collections that sound relevant but are not.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 13896
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "The quiet gallery is popular with independent visitors. It is calm after three o'clock, whereas mornings attract guided groups; if concentration matters, avoid peak periods rather than assuming the gallery is always silent.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 13824
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "The family trail was redesigned last year. It is suitable for families because the tasks are short, tactile, and robust, although adults often find the questions more subtle than they first expect.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 12408
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "The advanced seminar is excellent, but places disappear quickly. You should book early, as the room holds only eighteen people and the curator refuses to add extra chairs for safety reasons.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 11832
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "Equipment lockers are beside the workshop corridor. They are convenient for heavy bags, but they involve an extra fee, so do not leave valuables there unless you genuinely need the space.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 11712
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "The north entrance is under repair for the next month. Because of that temporary closure, visitors must use the courtyard gate even if their navigation app points them to the older doorway.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 10584
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "Several people ask whether the cafe is part of the learning programme. It is not, though the terrace sometimes hosts informal discussions after seminars, especially when tutors want participants to compare notes.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 12696
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "The shop is also separate. It sells guidebooks, but the centre does not require visitors to buy them, and most core materials are available online after registration.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 10944
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "You may have noticed that the public launch happened later than expected. Some reports blamed funding, and others mentioned furniture delays, but neither explanation is accurate.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 10824
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "The launch was postponed because staff had to revise safety information after a trial group misunderstood the evacuation route. The delay was irritating, but it avoided a much more serious problem.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 11880
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "If you have only forty minutes, do not start with the film, which is attractive but general. The archive wall is denser, and the cafe display is mainly background material.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 10824
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "Visitors with limited time should start with the demonstration zone. It shows the main techniques in sequence, so you leave with a working overview even if you skip the rest.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 10248
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "On Thursday evenings we run a special session. It is not simply longer, and it is not aimed only at professionals, despite the rather serious title in the brochure.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 10464
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "What makes the evening session unusual is that it uses material normally kept out of view. Staff bring out fragile examples and explain why they are excluded from the permanent displays.",
+          "audio": "audio/p2_s016.mp3",
+          "durationMs": 11496
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "Finally, updates are not posted on every social media channel. The website carries emergency notices, but detailed programme changes are sent in a more reliable format.",
+          "audio": "audio/p2_s017.mp3",
+          "durationMs": 11424
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "To receive updates, subscribe to a monthly email. It summarises timetable changes, visiting researchers, and any rooms that have to close at short notice.",
+          "audio": "audio/p2_s018.mp3",
+          "durationMs": 10848
+        },
+        {
+          "id": "p2_s019",
+          "speaker": "A",
+          "text": "The staff deliberately avoid presenting the centre as a simple attraction. Their aim is to make visitors compare sources, notice uncertainty, and understand why minor practical details can change an interpretation.",
+          "audio": "audio/p2_s019.mp3",
+          "durationMs": 13104
+        },
+        {
+          "id": "p2_s020",
+          "speaker": "A",
+          "text": "For school groups, the education team can adjust the language level, but they will not remove the analytical tasks. Younger visitors still have to justify observations rather than merely copy labels.",
+          "audio": "audio/p2_s020.mp3",
+          "durationMs": 12720
+        },
+        {
+          "id": "p2_s021",
+          "speaker": "A",
+          "text": "Researchers sometimes use the centre as a meeting point before fieldwork. If you see equipment being moved through the courtyard, please give staff space and do not assume the objects are part of an exhibit.",
+          "audio": "audio/p2_s021.mp3",
+          "durationMs": 11880
+        },
+        {
+          "id": "p2_s022",
+          "speaker": "A",
+          "text": "The centre also collects feedback, but it asks about learning goals rather than satisfaction alone. That information shapes next year's programme and sometimes leads to quite visible changes.",
+          "audio": "audio/p2_s022.mp3",
+          "durationMs": 11712
+        },
+        {
+          "id": "p2_s023",
+          "speaker": "A",
+          "text": "Please keep your ticket until you leave. It allows same-day re-entry, which is useful if you want lunch elsewhere before returning for a workshop or guided discussion.",
+          "audio": "audio/p2_s023.mp3",
+          "durationMs": 10056
+        },
+        {
+          "id": "p2_s024",
+          "speaker": "A",
+          "text": "That completes the orientation. After this talk, follow the blue signs to registration, where staff will check your booking and explain which rooms are available today.",
+          "audio": "audio/p2_s024.mp3",
+          "durationMs": 10656
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "matching",
+          "instruction": "What does the speaker say about each area? Choose the correct letter, A-F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "book early"
+            },
+            {
+              "key": "B",
+              "text": "avoid peak periods"
+            },
+            {
+              "key": "C",
+              "text": "suitable for families"
+            },
+            {
+              "key": "D",
+              "text": "expert guidance is available"
+            },
+            {
+              "key": "E",
+              "text": "temporarily closed"
+            },
+            {
+              "key": "F",
+              "text": "requires an extra fee"
+            }
+          ],
+          "items": [
+            {
+              "number": 11,
+              "prompt": "orientation desk",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s003"
+              ],
+              "explanation": "The desk offers expert guidance, not just directions."
+            },
+            {
+              "number": 12,
+              "prompt": "quiet gallery",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The speaker says to avoid peak periods for a quiet visit."
+            },
+            {
+              "number": 13,
+              "prompt": "family trail",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "The family trail is explicitly described as suitable for families."
+            },
+            {
+              "number": 14,
+              "prompt": "advanced seminar",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "The seminar has few places, so visitors should book early."
+            },
+            {
+              "number": 15,
+              "prompt": "equipment lockers",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "The lockers involve an extra fee."
+            },
+            {
+              "number": 16,
+              "prompt": "north entrance",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "The north entrance has a temporary closure."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 17,
+              "prompt": "Why was the public launch delayed?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Funding was approved late."
+                },
+                {
+                  "key": "B",
+                  "text": "Staff had to revise safety information."
+                },
+                {
+                  "key": "C",
+                  "text": "New furniture had not arrived."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s011",
+                "p2_s012"
+              ],
+              "explanation": "Funding and furniture are rejected; the real cause was revised safety information."
+            },
+            {
+              "number": 18,
+              "prompt": "Visitors with little time are advised to begin with the",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "introductory film."
+                },
+                {
+                  "key": "B",
+                  "text": "archive wall."
+                },
+                {
+                  "key": "C",
+                  "text": "demonstration zone."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s013",
+                "p2_s014"
+              ],
+              "explanation": "The speaker says limited-time visitors should start with the demonstration zone."
+            },
+            {
+              "number": 19,
+              "prompt": "What is unusual about the Thursday evening session?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It uses material normally kept out of view."
+                },
+                {
+                  "key": "B",
+                  "text": "It is restricted to professionals."
+                },
+                {
+                  "key": "C",
+                  "text": "It lasts all night."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s015",
+                "p2_s016"
+              ],
+              "explanation": "The evening session uses fragile material normally kept out of view."
+            },
+            {
+              "number": 20,
+              "prompt": "How can visitors receive detailed programme updates?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Follow every social media channel."
+                },
+                {
+                  "key": "B",
+                  "text": "Subscribe to a monthly email."
+                },
+                {
+                  "key": "C",
+                  "text": "Collect a printed leaflet weekly."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s017",
+                "p2_s018"
+              ],
+              "explanation": "Detailed changes are sent through a monthly email."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutorial discussion about evaluating insurance messages after storms",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Student",
+          "voice": "en-US-GuyNeural"
+        },
+        {
+          "id": "C",
+          "role": "Student",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Thanks for coming in. Your proposal on evaluating insurance messages after storms is promising, but the draft reads more like a persuasive report than an academic study, so we need to clarify the evidence before you collect more data.",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 15696
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We thought the argument was strong because the local examples are vivid. The difficulty is that the examples came from organisations willing to talk to us, so they may not represent quieter or less successful cases.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 12816
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "C",
+          "text": "Exactly. I also noticed that our early dataset is too selective. It over-represents projects with good publicity, while the unsuccessful ones are harder to trace and therefore almost invisible.",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 14448
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "A",
+          "text": "That is the initial problem. If the dataset is too selective, your conclusions will sound confident but rest on a narrow base. You need to show how the sample was formed, including what is missing.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 14280
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "B",
+          "text": "Could we compensate by adding a much longer historical section? I found reports from the 1990s, though their categories are different, and I am not sure they would compare neatly with the recent data.",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 11976
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "A",
+          "text": "Rather than expanding in every direction, narrow the comparison period. A shorter, clearly justified period will be easier to defend than a dramatic timeline full of incompatible measures.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 13296
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "C",
+          "text": "I agree about narrowing the dates. Where Ben and I disagree is the interview material. I think the interviews reveal how people interpret the figures, while he thinks they may distract from the quantitative pattern.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 14352
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "B",
+          "text": "That is fair. I am worried about giving too much weight to interview evidence because the most articulate participants may dominate the analysis. We need a method for balancing those voices.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 12312
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Your disagreement is useful. Keep the interviews, but code them systematically and make the limits visible. The presentation should not pretend that every source carries the same authority.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 13416
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "C",
+          "text": "For the revised presentation, should we lead with the findings or the design problems? The findings are more engaging, but the design problems explain why we changed our approach halfway through.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 12888
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Emphasise the method limitations. High-quality work often persuades examiners by showing exactly where its evidence is strong and where it is fragile, rather than by hiding uncertainty.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 13416
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "B",
+          "text": "We also included a promotional case study because it has excellent photographs. It makes the slides look lively, but the organisation wrote it themselves, so it may not be independent enough.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 11736
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "Remove the promotional case study. It is attractive, but it blurs the boundary between evidence and publicity. You can mention it in a footnote if it helped you locate other sources.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 12912
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "C",
+          "text": "What about negative findings? We discovered that two interventions had almost no measurable effect, but we were not sure whether to include them because they make the story less tidy.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 11400
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "Add negative findings. They are valuable precisely because they complicate the story and show you are not selecting only supportive evidence. Explain why the lack of effect matters.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 13272
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "B",
+          "text": "For our four data sources, I would describe the council minutes as detailed but rather narrative. They tell us what was discussed, not always what changed afterwards.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 10176
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "Then label the council minutes as too descriptive. They are useful context, but without outcome measures they cannot carry the main analytical claim.",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 10320
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "C",
+          "text": "The survey sample worries me ethically. We collected comments from a group that may be identifiable in a small neighbourhood, even if we remove names from the spreadsheet.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 10992
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "A",
+          "text": "Yes, mark the survey sample as ethically sensitive. Anonymity is not just a technical matter when the population is small and the comments contain local details.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 12240
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "B",
+          "text": "The sensor readings seem cleaner. We checked the calibration log and the dates line up with the public records, so I think that source is well controlled.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 9264
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "A",
+          "text": "The sensor readings are well controlled, provided you explain the calibration checks. That source can support the more cautious claims in the final section.",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 10464
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "C",
+          "text": "The blog posts are lively but scattered. Some are anonymous, and several repeat claims from each other without linking to original evidence, so perhaps they are weakly evidenced.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 11832
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "A",
+          "text": "I would call the blog posts weakly evidenced. Use them to identify themes, not to prove causation. That distinction will make the analysis more credible.",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 11736
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "B",
+          "text": "So our main changes are to remove the publicity case, add the negative findings, narrow the dates, and be explicit about limitations. That feels less dramatic but more defensible.",
+          "audio": "audio/p3_s024.mp3",
+          "durationMs": 11376
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "What initial problem does the tutor identify?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "The topic has no local relevance."
+                },
+                {
+                  "key": "B",
+                  "text": "The writing style is too informal."
+                },
+                {
+                  "key": "C",
+                  "text": "The dataset is too selective."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s003",
+                "p3_s004"
+              ],
+              "explanation": "The tutor confirms that the initial problem is a selective dataset."
+            },
+            {
+              "number": 22,
+              "prompt": "What does the tutor suggest about the historical comparison?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Use a narrower comparison period."
+                },
+                {
+                  "key": "B",
+                  "text": "Remove all historical material."
+                },
+                {
+                  "key": "C",
+                  "text": "Double the number of old reports."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s005",
+                "p3_s006"
+              ],
+              "explanation": "The tutor recommends narrowing the comparison period."
+            },
+            {
+              "number": 23,
+              "prompt": "What do the students disagree about?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "The order of the slides."
+                },
+                {
+                  "key": "B",
+                  "text": "The weight of interview evidence."
+                },
+                {
+                  "key": "C",
+                  "text": "The need for more photographs."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s007",
+                "p3_s008"
+              ],
+              "explanation": "The students disagree about how much weight to give the interviews."
+            },
+            {
+              "number": 24,
+              "prompt": "What should the revised presentation emphasise?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "The most dramatic finding."
+                },
+                {
+                  "key": "B",
+                  "text": "The practical benefits for sponsors."
+                },
+                {
+                  "key": "C",
+                  "text": "The method limitations."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s010",
+                "p3_s011"
+              ],
+              "explanation": "The tutor says the presentation should emphasise method limitations."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A-E.",
+          "prompt": "Which TWO changes does the tutor recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "extend the historical section"
+            },
+            {
+              "key": "B",
+              "text": "remove the promotional case study"
+            },
+            {
+              "key": "C",
+              "text": "interview more enthusiastic participants"
+            },
+            {
+              "key": "D",
+              "text": "add negative findings"
+            },
+            {
+              "key": "E",
+              "text": "replace the survey with photographs"
+            }
+          ],
+          "numbers": [
+            25,
+            26
+          ],
+          "answers": [
+            "B",
+            "D"
+          ],
+          "evidenceSegmentIds": [
+            "p3_s012",
+            "p3_s013",
+            "p3_s014",
+            "p3_s015"
+          ],
+          "explanation": "The tutor explicitly recommends removing the promotional case study and adding negative findings."
+        },
+        {
+          "groupId": "p3_g3",
+          "type": "matching",
+          "instruction": "How should the students treat each source? Choose the correct letter, A-F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "too descriptive"
+            },
+            {
+              "key": "B",
+              "text": "well controlled"
+            },
+            {
+              "key": "C",
+              "text": "ethically sensitive"
+            },
+            {
+              "key": "D",
+              "text": "weakly evidenced"
+            },
+            {
+              "key": "E",
+              "text": "ready for analysis"
+            },
+            {
+              "key": "F",
+              "text": "needs rescoping"
+            }
+          ],
+          "items": [
+            {
+              "number": 27,
+              "prompt": "council minutes",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s016",
+                "p3_s017"
+              ],
+              "explanation": "The tutor labels the council minutes as too descriptive."
+            },
+            {
+              "number": 28,
+              "prompt": "survey sample",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s018",
+                "p3_s019"
+              ],
+              "explanation": "The survey sample is ethically sensitive because the population is small."
+            },
+            {
+              "number": 29,
+              "prompt": "sensor readings",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s020",
+                "p3_s021"
+              ],
+              "explanation": "The sensor readings are described as well controlled."
+            },
+            {
+              "number": 30,
+              "prompt": "blog posts",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s022",
+                "p3_s023"
+              ],
+              "explanation": "The blog posts are lively but weakly evidenced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "An academic lecture on disaster insurance and risk perception",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-NZ-MollyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Today I want to examine disaster insurance and risk perception, not as a slogan but as a set of measurement problems. The field looks technical, yet many mistakes come from social assumptions about what counts as evidence.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 15408
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "The first task is to establish historical baselines. Without baselines, a striking recent pattern may be mistaken for a crisis, or a genuine crisis may look ordinary because observers lack a credible earlier comparison.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 16392
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "Researchers then compare archives, physical samples, and present-day monitoring. Archives may be incomplete, but they often preserve details about timing, maintenance, and local practice that later numerical records ignore.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 15912
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "Physical samples sometimes contain proxies, which help reconstruct conditions that were never measured directly. Proxies are not magic labels; they require careful calibration against known materials and a strong argument about contamination.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 16776
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "When the instruments produce unusual values, the immediate temptation is to discard them. In this field, however, unexpected readings are first treated as anomalies, because anomalies may signal a hidden process rather than a broken sensor.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 16680
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "The concept of thresholds is also central. A threshold is not a single dramatic point but a range in which small additional pressure may produce a disproportionate shift in the system's behaviour.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 12840
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Local communities often maintain informal archives: notebooks, repair logs, photographs, and oral accounts. These archives can be messy, but they reveal practical knowledge that formal agencies may have overlooked.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 15768
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "Computer modelling is useful when researchers test several futures, yet modelling is only as persuasive as its assumptions. A colourful map can conceal weak inputs, so the assumptions must be stated plainly.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 14736
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Natural buffers reduce the impact of extreme events. Buffers may be ecological, physical, or social; what matters is that they absorb stress before the core system is forced into rapid adjustment.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 14568
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "A particularly fragile stage is the transition period. During transition, old routines are no longer reliable, but new routines have not yet become trusted or properly funded.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 13200
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "Clear governance determines whether technical evidence leads to action. Governance includes responsibility, communication, and the authority to stop a damaging practice even when short-term benefits look attractive.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 14568
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "The long-term goal is resilience. Resilience does not mean returning everything to an earlier state; it means preserving essential functions while allowing parts of the system to adapt.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 13392
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "One difficulty is that different groups value different outcomes. Engineers may prioritise reliability, residents may prioritise access, and ecologists may prioritise diversity, so a single success measure can be misleading.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 17232
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "A second difficulty concerns scale. Data gathered at a small site can reveal mechanisms, but policy is often written for regions, and the movement between those scales requires caution.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 13392
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "Uncertainty should therefore be communicated as part of the result, not hidden in an appendix. Decision-makers need to know which claims are robust and which depend on fragile assumptions.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 13224
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "In recent studies, the most successful teams combined field observation with documentary work. They did not treat community testimony as decorative; they tested it against measurements and used it to ask better questions.",
+          "audio": "audio/p4_s016.mp3",
+          "durationMs": 15192
+        },
+        {
+          "id": "p4_s017",
+          "speaker": "A",
+          "text": "Funding cycles create another challenge. Short grants favour visible outputs, while slow processes may require observation over many seasons before a pattern becomes convincing.",
+          "audio": "audio/p4_s017.mp3",
+          "durationMs": 13128
+        },
+        {
+          "id": "p4_s018",
+          "speaker": "A",
+          "text": "For that reason, researchers increasingly design monitoring systems that can be maintained cheaply. The aim is not to collect every possible measurement, but to collect the right measurements consistently.",
+          "audio": "audio/p4_s018.mp3",
+          "durationMs": 13320
+        },
+        {
+          "id": "p4_s019",
+          "speaker": "A",
+          "text": "It is worth stressing that advanced instruments do not remove judgement. Researchers still decide where to sample, which missing values to tolerate, and how strongly to phrase conclusions when indicators point in different directions.",
+          "audio": "audio/p4_s019.mp3",
+          "durationMs": 15600
+        },
+        {
+          "id": "p4_s020",
+          "speaker": "A",
+          "text": "Training also matters. A team that understands only the equipment may miss institutional history, while a team that understands only policy may misread a technical signal as a political preference.",
+          "audio": "audio/p4_s020.mp3",
+          "durationMs": 14760
+        },
+        {
+          "id": "p4_s021",
+          "speaker": "A",
+          "text": "Good projects therefore build review points into the design. At those points, researchers ask whether the original question still fits the evidence, or whether the evidence has exposed a better question.",
+          "audio": "audio/p4_s021.mp3",
+          "durationMs": 13632
+        },
+        {
+          "id": "p4_s022",
+          "speaker": "A",
+          "text": "This reflective step can feel slow, but it prevents the common error of defending an outdated plan simply because money, reputation, or professional pride has already been invested.",
+          "audio": "audio/p4_s022.mp3",
+          "durationMs": 12264
+        },
+        {
+          "id": "p4_s023",
+          "speaker": "A",
+          "text": "Finally, ethical reporting matters. If researchers exaggerate certainty, communities may distrust later warnings; if they understate risk, necessary preparation may be delayed until options have narrowed.",
+          "audio": "audio/p4_s023.mp3",
+          "durationMs": 15144
+        },
+        {
+          "id": "p4_s024",
+          "speaker": "A",
+          "text": "The best work in disaster insurance and risk perception is therefore interdisciplinary, patient, and explicit about limits. It joins baselines, archives, modelling, governance, and resilience into an argument that can actually guide decisions.",
+          "audio": "audio/p4_s024.mp3",
+          "durationMs": 17736
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "layout": "notes",
+          "title": "Disaster insurance and risk perception: research methods",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "Researchers first construct historical ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "baselines"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "Historical baselines provide the comparison for later data."
+            },
+            {
+              "number": 32,
+              "prompt": "Physical samples may contain useful ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "proxies"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "The lecture says physical samples sometimes contain proxies."
+            },
+            {
+              "number": 33,
+              "prompt": "Unusual readings are initially treated as ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "anomalies"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Unexpected readings are treated as anomalies, not automatically discarded."
+            },
+            {
+              "number": 34,
+              "prompt": "A range where pressure may cause rapid change is called a set of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "thresholds"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "Thresholds describe the range where small pressure can produce major change."
+            },
+            {
+              "number": 35,
+              "prompt": "Community notebooks and repair logs are examples of informal ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "archives"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "The lecture calls such records informal archives."
+            },
+            {
+              "number": 36,
+              "prompt": "Computer ______ can test several future scenarios.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "modelling"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "Computer modelling is used to test several futures."
+            },
+            {
+              "number": 37,
+              "prompt": "Natural ______ absorb stress before the core system changes.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "buffers"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "Natural buffers reduce impacts by absorbing stress."
+            },
+            {
+              "number": 38,
+              "prompt": "The fragile stage before new routines are trusted is the ______ period.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "transition"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "The lecture identifies this as the transition period."
+            },
+            {
+              "number": 39,
+              "prompt": "Clear ______ helps technical evidence lead to action.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "governance"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "Governance connects evidence with responsibility and action."
+            },
+            {
+              "number": 40,
+              "prompt": "The long-term goal is system ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "resilience"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "The lecture states that the long-term goal is resilience."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

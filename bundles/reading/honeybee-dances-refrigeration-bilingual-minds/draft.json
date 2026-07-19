@@ -1,0 +1,742 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Honeybee Dances, Refrigeration & Bilingual Minds",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "The Honeybee Waggle Dance",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "A honeybee returning to the hive after finding a rich patch of flowers faces a problem that would defeat most animals: how to tell thousands of nestmates, in the crowded darkness of the colony, exactly where the food lies. Remarkably, she solves it not with sound or scent alone but with movement. On the vertical face of the comb she performs a stylised, repetitive run known to biologists as the waggle dance, a sequence of motions that encodes both the direction of a food source and its distance from the hive. That an insect with a brain smaller than a grass seed can convert a journey through open air into a symbolic performance, and that her sisters can read that performance and fly straight to the target, remains one of the most astonishing findings in the whole study of animal behaviour."
+        },
+        {
+          "id": "B",
+          "text": "The person who cracked the code was the Austrian zoologist Karl von Frisch, who spent decades watching bees through the glass walls of observation hives. By feeding marked bees at dishes of sugar water placed at known spots around the surrounding countryside, he could match what a returning forager did on the comb with where she had actually just been. His conclusion, published in the middle of the twentieth century and later recognised with a Nobel Prize, was that the dance is a genuine language of a kind: an abstract code in which one thing systematically stands for another. Few scientists at first believed that a mere insect was capable of such a feat, and the claim provoked years of heated argument before the accumulating evidence became overwhelming and the sceptics fell silent."
+        },
+        {
+          "id": "C",
+          "text": "The heart of the performance is the waggle run itself, a short straight march during which the bee vibrates her body rapidly from side to side. The direction of this run, measured on the vertical comb, tells her audience which way to fly. Because the interior of the hive is dark, the bee cannot point at the distant flowers directly, so she uses gravity as a substitute for the sun. A run aimed straight up the comb means the food lies directly towards the sun; a run angled thirty degrees to the right of vertical means the forager should fly thirty degrees to the right of the sun. In effect, the dancer transposes the angle she flew relative to the sun into an equivalent angle relative to the downward pull of gravity, a translation from one frame of reference to another."
+        },
+        {
+          "id": "D",
+          "text": "Distance is conveyed by a separate variable: the length of time the waggling portion of the run lasts. The further away the food, the longer the bee waggles before turning back to repeat the run, with each additional second of vibration corresponding to a greater flight out from the hive. After completing a run she loops back in a semicircle, alternately to the left and to the right, tracing a figure that returns her to the starting point so the whole cycle can begin again. Curiously, bees seem to measure distance not in fixed units of length but in the effort of travel — specifically in how much the visual world streams past their eyes on the outward journey — so a flight into a stiff headwind is reported as longer than the very same distance covered in calm air."
+        },
+        {
+          "id": "E",
+          "text": "A dancing bee rarely performs alone. Clustered around her in the gloom are follower bees, pressing their antennae against her moving body to gather the information despite being quite unable to see. They detect the vibrations, the tempo and the orientation of the run, and some of them decode it well enough to leave the hive and locate a target they have never once visited. Von Frisch's successors also discovered that the precise relationship between waggle duration and distance varies from one population to another, so that a given run length signifies different distances to Italian and to Austrian bees. These regional differences, loosely termed dialects, hint that the dance is not entirely fixed by instinct but is tuned over generations to the typical foraging range of each subspecies and its home landscape."
+        },
+        {
+          "id": "F",
+          "text": "For all its elegance, the dance has never been beyond dispute. Some researchers argued for years that recruits actually rely on the lingering scent of flowers clinging to the dancer rather than on the geometry of her movements, and only carefully controlled experiments — including tiny robotic bees that could be made to dance to order — finally settled the matter in the dance's favour. What is no longer contested is the sheer economy of the system. With a code that took a human observer a lifetime to unravel, a colony pools the scattered discoveries of its individual foragers, steering its collective workforce towards the richest flowers and away from the exhausted ones, and it does all of this using nothing more than the silent language of a trembling walk performed in the dark."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "The waggle dance — how it works",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "The dance encodes a food source's direction and its ______ from the hive.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "distance"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the dance 'encodes both the direction of a food source and its distance from the hive'."
+            },
+            {
+              "number": 2,
+              "prompt": "Von Frisch studied bees through the glass walls of ______ hives.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "observation"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: he watched 'bees through the glass walls of observation hives'."
+            },
+            {
+              "number": 3,
+              "prompt": "In the dark comb, the bee uses ______ in place of the sun to signal direction.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "gravity"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'she uses gravity as a substitute for the sun'."
+            },
+            {
+              "number": 4,
+              "prompt": "The duration of the ______ part of the run signals how far away the food is.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "waggling"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: distance is shown by 'the length of time the waggling portion of the run lasts'."
+            },
+            {
+              "number": 5,
+              "prompt": "Follower bees collect the message by pressing their ______ against the dancer.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "antennae"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: followers press 'their antennae against her moving body to gather the information'."
+            },
+            {
+              "number": 6,
+              "prompt": "Regional variations in the dance are loosely called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "dialects"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'These regional differences, loosely termed dialects'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Von Frisch's work on the dance was eventually honoured with a Nobel Prize.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says his conclusion was 'later recognised with a Nobel Prize'."
+            },
+            {
+              "number": 8,
+              "prompt": "Scientists accepted von Frisch's claim about the dance as soon as it was published.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Few scientists believed it at first, and 'the claim provoked years of heated argument'."
+            },
+            {
+              "number": 9,
+              "prompt": "A run pointing straight up the comb indicates that the food lies towards the sun.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'A run aimed straight up the comb means the food lies directly towards the sun.'"
+            },
+            {
+              "number": 10,
+              "prompt": "Bees judge the distance to food in fixed units of length such as metres.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D says bees measure distance 'not in fixed units of length but in the effort of travel'."
+            },
+            {
+              "number": 11,
+              "prompt": "A flight made against the wind is signalled as shorter than the same trip in still air.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "A headwind flight is 'reported as longer than the very same distance covered in calm air', not shorter."
+            },
+            {
+              "number": 12,
+              "prompt": "Some follower bees can find a food source they have never been to before.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: some followers 'leave the hive and locate a target they have never once visited'."
+            },
+            {
+              "number": 13,
+              "prompt": "Honeybees perform the waggle dance more often at night than during the day.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The passage never compares how often the dance occurs at different times of day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "Keeping the World Cold: A History of Refrigeration",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "For most of human history the great enemy of food was time. Milk soured within hours, meat rotted within days, and fish could be moved only a short distance from the water before it became inedible. Communities preserved what they could by salting, smoking, drying and pickling, but these methods altered flavour sharply and could not keep fresh produce genuinely fresh. The ability to slow decay simply by keeping food cold therefore ranks among the quiet revolutions of the modern age. It reshaped diets, cities and trade routes, allowed urban populations to grow far beyond what local harvests could support, and eventually made it possible to carry delicate medicines and vaccines safely across the world. Yet the technology that achieved all of this took well over a century to mature, and its story runs from frozen ponds to the chemistry of the upper atmosphere."
+        },
+        {
+          "id": "B",
+          "text": "The first cold that ordinary people could buy came not from a machine but from frozen lakes. In the early nineteenth century a New England merchant named Frederic Tudor built a business, widely mocked at first as a lunatic scheme, out of cutting blocks of ice from northern ponds in winter, insulating them with sawdust, and shipping them to far warmer regions. Packed in the holds of sailing ships, his ice reached the southern United States, the Caribbean and eventually even India, where astonished customers could chill their drinks in tropical heat. The trade grew into a substantial industry, and for several decades natural ice, harvested each winter and stored through the summer in vast insulated houses, was the only practical way to keep perishable goods cool once the warm months arrived."
+        },
+        {
+          "id": "C",
+          "text": "The obvious weakness of the ice trade was its dependence on cold winters and long, uncertain voyages, and inventors across Europe and America raced to manufacture cold artificially. The principle they exploited had been understood since the eighteenth century: when a liquid evaporates it absorbs heat from its surroundings, and if the resulting vapour can then be compressed back into a liquid, the cooling cycle can be repeated indefinitely. In the 1830s the American engineer Jacob Perkins patented a working vapour-compression machine, and a few decades later the Frenchman Ferdinand Carré built an absorption device that ran on ammonia. These early machines were bulky, temperamental and sometimes downright dangerous, but they proved beyond doubt that useful cold could be produced on demand, in any climate and in any season of the year."
+        },
+        {
+          "id": "D",
+          "text": "The first great commercial triumph of mechanical refrigeration was not in the home but at sea and in the slaughterhouse. By the 1870s engineers had adapted the new machines to freeze whole animal carcasses, and refrigerated ships began carrying beef and mutton from Australia, New Zealand and Argentina to the tables of Europe, thousands of miles away across the tropics. Meat that would once have been worthless beyond its region of origin could now feed distant cities, and entire national economies were reorganised around the export of frozen produce. On land, refrigerated warehouses and insulated railway wagons extended exactly the same logic, so that a steer slaughtered on the open plains could be eaten still fresh in a city a whole continent away several weeks later."
+        },
+        {
+          "id": "E",
+          "text": "Bringing refrigeration into ordinary kitchens took much longer, largely because the gases that worked best were poisonous or flammable; ammonia, methyl chloride and sulphur dioxide all caused fatal accidents when domestic units sprang a leak. The problem seemed to be solved in 1928, when a team led by the American chemist Thomas Midgley developed a family of compounds called chlorofluorocarbons, soon marketed under the brand name Freon. These gases were non-toxic, non-flammable and apparently completely inert, and they allowed the compact, safe, quietly humming refrigerator to spread into homes across the industrialised world within a single generation. By the middle of the twentieth century the domestic refrigerator had become so utterly ordinary that its absence from a kitchen, rather than its presence, was what seemed remarkable."
+        },
+        {
+          "id": "F",
+          "text": "The deeper consequence of reliable cold was the emergence of what is now called the cold chain: an unbroken sequence of refrigerated storage and transport that links a farm, factory or laboratory to the final consumer. A vaccine manufactured in one country can be flown to another, stored in a hospital freezer and administered while still fully potent, precisely because the temperature never once rose above a safe threshold at any point along its journey. The same principle now governs the enormous global trade in fruit, vegetables, dairy and seafood. When a single link in the chain fails — a freezer breaks down overnight, or a delivery is delayed in the heat — the goods may be quietly ruined or, in the case of medicines, rendered useless and even actively dangerous to the patients who receive them."
+        },
+        {
+          "id": "G",
+          "text": "The story has a sting in its tail. In the 1970s scientists established that the very chlorofluorocarbons prized for their chemical stability were drifting slowly into the upper atmosphere and destroying the ozone layer that shields living things from harmful ultraviolet radiation. An international treaty, the Montreal Protocol of 1987, phased the offending chemicals out, and the industry turned to substitutes — several of which, in an unwelcome irony, proved to be extremely potent greenhouse gases. Refrigeration today accounts for a significant share of the world's electricity demand, and the task of keeping the world cold has become tangled up with the far larger problem of keeping the whole planet from overheating. The convenience that began with humble blocks of pond ice now carries an environmental bill that engineers are still learning how to pay."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A wonder chemical that later harmed the atmosphere"
+            },
+            {
+              "key": "ii",
+              "text": "Manufacturing cold regardless of the weather"
+            },
+            {
+              "key": "iii",
+              "text": "Refrigeration reshapes long-distance food trade"
+            },
+            {
+              "key": "iv",
+              "text": "Buying and shipping ice cut from frozen ponds"
+            },
+            {
+              "key": "v",
+              "text": "A safe gas finally reaches the household"
+            },
+            {
+              "key": "vi",
+              "text": "Linking producer and consumer without a break"
+            },
+            {
+              "key": "vii",
+              "text": "Government control of the natural ice industry"
+            },
+            {
+              "key": "viii",
+              "text": "The health risks of traditionally preserved foods"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B describes Tudor's business of cutting pond ice and shipping it to warm regions."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C explains how machines were developed to make cold on demand in any season."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D shows refrigerated ships and railways transforming the long-distance trade in meat."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E describes how non-toxic Freon finally made the domestic refrigerator safe and common."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "vi",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F defines the cold chain, an unbroken link from producer to consumer."
+            },
+            {
+              "number": 19,
+              "prompt": "Paragraph G",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "G recounts how the prized CFCs turned out to be destroying the ozone layer."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 20,
+              "prompt": "The passage suggests that Frederic Tudor's ice business was initially",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "profitable from its very first year."
+                },
+                {
+                  "key": "B",
+                  "text": "treated by others as ridiculous."
+                },
+                {
+                  "key": "C",
+                  "text": "funded by the American government."
+                },
+                {
+                  "key": "D",
+                  "text": "confined to the New England region."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says the business was 'widely mocked at first as a lunatic scheme'."
+            },
+            {
+              "number": 21,
+              "prompt": "According to the passage, the underlying principle of mechanical refrigeration is that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "compressed gases always become colder."
+                },
+                {
+                  "key": "B",
+                  "text": "an evaporating liquid draws heat from its surroundings."
+                },
+                {
+                  "key": "C",
+                  "text": "ammonia freezes at an exceptionally low temperature."
+                },
+                {
+                  "key": "D",
+                  "text": "melting ice releases heat into the air."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'when a liquid evaporates it absorbs heat from its surroundings'."
+            },
+            {
+              "number": 22,
+              "prompt": "The first major commercial success of mechanical refrigeration was in",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "domestic kitchens."
+                },
+                {
+                  "key": "B",
+                  "text": "shipping and meat processing."
+                },
+                {
+                  "key": "C",
+                  "text": "hospitals and laboratories."
+                },
+                {
+                  "key": "D",
+                  "text": "insulated ice houses."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the first triumph came 'at sea and in the slaughterhouse', carrying frozen meat."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: from pond ice to the cold chain",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "Before mechanical cooling, natural ice was kept through the summer in large insulated ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "houses"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: ice was 'stored through the summer in vast insulated houses'."
+            },
+            {
+              "number": 24,
+              "prompt": "The absorption machine built by Ferdinand Carré was powered by ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "ammonia"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: Carré 'built an absorption device that ran on ammonia'."
+            },
+            {
+              "number": 25,
+              "prompt": "The non-toxic refrigerant gases developed in 1928 were sold under the name ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Freon"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the chlorofluorocarbons were 'marketed under the brand name Freon'."
+            },
+            {
+              "number": 26,
+              "prompt": "CFCs were found to be destroying the ______ layer high in the atmosphere.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "ozone"
+              ],
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: the CFCs were 'destroying the ozone layer'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "Does a Second Language Really Change the Brain?",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Few ideas about the mind have travelled from the research laboratory to the family dinner table as swiftly as the claim that speaking two languages transforms the brain. Newspapers announce that bilingual children are sharper than their peers, that a second language wards off dementia in old age, and that constantly switching between tongues builds a kind of mental muscle simply unavailable to the monolingual. As someone who has spent years reading through this literature, I find the enthusiasm entirely understandable and the underlying phenomenon genuinely fascinating. I am also convinced, however, that the popular story has run well ahead of the evidence, and that carefully separating what is solid from what is merely appealing matters a great deal — not least because public money and anxious parenting decisions increasingly rest on the answer. The question deserves a cool head rather than a cheerleader, and a cool head is what I shall try to bring to it."
+        },
+        {
+          "id": "B",
+          "text": "The strongest version of the argument runs roughly as follows. Because a bilingual person's two languages are always active at once, the brain must constantly select one and suppress the other, and this ceaseless internal refereeing is said to strengthen the general control system that governs attention and self-restraint. On this view the benefit is not linguistic at all but broadly cognitive: a fitter executive function that ought to show up whenever a person has to ignore distractions or juggle competing tasks, whether or not any language is actually involved. The most eye-catching extension of the claim concerns old age, with several widely reported studies suggesting that lifelong bilinguals begin to develop the visible symptoms of Alzheimer's disease some four or five years later than otherwise comparable monolinguals — a delay that no drug has ever reliably matched."
+        },
+        {
+          "id": "C",
+          "text": "There is real substance beneath the headlines. Brain-imaging studies have repeatedly found that learning and regularly using a second language leaves genuine physical traces: denser grey matter in regions associated with language, and measurably altered patterns of connectivity between them. Such changes are not in themselves surprising — the brain remodels itself in response to almost any sustained skill, from playing the violin to driving a taxi through the tangled streets of an old city — but they do confirm that acquiring a language is a genuinely structural event rather than a superficial overlay on an unchanged organ. On the narrow question that gives this essay its title, then, the honest answer is plainly yes: learning a second language does change the brain in ways that instruments can detect and measure."
+        },
+        {
+          "id": "D",
+          "text": "The trouble begins the moment structural change is taken to prove broad cognitive superiority. Over the past decade the claimed advantage in executive function has come under severe strain. When researchers pooled the results of many separate experiments, the supposed effect shrank alarmingly, and a close analysis of what had actually been published revealed a telling pattern: studies reporting a bilingual advantage were far more likely to appear in print than equally sound studies finding nothing at all, a distortion known to statisticians as publication bias. Several large and carefully designed replications, using much bigger samples than the pioneering work, have failed to find the predicted benefit whatsoever. None of this proves the advantage is wholly imaginary, but it does mean the confident headlines rest on foundations far shakier than the reading public has generally been led to believe."
+        },
+        {
+          "id": "E",
+          "text": "What, then, actually survives careful scrutiny? A cautious reading of the evidence suggests that the cognitive benefits, in those places where they do exist at all, are real but distinctly modest, and easily swamped by other influences such as education, income and the plain fact that managing two languages is only one among countless demanding activities a human brain can practise. The much-publicised dementia findings are intriguing but badly confounded: bilingualism tends to travel together with migration, higher education and dense social networks, any one of which might independently help to protect the ageing mind. I am not persuaded that a monolingual parent should feel their child is at some cognitive disadvantage, nor that bilingualism is a convenient shortcut to genius. The honest position is that the effects are smaller, less certain and far less exclusive to language than the popular account implies."
+        },
+        {
+          "id": "F",
+          "text": "None of this should be read as a case against learning languages, and on this point I want to be absolutely emphatic. A second language opens up literatures, cultures and human relationships that no cognitive test could ever hope to measure, and those rewards need no help whatever from neuroscience to justify the considerable effort of acquiring them. My quarrel is not with bilingualism itself but with the modern habit of selling it to the public on inflated and premature scientific promises. If the benefits to attention or memory should turn out to be small after all, that changes precisely nothing about why a language is genuinely worth learning. We do not read poetry in order to improve our reflexes, and we need not defend a second language by pretending that it is really a disguised form of brain training."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "The idea that bilingualism benefits the brain has spread rapidly beyond scientific circles.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the claim has 'travelled from the research laboratory to the family dinner table as swiftly'."
+            },
+            {
+              "number": 28,
+              "prompt": "The writer regards the public enthusiasm about bilingualism as completely unjustified.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The writer calls the enthusiasm 'entirely understandable' and the phenomenon 'genuinely fascinating', not unjustified."
+            },
+            {
+              "number": 29,
+              "prompt": "The claimed benefit of bilingualism is said to extend to abilities that do not involve language.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the benefit 'is not linguistic at all but broadly cognitive', appearing whether or not language is involved."
+            },
+            {
+              "number": 30,
+              "prompt": "Learning a second language leaves no detectable physical mark on the brain.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C reports 'genuine physical traces: denser grey matter' from language learning."
+            },
+            {
+              "number": 31,
+              "prompt": "Studies reporting a bilingual advantage were more likely to be published than those finding none.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D describes exactly this pattern, 'a distortion known to statisticians as publication bias'."
+            },
+            {
+              "number": 32,
+              "prompt": "The writer believes children raised with only one language are cognitively disadvantaged.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the writer is 'not persuaded that a monolingual parent should feel their child is at some cognitive disadvantage'."
+            },
+            {
+              "number": 33,
+              "prompt": "Governments have cut funding for language teaching because of the new evidence.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The passage mentions public money resting on the answer but never says any funding has been cut."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 34,
+              "prompt": "What is the writer's main criticism of the popular account of bilingualism?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It ignores how difficult languages are to learn."
+                },
+                {
+                  "key": "B",
+                  "text": "It has moved well ahead of the actual evidence."
+                },
+                {
+                  "key": "C",
+                  "text": "It concentrates too heavily on young children."
+                },
+                {
+                  "key": "D",
+                  "text": "It underestimates the threat posed by dementia."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'the popular story has run well ahead of the evidence'."
+            },
+            {
+              "number": 35,
+              "prompt": "The writer mentions violinists and taxi drivers in order to show that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "musicians have unusually dense grey matter."
+                },
+                {
+                  "key": "B",
+                  "text": "the brain reshapes itself for many sustained skills."
+                },
+                {
+                  "key": "C",
+                  "text": "language learning is harder than other skills."
+                },
+                {
+                  "key": "D",
+                  "text": "structural changes in the brain are rare."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C uses the examples to note that the brain 'remodels itself in response to almost any sustained skill'."
+            },
+            {
+              "number": 36,
+              "prompt": "Why does the writer consider the dementia findings inconclusive?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "The studies relied on samples that were too small."
+                },
+                {
+                  "key": "B",
+                  "text": "Bilingualism coincides with other protective factors."
+                },
+                {
+                  "key": "C",
+                  "text": "Alzheimer's symptoms cannot be measured reliably."
+                },
+                {
+                  "key": "D",
+                  "text": "No attempt at replication has ever been made."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E calls the findings 'badly confounded' by migration, education and social networks."
+            },
+            {
+              "number": 37,
+              "prompt": "What is the writer's overall conclusion about learning a second language?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It should be promoted mainly for its cognitive benefits."
+                },
+                {
+                  "key": "B",
+                  "text": "It is worthwhile for reasons unrelated to brain training."
+                },
+                {
+                  "key": "C",
+                  "text": "It offers no measurable advantage of any kind."
+                },
+                {
+                  "key": "D",
+                  "text": "It should be postponed until adulthood."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: languages open rewards that 'need no help whatever from neuroscience to justify' them."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 38,
+              "prompt": "The constant need to select one language and suppress the other is claimed to strengthen the brain's ______ function.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "executive"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the supposed benefit is 'a fitter executive function'."
+            },
+            {
+              "number": 39,
+              "prompt": "Imaging studies have found denser grey ______ in language-related regions of bilingual brains.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "matter"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: studies found 'denser grey matter in regions associated with language'."
+            },
+            {
+              "number": 40,
+              "prompt": "The tendency for positive results to be printed more often than null results is known as publication ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bias"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D names this distortion 'publication bias'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

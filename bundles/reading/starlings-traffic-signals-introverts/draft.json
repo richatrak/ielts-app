@@ -1,0 +1,766 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Starlings, Traffic Signals & Introverts",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "The Physics of the Murmuration",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "On still autumn evenings above the reedbeds of northern Europe, something extraordinary unfolds in the sky. Tens of thousands of common starlings gather into a single swirling cloud, wheeling and folding through the air in shapes that darken, thin and reform within seconds. These aerial displays, known as murmurations, can involve more than a million birds and have astonished observers for centuries. Watchers describe rippling waves, sudden hourglasses and pulsing ribbons of movement, all achieved without a leader and without collisions. For a long time the coordination seemed almost supernatural, and folklore attributed it to a mysterious shared intelligence. Modern physics tells a different and, in some ways, stranger story: the whole spectacle emerges from each bird obeying a handful of simple rules."
+        },
+        {
+          "id": "B",
+          "text": "The birds behave, physicists say, less like individual animals than like the particles of a fluid or the atoms in a magnet on the point of changing state. The key discovery came from a large study of wild flocks over the city of Rome, where researchers used multiple synchronised cameras to reconstruct the three-dimensional position of every bird in a flock. Their central finding overturned an old assumption. Each starling does not track a fixed distance around itself; instead it pays attention to a fixed number of neighbours — usually the six or seven nearest birds — regardless of how close or far away they happen to be. This rule, called topological distance, keeps the flock cohesive even when it is stretched or compressed by the wind."
+        },
+        {
+          "id": "C",
+          "text": "Attending to seven companions turns out to be a finely judged compromise. Computer models show that if each bird watched too few of its fellows, local disturbances would fade before they crossed the flock, and the group would fragment under attack. If each bird tried to watch too many, the effort would be wasted and the flock would respond sluggishly. Seven is roughly the number that allows information to travel across the entire group with the least chance of the flock splitting apart. When a hawk strikes at one edge, the wave of turning spreads outward from bird to bird faster than the predator can follow, so the flock behaves as one responsive organism rather than a loose crowd."
+        },
+        {
+          "id": "D",
+          "text": "The speed of that response has been measured, and it is remarkable. When one starling banks to avoid a threat, the manoeuvre passes through the flock as a travelling wave that accelerates rather than fades. In the Rome recordings, a turn initiated by a few birds swept across hundreds of metres of sky in a fraction of a second, moving far faster than any single bird could fly. Physicists recognised this behaviour immediately, because it resembles what happens in materials near a critical point — the knife-edge condition at which iron becomes magnetic or a liquid turns to vapour. Systems poised at criticality are exquisitely sensitive, able to transmit a local nudge across the whole system almost instantly, and a flock appears to sit permanently at just this delicate threshold."
+        },
+        {
+          "id": "E",
+          "text": "Why gather in such enormous numbers in the first place? The leading explanation is safety. A murmuration typically forms in the half-hour before the birds settle to roost, exactly when hunting falcons are most active. A dense, shifting cloud confuses a predator by offering no single target to fix upon, an effect biologists call the confusion effect. The constant changes in density may also dazzle the hawk, and simply being one bird among a million lowers the mathematical odds that any individual is the one caught. Studies confirm that murmurations grow larger and more tightly packed on evenings when birds of prey are present, which is difficult to explain unless predation is a principal driver of the spectacle."
+        },
+        {
+          "id": "F",
+          "text": "Warmth and information may add further incentives. Roosting communally, sometimes in the same reedbed for weeks, allows birds to share body heat through cold nights. Some researchers argue that the roost also serves as an information centre, where unsuccessful foragers can follow well-fed neighbours to good feeding grounds the next morning, though this idea remains debated. What is no longer debated is the central lesson of the murmuration: that dazzling collective order needs no choreographer. From a few local rules, repeated across a million bodies, arises a pattern that no single starling can perceive in its entirety and none has been assigned to direct."
+        },
+        {
+          "id": "G",
+          "text": "The insight that complex flocking could arise from simple rules did not begin with the birds themselves. In 1986 a computer scientist devised a simulation of artificial creatures he called boids, each programmed to obey only three instructions: steer away from crowding neighbours, match their average heading, and move towards their average position. From these three rules alone, lifelike flocks emerged on the screen, splitting around obstacles and merging again afterwards without any master plan. The simulation has since shaped everything from film crowd scenes to the control of drone swarms, and it gave biologists a framework within which to interpret the real measurements that were gathered over Rome decades later."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "Starling murmurations — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "The swirling aerial displays of starlings are known as ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "murmurations"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'These aerial displays, known as murmurations, can involve more than a million birds.'"
+            },
+            {
+              "number": 2,
+              "prompt": "Rather than a set distance, each bird tracks a fixed number of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "neighbours",
+                "neighbors"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'it pays attention to a fixed number of neighbours'."
+            },
+            {
+              "number": 3,
+              "prompt": "The rule of watching a set number of birds is called ______ distance.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "topological"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'This rule, called topological distance, keeps the flock cohesive.'"
+            },
+            {
+              "number": 4,
+              "prompt": "A shifting flock denies a predator a single ______ to fix upon.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "target"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'offering no single target to fix upon, an effect biologists call the confusion effect.'"
+            },
+            {
+              "number": 5,
+              "prompt": "Roosting together lets birds share body ______ on cold nights.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "heat"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'allows birds to share body heat through cold nights.'"
+            },
+            {
+              "number": 6,
+              "prompt": "Some argue the roost also acts as an information ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "centre",
+                "center"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'the roost also serves as an information centre'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "A single murmuration may contain upwards of a million individual birds.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A states a murmuration 'can involve more than a million birds'."
+            },
+            {
+              "number": 8,
+              "prompt": "The three-dimensional study of flock structure was conducted over Rome.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B describes 'a large study of wild flocks over the city of Rome' using synchronised cameras."
+            },
+            {
+              "number": 9,
+              "prompt": "Starlings maintain a constant physical gap from their nearest companions.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says a starling 'does not track a fixed distance around itself' but a fixed number of neighbours."
+            },
+            {
+              "number": 10,
+              "prompt": "Watching a larger number of neighbours would always make a flock safer.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C says if a bird watched too many, effort would be wasted and the flock would respond sluggishly."
+            },
+            {
+              "number": 11,
+              "prompt": "The wave of turning through a flock moves more quickly than a single starling can fly.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the turn swept across the sky 'moving far faster than any single bird could fly'."
+            },
+            {
+              "number": 12,
+              "prompt": "Murmurations tend to be bigger on evenings when birds of prey are around.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: murmurations 'grow larger and more tightly packed on evenings when birds of prey are present'."
+            },
+            {
+              "number": 13,
+              "prompt": "Starlings return to precisely the same roosting site every year.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F mentions the same reedbed 'for weeks' but says nothing about annual return to a precise site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "The Traffic Signal and the Choreography of the Street",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "The traffic signal is so ordinary a feature of the modern city that we notice it only when it fails. Yet the red, amber and green lantern hanging over an intersection represents one of the most quietly influential inventions of the industrial age: a machine for choreographing the movement of strangers. Before it existed, the crossing of two busy streets was a daily negotiation conducted by nerve, gesture and the occasional policeman's whistle. The signal replaced that improvisation with a rhythm imposed from above, dividing the right of way in time rather than in space, and in doing so it reshaped not only how traffic flowed but how ordinary people understood public order, obedience and the reach of authority into the street."
+        },
+        {
+          "id": "B",
+          "text": "The first traffic signal predated the motor car altogether. In 1868, outside the Houses of Parliament in London, a railway engineer named John Peake Knight installed a tall post carrying two semaphore arms by day and a gas-lit red and green lantern by night, operated by a constable who turned a lever to hold back carriages and let pedestrians cross. It worked well enough until, within weeks, a leaking gas pipe caused the lantern to explode, injuring the policeman standing beneath it. The experiment was abandoned, and the idea lay dormant for half a century. When the traffic signal finally returned, it would be on the far side of the Atlantic and powered by electricity rather than gas."
+        },
+        {
+          "id": "C",
+          "text": "The explosion of motor traffic in early twentieth-century America revived the problem with new urgency. In the 1910s and 1920s a scatter of inventors across the United States devised competing electric signals, and the familiar three-colour arrangement gradually took shape. The choice of colours was inherited from the railways, where red had long meant danger and green meant safety; amber was added as a warning of imminent change. An African-American inventor, Garrett Morgan, patented an influential T-shaped signal in 1923 with a distinct position that halted vehicles in every direction at once so the junction could clear. Crucially, these early devices still needed a human being to operate them, stationed in a booth or tower and switching the lights by hand."
+        },
+        {
+          "id": "D",
+          "text": "The decisive leap was automation. Once signals could be driven by timers and, later, by sensors buried in the road surface, a single intersection no longer tied up a police officer for the whole day. Automatic control also made it possible to link signals along an avenue so that their changes were staggered — the so-called green wave that lets a driver travelling at the right speed pass one green light after another without stopping. Coordination on this scale demanded a new kind of expertise. Traffic engineering emerged as a profession, and the city street became something to be modelled, timed and optimised, its flows studied with the same mathematics once reserved for water in pipes or current in wires."
+        },
+        {
+          "id": "E",
+          "text": "The signal did more than regulate vehicles; it disciplined pedestrians. The very category of the 'jaywalker' — a person who crosses against the light or away from the crossing — was popularised in the 1920s, partly through campaigns funded by motor manufacturers who were keen to shift the blame for accidents away from cars and onto careless walkers. To obey a coloured light, even on an empty road at midnight, is a small daily act of deference to an impersonal authority, and observers have long noted how strikingly this obedience varies between cultures. In some cities pedestrians wait patiently for a signal that grants them passage; in others the very same light is treated as advice rather than command."
+        },
+        {
+          "id": "F",
+          "text": "Today the humble signal is becoming intelligent. Adaptive systems use cameras and sensors to count vehicles in real time and adjust their timing minute by minute, easing congestion by lengthening a green phase wherever queues are building. Some networks now coordinate hundreds of junctions from a single central computer, and trials with connected vehicles promise signals that will one day negotiate directly with the cars approaching them. Yet the underlying task has not changed since 1868. Whether operated by a constable with a lever or an algorithm sifting camera feeds, the traffic signal still performs the same fundamental service: taking a dangerous, contested scrap of shared space and dividing the right to use it, second by second, among people who will never meet."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has six paragraphs, A–F. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A safety device undone by its own power source"
+            },
+            {
+              "key": "ii",
+              "text": "Colours borrowed from the rail network"
+            },
+            {
+              "key": "iii",
+              "text": "Machines that manage the street without human hands"
+            },
+            {
+              "key": "iv",
+              "text": "Teaching walkers to submit to the light"
+            },
+            {
+              "key": "v",
+              "text": "The rising financial cost of running city junctions"
+            },
+            {
+              "key": "vi",
+              "text": "Signals that respond to traffic as it happens"
+            },
+            {
+              "key": "vii",
+              "text": "A design contest fought between nations"
+            },
+            {
+              "key": "viii",
+              "text": "Returning full control to the individual driver"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B tells how Knight's gas-lit signal exploded because of a leaking gas pipe — undone by its own power source."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C explains that the signal colours were inherited from the railways."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D is about automation freeing signals from needing a human operator."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E discusses the jaywalker and the disciplining of pedestrians to obey the light."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "vi",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F describes adaptive systems that adjust timing according to real-time traffic."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "Knight's 1868 signal stopped being used because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a horse damaged the semaphore post."
+                },
+                {
+                  "key": "B",
+                  "text": "the constable operating it went on strike."
+                },
+                {
+                  "key": "C",
+                  "text": "a gas leak caused the lantern to explode."
+                },
+                {
+                  "key": "D",
+                  "text": "motor cars proved too fast for it."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'a leaking gas pipe caused the lantern to explode, injuring the policeman'."
+            },
+            {
+              "number": 20,
+              "prompt": "The three signal colours were taken from",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "maritime signalling."
+                },
+                {
+                  "key": "B",
+                  "text": "the railways."
+                },
+                {
+                  "key": "C",
+                  "text": "military flag codes."
+                },
+                {
+                  "key": "D",
+                  "text": "theatrical lighting."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'The choice of colours was inherited from the railways'."
+            },
+            {
+              "number": 21,
+              "prompt": "According to the passage, motor manufacturers helped popularise the term 'jaywalker' in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "promote safer vehicle design."
+                },
+                {
+                  "key": "B",
+                  "text": "shift responsibility for accidents onto pedestrians."
+                },
+                {
+                  "key": "C",
+                  "text": "support the introduction of new traffic laws."
+                },
+                {
+                  "key": "D",
+                  "text": "reduce the number of police officers on the streets."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the campaigns aimed 'to shift the blame for accidents away from cars and onto careless walkers'."
+            },
+            {
+              "number": 22,
+              "prompt": "What does the writer say has remained unchanged since 1868?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "The technology used to operate signals."
+                },
+                {
+                  "key": "B",
+                  "text": "The basic task of dividing shared road space."
+                },
+                {
+                  "key": "C",
+                  "text": "The involvement of the police in traffic control."
+                },
+                {
+                  "key": "D",
+                  "text": "The colours displayed to drivers."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the signal 'still performs the same fundamental service' of dividing the right to use shared space."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: the making of the traffic signal",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "At night, Knight's signal displayed a red and ______ lantern.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "green"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'a gas-lit red and green lantern by night'."
+            },
+            {
+              "number": 24,
+              "prompt": "Staggering signals along an avenue to keep drivers moving is called a green ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "wave"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'the so-called green wave that lets a driver travelling at the right speed pass one green light after another'."
+            },
+            {
+              "number": 25,
+              "prompt": "Coordinating signals gave rise to the profession of traffic ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "engineering"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'Traffic engineering emerged as a profession'."
+            },
+            {
+              "number": 26,
+              "prompt": "Adaptive systems use cameras and ______ to count vehicles in real time.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "sensors"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'Adaptive systems use cameras and sensors to count vehicles in real time'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "The Introvert Advantage: Against the Cult of Charisma",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Somewhere in the last hundred years, the Western world fell in love with the extrovert. The bold, the talkative and the socially fluent came to be seen as the natural leaders, the innovators and the people worth listening to, while their quieter colleagues were regarded, at best, as diligent background figures. Open-plan offices, group brainstorming sessions, class-participation grades and the job interview that rewards the smooth talker all rest on an unspoken assumption: that the ideal human being is gregarious, assertive and thoroughly comfortable in a crowd. I want to argue that this assumption, which one writer has aptly called the cult of charisma, is not merely unfair to a large minority of the population but actively wasteful, because it squanders the distinctive strengths that quieter temperaments bring to the table."
+        },
+        {
+          "id": "B",
+          "text": "First, some clarification is needed, because the popular picture of the introvert is a caricature. Introversion is not shyness, which is a fear of social judgement, nor is it a dislike of other people. Psychologists describe it chiefly as a matter of where a person's energy comes from and how strongly they react to stimulation. Extroverts tend to seek out excitement and feel energised by social activity; introverts are more easily overwhelmed by it and recover their energy in quieter, less crowded settings. On this account somewhere between a third and a half of all people lean towards introversion, and many of them have simply learned to perform extroversion in public while paying a hidden cost in exhaustion once they are alone again."
+        },
+        {
+          "id": "C",
+          "text": "The case for taking introverts seriously begins with the evidence on creative work. Studies of exceptional performers across many fields — musicians, athletes, chess players — repeatedly find that the activity most strongly associated with mastery is deliberate practice, and deliberate practice is almost always solitary. Concentration of that intensity is hard to sustain in the presence of others. This does not mean groups are useless, but it does undercut the modern faith that the best ideas emerge only from constant collaboration. Indeed, research on group brainstorming has found for decades that people generate more and better ideas by working alone and pooling the results afterwards than they do by calling out suggestions in a room, where the loudest voices dominate and quieter participants hold back."
+        },
+        {
+          "id": "D",
+          "text": "The workplace assumption that leaders must be extroverts is equally shaky. One influential study found that extroverted leaders did indeed outperform others when their teams were passive and needed energising, but that introverted leaders produced markedly better results when their staff were themselves proactive and full of ideas — because the quieter manager was more inclined to listen, to adopt suggestions, and to let other people's initiative flourish rather than stamping the whole group with a single personality. The lesson is not that introverts make better leaders in general, but that the fit between a temperament and its situation matters far more than the cult of charisma is willing to allow."
+        },
+        {
+          "id": "E",
+          "text": "None of this amounts to a case for replacing one prejudice with another. The romantic image of the solitary genius is itself a distortion; almost every creative breakthrough depends at some stage on exchange, criticism and collaboration, and extroverts contribute the energy, momentum and social glue that no organisation can do without. Nor is the introvert–extrovert divide as sharp as popular books imply. Most people are in truth ambiverts, sitting somewhere in the middle of the spectrum and shifting along it according to their mood and circumstances. To celebrate introversion uncritically would be to commit exactly the mistake I am complaining of, only in reverse."
+        },
+        {
+          "id": "F",
+          "text": "What I am arguing for is balance, and a little humility on the part of institutions that have quietly optimised themselves for a single personality type. A school that grades children on how often they speak up in class is measuring confidence, not understanding. An office that abolishes every private space in the name of collaboration may be manufacturing the very distraction that destroys careful thought. The remedy is not to banish the group but to stop treating solitude as a symptom of failure. Give people the freedom to withdraw as well as to gather, and the quiet third of the room may turn out to have been thinking something well worth hearing all along."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "Modern society tends to regard outgoing people as the obvious candidates for leadership.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the talkative and socially fluent 'came to be seen as the natural leaders'."
+            },
+            {
+              "number": 28,
+              "prompt": "Introversion is essentially the same thing as shyness.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B states plainly that 'Introversion is not shyness'."
+            },
+            {
+              "number": 29,
+              "prompt": "Fewer than a tenth of people lean towards introversion.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B puts the figure at between a third and a half of all people, contradicting the statement."
+            },
+            {
+              "number": 30,
+              "prompt": "The practice most closely linked to mastery is usually carried out alone.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: deliberate practice 'is almost always solitary'."
+            },
+            {
+              "number": 31,
+              "prompt": "Introverts tend to earn higher salaries than extroverts in most professions.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "The passage discusses leadership performance but says nothing about the salaries of either group."
+            },
+            {
+              "number": 32,
+              "prompt": "Introverts consistently make more effective leaders than extroverts.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D says the lesson is 'not that introverts make better leaders in general' but that fit with the situation matters."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "The writer uses the phrase 'the cult of charisma' to describe",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "an organised religious movement."
+                },
+                {
+                  "key": "B",
+                  "text": "society's overvaluing of outgoing personalities."
+                },
+                {
+                  "key": "C",
+                  "text": "the professional training of public speakers."
+                },
+                {
+                  "key": "D",
+                  "text": "a marketing strategy used by employers."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A applies the phrase to the assumption that the ideal person is gregarious and assertive."
+            },
+            {
+              "number": 34,
+              "prompt": "Research on brainstorming, as the writer reports it, suggests that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "groups always outperform individuals."
+                },
+                {
+                  "key": "B",
+                  "text": "people produce better ideas working alone and combining them later."
+                },
+                {
+                  "key": "C",
+                  "text": "quiet people rarely contribute good ideas."
+                },
+                {
+                  "key": "D",
+                  "text": "collaboration should be abandoned altogether."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: people 'generate more and better ideas by working alone and pooling the results afterwards'."
+            },
+            {
+              "number": 35,
+              "prompt": "The leadership study described in paragraph D found that introverted leaders excelled when",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "their teams lacked motivation and drive."
+                },
+                {
+                  "key": "B",
+                  "text": "they imposed a single strong personal vision."
+                },
+                {
+                  "key": "C",
+                  "text": "their staff were already proactive and full of ideas."
+                },
+                {
+                  "key": "D",
+                  "text": "they were running very large organisations."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: introverted leaders did better 'when their staff were themselves proactive and full of ideas'."
+            },
+            {
+              "number": 36,
+              "prompt": "Why does the writer discuss ambiverts and the 'solitary genius' in paragraph E?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "To prove that introverts are superior after all."
+                },
+                {
+                  "key": "B",
+                  "text": "To guard against simply reversing the prejudice."
+                },
+                {
+                  "key": "C",
+                  "text": "To reject all personality categories as meaningless."
+                },
+                {
+                  "key": "D",
+                  "text": "To argue that extroverts are unnecessary."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E warns that celebrating introversion uncritically would repeat 'exactly the mistake I am complaining of, only in reverse'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "The writer calls the overvaluing of sociability the cult of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "charisma"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the assumption 'one writer has aptly called the cult of charisma'."
+            },
+            {
+              "number": 38,
+              "prompt": "Introverts recover their energy in ______ settings.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "quieter"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: introverts 'recover their energy in quieter, less crowded settings'."
+            },
+            {
+              "number": 39,
+              "prompt": "The activity most strongly associated with mastery is deliberate ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "practice"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'the activity most strongly associated with mastery is deliberate practice'."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer notes that most people are really ______, lying between the two extremes.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "ambiverts"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'Most people are in truth ambiverts, sitting somewhere in the middle of the spectrum'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

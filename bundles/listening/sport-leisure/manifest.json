@@ -1,0 +1,1454 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/sport-leisure",
+  "title": "Practice Test — Sport & Leisure",
+  "targetBand": "9",
+  "createdAt": "2026-07-04T14:52:04.121Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A new resident enquires by phone about joining a leisure and sports centre",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Centre receptionist",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Prospective member",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, you've reached Riverside Leisure Centre, Danielle speaking. How can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 6552
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Hello there. I've just moved into the area and I'm rather keen to join the centre, so I wanted to ask a few things about membership before I actually commit to anything.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 9000
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Of course, that's exactly what we're here for. Let me open a new enquiry form and take a few details down as we go along. Could I start with your full name, please?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 10896
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "It's Daniel Ashworth. The surname is Ashworth — that's A-S-H-W-O-R-T-H. People very often write it as Ashworthe with an E on the end, but there honestly isn't one.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 11184
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Lovely, Ashworth, no E on the end — I've got that down. And are you looking at one of our standard plans, or were you after something a bit more specific?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 9528
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Well, why don't you talk me through them? I gather from your website that you offer a monthly rolling arrangement and also a longer commitment of some kind?",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 8352
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "That's right, we do. There's a monthly plan with no tie-in whatsoever, and then an annual plan that works out considerably cheaper if you spread it across the whole year. Most people who intend to stay a while opt for the annual one.",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 14064
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "That makes a lot of sense for me — I'm settled here now, so put me down for the annual membership rather than the monthly one. I'd much rather save money in the long run than pay as I go.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 10080
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Good choice, and a popular one. Now, on the annual plan the cost comes to forty-five pounds a month, though it's billed as a single payment up front. The monthly rolling plan, by contrast, is a full sixty pounds each month.",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 14424
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "Forty-five a month on the annual — yes, that's absolutely fine by me. And when could I actually start? I'm hoping to get going fairly soon.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 9432
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "We can activate a brand-new membership from the sixteenth of March. I know the printed brochure still says the fourteenth, but the booking system was updated last month, so it really is the sixteenth now.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 12000
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "The sixteenth of March, noted. And are the fitness classes bundled in with the membership, or do I have to pay something extra on top for those?",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 8112
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "A really good range is included at no extra cost. Our most popular by a mile is the spinning class — it books up remarkably fast, so I'd reserve yourself a place quite early if that sort of thing appeals to you.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 12792
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Oh, I love a bit of spinning, actually, so that's just perfect. Is there anything in particular I need to remember to bring along on the first day?",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 8688
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "For the pool and the gym you'll want the usual kit, obviously, but the one thing people always seem to forget is a towel — do bring your own, as we stopped handing them out at the desk a while ago.",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 10368
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "A towel, right, I'll make a note of that. Do I just turn up on the day, or is there some sort of introduction I have to do first?",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 7848
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "Every new member does a short induction session — it's basically a friendly walk-through of all the equipment so you don't hurt yourself. Yours would be with our senior instructor, whose name is Marshall.",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 11304
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "Marshall — sorry, is that his first name or his surname? I just want to get it right.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 5832
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "That's his surname, and he'll introduce himself properly on the day. He's absolutely excellent with beginners, so you'll be in very safe hands from the word go.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 9696
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "That's reassuring to hear. And I noticed online that you offer some reduced rates for certain people — would I happen to qualify for anything at all?",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 8256
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "We do have concessions for a few groups. There's a reduction for the over-sixties, and then a completely separate one for students, provided you can show us a valid enrolment card at the desk when you come in.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 11688
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "Well, I'm actually doing an evening degree part-time, so the discount for students would definitely apply to me. I'll be sure to bring my card in with me.",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 8880
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "Perfect, bring that along on your very first visit and we'll adjust the price accordingly there and then. There are just two last practical things worth knowing before I let you go.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 10320
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Go on, I'm listening.",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 1968
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "The lockers take a returnable one-pound coin, so it's worth keeping a coin handy in your bag. And secondly, if you're planning to drive, please don't use the main road out front — the parking there is genuinely dreadful and you'll be circling for ages.",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 14280
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "Ah, good to know. Where should I park instead, then?",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 4176
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "There's a dedicated car park reserved for members just around the corner on Bewley Street. It's completely free with your membership card, and it's very rarely full if you arrive before ten in the morning.",
+          "audio": "audio/p1_s027.mp3",
+          "durationMs": 11664
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "B",
+          "text": "Bewley Street — brilliant, I'll head straight there. I think that's genuinely everything I needed to ask. You've been really helpful, thank you so much.",
+          "audio": "audio/p1_s028.mp3",
+          "durationMs": 9576
+        },
+        {
+          "id": "p1_s029",
+          "speaker": "A",
+          "text": "It's my pleasure entirely, Mr Ashworth. We'll look forward to seeing you on the sixteenth. Do have a lovely rest of your day.",
+          "audio": "audio/p1_s029.mp3",
+          "durationMs": 8424
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the membership enquiry form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Riverside Leisure Centre — Membership Enquiry",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Member's surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Ashworth"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The caller spells his surname A-S-H-W-O-R-T-H, correcting the common misspelling Ashworthe."
+            },
+            {
+              "number": 2,
+              "prompt": "Membership plan chosen: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "annual"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "He picks the annual membership rather than the monthly rolling plan to save money."
+            },
+            {
+              "number": 3,
+              "prompt": "Cost of chosen plan: £______ per month",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "forty-five",
+                "45"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s009"
+              ],
+              "explanation": "The annual plan is forty-five pounds a month; the sixty-pound figure is the monthly rolling plan."
+            },
+            {
+              "number": 4,
+              "prompt": "Membership can start from: ______ March",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "sixteenth",
+                "16"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "The system now activates memberships from the sixteenth, not the fourteenth printed in the brochure."
+            },
+            {
+              "number": 5,
+              "prompt": "Most popular class to book early: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "spinning"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "The spinning class is the most popular and fills up fast."
+            },
+            {
+              "number": 6,
+              "prompt": "Item to bring on the first day: a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "towel"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "Members must bring their own towel as the centre no longer provides them."
+            },
+            {
+              "number": 7,
+              "prompt": "Induction is with the senior instructor, ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Marshall"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "The induction is run by the senior instructor, whose surname is Marshall."
+            },
+            {
+              "number": 8,
+              "prompt": "Discount available for: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "students"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s021"
+              ],
+              "explanation": "There is a concession for students with a valid enrolment card, which applies to the caller."
+            },
+            {
+              "number": 9,
+              "prompt": "Lockers require a returnable one-pound ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "coin"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s025"
+              ],
+              "explanation": "The lockers operate on a returnable one-pound coin."
+            },
+            {
+              "number": 10,
+              "prompt": "Members' car park is on ______ Street",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Bewley"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s027"
+              ],
+              "explanation": "The free members' car park is around the corner on Bewley Street."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "An organiser's briefing talk about a charity fun-run event",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Event organiser",
+          "voice": "en-NZ-MollyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Right, everyone, gather round — thanks so much for coming along to this briefing for Saturday's Riverside Charity Fun-Run. I'm Priya, and I've had the pleasure of coordinating the event for the past six years now.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 14880
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "Before I run through all the practicalities, I want to say a quick word about why we do this at all, because I genuinely think it matters more than the logistics.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 10464
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "People sometimes assume the run began as a way of drawing tourists into the town, and yes, it certainly does bring visitors in these days, but that was never the actual point. It was founded, quite simply, to raise funds for the local hospice, which relies on us enormously.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 19296
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Every single penny of your entry fee, and every pound you raise in sponsorship, goes straight to their nursing team. Last year we handed over just short of forty thousand pounds, and we'd dearly love to beat that figure this time round.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 15576
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "Now, on to the route itself, because there's one important change this year that you'll really want to hear about before Saturday morning.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 8424
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "For as long as anyone can remember, the course looped up and over Cranleigh Hill — a genuinely brutal climb that, frankly, put an awful lot of families off entering the race at all.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 12096
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "We did toy with keeping it for the sake of tradition, and we also considered diverting around some roadworks near the old bridge, but in the end the decision was made on completely different grounds.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 12336
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "We've deliberately flattened the route this year specifically so that wheelchair users and parents pushing buggies can take part in comfort. It was accessibility, not the roadworks, that drove the change.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 13536
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "So you can expect a much gentler, largely riverside course this time. It's actually a touch longer than before, believe it or not, but it's far kinder on the legs.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 11736
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "A note now on getting here, and please do take this one seriously. The car parks around the start line are tiny, and they tend to fill up completely by about half past seven.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 12552
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "I won't pretend it's impossible to drive, but I'd very strongly urge you to come by train or bus if you possibly can. The station is only a five-minute walk from the start line, which is ideal.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 13464
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "Those who ignore this advice and drive anyway tend to spend the first hour circling the streets hunting for a space, and they miss the group warm-up entirely — so please, public transport if at all possible.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 13752
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "Let me now flag up what's new this year, because we've added a few things that we're rather proud of.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 6576
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "For the very first time, there's a shorter five-kilometre family route running alongside the main race, so younger children and grandparents can join in the fun without having to tackle the full distance.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 12984
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "We've also arranged for every single person who crosses the line to receive a finisher's medal this year — previously only the top three in each category got anything at all, which always struck me as rather mean.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 13656
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "There are a couple of things you might expect but sadly won't find. There's no live band this year, as our usual musicians are away on tour, and we've also dropped the paid photography service, so do bring your own camera.",
+          "audio": "audio/p2_s016.mp3",
+          "durationMs": 15936
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "Right, let me walk you through the different zones now so you know exactly where to head on the day and what you'll find at each one of them.",
+          "audio": "audio/p2_s017.mp3",
+          "durationMs": 9048
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "The main marquee — that's the big white tent right by the gates — is where you collect your race number and your timing chip. Head straight there first thing; it's for registration and absolutely nothing else.",
+          "audio": "audio/p2_s018.mp3",
+          "durationMs": 13896
+        },
+        {
+          "id": "p2_s019",
+          "speaker": "A",
+          "text": "The blue gazebo standing next to it is staffed all day by our team of physiotherapists. If you've got a niggling injury, or you cramp up mid-race, that's your first-aid and sports-massage point.",
+          "audio": "audio/p2_s019.mp3",
+          "durationMs": 13968
+        },
+        {
+          "id": "p2_s020",
+          "speaker": "A",
+          "text": "The green tent right at the far end is purely for bag storage. Leave your coat and any valuables in there; it's watched over all day long, but there's no other service on offer, so don't go looking for water there.",
+          "audio": "audio/p2_s020.mp3",
+          "durationMs": 14760
+        },
+        {
+          "id": "p2_s021",
+          "speaker": "A",
+          "text": "The stage area, down by the river, is where we'll announce all the results and hand over the big charity cheque at the very end. Do gather there for the closing ceremony, it's always rather emotional.",
+          "audio": "audio/p2_s021.mp3",
+          "durationMs": 13752
+        },
+        {
+          "id": "p2_s022",
+          "speaker": "A",
+          "text": "And the food court, running along the eastern path, is staffed entirely by local cafés donating their takings for the day — so eat well, and know that even your lunch is quietly raising money for the cause.",
+          "audio": "audio/p2_s022.mp3",
+          "durationMs": 13800
+        },
+        {
+          "id": "p2_s023",
+          "speaker": "A",
+          "text": "That really is everything from me. Enjoy the run, look after one another out there on the course, and thank you, sincerely, for helping the hospice. If you've any questions at all, grab me straight afterwards.",
+          "audio": "audio/p2_s023.mp3",
+          "durationMs": 15576
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The fun-run was originally established in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "attract tourists to the town."
+                },
+                {
+                  "key": "B",
+                  "text": "raise money for the local hospice."
+                },
+                {
+                  "key": "C",
+                  "text": "mark the town's anniversary."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s003"
+              ],
+              "explanation": "It was founded to raise funds for the hospice; bringing in visitors was a later side effect, not the purpose."
+            },
+            {
+              "number": 12,
+              "prompt": "The route has been changed this year mainly to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "avoid nearby roadworks."
+                },
+                {
+                  "key": "B",
+                  "text": "make the course accessible to more people."
+                },
+                {
+                  "key": "C",
+                  "text": "shorten the total distance."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "Accessibility for wheelchair users and buggies drove the change; the roadworks were considered but not the reason, and the course is actually longer."
+            },
+            {
+              "number": 13,
+              "prompt": "The organiser strongly advises participants to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "travel to the event by public transport."
+                },
+                {
+                  "key": "B",
+                  "text": "arrive before half past seven."
+                },
+                {
+                  "key": "C",
+                  "text": "register on the morning of the race."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "She urges people to come by train or bus because the car parks are tiny."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO features are new to the event this year?",
+          "options": [
+            {
+              "key": "A",
+              "text": "a shorter family route"
+            },
+            {
+              "key": "B",
+              "text": "a live band"
+            },
+            {
+              "key": "C",
+              "text": "a finisher's medal for everyone"
+            },
+            {
+              "key": "D",
+              "text": "a professional photography service"
+            },
+            {
+              "key": "E",
+              "text": "online race results"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s014",
+            "p2_s015",
+            "p2_s016"
+          ],
+          "explanation": "New this year are the five-kilometre family route and a finisher's medal for every runner; the live band and paid photography have been dropped, and online results are not mentioned."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What is each zone used for? Choose from the list A–G.",
+          "options": [
+            {
+              "key": "A",
+              "text": "collecting race numbers"
+            },
+            {
+              "key": "B",
+              "text": "first aid and massage"
+            },
+            {
+              "key": "C",
+              "text": "storing bags"
+            },
+            {
+              "key": "D",
+              "text": "the closing ceremony and results"
+            },
+            {
+              "key": "E",
+              "text": "buying food"
+            },
+            {
+              "key": "F",
+              "text": "children's activities"
+            },
+            {
+              "key": "G",
+              "text": "media interviews"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the main marquee",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s018"
+              ],
+              "explanation": "The marquee is only for collecting race numbers and timing chips."
+            },
+            {
+              "number": 17,
+              "prompt": "the blue gazebo",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s019"
+              ],
+              "explanation": "The gazebo is the first-aid and sports-massage point staffed by physiotherapists."
+            },
+            {
+              "number": 18,
+              "prompt": "the green tent",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s020"
+              ],
+              "explanation": "The green tent is purely for bag storage."
+            },
+            {
+              "number": 19,
+              "prompt": "the stage area",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s021"
+              ],
+              "explanation": "The stage hosts the results and the closing ceremony."
+            },
+            {
+              "number": 20,
+              "prompt": "the food court",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s022"
+              ],
+              "explanation": "The food court is where people buy food from local cafés."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan a sports-psychology research project",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-RyanNeural"
+        },
+        {
+          "id": "B",
+          "role": "Nadia (student)",
+          "voice": "en-AU-NatashaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Tom (student)",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Come in, both of you. Let's use this slot to lock down your sports-psychology project, because the proposal deadline is really creeping up on us now. So, where have you landed?",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 12192
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We've gone back and forth quite a lot, honestly. Early on we were both drawn to what motivates amateur athletes to keep training, and Tom quite liked the idea of looking at self-confidence.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 12456
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "C",
+          "text": "I did, yes, but we kept circling back to the same theme, and in the end we've settled firmly on pre-competition anxiety — how nerves in the hour before an event actually affect performance.",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 10416
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "A",
+          "text": "That's a strong, focused choice, and there's a genuinely rich literature sitting behind it. So how are you proposing to gather your data in practice?",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 9408
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "B",
+          "text": "Well, we debated sending out a big online survey to lots of clubs, which would certainly give us plenty of numbers, but we worried it would end up being a bit shallow and impersonal.",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 11280
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "C",
+          "text": "So instead we're going to run in-depth case studies with a small squad of competitive swimmers — just eight of them — and really follow their experiences closely over the season.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 8928
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "In-depth case studies over a broad survey — yes, I think that suits your particular question rather well. Now, what are you most anxious about yourselves, somewhat ironically for a study on anxiety?",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 12648
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "B",
+          "text": "For me it's access, without a shadow of a doubt. Getting elite swimmers to give up their precious time, around all their training and competitions, is genuinely difficult to arrange.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 12096
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "C",
+          "text": "Whereas I'd probably have said the analysis worries me more, but Nadia's right — if we simply can't recruit the athletes in the first place, then there's no project at all, is there?",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 9696
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "A",
+          "text": "Access is the absolute classic stumbling block, I'm afraid. So here's a concrete suggestion for you: run a small pilot first, with just one or two swimmers, purely to test your interview questions before you commit to the whole thing.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 14352
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "A pilot will quickly flush out any questions that don't work as intended, and it'll make the athletes' very scarce time count for a great deal more when you do the real thing.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 9336
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "That's a really good idea — a pilot study. We honestly hadn't planned for one, but now you say it, it makes complete sense to test things first.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 9240
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "Good. Now let's carve up the actual work between you, because there's a great deal of it and the deadline certainly won't wait for anyone. Talk me through who's doing what.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 10944
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "B",
+          "text": "Well, the literature review is essentially finished already — I pulled that whole thing together over the break, so I think we can safely tick it off the list.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 9360
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "C",
+          "text": "The interview schedule, though — the actual list of questions we'll ask — still needs a fair bit of work. It's very rough at the moment, and we really need to redraft it properly before the pilot.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 11256
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "A",
+          "text": "And who is going to handle the recording of the sessions themselves, when they happen?",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 5088
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "C",
+          "text": "That'll be me, I think. I've already got the equipment at home and I'm perfectly comfortable running the recorder, so recording the interviews is very much my job.",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 10320
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "B",
+          "text": "The transcription, though — turning all those hours and hours of audio into readable text — we've decided to pay an external service to do for us, because it would honestly swallow whole weeks otherwise.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 12936
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "A",
+          "text": "That's very sensible, given how tight your timeline is. And what about the statistical side of things, or is it mostly going to be qualitative work?",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 9648
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "B",
+          "text": "It's mainly qualitative, but there's still some coding of the recurring themes to do, and I'll take that analysis on myself — I did the statistics module last year, so I'm reasonably confident with it.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 12552
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "C",
+          "text": "And the poster for the departmental conference we're leaving right until the very end, once we actually have some findings worth showing people.",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 7824
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "A",
+          "text": "Very wise indeed not to design the poster before you've got any results. Right, there's one thing I'll absolutely insist on: get that ethics form over to me nice and early, because interviewing people always needs formal approval.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 13392
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "B",
+          "text": "We'll make the ethics form our top priority this week, then, and get it straight to you.",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 5856
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "A",
+          "text": "Perfect. Send me the redrafted interview schedule the moment it's ready and I'll comment on it thoroughly. This is all shaping up really rather nicely, you know.",
+          "audio": "audio/p3_s024.mp3",
+          "durationMs": 10464
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The students have decided to focus their project on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "what motivates amateur athletes."
+                },
+                {
+                  "key": "B",
+                  "text": "athletes' self-confidence."
+                },
+                {
+                  "key": "C",
+                  "text": "anxiety before competitions."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s003"
+              ],
+              "explanation": "They settle firmly on pre-competition anxiety; motivation and self-confidence were only early ideas."
+            },
+            {
+              "number": 22,
+              "prompt": "To collect their data, they will use",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a large online survey."
+                },
+                {
+                  "key": "B",
+                  "text": "in-depth case studies."
+                },
+                {
+                  "key": "C",
+                  "text": "laboratory experiments."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "They reject the broad survey in favour of in-depth case studies with eight swimmers."
+            },
+            {
+              "number": 23,
+              "prompt": "Nadia is most concerned about",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "gaining access to athletes."
+                },
+                {
+                  "key": "B",
+                  "text": "analysing the data."
+                },
+                {
+                  "key": "C",
+                  "text": "meeting the deadline."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s008"
+              ],
+              "explanation": "Nadia's main worry is access — getting elite swimmers to give up their time; analysis is Tom's worry."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor recommends that they first",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "run a pilot study."
+                },
+                {
+                  "key": "B",
+                  "text": "reduce the sample size."
+                },
+                {
+                  "key": "C",
+                  "text": "contact more clubs."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "The tutor suggests a small pilot with one or two swimmers to test the interview questions."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What has been decided about each task? Choose from the list A–G.",
+          "options": [
+            {
+              "key": "A",
+              "text": "already completed"
+            },
+            {
+              "key": "B",
+              "text": "still needs redrafting"
+            },
+            {
+              "key": "C",
+              "text": "will be done by Tom"
+            },
+            {
+              "key": "D",
+              "text": "will be paid to an external service"
+            },
+            {
+              "key": "E",
+              "text": "will be done by Nadia"
+            },
+            {
+              "key": "F",
+              "text": "left until the end"
+            },
+            {
+              "key": "G",
+              "text": "assigned to the tutor"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the literature review",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "Nadia pulled the literature review together over the break, so it is already complete."
+            },
+            {
+              "number": 26,
+              "prompt": "the interview schedule",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "The list of questions is rough and still needs redrafting before the pilot."
+            },
+            {
+              "number": 27,
+              "prompt": "recording the interviews",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s017"
+              ],
+              "explanation": "Tom has the equipment and will handle recording the sessions."
+            },
+            {
+              "number": 28,
+              "prompt": "the transcription",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "They will pay an external service to transcribe the audio."
+            },
+            {
+              "number": 29,
+              "prompt": "the data analysis",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s020"
+              ],
+              "explanation": "Nadia will do the coding and analysis, having taken the statistics module."
+            },
+            {
+              "number": 30,
+              "prompt": "the conference poster",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s021"
+              ],
+              "explanation": "The poster is left until the very end, once they have findings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the physiology of endurance training",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-GB-ThomasNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good afternoon. Today I want to unpack what actually happens inside the body when someone trains for endurance — a marathon, say, or long-distance cycling — over weeks and months of consistent, patient effort.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 13224
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "It's tempting to imagine that improvement is simply a matter of willpower, but underneath that willpower lies a whole series of remarkable, measurable adaptations, and those are precisely what we're going to map out this afternoon.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 12432
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "Let's begin right down at the level of the cell. The muscle fibre is powered by tiny structures called mitochondria, which act rather like the cell's own power stations, steadily converting fuel into usable energy.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 12912
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "The single most important adaptation to endurance training is that the number of mitochondria packed into each muscle cell rises quite dramatically. More mitochondria simply means far more capacity to produce energy aerobically, using oxygen.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 14784
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "Alongside that cellular change, the heart itself is transformed. With sustained training, the volume of blood pumped out with each single beat — what physiologists call the stroke volume — steadily and reliably increases.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 13848
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "A larger stroke volume means the heart can deliver more blood with every beat, which is precisely why a well-trained endurance athlete's resting pulse is so strikingly, almost alarmingly, low.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 10848
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "The delivery network improves too, further down the line. Around the working muscles, the body grows an ever-denser web of tiny blood vessels — the capillaries — so that oxygen can reach the fibres far more efficiently than before.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 14496
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "More capillaries dramatically shorten the distance that oxygen has to travel from the blood into the muscle itself, and that small anatomical change pays off with every single stride the athlete takes.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 11088
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "There's a change in the composition of the blood itself as well. Endurance training expands the volume of plasma, the watery, fluid part of the blood, which improves overall circulation and helps the body regulate its temperature during long efforts.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 14376
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "Now, here's a genuinely curious point about fuel. As athletes adapt over time, their bodies become markedly better at burning fat for energy, cleverly sparing the much more limited carbohydrate stores for the moments when they're truly needed.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 14760
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "This gradual shift towards fat as a preferred fuel source is one big reason why experienced runners can keep going long after a novice has dramatically hit the wall and ground to a halt.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 10512
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "You'll very often hear people throw around the term VO2 max. Strictly speaking, it refers to the maximal rate of oxygen uptake — essentially the ceiling on how much oxygen the body can actually use during very intense exercise.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 13392
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "Training does raise that ceiling, though it's worth saying honestly that it's partly genetically determined, so two people following identical programmes may nonetheless improve by quite different amounts.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 11040
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "Perhaps more useful for actually predicting performance is the so-called lactate threshold — the exercise intensity at which lactate begins to accumulate in the blood faster than the body can possibly clear it away.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 11880
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "Endurance training steadily pushes the lactate threshold higher, allowing an athlete to sustain a genuinely faster pace before fatigue finally sets in. It's arguably a much better guide to race performance than VO2 max on its own.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 13920
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "At the level of muscle type, the slow-twitch fibres — the ones built for stamina and endurance rather than explosive power — become considerably more efficient, extracting more energy from the very same amount of oxygen.",
+          "audio": "audio/p4_s016.mp3",
+          "durationMs": 12336
+        },
+        {
+          "id": "p4_s017",
+          "speaker": "A",
+          "text": "The muscles also learn to store a good deal more of their carbohydrate reserve. Specifically, the amount of glycogen packed into the muscle fibres increases substantially, giving the athlete a larger on-board fuel tank to draw upon.",
+          "audio": "audio/p4_s017.mp3",
+          "durationMs": 13800
+        },
+        {
+          "id": "p4_s018",
+          "speaker": "A",
+          "text": "Now, a word of caution to balance out all this optimism. None of these wonderful adaptations actually happen during the training session itself — they happen afterwards, quietly, while you rest and sleep.",
+          "audio": "audio/p4_s018.mp3",
+          "durationMs": 12528
+        },
+        {
+          "id": "p4_s019",
+          "speaker": "A",
+          "text": "If an athlete trains relentlessly, day after day, without allowing adequate recovery, then performance doesn't climb at all; it stalls and then, worryingly, begins to fall. Recovery is not idleness — it is the very period when the body actually rebuilds itself.",
+          "audio": "audio/p4_s019.mp3",
+          "durationMs": 16632
+        },
+        {
+          "id": "p4_s020",
+          "speaker": "A",
+          "text": "So the overall picture that emerges is of the endurance athlete as a finely tuned biological system, in which the heart, the blood, the muscles and the fuel supply all adapt together in concert — provided, and this is crucial, that recovery is properly respected.",
+          "audio": "audio/p4_s020.mp3",
+          "durationMs": 15216
+        },
+        {
+          "id": "p4_s021",
+          "speaker": "A",
+          "text": "Next week we'll turn our attention to how nutrition and hydration strategies can be used to support all of these adaptations even further. But for now, that's a good place for us to stop.",
+          "audio": "audio/p4_s021.mp3",
+          "durationMs": 11376
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "layout": "notes",
+          "title": "The Physiology of Endurance Training — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "Training greatly raises the number of ______ in each muscle cell.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "mitochondria"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "The key adaptation is a dramatic rise in the number of mitochondria per muscle cell."
+            },
+            {
+              "number": 32,
+              "prompt": "The heart's ______ volume increases with training.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "stroke"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "The stroke volume, the blood pumped per beat, increases."
+            },
+            {
+              "number": 33,
+              "prompt": "A denser network of ______ grows around the muscles.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "capillaries"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "More capillaries grow so oxygen reaches the fibres more efficiently."
+            },
+            {
+              "number": 34,
+              "prompt": "The volume of blood ______ expands.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "plasma"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "Training expands the plasma volume, improving circulation."
+            },
+            {
+              "number": 35,
+              "prompt": "The body becomes better at burning ______ as fuel.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "fat"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Adapted athletes burn fat more readily, sparing carbohydrate."
+            },
+            {
+              "number": 36,
+              "prompt": "VO2 max is the maximal rate of ______ uptake.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "oxygen"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "VO2 max refers to the maximal rate of oxygen uptake."
+            },
+            {
+              "number": 37,
+              "prompt": "Training raises the lactate ______, allowing a faster sustained pace.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "threshold"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s014",
+                "p4_s015"
+              ],
+              "explanation": "The lactate threshold is pushed higher, delaying fatigue."
+            },
+            {
+              "number": 38,
+              "prompt": "Slow-twitch muscle ______ become more efficient.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "fibres",
+                "fibers"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s016"
+              ],
+              "explanation": "Slow-twitch fibres become more efficient at using oxygen."
+            },
+            {
+              "number": 39,
+              "prompt": "The amount of ______ stored in muscle increases.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "glycogen"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s017"
+              ],
+              "explanation": "Muscle glycogen stores increase, giving a larger fuel tank."
+            },
+            {
+              "number": 40,
+              "prompt": "Adaptations require adequate ______, not just training.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "recovery",
+                "rest"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s018",
+                "p4_s019"
+              ],
+              "explanation": "Recovery, not the session itself, is when the body rebuilds."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

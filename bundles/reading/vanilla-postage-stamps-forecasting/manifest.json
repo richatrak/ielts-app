@@ -1,0 +1,785 @@
+{
+  "schemaVersion": 2,
+  "section": "reading",
+  "id": "reading/vanilla-postage-stamps-forecasting",
+  "title": "Practice Test — Vanilla, Postage Stamps & Forecasting",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:20.064Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Vanilla: the orchid that must be pollinated by hand",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Vanilla is the world's most popular flavour, yet it begins its life as one of the most demanding crops a farmer can grow. The substance comes from the cured seed pods of a climbing orchid of the genus Vanilla, a plant native to the tropical forests of Mexico and Central America. There are more than a hundred species in the genus, but only a handful yield pods of any commercial value, and one, Vanilla planifolia, supplies the overwhelming majority of the vanilla traded around the globe. Unlike most orchids, which are grown purely for their flowers, this species is cultivated for the long green pods that ripen slowly after the bloom has faded. Behind every bottle of vanilla essence, therefore, lies a chain of painstaking labour that has changed remarkably little in almost two centuries."
+        },
+        {
+          "id": "B",
+          "text": "The vanilla orchid is a vigorous vine that can climb to a height of fifteen metres or more, clinging to the trunks of trees with thick aerial roots. In cultivation it is kept far lower, trained along frames or supporting trees so that workers can reach the flowers and pods without ladders. The leaves are flat, fleshy and deep green, and the stem is succulent enough to store water through dry spells. Its flowers are pale and waxy, appearing in clusters along the vine, but each individual bloom is astonishingly short-lived. A flower opens in the morning and, if it is not pollinated within a matter of hours, withers and drops from the plant by the end of the same day."
+        },
+        {
+          "id": "C",
+          "text": "This fleeting flower lies at the heart of vanilla's difficulty. In its Mexican homeland the orchid is pollinated by certain species of small native bee, together with the occasional hummingbird, which transfer pollen as they forage among the blooms. When the plant was carried to other tropical regions, however, these pollinators were left behind, and for centuries every attempt to grow vanilla outside Mexico produced luxuriant vines but almost no pods. Growers in the colonies were baffled: the plants flowered freely, yet the flowers simply fell away. The missing ingredient was an animal capable of performing the delicate transfer of pollen from one part of the flower to another."
+        },
+        {
+          "id": "D",
+          "text": "The breakthrough came in 1841 on the Indian Ocean island of Réunion, then called Bourbon. There a twelve-year-old enslaved boy named Edmond Albius devised a quick and reliable method of pollinating the flower by hand. Using a thin sliver of bamboo, he lifted the flap of tissue that separates the male and female organs within the bloom and pressed them together with his thumb. The technique was simple enough to teach in minutes, and it spread rapidly through the vanilla-growing world. Almost every vanilla pod harvested today, whether in Madagascar, Indonesia or Uganda, is still produced by this same manual gesture, performed flower by flower during a season that lasts only a few weeks."
+        },
+        {
+          "id": "E",
+          "text": "Hand-pollination is what makes vanilla so laborious and so expensive. Because each flower is open for less than a day, plantations must be inspected every morning during the flowering season, and skilled workers move along the vines pollinating each bloom at exactly the right moment. A single worker can pollinate perhaps a thousand flowers in a day, but only a proportion of these will be allowed to develop into pods, since a vine overloaded with fruit will exhaust itself. The grower must therefore judge how many pods each plant can support, removing the surplus so that those that remain grow long and plump rather than thin and stunted."
+        },
+        {
+          "id": "F",
+          "text": "Even after a successful harvest the work is far from over. The pods are picked while still green and odourless, for the characteristic aroma of vanilla does not exist in the living fruit; it must be coaxed out by a long curing process. First the pods are plunged briefly into hot water to halt their growth, then they are wrapped and left to sweat, and finally they are dried slowly in the sun and air over several months. During this treatment enzymes within the pod generate vanillin, the compound chiefly responsible for the familiar scent and taste. Only after curing do the pods turn the dark, glossy brown and develop the fragrance that consumers recognise."
+        },
+        {
+          "id": "G",
+          "text": "The sheer amount of hand labour involved explains why natural vanilla is, by weight, among the most costly agricultural products in the world, second only to saffron. It also explains why most of the vanilla flavour consumed today is not natural at all but synthetic vanillin, manufactured cheaply from wood pulp or petrochemicals. Purists insist that the laboratory version, however convincing, lacks the complexity of the cured pod, in which hundreds of minor compounds combine to enrich the dominant note of vanillin. Whether that difference justifies the price is a matter of taste, but the orchid that must be pollinated by hand seems unlikely to surrender its place in the world's kitchens."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "Vanilla — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Vanilla is obtained from the cured seed pods of a climbing ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "orchid"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: vanilla 'comes from the cured seed pods of a climbing orchid of the genus Vanilla'."
+            },
+            {
+              "number": 2,
+              "prompt": "The species that supplies most of the world's vanilla is Vanilla ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "planifolia"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'Vanilla planifolia, supplies the overwhelming majority of the vanilla traded around the globe.'"
+            },
+            {
+              "number": 3,
+              "prompt": "The vine clings to tree trunks using thick aerial ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "roots"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the vine climbs 'clinging to the trunks of trees with thick aerial roots'."
+            },
+            {
+              "number": 4,
+              "prompt": "If it is not pollinated, a flower drops from the plant by the end of the same ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "day"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: an unpollinated bloom 'withers and drops from the plant by the end of the same day'."
+            },
+            {
+              "number": 5,
+              "prompt": "In Mexico the orchid is pollinated by a small native ______ and the occasional hummingbird.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bee"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: it is 'pollinated by certain species of small native bee, together with the occasional hummingbird'."
+            },
+            {
+              "number": 6,
+              "prompt": "Edmond Albius pollinated flowers by hand using a thin sliver of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bamboo"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'Using a thin sliver of bamboo, he lifted the flap of tissue...'"
+            },
+            {
+              "number": 7,
+              "prompt": "During curing, enzymes in the pod generate ______, the compound behind vanilla's scent.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "vanillin"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'enzymes within the pod generate vanillin, the compound chiefly responsible for the familiar scent and taste'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 8,
+              "prompt": "Only a small number of Vanilla species produce commercially useful pods.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A states that 'only a handful yield pods of any commercial value'."
+            },
+            {
+              "number": 9,
+              "prompt": "The vanilla vine is allowed to grow taller in cultivation than it does in the wild.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says that in cultivation the vine 'is kept far lower' so workers can reach it."
+            },
+            {
+              "number": 10,
+              "prompt": "Vanilla flowers open during the afternoon.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says 'A flower opens in the morning', not the afternoon."
+            },
+            {
+              "number": 11,
+              "prompt": "Early efforts to cultivate vanilla beyond Mexico produced vines but hardly any pods.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: growing vanilla outside Mexico 'produced luxuriant vines but almost no pods'."
+            },
+            {
+              "number": 12,
+              "prompt": "Edmond Albius was granted his freedom as a reward for his discovery.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "The passage describes his method but says nothing about any reward or his later freedom."
+            },
+            {
+              "number": 13,
+              "prompt": "Natural vanilla is the single most expensive agricultural product in the world.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G ranks it 'among the most costly... second only to saffron', so it is not the most expensive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "The Penny Black and the birth of the postage stamp",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "For most of its history, sending a letter was a complicated and often unfair business. In early nineteenth-century Britain, the cost of posting a letter was calculated according to the distance it travelled and the number of sheets of paper it contained, and — most peculiar of all — it was normally paid not by the sender but by the person who received it. A recipient who could not afford the charge, or who simply did not wish to pay, was entitled to refuse the letter altogether. The system was slow, riddled with loopholes, and so expensive that ordinary families could rarely afford to correspond at all. It was against this awkward background that one of the great administrative reforms of the Victorian age gradually took shape."
+        },
+        {
+          "id": "B",
+          "text": "The reformer was Rowland Hill, a schoolmaster and inventor with no particular experience of the postal service. In 1837 he published a pamphlet arguing that the whole basis of postal charging was mistaken. The real cost of carrying a letter, he calculated, lay overwhelmingly in the handling at each end rather than in the distance covered, so charging by mileage made little sense. Hill proposed instead a single low rate for any letter under a certain weight, to be paid in advance by the sender. A uniform penny, he argued, would be enough to cover costs if the reform encouraged far more people to write. Critics inside the Post Office dismissed the scheme as reckless, predicting that the department would be ruined within a year."
+        },
+        {
+          "id": "C",
+          "text": "Hill's plan created a practical difficulty: how could a clerk tell at a glance that a letter had already been paid for? His answer was a small piece of paper, coated on the back with an adhesive gum, that a sender could buy, moisten and stick to the envelope as proof of payment. This little label — the adhesive postage stamp — was an entirely new kind of object, and it demanded a design that would be easy to recognise yet hard to imitate. The task of protecting the public revenue against forgery would end up shaping the appearance of the stamp far more than any concern for elegance or beauty."
+        },
+        {
+          "id": "D",
+          "text": "The result, issued in May 1840, was the Penny Black. It carried a finely engraved profile of the young Queen Victoria, printed in black ink and based on a portrait made when she was a fifteen-year-old princess. The monarch's head was chosen deliberately, on the reasoning that any inaccuracy in so familiar a face would be spotted at once, thereby deterring counterfeiters. The stamp bore no country name — a privilege Britain retains to this day as the nation that invented the stamp — and its price of a single penny put it within reach of almost everyone. A companion stamp, the Twopenny Blue, was issued for heavier letters within a few days."
+        },
+        {
+          "id": "E",
+          "text": "One flaw emerged almost immediately. Because the stamp itself was black, the red ink used to cancel it — to mark it as used so that it could not serve twice — was difficult to see and easy to remove, allowing thrifty customers to peel off the mark and post the stamp a second time. The Post Office experimented with various coloured inks before arriving at the obvious solution: change the colour of the stamp itself. Within a year the Penny Black was withdrawn and replaced by the Penny Red, against which a clearly visible black cancellation could be applied. The most famous stamp in history had thus enjoyed a working life of barely twelve months."
+        },
+        {
+          "id": "F",
+          "text": "The effects of the reform were dramatic and swift. In the year before the uniform penny post, some seventy-six million letters were sent in the United Kingdom; within a decade the annual figure had passed three hundred million. Writing, once something of a luxury, became an ordinary habit of daily life for clerks, tradespeople and families separated by the rapid growth of industrial cities. The gloomy prophecies of financial ruin proved unfounded: although the revenue earned per letter fell sharply, the sheer volume of correspondence eventually restored the department's income, and the social benefits were beyond serious dispute."
+        },
+        {
+          "id": "G",
+          "text": "Other nations watched and copied. Within a few years the adhesive stamp and the principle of prepayment had been adopted across Europe and the Americas, and the little rectangle of gummed paper became one of the most widely imitated of all British inventions. It also gave birth, almost by accident, to an entirely new hobby, as collectors began to hoard and classify the endless varieties of stamp that the world's post offices poured out. The Penny Black, once a humble token of a debt that had been settled, is now among the most celebrated objects in the whole history of communication."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A reformer challenges how postage was charged"
+            },
+            {
+              "key": "ii",
+              "text": "Inventing a way to prove a letter had been paid for"
+            },
+            {
+              "key": "iii",
+              "text": "The design of the world's first stamp"
+            },
+            {
+              "key": "iv",
+              "text": "A colour changed to prevent reuse"
+            },
+            {
+              "key": "v",
+              "text": "A dramatic rise in the number of letters"
+            },
+            {
+              "key": "vi",
+              "text": "How stamp collecting became a worldwide hobby"
+            },
+            {
+              "key": "vii",
+              "text": "The unfairness of the old postal system"
+            },
+            {
+              "key": "viii",
+              "text": "The financial collapse of the Post Office"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B introduces Rowland Hill and his argument that charging by distance was mistaken."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C explains the invention of the adhesive label as proof that a letter had been paid for."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D describes the design and features of the Penny Black, the first stamp."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E recounts how the stamp's colour was changed to stop people reusing it."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F reports the huge increase in the number of letters sent after the reform."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "Under the old system, the cost of posting a letter depended on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the distance travelled and the number of sheets."
+                },
+                {
+                  "key": "B",
+                  "text": "the weight of the letter alone."
+                },
+                {
+                  "key": "C",
+                  "text": "the wealth of the person sending it."
+                },
+                {
+                  "key": "D",
+                  "text": "how quickly it needed to be delivered."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the cost was 'calculated according to the distance it travelled and the number of sheets of paper it contained'."
+            },
+            {
+              "number": 20,
+              "prompt": "Rowland Hill argued that the main cost of delivering a letter arose from",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the distance the letter was carried."
+                },
+                {
+                  "key": "B",
+                  "text": "handling the letter at each end."
+                },
+                {
+                  "key": "C",
+                  "text": "printing and issuing the stamps."
+                },
+                {
+                  "key": "D",
+                  "text": "the wages paid to postal clerks."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the real cost 'lay overwhelmingly in the handling at each end rather than in the distance covered'."
+            },
+            {
+              "number": 21,
+              "prompt": "Queen Victoria's profile was used on the stamp chiefly because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "it was inexpensive to engrave."
+                },
+                {
+                  "key": "B",
+                  "text": "a well-known face would make forgery easier to detect."
+                },
+                {
+                  "key": "C",
+                  "text": "the Queen personally requested it."
+                },
+                {
+                  "key": "D",
+                  "text": "it advertised the monarchy to other countries."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: any error in 'so familiar a face would be spotted at once, thereby deterring counterfeiters'."
+            },
+            {
+              "number": 22,
+              "prompt": "The Penny Black was withdrawn after about a year because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "it had become too costly to print."
+                },
+                {
+                  "key": "B",
+                  "text": "its black colour made cancellation marks easy to remove."
+                },
+                {
+                  "key": "C",
+                  "text": "the public disliked its design."
+                },
+                {
+                  "key": "D",
+                  "text": "heavier letters required a different rate."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: on the black stamp the red cancellation was 'difficult to see and easy to remove', enabling reuse."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: the coming of the penny post",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "Before the reform, the charge for a letter was usually paid by the ______, not the sender.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "recipient"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A refers to 'A recipient who could not afford the charge', the person who normally paid."
+            },
+            {
+              "number": 24,
+              "prompt": "Hill proposed a single low rate that would be paid in ______ by the sender.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "advance"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the rate was 'to be paid in advance by the sender'."
+            },
+            {
+              "number": 25,
+              "prompt": "The back of the stamp was coated with an adhesive ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "gum"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the paper was 'coated on the back with an adhesive gum'."
+            },
+            {
+              "number": 26,
+              "prompt": "The Penny Black was replaced by the Penny ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Red"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the stamp was 'withdrawn and replaced by the Penny Red'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "The perils of expert forecasting",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Every year, in newspapers and boardrooms and television studios, confident experts tell us what is going to happen. They predict the direction of the economy, the outcome of elections, the price of oil and the fate of nations. We listen, we act on their words, and we rarely go back afterwards to check whether they were right. When somebody finally does check, the results are sobering. The uncomfortable truth, which I shall argue in what follows, is that expert forecasts of complex human affairs are, on average, scarcely better than guesswork — and, more troublingly still, that the more famous and self-assured the forecaster, the less reliable the forecast tends to be."
+        },
+        {
+          "id": "B",
+          "text": "The most systematic evidence for this claim comes from a study of extraordinary patience. Over roughly two decades, one researcher gathered tens of thousands of specific, datable predictions from hundreds of political and economic experts, and then simply waited to see which of them came true. The verdict was humbling. The average expert performed only marginally better than chance, and worse than simple statistical rules that did nothing more than project recent trends forward. Crucially, expertise in a subject did not improve accuracy: deep specialists were no better at forecasting than educated readers of good newspapers. What mattered was not how much the experts knew, but how they thought."
+        },
+        {
+          "id": "C",
+          "text": "The study drew a now-famous distinction between two styles of thinker, borrowing an image from an ancient Greek fragment: the fox knows many things, but the hedgehog knows one big thing. The hedgehogs were experts who explained the world through a single commanding idea, applying one grand theory to every problem with great confidence. The foxes, by contrast, drew on many small ideas, tolerated contradiction, and hedged their judgements with careful qualifications. It was the foxes who forecast more accurately. The hedgehogs, precisely because they forced every event through one lens, turned out to be the poorer predictors — and yet, being more quotable and self-assured, they were the ones the media most often invited to speak."
+        },
+        {
+          "id": "D",
+          "text": "This points to a perverse incentive at the very heart of public forecasting. Audiences crave certainty, and a pundit who offers bold, unqualified predictions is far more compelling than one who mutters about probabilities and unknowns. Boldness is rewarded with attention, book contracts and repeat invitations, whether or not the predictions actually come true — for, as we have already seen, almost nobody bothers to keep score. The forecaster therefore has every reason to sound sure and remarkably little reason to be accurate. I would go further and suggest that the very process of becoming a celebrated authority may erode the open, self-doubting habits of mind that accurate forecasting demands."
+        },
+        {
+          "id": "E",
+          "text": "There is also a deeper and more forgivable reason why forecasts fail. Many of the systems we most want to predict — economies, ecosystems, whole societies — are what scientists call complex, meaning that tiny differences in their starting conditions can swell into vastly different outcomes. In such systems, long-range prediction may be not merely difficult but impossible in principle, however much data or computing power we bring to bear on them. The honest expert, faced with a system of this kind, ought to offer a range of possibilities rather than a single confident number. That this so rarely happens is a failure not of knowledge but of temperament and incentive."
+        },
+        {
+          "id": "F",
+          "text": "None of this is an argument for ignoring experts altogether, and I am anxious not to be misread on the point. On questions that fall within a settled science — whether a bridge will bear a given load, or how an infection is likely to spread — expert judgement is indispensable and enormously reliable. The scepticism I am urging here applies specifically to confident forecasts about complex, open, human systems over the long term. The sensible response is not to stop listening but to listen differently: to prefer the expert who quantifies uncertainty, to distrust the one who never admits doubt, and above all to keep score, rewarding those whose predictions actually come true."
+        },
+        {
+          "id": "G",
+          "text": "Keeping score is the single reform that would most improve the trade. If forecasters knew that their predictions would be recorded, dated and later checked, the incentive to sound impressive at the expense of being right would steadily weaken. Some organisations have already begun to do exactly this, running forecasting tournaments in which ordinary, careful reasoners have repeatedly outperformed credentialed experts. The lesson is not that knowledge is worthless but that humility, open-mindedness and a genuine willingness to be proved wrong are the true marks of a good forecaster — precisely the qualities that our collective appetite for confident prophecy actively discourages."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "Forecasters who sound more confident tend to be less accurate.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A argues that 'the more famous and self-assured the forecaster, the less reliable the forecast tends to be'."
+            },
+            {
+              "number": 28,
+              "prompt": "Having deep specialist knowledge markedly improves a person's forecasting accuracy.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B states that 'expertise in a subject did not improve accuracy' and specialists were no better than informed readers."
+            },
+            {
+              "number": 29,
+              "prompt": "The public should stop paying any attention to experts.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F insists this is 'not an argument for ignoring experts altogether' and urges listening differently."
+            },
+            {
+              "number": 30,
+              "prompt": "Pundits who make inaccurate predictions should be legally barred from broadcasting.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "The writer criticises incentives but never discusses any legal ban on inaccurate forecasters."
+            },
+            {
+              "number": 31,
+              "prompt": "Some systems may be impossible to predict in the long term no matter how much computing power is used.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E says long-range prediction of complex systems 'may be not merely difficult but impossible in principle' regardless of data or computing power."
+            },
+            {
+              "number": 32,
+              "prompt": "In forecasting tournaments, careful ordinary reasoners have beaten credentialed experts.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G reports tournaments 'in which ordinary, careful reasoners have repeatedly outperformed credentialed experts'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "The long-term study of predictions found that the average expert",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "was far more accurate than ordinary members of the public."
+                },
+                {
+                  "key": "B",
+                  "text": "performed only slightly better than chance."
+                },
+                {
+                  "key": "C",
+                  "text": "refused to make datable predictions."
+                },
+                {
+                  "key": "D",
+                  "text": "became more accurate with greater experience."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'The average expert performed only marginally better than chance.'"
+            },
+            {
+              "number": 34,
+              "prompt": "In the fox-and-hedgehog distinction, the more accurate forecasters were those who",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "applied one powerful theory consistently."
+                },
+                {
+                  "key": "B",
+                  "text": "drew on many ideas and qualified their judgements."
+                },
+                {
+                  "key": "C",
+                  "text": "possessed the deepest specialist knowledge."
+                },
+                {
+                  "key": "D",
+                  "text": "appeared most frequently in the media."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the foxes, who 'drew on many small ideas... and hedged their judgements', forecast more accurately."
+            },
+            {
+              "number": 35,
+              "prompt": "According to the writer, bold forecasters are rewarded mainly because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "their predictions usually turn out to be correct."
+                },
+                {
+                  "key": "B",
+                  "text": "audiences find confident predictions more compelling."
+                },
+                {
+                  "key": "C",
+                  "text": "they rely on better statistical methods."
+                },
+                {
+                  "key": "D",
+                  "text": "they are honest about their uncertainty."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: audiences 'crave certainty', so a bold pundit 'is far more compelling', earning attention regardless of accuracy."
+            },
+            {
+              "number": 36,
+              "prompt": "The writer's central recommendation for improving forecasting is to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "rely solely on statistical rules."
+                },
+                {
+                  "key": "B",
+                  "text": "record and later check predictions."
+                },
+                {
+                  "key": "C",
+                  "text": "invite more specialists to comment publicly."
+                },
+                {
+                  "key": "D",
+                  "text": "stop predicting complex systems entirely."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: 'Keeping score' — recording, dating and checking predictions — 'is the single reform that would most improve the trade'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "The study found that deep specialists were no better than educated ______ of good newspapers.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "readers"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: specialists 'were no better at forecasting than educated readers of good newspapers'."
+            },
+            {
+              "number": 38,
+              "prompt": "Hedgehogs interpret the world through a single grand ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "theory"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: hedgehogs applied 'one grand theory to every problem with great confidence'."
+            },
+            {
+              "number": 39,
+              "prompt": "In complex systems, small differences in starting ______ can lead to very different outcomes.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "conditions"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'tiny differences in their starting conditions can swell into vastly different outcomes'."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer says the true marks of a good forecaster are ______, open-mindedness and a willingness to be proved wrong.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "humility"
+              ],
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G names 'humility, open-mindedness and a genuine willingness to be proved wrong' as the marks of a good forecaster."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

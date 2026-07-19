@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "section": "writing",
+  "id": "writing/car-ownership-changing-careers",
+  "title": "Practice Test — Car Ownership & Changing Careers",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:20.342Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The line chart below shows the number of cars per 1,000 residents in three countries at different income levels between 1990 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "chart_description",
+        "title": "Cars per 1,000 residents in three countries, 1990–2020",
+        "description": "A line chart with three lines, one per country, plotting cars per 1,000 residents at ten-year intervals (1990, 2000, 2010, 2020). Germany (high-income): begins highest at 480 in 1990, rises gently to 520 in 2000 and peaks at 555 in 2010, then dips slightly to 540 in 2020 — the only country to record a fall. Poland (middle-income): starts at 140 in 1990, climbs steadily to 260 in 2000 and 450 in 2010, then overtakes Germany to reach 570 in 2020 — a fourfold increase overall and the highest final figure. Vietnam (lower-income): remains far below the other two throughout, starting at just 5 in 1990, edging up to 10 in 2000 and 25 in 2010, before accelerating to 55 in 2020 — the fastest relative growth (elevenfold) but still roughly one-tenth of the other two countries' levels."
+      },
+      "guidance": "Give an overview contrasting Germany's high but plateauing (then slightly falling) ownership with Poland's steep sustained rise and eventual overtaking in 2020, and note Vietnam's very low base yet fastest proportional growth."
+    },
+    {
+      "task": 2,
+      "prompt": "In the past, most people stayed with the same employer for their entire working life, but nowadays it is increasingly common for people to change jobs, or even their whole career, several times. What are the reasons for this change? Do you think it is a positive or a negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Explain causes (weaker job-for-life expectations, more flexible labour markets, the rise of the gig economy, personal desire for growth or work-life balance) before weighing whether frequent change is positive (adaptability, broader skills, better matches between people and roles) or negative (lost expertise, less loyalty, instability for families and employers), then give a clear personal judgement."
+    }
+  ]
+}

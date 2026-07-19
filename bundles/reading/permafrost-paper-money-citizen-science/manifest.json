@@ -1,0 +1,773 @@
+{
+  "schemaVersion": 2,
+  "section": "reading",
+  "id": "reading/permafrost-paper-money-citizen-science",
+  "title": "Practice Test — Permafrost, Paper Money & Citizen Science",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:19.602Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Permafrost: the frozen archive beneath the Arctic",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Permafrost is ground that remains frozen for at least two consecutive years, and across much of the Arctic it has stayed frozen for far longer — in places for hundreds of thousands of years. It is not, as the name might suggest, made only of ice; permafrost is a mixture of soil, rock, sand and organic matter cemented together by frozen water. Beneath a thin surface that thaws each summer lies this permanently frozen mass, sometimes barely a metre thick, elsewhere reaching more than a kilometre down into the earth. Roughly a quarter of the land in the Northern Hemisphere is underlain by permafrost, and although it is most closely associated with Siberia, Alaska and northern Canada, it also occurs high in mountain ranges far from either pole, wherever the cold is deep and persistent enough to keep the ground locked solid throughout the year."
+        },
+        {
+          "id": "B",
+          "text": "The uppermost stratum, which freezes in winter and thaws in summer, is known to scientists as the active layer, and it is here that plants root and almost all biological activity takes place. Its depth ranges from a few centimetres in the high Arctic to several metres in warmer southern regions. Below it, the frozen ground behaves as an impermeable barrier that traps water at the surface, which is why the treeless Arctic tundra is dotted with shallow lakes and waterlogged bogs even though the region receives remarkably little rainfall. The thickness and stability of the active layer are finely tuned to the local climate, and even a modest rise in the average temperature can cause it to deepen, unsettling everything built or growing above it and slowly altering the character of the landscape."
+        },
+        {
+          "id": "C",
+          "text": "What makes permafrost extraordinary is what it preserves. When plants and animals died in these cold northern lands, the frozen soil prevented them from decomposing in the usual way, locking their carbon away instead of returning it to the air. Over tens of thousands of years this process has turned the permafrost into a colossal store of organic material. Scientists estimate that it holds roughly twice as much carbon as is presently contained in the entire atmosphere — a vast reservoir accumulated leaf by leaf and root by root since the last ice age. For this reason researchers often describe the permafrost as a frozen archive, a record of ancient ecosystems held in suspended animation just below the surface, waiting to be read by anyone with the patience and the instruments to interpret it."
+        },
+        {
+          "id": "D",
+          "text": "That archive has proved irresistible to scientists. Because freezing halts decay, the permafrost occasionally yields the bodies of creatures that vanished thousands of years ago, from woolly mammoths with their flesh and hair intact to ancient wolves and bison. Preserved alongside them are seeds, pollen and fragments of DNA that let researchers reconstruct the landscapes of the distant past in astonishing detail. In one celebrated case, biologists coaxed a flowering plant back to life from seeds that a squirrel had buried some thirty thousand years earlier. The frozen ground also holds dormant microbes, and the possibility that thawing might release long-buried bacteria or viruses has prompted careful investigation, though scientists stress that the risk to human health from such organisms remains genuinely uncertain rather than proven."
+        },
+        {
+          "id": "E",
+          "text": "The trouble is that this archive is beginning to melt. As Arctic temperatures climb — faster than almost anywhere else on the planet — the permafrost is thawing, and the organic matter it has guarded for millennia is at last exposed to the microbes that break it down. As they feed, these microbes release carbon dioxide and methane, greenhouse gases that trap heat and warm the air still further, which in turn thaws yet more ground. This self-reinforcing cycle, known as a feedback loop, alarms climate scientists because it could accelerate warming beyond anything human emissions alone would produce. Methane is especially worrying, for although it does not linger as long in the atmosphere, it traps far more heat than carbon dioxide does over the short term, giving the thaw an outsized influence on the pace of change."
+        },
+        {
+          "id": "F",
+          "text": "The thaw is also reshaping the ground beneath people's feet. Across the Arctic, roads buckle, pipelines crack and buildings tilt as the frozen foundation they were raised on turns soft and uneven. Whole stretches of coastline, no longer bound together by ice, are crumbling into the sea, forcing some northern communities to consider abandoning their villages altogether. Engineers now design Arctic structures on stilts or refrigerated foundations to keep the earth below them frozen, an expensive admission that what was once solid can no longer be trusted. For the people of the north, the frozen archive is not an abstraction but the very land they live on, and its quiet disappearance has become one of the most visible and unsettling signs of a warming world."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "Permafrost — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "The stratum that freezes in winter and thaws in summer is called the ______ layer.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "active"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the uppermost stratum 'is known to scientists as the active layer'."
+            },
+            {
+              "number": 2,
+              "prompt": "Permafrost holds roughly twice as much carbon as the whole ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "atmosphere"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'twice as much carbon as is presently contained in the entire atmosphere'."
+            },
+            {
+              "number": 3,
+              "prompt": "Researchers describe the permafrost as a frozen ______ because of the ancient material it preserves.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "archive"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: researchers 'describe the permafrost as a frozen archive'."
+            },
+            {
+              "number": 4,
+              "prompt": "As they break down thawed soil, microbes release carbon dioxide and ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "methane"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'these microbes release carbon dioxide and methane'."
+            },
+            {
+              "number": 5,
+              "prompt": "The self-reinforcing cycle of thaw and warming is known as a feedback ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "loop"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'This self-reinforcing cycle, known as a feedback loop'."
+            },
+            {
+              "number": 6,
+              "prompt": "To keep the ground frozen, engineers build Arctic structures on ______ or refrigerated foundations.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "stilts"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: engineers 'design Arctic structures on stilts or refrigerated foundations'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Permafrost is composed entirely of frozen water.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A states permafrost is 'not made only of ice' but a mixture of soil, rock, sand and organic matter."
+            },
+            {
+              "number": 8,
+              "prompt": "Permafrost occurs only in polar regions.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A says it 'also occurs high in mountain ranges far from either pole'."
+            },
+            {
+              "number": 9,
+              "prompt": "The active layer is deeper in the high Arctic than in warmer southern regions.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says its depth ranges from a few centimetres in the high Arctic to several metres in warmer southern regions — the reverse."
+            },
+            {
+              "number": 10,
+              "prompt": "The carbon locked in permafrost is roughly double the amount held in the air today.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C states it holds about twice as much carbon as the entire atmosphere currently contains."
+            },
+            {
+              "number": 11,
+              "prompt": "Scientists have brought a plant back to life from seeds preserved in the frozen ground.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D describes biologists coaxing a flowering plant back to life from seeds buried some thirty thousand years earlier."
+            },
+            {
+              "number": 12,
+              "prompt": "Microbes released by thawing permafrost have already triggered a serious human disease outbreak.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D states the risk to human health from such organisms 'remains genuinely uncertain rather than proven', which contradicts the claim that an outbreak has already occurred."
+            },
+            {
+              "number": 13,
+              "prompt": "Methane persists in the atmosphere for longer than carbon dioxide.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E notes methane 'does not linger as long in the atmosphere' as carbon dioxide."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "A brief history of paper money",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "For most of history, money meant metal. Gold, silver and bronze were prized because they were scarce, durable and universally recognised, but they shared an awkward drawback: in any quantity, they were heavy. A merchant wishing to trade across a great distance had to transport a small fortune in coin, guarding it against thieves at every stage of the journey. Paper money was invented to solve precisely this problem, and its story is one of gradual trust — the slow acceptance of the notion that a printed slip, worthless in itself, could stand in for something of real value. That leap of imagination, so ordinary to us today, took centuries to complete and was reversed more than once whenever the confidence behind the paper suddenly collapsed and holders found themselves clutching nothing at all."
+        },
+        {
+          "id": "B",
+          "text": "The earliest steps were taken in China. Under the Tang dynasty, more than a thousand years ago, merchants who dealt in bulky goods grew weary of hauling strings of copper coins between distant cities. They began depositing their coins with trusted associates, who issued them a written certificate recording the sum held in safekeeping. The certificate could then be carried in place of the coins and redeemed for them elsewhere. These privately issued notes, nicknamed flying money because they were so light that a gust could blow them from the hand, were not yet money in the full sense — they were promises to pay — but they established the crucial principle that a piece of paper might reliably represent wealth stored somewhere far away."
+        },
+        {
+          "id": "C",
+          "text": "It was under the later Song dynasty that paper money proper appeared. As the practice of issuing notes spread, the government came to see both its usefulness and its perils, and in the eleventh century it took over the printing of notes itself, producing the world's first currency issued and guaranteed by a state. These official notes were struck from carved wooden or copper plates, decorated with intricate designs intended to frustrate forgers, and declared valid for a fixed number of years. For a time the system worked admirably, lubricating trade across a vast empire. But governments soon discovered the fatal temptation of paper: when short of funds they could simply print more, and the Song and the dynasties that followed repeatedly issued notes far in excess of the reserves that were supposed to back them."
+        },
+        {
+          "id": "D",
+          "text": "Word of this marvel reached Europe through travellers, most famously the Venetian merchant Marco Polo, who devoted an astonished chapter of his account to the Chinese emperor's paper money. To European readers the idea that slips of mulberry bark could buy goods as readily as gold seemed scarcely credible, closer to alchemy than to commerce. Europe would not adopt paper money for centuries, partly out of this deep suspicion and partly because it lacked the strong central authority needed to guarantee such notes across a fragmented continent. When paper currency did at last take root in the West, it grew not from any imperial decree but from the humble, everyday practices of merchants, moneylenders and the banks that gradually emerged around them."
+        },
+        {
+          "id": "E",
+          "text": "In seventeenth-century England, wealthy citizens took to storing their gold with goldsmiths, who possessed the sturdiest vaults in the city. In return the goldsmith issued a receipt promising to hand back the metal on demand. Because these receipts were backed by real gold and could be redeemed by whoever presented them, people began trading the receipts themselves rather than troubling to collect the coin at all. The goldsmiths noticed that only a fraction of the stored gold was ever reclaimed at any one time, and boldly began issuing more notes than they actually held in metal, lending the difference at interest. In this quiet, almost accidental way the modern banknote — and the practice of banking on which it rests — was born."
+        },
+        {
+          "id": "F",
+          "text": "Yet the very flexibility that made paper money useful also made it dangerous. Because notes cost almost nothing to produce, the temptation to print too many has undone one currency after another. In early eighteenth-century France, a Scottish financier named John Law persuaded the government to issue paper money backed by shares in a colonial trading venture; when confidence evaporated, the scheme collapsed spectacularly and ruined thousands of investors. Later that same century the revolutionary government's paper notes, the assignats, were printed in such enormous quantities that they became almost worthless within a few years. Each disaster taught the same stubborn lesson: paper money is only ever as trustworthy as the restraint and discipline of those who hold the power to issue it."
+        },
+        {
+          "id": "G",
+          "text": "Today almost every currency in the world is fiat money — paper, or increasingly mere numbers on a screen, backed by nothing more solid than public confidence and the authority of the state. No modern banknote can be exchanged for a fixed weight of gold, as many once could; its value rests entirely on the shared belief that others will accept it tomorrow just as they did today. In this sense the humble banknote is a triumph of collective trust, resting on the same faith those first Chinese merchants once placed in a written certificate. That paper money works at all remains, on reflection, one of the quiet wonders of economic life, easily overlooked precisely because it succeeds so completely."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below. Write the correct number, i–viii.",
+          "options": [
+            {
+              "key": "i",
+              "text": "Private notes that stood for coins kept elsewhere"
+            },
+            {
+              "key": "ii",
+              "text": "A distant invention met with disbelief"
+            },
+            {
+              "key": "iii",
+              "text": "The peril of printing without limit"
+            },
+            {
+              "key": "iv",
+              "text": "How everyday banking gave rise to the banknote"
+            },
+            {
+              "key": "v",
+              "text": "The first currency issued by a state"
+            },
+            {
+              "key": "vi",
+              "text": "A metal too heavy to carry far"
+            },
+            {
+              "key": "vii",
+              "text": "Designs intended to defeat counterfeiters"
+            },
+            {
+              "key": "viii",
+              "text": "The move to a purely digital economy"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B describes flying money — written certificates that stood in for coins held in safekeeping elsewhere."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C recounts the Song dynasty producing the world's first currency issued and guaranteed by a state."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D shows Europeans finding the Chinese invention scarcely credible, closer to alchemy than commerce."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E explains how goldsmiths' receipts and lending gave rise to the modern banknote and banking."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F warns that the temptation to print too many notes has repeatedly destroyed currencies."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "The Chinese notes were nicknamed 'flying money' because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "they moved between cities faster than coins."
+                },
+                {
+                  "key": "B",
+                  "text": "they were light enough to be blown from the hand."
+                },
+                {
+                  "key": "C",
+                  "text": "they were printed with images of birds."
+                },
+                {
+                  "key": "D",
+                  "text": "their value rose and fell unpredictably."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: they were 'so light that a gust could blow them from the hand'."
+            },
+            {
+              "number": 20,
+              "prompt": "What ultimately undermined the Song dynasty's paper currency?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Forgers copied the intricate designs."
+                },
+                {
+                  "key": "B",
+                  "text": "Merchants refused to accept the notes."
+                },
+                {
+                  "key": "C",
+                  "text": "Notes were issued far beyond the reserves backing them."
+                },
+                {
+                  "key": "D",
+                  "text": "The plates used to print them wore out."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: governments 'repeatedly issued notes far in excess of the reserves that were supposed to back them'."
+            },
+            {
+              "number": 21,
+              "prompt": "Why was Europe slow to adopt paper money?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Its merchants preferred bartering goods directly."
+                },
+                {
+                  "key": "B",
+                  "text": "It had no printing technology of its own."
+                },
+                {
+                  "key": "C",
+                  "text": "Suspicion combined with the absence of a strong central authority."
+                },
+                {
+                  "key": "D",
+                  "text": "Its rulers had banned the use of foreign currency."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: adoption was delayed 'partly out of this deep suspicion and partly because it lacked the strong central authority'."
+            },
+            {
+              "number": 22,
+              "prompt": "English goldsmiths began issuing more notes than they held in gold because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "only a small share of the gold was ever reclaimed at once."
+                },
+                {
+                  "key": "B",
+                  "text": "the government required them to expand the money supply."
+                },
+                {
+                  "key": "C",
+                  "text": "customers demanded larger receipts."
+                },
+                {
+                  "key": "D",
+                  "text": "gold had become too heavy to store."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: they noticed 'only a fraction of the stored gold was ever reclaimed at any one time'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: from coin to confidence",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "Chinese merchants deposited their coins and were given a written ______ recording the amount held.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "certificate"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: associates 'issued them a written certificate recording the sum held'."
+            },
+            {
+              "number": 24,
+              "prompt": "The Song dynasty's official notes were struck from carved wooden or ______ plates.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "copper"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the notes 'were struck from carved wooden or copper plates'."
+            },
+            {
+              "number": 25,
+              "prompt": "To sceptical Europeans, paper money seemed closer to ______ than to commerce.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "alchemy"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the idea seemed 'closer to alchemy than to commerce'."
+            },
+            {
+              "number": 26,
+              "prompt": "The French revolutionary government's over-printed paper notes were called the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "assignats"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'the revolutionary government's paper notes, the assignats'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "Can citizen science be trusted?",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Over the past two decades, science has quietly opened its doors to amateurs. Millions of ordinary people now count birds in their gardens, photograph insects for online databases, classify distant galaxies from their laptops and record the first flowering of plants each spring. This movement, known as citizen science, has generated datasets of a scale no professional team could ever afford to gather. Enthusiasts hail it as a democratic revolution in knowledge; sceptics mutter that data collected by untrained volunteers can never be relied upon. I find both reactions too simple. The interesting question is not whether citizen science can be trusted in general — a question far too vague to answer usefully — but under what conditions its findings deserve our confidence, and that, happily, is a question the accumulating evidence is now well placed to address."
+        },
+        {
+          "id": "B",
+          "text": "The sceptics' worries are not groundless. A volunteer who cannot tell two similar species apart will file mistaken records; an enthusiast who reports only the striking sightings, ignoring the ordinary ones, will distort the picture; and a crowd of contributors using different methods may produce data too inconsistent to compare. Professional researchers, by contrast, are trained to follow standard protocols and to record what they fail to see as carefully as what they do. Critics point out that a single confident but wrong identification, multiplied across thousands of participants, could send researchers chasing a pattern that exists only in the data and nowhere in nature. These are real hazards, and it would be complacent to wave them away as the mere grumbling of a profession that feels its territory threatened."
+        },
+        {
+          "id": "C",
+          "text": "And yet the gloomier predictions have not been borne out. When researchers have compared volunteer records against those of professionals surveying the same sites, the amateurs have often performed surprisingly well — sometimes indistinguishably from the experts, provided the task was clearly defined and the method kept simple. Sheer numbers help: even if any single observer is occasionally wrong, errors that are random tend to cancel one another out as a dataset grows, leaving the underlying signal intact. Well-designed projects reduce mistakes at the source, offering identification guides, requiring photographs as evidence, and flagging improbable reports for an expert to check. The lesson is not that volunteers are infallible, but that thoughtful design can lift the reliability of their data to a standard entirely fit for serious research."
+        },
+        {
+          "id": "D",
+          "text": "The deeper problem is not random error but systematic bias, and here I think the sceptics land a heavier blow. Volunteers do not sample the world evenly. They record wildlife where they happen to live and travel, so observations cluster around cities, roads and popular parks while remote country goes unwatched. They report more often at weekends and in fine weather, and they are naturally drawn to the large and the beautiful — the eagle over the sparrow, the butterfly over the beetle. A map of sightings can therefore reveal as much about where people like to go, and what they enjoy looking at, as about where the animals themselves actually are. Unlike random error, this kind of bias does not shrink as the dataset grows; adding more biased records merely entrenches the distortion more firmly."
+        },
+        {
+          "id": "E",
+          "text": "None of this, however, is beyond remedy. Statisticians have devised methods that correct for uneven sampling, weighting records according to how much effort was spent and where, so that a flurry of convenient city sightings does not drown out the sparse but precious reports from the wilderness. Some projects now actively direct volunteers towards under-recorded places and neglected species, deliberately filling the gaps that free choice leaves behind. I do not pretend these corrections are perfect; they rest on assumptions that can themselves mislead, and a bias that nobody has thought to look for cannot be corrected at all. But the same could fairly be said of professional science, which has never been the pristine enterprise its more devoted defenders like to imagine. The real choice is not between flawless data and flawed data but between more information and less."
+        },
+        {
+          "id": "F",
+          "text": "So, can citizen science be trusted? Posed like that, the question invites a useless yes or no. My answer is that citizen science deserves neither blind faith nor blanket suspicion, but exactly the same critical scrutiny we ought to bring to any source of evidence: how were the data gathered, what biases might they carry, and have those biases been openly addressed? Judged by that standard, the best citizen-science projects are not a threat to rigorous knowledge but a genuine extension of it, while the worst are no worse than poor professional work. To dismiss the whole enterprise because parts of it are flawed would be to throw away one of the most remarkable scientific instruments of our age — the boundless curiosity of millions of ordinary people."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "Citizen science has produced collections of data larger than professionals could afford to assemble.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the movement 'has generated datasets of a scale no professional team could ever afford to gather'."
+            },
+            {
+              "number": 28,
+              "prompt": "The writer regards the sceptics' concerns as entirely without foundation.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'The sceptics' worries are not groundless' and the hazards are 'real'."
+            },
+            {
+              "number": 29,
+              "prompt": "The writer believes statistical corrections can completely eliminate bias from volunteer data.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'I do not pretend these corrections are perfect', and some biases cannot be corrected at all."
+            },
+            {
+              "number": 30,
+              "prompt": "Random errors tend to offset one another as a dataset becomes larger.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'errors that are random tend to cancel one another out as a dataset grows'."
+            },
+            {
+              "number": 31,
+              "prompt": "Governments ought to increase their funding for citizen-science projects.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The writer never discusses who should fund citizen science or whether funding should rise."
+            },
+            {
+              "number": 32,
+              "prompt": "The finest citizen-science projects genuinely add to rigorous knowledge rather than endangering it.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the best projects are 'not a threat to rigorous knowledge but a genuine extension of it'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "According to the writer, why can a large number of observations improve reliability?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Volunteers become more skilled the more they contribute."
+                },
+                {
+                  "key": "B",
+                  "text": "Random errors tend to cancel out as the dataset grows."
+                },
+                {
+                  "key": "C",
+                  "text": "Larger datasets are always checked by professionals."
+                },
+                {
+                  "key": "D",
+                  "text": "Popular species are recorded more accurately."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: random errors 'tend to cancel one another out as a dataset grows'."
+            },
+            {
+              "number": 34,
+              "prompt": "What does the writer identify as the more serious weakness of citizen-science data?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Volunteers' inability to identify species correctly."
+                },
+                {
+                  "key": "B",
+                  "text": "The inconsistency of different recording methods."
+                },
+                {
+                  "key": "C",
+                  "text": "Systematic bias in where and what volunteers record."
+                },
+                {
+                  "key": "D",
+                  "text": "The reluctance of professionals to cooperate."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'The deeper problem is not random error but systematic bias'."
+            },
+            {
+              "number": 35,
+              "prompt": "Why does the writer consider systematic bias more troubling than random error?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It is caused deliberately by careless volunteers."
+                },
+                {
+                  "key": "B",
+                  "text": "It cannot be detected by any statistical method."
+                },
+                {
+                  "key": "C",
+                  "text": "It does not diminish as more records are added."
+                },
+                {
+                  "key": "D",
+                  "text": "It affects only rare and remote species."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: unlike random error, this bias 'does not shrink as the dataset grows'."
+            },
+            {
+              "number": 36,
+              "prompt": "What is the writer's overall conclusion about citizen science?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It should replace professional research wherever possible."
+                },
+                {
+                  "key": "B",
+                  "text": "It should be judged by the same critical standards as any evidence."
+                },
+                {
+                  "key": "C",
+                  "text": "It is too unreliable to be used in serious study."
+                },
+                {
+                  "key": "D",
+                  "text": "It matters mainly for engaging the public rather than for data."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: it deserves 'exactly the same critical scrutiny we ought to bring to any source of evidence'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "To reduce mistakes, well-designed projects often require ______ as evidence of a sighting.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "photographs"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: projects reduce errors by 'requiring photographs as evidence'."
+            },
+            {
+              "number": 38,
+              "prompt": "Volunteers tend to record wildlife more frequently at ______ and in fine weather.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "weekends"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'They report more often at weekends and in fine weather'."
+            },
+            {
+              "number": 39,
+              "prompt": "Statisticians correct for uneven sampling by ______ records according to the effort spent.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "weighting"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: methods correct for uneven sampling by 'weighting records according to how much effort was spent'."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer calls citizen science one of the most remarkable scientific ______ of our age.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "instruments"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: it is 'one of the most remarkable scientific instruments of our age'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

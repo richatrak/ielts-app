@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "section": "writing",
+  "id": "writing/chocolate-production-online-degrees",
+  "title": "Practice Test — Chocolate Production & Online Degrees",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:20.428Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The diagram below shows the industrial process of making chocolate, from harvesting cocoa pods to packaged bars.\n\nSummarise the information by selecting and reporting the main features, and describe the stages of the process.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "process",
+        "title": "The industrial production of chocolate, from cocoa pod to packaged bar",
+        "description": "Stage 1 — Harvesting: ripe cocoa pods are cut from cacao trees by hand and split open to remove the wet beans and surrounding white pulp. Stage 2 — Fermenting: the beans and pulp are heaped in covered wooden boxes for 5–7 days, during which natural fermentation develops the chocolate flavour and turns the beans brown. Stage 3 — Drying: the fermented beans are spread on open trays and dried in the sun for about two weeks, reducing their moisture content from roughly 60% to 7%, after which they are bagged and shipped to processing factories. Stage 4 — Roasting: at the factory the beans are roasted in rotating drums at 120–150°C for up to an hour, deepening the flavour and loosening the outer shells. Stage 5 — Winnowing: machines crack the roasted beans and blow away the lighter shells, leaving the inner kernels, known as nibs. Stage 6 — Grinding: the nibs are ground between heavy rollers, and the friction melts their fat (cocoa butter) to produce a thick liquid called cocoa liquor. Stage 7 — Mixing and refining: the liquor is blended with sugar, milk powder and extra cocoa butter, then passed through steel rollers that reduce the particles to a smooth paste. Stage 8 — Conching: the paste is stirred and aerated continuously in heated conching machines for 24–72 hours, which removes bitterness and gives the chocolate its final smooth texture. Stage 9 — Tempering, moulding and packaging: the chocolate is repeatedly heated and cooled to around 31°C to stabilise the cocoa butter crystals, poured into bar-shaped moulds, cooled until solid, and finally wrapped and packaged by machine for distribution to shops."
+      },
+      "guidance": "Give an overview identifying the two broad phases (farm processing of raw beans, then factory manufacturing), then describe the nine stages in sequence using passive voice and clear sequencers, including key details such as fermentation time, drying, roasting temperature and conching."
+    },
+    {
+      "task": 2,
+      "prompt": "Some people believe that a university degree earned online is just as valuable as a degree earned by attending a traditional campus. Others argue that online qualifications are worth less.\n\nDiscuss both these views and give your own opinion.",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Present the case for online degrees (identical curricula and assessment, wider access, self-discipline) and the case against (less networking, practical training and employer recognition), then state and justify a clear personal position."
+    }
+  ]
+}

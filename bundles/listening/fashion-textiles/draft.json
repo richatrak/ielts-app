@@ -1,0 +1,1190 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "title": "Practice Test — Fashion & Textiles",
+  "targetBand": "9",
+  "promptVersion": "1.0",
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A customer enquires about a sewing course and a clothing alteration",
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "The Thimble and Thread — Enquiry Form",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Rowbotham"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004",
+                "p1_s006"
+              ],
+              "explanation": "The customer spells the surname R-O-W-B-O-T-H-A-M, Rowbotham."
+            },
+            {
+              "number": 2,
+              "prompt": "Course chosen: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "dressmaking"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "She picks the dressmaking course rather than quilting or embroidery."
+            },
+            {
+              "number": 3,
+              "prompt": "Class held on: ______ evenings",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Thursday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s009",
+                "p1_s010"
+              ],
+              "explanation": "She takes the Thursday evening class, not the Tuesday daytime group."
+            },
+            {
+              "number": 4,
+              "prompt": "Number of weekly sessions: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "six",
+                "6"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "The course now runs for six sessions, condensed from the former eight."
+            },
+            {
+              "number": 5,
+              "prompt": "Bring own material: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "fabric"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "Machines are supplied, but students must bring their own fabric."
+            },
+            {
+              "number": 6,
+              "prompt": "Also needed: a paper ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pattern"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "A paper pattern is required to cut around."
+            },
+            {
+              "number": 7,
+              "prompt": "Cost of course: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "90"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "The course costs 90 pounds; the rise to 100 has not yet taken effect."
+            },
+            {
+              "number": 8,
+              "prompt": "Coat alteration: sleeves to be ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "shortened"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s020",
+                "p1_s021"
+              ],
+              "explanation": "The customer needs the coat sleeves shortened."
+            },
+            {
+              "number": 9,
+              "prompt": "Cost of alteration: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "25"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "Shortening the sleeves of the lined coat costs 25 pounds."
+            },
+            {
+              "number": 10,
+              "prompt": "Coat ready for collection on the ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "14"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s025"
+              ],
+              "explanation": "The coat will be ready on the 14th, about a fortnight later."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Shop assistant",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Customer",
+          "voice": "en-US-JennyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good afternoon, the Thimble and Thread — this is Nadia speaking. How can I help you today?"
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Hi there. I've actually got two separate things to ask about really — first of all, I'd like to enrol on one of your sewing courses, and secondly I've got a rather nice winter coat that needs altering. Can I sort out both of those over the phone, or do I need to come in to the shop for one of them?"
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Absolutely, let's do the course first. Could I start by taking your name?"
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Yes, it's Claire Rowbotham."
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "And could you spell the surname for me? It's a slightly unusual one."
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Of course — it's R-O-W-B-O-T-H-A-M. Rowbotham. People often drop the W in the middle, but it's definitely in there."
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "R-O-W-B-O-T-H-A-M, lovely, I've got that. And which course are you interested in? We run a beginners' dressmaking class, a quilting group, and an embroidery workshop."
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "I did think seriously about the quilting, but I'll go for the dressmaking course — I really want to be able to make my own clothes from scratch."
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "A lovely choice, and it's easily our most popular. That class runs on a Thursday evening, six until eight. There is a daytime group as well, on Tuesdays, if the evenings don't happen to suit you?"
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "No, honestly, Thursday evenings are absolutely perfect for me."
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "Great. It's a course of six weekly sessions in total — we used to run eight, but we've condensed it down to six now — and this term it starts on the third of March."
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "So six sessions, starting from the 3rd of March. And do I need to bring anything along with me?"
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "We supply all the sewing machines, so you needn't lug one in with you. But you do need to bring your own fabric — about two metres of a plain cotton is ideal for that very first project."
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "So the machines are provided, but I bring the fabric myself. Two metres of cotton, you said."
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "Exactly right. Oh, and one more thing you'll need to bring — a paper pattern. We do sell them here at the counter, or you can bring your own, but you'll be quite lost without a pattern to cut around."
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "A pattern, noted. And what does the whole course cost, all in?"
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "The full six weeks comes to 90 pounds. Now, that was actually going up to 100 pounds next term, but you've just caught the current rate, so it'll be 90 for you."
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "90 pounds, that's absolutely fine. Should I pay for it now over the phone?"
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "No need — you can simply pay on the first evening, and there's no deposit required. Now then, the coat you mentioned — what exactly needs doing to it?"
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "Well, it's a winter coat, and the sleeves are just far too long for me. I basically need them shortened."
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "Sleeves shortened, right, that's quite straightforward. Can I ask, is it a lined coat? Lined sleeves do take us a fair bit longer to do properly."
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "Yes, it's fully lined, with wool on the outside — it's a good quality one."
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "That's absolutely fine, we do them all the time. A lined coat like that, shortening both of the sleeves, comes to 25 pounds. An unlined one would be a little less, but yours being lined it's the 25."
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "25 pounds for the coat, understood. And when would it actually be ready to collect?"
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "If you drop it in to us this week, it'll be ready for collection on the 14 — the 14th, so about a fortnight from now. We'll send you a text the moment it's finished."
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "The 14th, brilliant. And could I take your address, so I bring the coat to the right place?"
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "Of course. We're at 42 Weaver Street, just behind the market square. Do ask for me, Nadia, and I'll take the coat in and book it myself."
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "B",
+          "text": "42 Weaver Street, got it. Perfect — thank you so much for all your help today."
+        },
+        {
+          "id": "p1_s029",
+          "speaker": "A",
+          "text": "It's my pleasure, Claire, absolutely no trouble at all. So we'll look forward to seeing you on Thursday the 3rd for the very first class, and do please bring that coat in to us whenever it happens to suit you this week. Have a lovely rest of your day now."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "An introductory talk at a textile mill museum",
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "Ashworth Mill was originally built to process",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "wool."
+                },
+                {
+                  "key": "B",
+                  "text": "cotton."
+                },
+                {
+                  "key": "C",
+                  "text": "silk."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "Despite the wool-famous region, the mill was built to spin imported cotton."
+            },
+            {
+              "number": 12,
+              "prompt": "For its first fifty years the machinery was driven by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "steam."
+                },
+                {
+                  "key": "B",
+                  "text": "water."
+                },
+                {
+                  "key": "C",
+                  "text": "electricity."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s003"
+              ],
+              "explanation": "Water power drove the machines for fifty years; steam came only in the 1830s."
+            },
+            {
+              "number": 13,
+              "prompt": "The guide warns that the guided tour",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "costs an extra fee."
+                },
+                {
+                  "key": "B",
+                  "text": "is unsuitable for young children."
+                },
+                {
+                  "key": "C",
+                  "text": "can be joined at any time."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "The tour is free and timetabled but unsuitable for very young children."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO activities are new at the mill this year?",
+          "options": [
+            {
+              "key": "A",
+              "text": "watching the spinning machines run"
+            },
+            {
+              "key": "B",
+              "text": "weaving on a hand loom"
+            },
+            {
+              "key": "C",
+              "text": "touring the dye house"
+            },
+            {
+              "key": "D",
+              "text": "dressing in period costume"
+            },
+            {
+              "key": "E",
+              "text": "riding a working steam engine"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "B"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s007",
+            "p2_s008",
+            "p2_s009"
+          ],
+          "explanation": "New this year are watching the spinning machines run and weaving on a hand loom; the dye house remains closed."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the guide say about each area today? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "open all day, come and go freely"
+            },
+            {
+              "key": "B",
+              "text": "enter only on a guided tour"
+            },
+            {
+              "key": "C",
+              "text": "closed for a new exhibition"
+            },
+            {
+              "key": "D",
+              "text": "open to all, but you may have to wait"
+            },
+            {
+              "key": "E",
+              "text": "entry by timed ticket only"
+            },
+            {
+              "key": "F",
+              "text": "reopening next year"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the ground floor",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "The ground floor is open all day with free movement."
+            },
+            {
+              "number": 17,
+              "prompt": "the spinning gallery",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "The spinning gallery can be entered only as part of a guided tour."
+            },
+            {
+              "number": 18,
+              "prompt": "the second floor",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "The second floor is closed while a new exhibition is installed."
+            },
+            {
+              "number": 19,
+              "prompt": "the top-floor studio",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "The hands-on studio is open to all, though a loom may not be free."
+            },
+            {
+              "number": 20,
+              "prompt": "the apprentice house",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "The apprentice house admits visitors by timed ticket only."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Museum guide",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Hello everyone, and a very warm welcome to Ashworth Mill, one of the best-preserved textile mills anywhere in the north of England. My name's Bronwen, and I'll just set the scene for a few minutes before your tour proper begins."
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "Now, a common misconception to clear up first. A great many visitors assume this must have been a woollen mill, because the region round here is so famous for its wool. In fact, Ashworth was built specifically to spin cotton, imported raw from across the Atlantic — it never once processed a single fleece."
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "The mill opened its doors in 1784, at the very dawn of the factory age, and what made it all possible was not steam, as people so often guess, but water. The enormous waterwheel you'll shortly see, fed by the river running beside us, drove every machine in this building for its first fifty years."
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Steam engines did arrive later on, in the 1830s, and we do have one of those as well, but it's the original waterwheel that remains the real star of the whole collection, and the thing our engineers are proudest of by far."
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "Just a note about the guided tour itself. The full tour lasts around ninety minutes, and I should warn you that it really isn't suitable for very young children, because parts of the machinery are extremely loud and the upper galleries have some rather steep stairs."
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "The tour is included in the price of your ticket, by the way — there's no extra charge for it at all — but it does run to a fixed timetable, on the hour, so if you happen to miss this one you'll be waiting a full sixty minutes for the next."
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "Let me highlight a couple of experiences that are brand new this year and really well worth your time. For the very first time, you can now watch our restored spinning machines actually running — a demonstrator sets them going every single afternoon."
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "And we've also opened a hands-on textile studio, where you can have a go at weaving on a small hand loom yourself, and then take home whatever you manage to make. The children particularly seem to love that one."
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "We had very much hoped to reopen the old dye house this season as well, but I'm afraid the restoration work has rather overrun, so that one remains closed for the time being — next year, we very much hope."
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "Right, let me guide you around the building itself so you know exactly what's where. It's arranged over four floors in total, and each one really has its own distinct character."
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "The ground floor houses the great waterwheel and the steam engine, and it's open right throughout the day — you can come and go as you please down there, no restrictions at all."
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "The first floor, which is the spinning gallery, is where all the demonstrations happen, but you can only enter it as part of a guided tour — it's not open for general wandering, purely for safety reasons around the moving machinery."
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "The second floor, which tells the social history of the mill workers — many of them children, as we'll see — is currently closed while we install a brand-new exhibition, so I'm afraid that whole floor is off-limits to visitors today."
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "The top floor is the hands-on studio I mentioned a moment ago, and that one is open to absolutely everyone, though at the busier times you may have to wait a little while for a loom to come free."
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "Outside, the apprentice house in the garden, where the child workers once actually lived, is open too, but by timed ticket only — do pick up a slot from the desk, as the rooms in there are tiny and we have to limit the numbers."
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "Now, a few last practicalities for you. There's a café in the old warehouse serving hot lunches until three o'clock, and a shop by the exit selling lengths of cloth woven right here in the mill."
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "Photography is welcome everywhere except in the spinning gallery, where a camera flash can badly distract the demonstrators who are operating the machines."
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "And please do keep behind the yellow lines near any moving machinery at all times. Right — your guide for the tour is waiting for you by the waterwheel, so please make your way through. Do enjoy your visit to Ashworth Mill."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students discuss a sustainable-fashion coursework project",
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The project now focuses on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the whole fashion supply chain."
+                },
+                {
+                  "key": "B",
+                  "text": "attitudes to second-hand clothing."
+                },
+                {
+                  "key": "C",
+                  "text": "clothing waste in landfill."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "They narrowed the topic from the supply chain to attitudes to second-hand clothing."
+            },
+            {
+              "number": 22,
+              "prompt": "They will collect their data using",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "focus groups."
+                },
+                {
+                  "key": "B",
+                  "text": "an online survey."
+                },
+                {
+                  "key": "C",
+                  "text": "personal interviews."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "They chose an online survey over slow, hard-to-organise focus groups."
+            },
+            {
+              "number": 23,
+              "prompt": "The tutor thinks their biggest problem will be",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "wording questions badly."
+                },
+                {
+                  "key": "B",
+                  "text": "an unrepresentative sample."
+                },
+                {
+                  "key": "C",
+                  "text": "people giving false answers."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s009"
+              ],
+              "explanation": "The tutor stresses the sample problem over Josh's worry about false answers."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor suggests they also ask about",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "how much people spend on clothes."
+                },
+                {
+                  "key": "B",
+                  "text": "where people usually shop."
+                },
+                {
+                  "key": "C",
+                  "text": "how often people recycle."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "He advises adding a question on monthly clothing spending to anchor the data."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who will be responsible for each task? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mei"
+            },
+            {
+              "key": "B",
+              "text": "Josh"
+            },
+            {
+              "key": "C",
+              "text": "both students together"
+            },
+            {
+              "key": "D",
+              "text": "the data adviser"
+            },
+            {
+              "key": "E",
+              "text": "already completed"
+            },
+            {
+              "key": "F",
+              "text": "the tutor"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "designing the survey",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "Mei will build the survey, having used the software before."
+            },
+            {
+              "number": 26,
+              "prompt": "the literature review",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "Josh has already finished the literature review over the holidays."
+            },
+            {
+              "number": 27,
+              "prompt": "distributing the survey",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s018",
+                "p3_s019"
+              ],
+              "explanation": "Josh, being well connected, will distribute it and chase responses."
+            },
+            {
+              "number": 28,
+              "prompt": "the statistical analysis",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s022"
+              ],
+              "explanation": "The data adviser, Ms Okafor, will guide the analysis."
+            },
+            {
+              "number": 29,
+              "prompt": "the showcase poster",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s025",
+                "p3_s026"
+              ],
+              "explanation": "Both students will design the poster together at the end."
+            },
+            {
+              "number": 30,
+              "prompt": "checking the questions for bias",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s027"
+              ],
+              "explanation": "The tutor will check the draft questions for bias before launch."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Mei",
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Josh",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Come in, both of you, take a seat. Let's get your sustainable-fashion project properly into shape today. Mei, remind me — what exactly have you decided to focus on in the end?"
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "Well, we started out wanting to look at the whole fashion supply chain, but honestly that was hopelessly ambitious for one term. So we've zoomed right in on second-hand clothing — specifically, why students do or don't buy it."
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "That's a far more manageable question, and a genuinely topical one at the moment. Josh, are you happy enough with that direction too?"
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "Very happy, yes. I was originally keen to look at clothing waste going into landfill, but the data on that is almost impossible to get hold of, so attitudes to second-hand buying is far more doable for us."
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "Good thinking. So how exactly are you going to gather your evidence? What's the actual method going to be?"
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "We did debate running some focus groups, but they're slow and really hard to organise around everybody's timetables. So we've decided on an online survey instead — we can reach far, far more students that way."
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "Sensible. A survey will give you the sort of numbers you need. Just be very careful how you word the questions, because leading questions will skew absolutely everything you collect."
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "That's actually my main worry, to be honest — that people will just tell us whatever they think we want to hear, rather than what they genuinely do in practice."
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "That's a very real risk with anything to do with green behaviour — people do tend to over-report the virtuous choices. But I'd say your bigger problem is going to be your sample. If you only ever survey your own friends, your results simply won't represent students in general."
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "B",
+          "text": "So we really need to reach beyond our own immediate circle. We could post the survey link in a lot of different faculty groups, not just our own department's."
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Exactly — spread the net as wide as you possibly can. And one further suggestion: alongside the attitude questions, keep it anchored in real numbers by including a question on how much people actually spend on clothes each month."
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "A spending question — yes, that's a really good idea, it gives us something concrete we can correlate against."
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "Precisely. Now, let's divide up the work between you so nothing gets forgotten. Who's taking on what? Let's start with actually designing the survey itself."
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "B",
+          "text": "I'll design the survey — I've used the online form software quite a bit before, so it honestly makes the most sense for me to be the one to build it."
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "Good, so that's Mei on the survey design. Now what about the background reading, the literature review side of things?"
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "C",
+          "text": "I've actually done most of that already — I pulled all the key articles together over the holidays, so the literature review is basically finished, really."
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "Excellent, so we can treat the literature review as done. Now, distributing the survey and chasing up the responses — that's genuinely a big job in its own right."
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "B",
+          "text": "Josh is much better connected across all the different societies than I am, so I really think he should handle getting it out to people."
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "C",
+          "text": "Yes, I'm happy to. I'll take charge of distributing it and then reminding everybody to actually fill the thing in."
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "Fine. And what about the statistical analysis, once all the responses eventually come flooding in?"
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "B",
+          "text": "Could we possibly get some help with that part? Neither of us is remotely confident with the stats software, if I'm honest."
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "A",
+          "text": "Of course. The department's data adviser, Ms Okafor, runs regular drop-in sessions. Take your raw data along to her and she'll walk you through the whole analysis step by step."
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "C",
+          "text": "Great, so we'll book ourselves in with the data adviser for the stats side of things."
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "A",
+          "text": "And what about the poster for the end-of-term showcase? Who's taking that on?"
+        },
+        {
+          "id": "p3_s025",
+          "speaker": "B",
+          "text": "We thought we'd design the poster together, right at the very end, once we actually know what the results are telling us."
+        },
+        {
+          "id": "p3_s026",
+          "speaker": "C",
+          "text": "Yes, the poster is a joint job for us both in the final week."
+        },
+        {
+          "id": "p3_s027",
+          "speaker": "A",
+          "text": "That's a good, sensible plan. Send me your draft survey questions by Monday and I'll check them over for any bias before you launch the thing."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the textile industry and the Industrial Revolution",
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "layout": "notes",
+          "title": "Textiles and the Industrial Revolution — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "Cloth was first made at home under the ______ system.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "domestic"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "Production was first organised under the domestic (putting-out) system."
+            },
+            {
+              "number": 32,
+              "prompt": "The spinning jenny was invented by James ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Hargreaves"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "The spinning jenny was invented by James Hargreaves."
+            },
+            {
+              "number": 33,
+              "prompt": "Arkwright's water-powered machine was the water ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "frame"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Arkwright's water frame was driven by a waterwheel."
+            },
+            {
+              "number": 34,
+              "prompt": "Bringing machines and workers together created the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "factory"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "Gathering the machines under one roof created the factory."
+            },
+            {
+              "number": 35,
+              "prompt": "The key raw material of the revolution was ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cotton"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Cotton, not wool, lay at the heart of the revolution."
+            },
+            {
+              "number": 36,
+              "prompt": "Weaving was mechanised by Cartwright's power ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "loom"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "Cartwright's power loom mechanised weaving."
+            },
+            {
+              "number": 37,
+              "prompt": "The centre of the cotton industry was the city of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Manchester"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Manchester, nicknamed Cottonopolis, dominated the cotton trade."
+            },
+            {
+              "number": 38,
+              "prompt": "Later mills were powered by ______ instead of water.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "steam"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "Steam power freed mills from riverside sites."
+            },
+            {
+              "number": 39,
+              "prompt": "Much of the workforce was made up of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "children"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "Children as young as six made up much of the workforce."
+            },
+            {
+              "number": 40,
+              "prompt": "Working conditions were regulated by the Factory ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Acts"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "The Factory Acts limited hours and set a minimum age."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good afternoon. Today we trace how the making of cloth, one of humanity's very oldest crafts, was transformed within a single lifetime into the engine of the world's first Industrial Revolution. It is a story that begins, perhaps surprisingly, not in a great factory, but in the ordinary home."
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Before roughly the middle of the eighteenth century, textile production was organised under what we now call the domestic system, sometimes the putting-out system. Merchants delivered raw wool or cotton to individual families, who then spun and wove it in their own cottages, and the merchant later collected the finished cloth."
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "It was slow, and it was scattered, but it worked well enough — until a remarkable cluster of inventions shattered the old rhythm entirely. The bottleneck, at first, lay in spinning: it took many spinners working flat out to keep just a single weaver supplied with enough thread."
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "The first great breakthrough came around 1764 with the spinning jenny, invented by a weaver named James Hargreaves. His ingenious machine let one worker spin eight threads at once, and later a great many more, multiplying output at a single stroke — though it still relied entirely on human muscle to turn it."
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "The truly decisive step was to harness a natural source of power. Richard Arkwright's answer, patented in 1769, was the water frame, a spinning machine driven by a waterwheel. It was far too large and heavy for any cottage, and that single awkward fact changed absolutely everything about how ordinary people worked."
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "Because Arkwright's machine needed water power and simply could not sit in the home, the workers now had to come to the machine, rather than the other way around. Arkwright gathered his water frames together under one roof, and in doing so he created something genuinely new in human history: the factory, where a disciplined workforce laboured strictly to the clock."
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "And it is really no accident that the material at the very heart of this revolution was cotton, rather than England's traditional wool. Cotton fibres were stronger and much better suited to rough machine spinning, and the raw supply, shipped in from overseas plantations, seemed at the time almost limitless."
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "Spinning had now leapt far ahead, but weaving lagged well behind it, and for a time skilled hand weavers were in enormous demand. That imbalance was finally corrected by Edmund Cartwright, whose power loom at last mechanised the weaving too, so that both halves of the process could keep pace inside the very same building."
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "For its first few decades the typical factory ran, as we've seen, on water, which tied the mills firmly to the fast-flowing rivers up in the hills. The real liberation came with an entirely new source of energy: steam. Steam engines freed the mill owner to build almost anywhere that coal could be brought, and above all in the fast-growing towns."
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "And one town in particular came to dominate above all the others. Manchester grew so extraordinarily fast on the cotton trade that it earned itself the nickname Cottonopolis; by the middle of the nineteenth century its mills and warehouses were handling a truly staggering share of the entire world's cotton."
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "This whole new world, we must remember, was built on a workforce that included, to our modern eyes, a genuinely shocking number of the very young. Mill owners actively prized children for their small, nimble fingers and their low wages, and children as young as six toiled long hours in dangerous, deafening rooms."
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "The sheer human cost of all this eventually provoked a response from government. Beginning in the 1830s, a series of landmark laws known as the Factory Acts gradually limited the working hours, set a minimum working age, and, crucially, sent independent inspectors into the mills to actually enforce the new rules."
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "The consequences of all this rippled out far beyond Britain itself. A vast global trade in raw cotton and finished cloth reshaped whole economies across several continents, for good and, in the grim case of plantation slavery, for terrible and lasting ill."
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "So by the end of the nineteenth century, the quiet cottage spinner had been almost wholly displaced by the deafening roar of the mechanised mill. Next week we will examine how these crowded textile towns coped, or in truth often failed to cope, with the explosive urban growth that the mills themselves had produced."
+        }
+      ]
+    }
+  ]
+}

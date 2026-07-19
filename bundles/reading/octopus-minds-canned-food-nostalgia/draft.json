@@ -1,0 +1,764 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Octopus Minds, Canned Food & Nostalgia",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Octopus intelligence: problem-solving in an alien mind",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "To meet an octopus is to encounter a mind that evolved along a completely separate path from our own. The last common ancestor shared by humans and octopuses was a flattened, worm-like creature that crept across the seabed some six hundred million years ago, long before brains of any complexity had appeared. Whatever intelligence the octopus possesses, therefore, was invented independently, on a different branch of the tree of life. Biologists sometimes call it the closest thing we have to an alien: a large, curious brain that arose in the body of a mollusc, a group otherwise represented by clams and snails. For anyone interested in how minds come to exist at all, this makes the octopus irresistible, a natural experiment in intelligence run twice over."
+        },
+        {
+          "id": "B",
+          "text": "The first surprise is where the thinking happens. A common octopus has around five hundred million neurons, a total comparable to that of a dog, yet fewer than half of them sit in the central brain. The majority are distributed along the eight arms, each of which contains its own dense cord of nerve cells. As a result the arms enjoy a striking degree of independence: a severed arm will continue to reach for and grasp objects for a time, and even an intact animal appears not to track exactly where each limb is at every moment. Some researchers describe the octopus as a creature whose intelligence is not centralised but spread throughout its body, a division of labour with no obvious parallel among the vertebrates that dominate our usual picture of clever animals."
+        },
+        {
+          "id": "C",
+          "text": "That intelligence reveals itself most clearly when an octopus is set a problem. In laboratories the animals routinely learn to open screw-top jars to reach a crab sealed inside, and they complete the task more quickly on each repetition. They can be trained to navigate simple mazes, to distinguish between shapes and patterns, and to pull a lever for a reward. More impressively, some individuals have learned merely by watching another octopus perform a task, a feat of observation once thought beyond invertebrates. Captive octopuses are also notorious escape artists, squeezing through gaps barely wider than their beak — the only rigid part of the body — and there are well-documented accounts of them leaving their own tank after dark, raiding a neighbouring aquarium and slipping back before morning."
+        },
+        {
+          "id": "D",
+          "text": "Perhaps the most celebrated evidence of octopus cognition is its use of tools. Off the coast of Indonesia, biologists filmed the veined octopus collecting the discarded halves of coconut shells, carrying them awkwardly across the seabed and later assembling them into a protective shelter. Because the shells offer no immediate benefit while being transported — indeed they slow the animal down and expose it to danger — the behaviour implies a kind of planning for future use, a capacity long regarded as a hallmark of higher intelligence. Other octopuses have been observed stacking stones to narrow the entrance of their dens, or wielding the stinging tentacles of jellyfish as makeshift weapons. Such behaviour is rare among animals without backbones and rarer still among their molluscan relatives."
+        },
+        {
+          "id": "E",
+          "text": "Octopuses also display traits that look unsettlingly like personality. In captivity, individuals differ consistently in how boldly or cautiously they approach novelty, and keepers report that some animals appear to recognise particular people, greeting a favoured caretaker and squirting jets of water at one they dislike. When given objects of no nutritional value, such as a floating pill bottle, a well-fed octopus will sometimes push it into a current and let it drift back repeatedly, a pattern that meets the scientific definition of play. Play, curiosity and the recognition of individuals are usually associated with birds and mammals, animals that lead long social lives. The octopus, by contrast, is mostly solitary and, in most species, survives for only a year or two before it dies."
+        },
+        {
+          "id": "F",
+          "text": "This last fact deepens the mystery. Intelligence is expensive to grow and maintain, and in vertebrates it tends to accompany a long life and a rich social world in which learning can be passed on. The octopus has neither. It receives no care from its parents, never meets its own offspring, and dies soon after breeding, taking whatever it has learned to the grave. Why such a short-lived, solitary animal should have evolved so formidable a brain remains unresolved. One suggestion is that the ancestral octopus, having abandoned the heavy protective shell of its molluscan cousins, became both a more effective hunter and a more vulnerable target, and that the pressures of this exposed life favoured quick wits over armour. Whatever the explanation, the octopus reminds us that intelligence is not a single ladder with humans at the top but something evolution has assembled more than once, from radically different materials."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "The octopus mind — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "The octopus's intelligence developed on a separate ______ of the tree of life.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "branch"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A says the intelligence 'was invented independently, on a different branch of the tree of life.'"
+            },
+            {
+              "number": 2,
+              "prompt": "Fewer than half of the animal's neurons lie in the central ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "brain"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'fewer than half of them sit in the central brain.'"
+            },
+            {
+              "number": 3,
+              "prompt": "Most of the neurons are spread along the eight ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "arms"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the majority 'are distributed along the eight arms.'"
+            },
+            {
+              "number": 4,
+              "prompt": "The only rigid part of the octopus's body is its ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "beak"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C describes gaps 'barely wider than their beak — the only rigid part of the body.'"
+            },
+            {
+              "number": 5,
+              "prompt": "The veined octopus gathers the halves of ______ shells to make a shelter.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "coconut"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: it collects 'the discarded halves of coconut shells' and assembles them into a shelter."
+            },
+            {
+              "number": 6,
+              "prompt": "Some octopuses pile up stones to make the entrance of their ______ smaller.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "dens"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: they are seen 'stacking stones to narrow the entrance of their dens.'"
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Humans and octopuses diverged from each other only recently in evolutionary terms.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A places the shared ancestor some six hundred million years ago, which is the opposite of recent."
+            },
+            {
+              "number": 8,
+              "prompt": "An octopus arm that has been cut off can keep taking hold of things for a while.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'a severed arm will continue to reach for and grasp objects for a time.'"
+            },
+            {
+              "number": 9,
+              "prompt": "Octopuses are more intelligent than dogs.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "The passage compares neuron counts to a dog's but never ranks the two animals' intelligence."
+            },
+            {
+              "number": 10,
+              "prompt": "Octopuses become slower at opening jars the more often they attempt it.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C states they 'complete the task more quickly on each repetition', not more slowly."
+            },
+            {
+              "number": 11,
+              "prompt": "Some octopuses have learnt a task simply by observing another octopus do it.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C notes that some individuals 'learned merely by watching another octopus perform a task.'"
+            },
+            {
+              "number": 12,
+              "prompt": "Certain octopuses appear able to distinguish one human being from another.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E reports that some animals 'appear to recognise particular people', greeting some and squirting others."
+            },
+            {
+              "number": 13,
+              "prompt": "Most species of octopus live for more than five years.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E says the octopus 'survives for only a year or two before it dies.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "How canning changed what the world eats",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "For most of human history, the great enemy of food was time. A glut of fish, fruit or meat that could not be eaten within days was a glut wasted, and communities survived the lean months on whatever could be dried, salted, smoked or pickled. These ancient methods worked, but each altered the food profoundly, and none could keep a meal fresh in any recognisable sense. Armies and navies suffered most of all: sailors on long voyages fell sick and died not from enemy action but from monotonous, rotting rations. The problem of how to carry abundance across time and distance was, for centuries, one of the most pressing that any government could face, and the state that solved it stood to gain an advantage over its rivals on land and at sea."
+        },
+        {
+          "id": "B",
+          "text": "The breakthrough came from an unexpected quarter. In 1795 the French government, whose armies were marching ever further from home, offered a substantial prize to anyone who could devise a reliable way of preserving food. After years of experiment a Parisian confectioner named Nicolas Appert found the answer: seal food inside a glass bottle, then heat it thoroughly in boiling water. Food treated this way could survive for months without spoiling. Appert did not understand why his method worked — the role of microbes was still entirely unknown — but the results were undeniable, and in 1810 he was awarded the prize on the condition that he publish his technique openly for all to use rather than keep it a commercial secret."
+        },
+        {
+          "id": "C",
+          "text": "Glass, however, was heavy and fragile, and the next advance replaced it with metal. In the same year, 1810, an English merchant named Peter Durand took out a patent for preserving food in containers of tin-coated iron, soon shortened to the tin can. The idea was quickly bought up and, within a few years, a commercial cannery in London was supplying preserved meat and vegetables to the Royal Navy and to expeditions bound for the Arctic. The tin can was almost indestructible, could be stacked neatly, and was light enough to be carried in quantity — everything the glass jar was not — and it rapidly became the standard vessel for preserved food across the industrialising world."
+        },
+        {
+          "id": "D",
+          "text": "For all its virtues, the early can had one absurd shortcoming: it was extremely hard to open. The walls were thick, and the first printed instructions advised the user to attack the lid with a hammer and chisel. Soldiers issued with rations reportedly resorted to bayonets, rocks and even gunfire. The dedicated can opener did not appear until the 1850s, decades after the can itself, and only once manufacturers had learned to make thinner, lighter containers that a small blade could pierce without excessive force. Until then the very device designed to make food portable and convenient could defeat all but the most determined and well-armed diner, an irony not lost on the sailors and campaigners who depended on it."
+        },
+        {
+          "id": "E",
+          "text": "The science caught up only later. Not until the 1860s did Louis Pasteur demonstrate that decay was caused by living micro-organisms, and that heat preserved food by killing them. This understanding transformed canning from a craft learned by trial and error into a controlled industrial process, but it also exposed a hidden danger. Improperly heated cans could harbour the bacterium responsible for botulism, a rare but often fatal form of poisoning, and outbreaks traced to under-processed tins forced the industry to adopt strict standards of temperature and timing. The familiar modern warning that a swollen or bulging can should never be opened is a direct legacy of those hard and sometimes lethal lessons."
+        },
+        {
+          "id": "F",
+          "text": "Once the process was understood and mechanised, production exploded. Factories could now turn out cans by the million, and canned food went to war on a scale Appert could never have imagined, sustaining soldiers through the American Civil War and the two world conflicts of the twentieth century. It also reshaped civilian life at home. City dwellers far from any farm could eat fish caught in distant oceans and fruit grown in other hemispheres; the household's winter no longer meant a narrow diet of roots and home-made preserves. For the first time in history, what an ordinary family ate was largely decoupled from where, and from when, that family happened to live."
+        },
+        {
+          "id": "G",
+          "text": "The long-term consequences were profound and not entirely benign. Canning helped erase the seasons from the Western diet, made long-distance food trade routine, and underpinned the rise of the modern supermarket, with its year-round shelves of produce drawn from every continent. Critics point out that the same convenience encouraged heavily processed, salt-laden foods and a distance between the eater and the origin of a meal that many people now regret. Yet the underlying achievement is hard to overstate. A technology invented to feed armies quietly rewired the entire human relationship with food, turning the preservation of abundance from a seasonal struggle into something so ordinary that we scarcely notice it at all."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A prize that launched food preservation"
+            },
+            {
+              "key": "ii",
+              "text": "Replacing fragile glass with metal"
+            },
+            {
+              "key": "iii",
+              "text": "The stubborn problem of getting the food out"
+            },
+            {
+              "key": "iv",
+              "text": "Understanding the science and uncovering a danger"
+            },
+            {
+              "key": "v",
+              "text": "Feeding armies and freeing the diet from the seasons"
+            },
+            {
+              "key": "vi",
+              "text": "The environmental cost of mining tin"
+            },
+            {
+              "key": "vii",
+              "text": "How canned food is recycled today"
+            },
+            {
+              "key": "viii",
+              "text": "The slow decline of traditional preserving"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B describes the French government prize that prompted Appert to develop his preserving method."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C explains how the heavy, fragile glass bottle was superseded by Durand's metal tin can."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D is entirely about how difficult early cans were to open and the late arrival of the can opener."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E covers Pasteur's discovery of micro-organisms and the botulism danger it helped reveal."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F describes mass production feeding armies and detaching civilian diets from season and place."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "According to the passage, sailors on long voyages often died because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "of attacks by enemy ships."
+                },
+                {
+                  "key": "B",
+                  "text": "their food had decayed and lacked variety."
+                },
+                {
+                  "key": "C",
+                  "text": "they carried too little food with them."
+                },
+                {
+                  "key": "D",
+                  "text": "salted food made them thirsty."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: sailors died 'not from enemy action but from monotonous, rotting rations.'"
+            },
+            {
+              "number": 20,
+              "prompt": "The prize was granted to Appert on the understanding that he would",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "explain the scientific basis of his method."
+                },
+                {
+                  "key": "B",
+                  "text": "supply the French army directly."
+                },
+                {
+                  "key": "C",
+                  "text": "make his technique publicly available."
+                },
+                {
+                  "key": "D",
+                  "text": "switch from glass bottles to tin cans."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the prize was awarded 'on the condition that he publish his technique openly for all to use.'"
+            },
+            {
+              "number": 21,
+              "prompt": "The tin can quickly displaced the glass jar chiefly because it was",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "cheaper for factories to produce."
+                },
+                {
+                  "key": "B",
+                  "text": "tough, stackable and light to carry."
+                },
+                {
+                  "key": "C",
+                  "text": "easier for the buyer to open."
+                },
+                {
+                  "key": "D",
+                  "text": "better at preserving the taste of food."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the can was 'almost indestructible, could be stacked neatly, and was light enough to be carried in quantity.'"
+            },
+            {
+              "number": 22,
+              "prompt": "Pasteur's work in the 1860s established that food decay was caused by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "insufficient heating of the container."
+                },
+                {
+                  "key": "B",
+                  "text": "impurities in the tin coating."
+                },
+                {
+                  "key": "C",
+                  "text": "living micro-organisms."
+                },
+                {
+                  "key": "D",
+                  "text": "contact with air inside the can."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: Pasteur showed 'that decay was caused by living micro-organisms.'"
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: opening cans and their aftermath",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "The earliest instructions told users to open a can with a hammer and a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "chisel"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: instructions advised users 'to attack the lid with a hammer and chisel.'"
+            },
+            {
+              "number": 24,
+              "prompt": "A purpose-made can ______ did not exist until the 1850s.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "opener"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'The dedicated can opener did not appear until the 1850s.'"
+            },
+            {
+              "number": 25,
+              "prompt": "Poorly heated cans could contain the bacterium that causes ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "botulism"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: under-processed cans could harbour 'the bacterium responsible for botulism.'"
+            },
+            {
+              "number": 26,
+              "prompt": "Canning helped make possible the year-round shelves of the modern ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "supermarket"
+              ],
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: canning 'underpinned the rise of the modern supermarket, with its year-round shelves.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "In defence of nostalgia",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Nostalgia has an image problem. To call an argument nostalgic is to dismiss it, to imply a soft-headed longing for a past that never really existed and a refusal to face the present. Politicians are accused of peddling it, industries of exploiting it, and individuals who indulge in it are gently mocked as sentimental. I want to argue that this reputation is not merely unfair but almost exactly wrong. Far from being a weakness to be resisted, nostalgia is one of the mind's more useful tools — a psychological resource that steadies us in difficult times and, paradoxically, helps us to face the future rather than flee from it. The contempt in which the emotion is held tells us a good deal more about our own prejudices than it does about nostalgia itself."
+        },
+        {
+          "id": "B",
+          "text": "It was not always regarded so lightly; for most of its history it was thought far worse. The word was coined in 1688 by a Swiss medical student, who combined two Greek roots meaning 'return home' and 'pain' to name what he took to be a genuine and dangerous disease. The condition he described afflicted Swiss mercenaries stationed abroad, who were said to waste away with longing for their mountain homes, and for two centuries physicians treated nostalgia as a medical disorder, complete with supposed physical symptoms and, in the most extreme cases, a real risk of death. Only gradually did it shed this clinical status and dwindle into what most people now casually assume it to be: a vague, harmless sentimentality about days gone by."
+        },
+        {
+          "id": "C",
+          "text": "Modern psychology tells a very different story. Over the past two decades researchers have studied nostalgia systematically, and their findings overturn the folk assumption that it is either an illness or a trivial indulgence. Nostalgia, it emerges, is near-universal: people in every culture examined report experiencing it, and most do so at least once a week. It is also predictable in what sets it off. Loneliness, boredom and a sense of meaninglessness reliably bring it on, as do sensory cues such as an old song or a particular smell. Crucially, the memories it summons are rarely simple. A typical nostalgic episode casts the self as the protagonist of a cherished scene surrounded by loved ones, and although it may carry a thread of loss, its overall tone is overwhelmingly positive rather than mournful."
+        },
+        {
+          "id": "D",
+          "text": "The reason all this matters is that nostalgia appears to do real psychological work. In experiments, people prompted to recall a nostalgic memory rather than an ordinary one report feeling more loved and supported, more optimistic, and more convinced that their lives have meaning. The effect is not merely a pleasant glow that quickly fades. Volunteers made to feel lonely or excluded recover more quickly when they turn to nostalgic memories, as though the remembered warmth of past relationships were a reserve that could be drawn upon in the present. Some researchers now describe nostalgia as a kind of psychological immune response, activated by distress and functioning to restore a sense of connection and continuity precisely when the self feels most under threat."
+        },
+        {
+          "id": "E",
+          "text": "None of this is to deny that nostalgia can be misused. I readily accept that it can curdle into a corrosive longing for an imagined golden age, and that this counterfeit version has fuelled some of the ugliest political movements of recent times, movements that promise to restore a past that was never remotely as they describe it. But the existence of a counterfeit does not discredit the genuine article. The nostalgia that helps a grieving person feel close to someone they have lost is not the same thing as the nostalgia peddled by a demagogue, and to condemn the first because of the second is like banning maps because a few of them lead travellers astray. The remedy for bad nostalgia is not less memory but sharper judgement about what is actually being remembered."
+        },
+        {
+          "id": "F",
+          "text": "There is a deeper irony in the charge that nostalgia is backward-looking. The evidence suggests that its true orientation is forward. Because recalling a meaningful past reassures us that life can be good and that we are capable of connection, it tends to leave people more, not less, willing to pursue new goals and take on unfamiliar challenges. Nostalgia, on this account, is less an anchor dragging us into the past than a springboard: by reminding us of what has mattered, it helps to clarify what might matter again. The person who draws strength from a happy memory is often better equipped to build a happy future, which is the exact opposite of the paralysis that critics of the emotion so confidently assume."
+        },
+        {
+          "id": "G",
+          "text": "It is time, then, to rehabilitate an emotion we have too readily disparaged. To defend nostalgia is not to recommend living in the past, nor to deny that longing can be exploited by the unscrupulous; it is simply to recognise that the human capacity to be moved by memory is, on balance, a gift rather than a flaw. We reach for the past most often when the present is hard, and what we retrieve is usually not an escape but a resource: the reassurance that we have been loved, that we belong somewhere, and that meaning remains possible. An emotion that quietly does all of that has surely earned something better than our habitual condescension."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "Nostalgia is commonly treated as a shortcoming rather than a strength.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A describes how the emotion is dismissed and mocked, which the writer presents as its usual reputation."
+            },
+            {
+              "number": 28,
+              "prompt": "The writer believes nostalgia stops people from dealing with the present.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The writer calls this reputation 'almost exactly wrong' and argues nostalgia actually steadies us and helps us face the future."
+            },
+            {
+              "number": 29,
+              "prompt": "The student who named nostalgia regarded it as a true illness.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says he coined the word for 'what he took to be a genuine and dangerous disease.'"
+            },
+            {
+              "number": 30,
+              "prompt": "The memories brought on by nostalgia are generally unhappy in tone.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C states that the overall tone of a nostalgic episode is 'overwhelmingly positive rather than mournful.'"
+            },
+            {
+              "number": 31,
+              "prompt": "Nostalgia is felt only by people in certain cultures.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C reports that people 'in every culture examined' experience nostalgia, contradicting the statement."
+            },
+            {
+              "number": 32,
+              "prompt": "People who feel lonely can recover more quickly by drawing on nostalgic memories.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: volunteers made to feel lonely 'recover more quickly when they turn to nostalgic memories.'"
+            },
+            {
+              "number": 33,
+              "prompt": "Older people experience nostalgia more often than the young.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "The passage discusses how common and how frequent nostalgia is but never compares age groups."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 34,
+              "prompt": "When the word 'nostalgia' was first invented, it was meant to describe",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a harmless fondness for the past."
+                },
+                {
+                  "key": "B",
+                  "text": "a serious medical disease."
+                },
+                {
+                  "key": "C",
+                  "text": "a fashion among Swiss soldiers."
+                },
+                {
+                  "key": "D",
+                  "text": "a style of Greek poetry."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the student coined the term to name 'a genuine and dangerous disease.'"
+            },
+            {
+              "number": 35,
+              "prompt": "Researchers liken nostalgia to a psychological immune response because it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "is triggered by distress and restores a sense of connection."
+                },
+                {
+                  "key": "B",
+                  "text": "protects the body against physical illness."
+                },
+                {
+                  "key": "C",
+                  "text": "grows weaker each time it is used."
+                },
+                {
+                  "key": "D",
+                  "text": "occurs mainly when people are physically unwell."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D describes it as 'activated by distress and functioning to restore a sense of connection and continuity.'"
+            },
+            {
+              "number": 36,
+              "prompt": "How does the writer respond to nostalgia's misuse by political movements?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "By admitting nostalgia should therefore be avoided."
+                },
+                {
+                  "key": "B",
+                  "text": "By claiming such movements are not really nostalgic at all."
+                },
+                {
+                  "key": "C",
+                  "text": "By arguing a counterfeit version does not discredit the genuine one."
+                },
+                {
+                  "key": "D",
+                  "text": "By suggesting memory itself should be treated with suspicion."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'the existence of a counterfeit does not discredit the genuine article.'"
+            },
+            {
+              "number": 37,
+              "prompt": "According to the writer, the true orientation of nostalgia is towards",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the past."
+                },
+                {
+                  "key": "B",
+                  "text": "the present."
+                },
+                {
+                  "key": "C",
+                  "text": "the future."
+                },
+                {
+                  "key": "D",
+                  "text": "no particular time."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F argues 'its true orientation is forward', acting as a springboard rather than an anchor."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 38,
+              "prompt": "The word combines Greek roots meaning 'return home' and ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pain"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the two Greek roots mean 'return home' and 'pain'."
+            },
+            {
+              "number": 39,
+              "prompt": "Some researchers describe nostalgia as a psychological ______ response.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "immune"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D calls nostalgia 'a kind of psychological immune response'."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer compares nostalgia to a ______ rather than an anchor.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "springboard"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: nostalgia is 'less an anchor dragging us into the past than a springboard'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

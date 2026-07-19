@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "section": "writing",
+  "id": "writing/coffee-exports-celebrity-role-models",
+  "title": "Practice Test — Coffee Exports & Celebrity Role Models",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:20.584Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The table below shows coffee production, export volumes and export earnings for four coffee-producing countries in 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "table",
+        "title": "Coffee production and export earnings of four producing countries, 2022",
+        "columns": [
+          "Country",
+          "Production (million 60-kg bags)",
+          "Exports (million 60-kg bags)",
+          "Export earnings (US$ billion)",
+          "Share of world coffee exports (%)"
+        ],
+        "rows": [
+          [
+            "Brazil",
+            "62.0",
+            "39.5",
+            "9.2",
+            "35"
+          ],
+          [
+            "Vietnam",
+            "29.0",
+            "26.5",
+            "4.1",
+            "23"
+          ],
+          [
+            "Colombia",
+            "12.5",
+            "11.5",
+            "3.2",
+            "10"
+          ],
+          [
+            "Ethiopia",
+            "8.0",
+            "4.2",
+            "1.4",
+            "4"
+          ]
+        ]
+      },
+      "guidance": "Rank the countries by output and earnings, contrast the proportion of production that is exported (Vietnam and Colombia sell almost everything abroad while Brazil and Ethiopia retain far more domestically), and note that earnings per bag differ — Colombia and Ethiopia earn more per bag exported than Vietnam despite far smaller volumes."
+    },
+    {
+      "task": 2,
+      "prompt": "Many young people today admire celebrities such as film stars, musicians and professional athletes, and often try to copy their behaviour and lifestyles.\n\nWhat are the advantages and disadvantages for young people of treating celebrities as role models?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Cover both sides with developed points — e.g. inspiration, ambition and charitable example versus unrealistic lifestyles, consumerism and undervaluing ordinary achievement — and reach a clear overall assessment."
+    }
+  ]
+}

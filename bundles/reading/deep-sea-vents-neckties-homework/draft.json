@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Deep-sea Vents, Neckties & Homework",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Hydrothermal vents: ecosystems without sunlight",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "In 1977 a team of geologists descended in a small submersible to the floor of the Pacific Ocean near the Galapagos Islands, expecting to find little more than bare volcanic rock. What they discovered instead astonished them: shimmering plumes of hot, mineral-laden water rising from cracks in the seabed, ringed by dense colonies of animals no one had ever seen. Nearly three kilometres of water lay above them, a depth into which no sunlight can penetrate and where the pressure would crush an unprotected human body. Life there, the textbooks insisted, ought to have been sparse and slow. Yet the vents teemed with creatures, packed as tightly as any coral reef. The find overturned a basic assumption of biology — that the sun is the ultimate source of all living energy — and opened a new chapter in the study of life on Earth."
+        },
+        {
+          "id": "B",
+          "text": "The vents themselves are a product of the restless geology of the ocean floor. Along the great undersea mountain ranges known as mid-ocean ridges, the Earth's crust is slowly pulling apart, and cold seawater trickles down through fissures towards the molten rock below. As it descends, the water is heated to extraordinary temperatures, sometimes exceeding four hundred degrees Celsius, and dissolves metals and minerals from the surrounding stone. This superheated fluid then rushes back upwards and erupts into the freezing ocean, where the sudden cooling causes the dissolved minerals to precipitate out. Over years the deposits build into towering chimneys, and the darkest and most mineral-rich of these are known as black smokers for the sooty clouds they belch into the water."
+        },
+        {
+          "id": "C",
+          "text": "For the organisms clustered around the chimneys, this chemical soup is not a poison but a banquet. On the sunlit surface of the planet, food chains begin with photosynthesis, in which plants harness light to build sugars. In the perpetual darkness of the deep sea, that route is impossible. Instead, the base of the vent food web is built by microbes that practise chemosynthesis: they extract energy from chemicals in the venting fluid, above all from hydrogen sulphide, the compound responsible for the smell of rotten eggs and a substance that would kill most ordinary creatures. These bacteria multiply in staggering numbers, coating rock in thick mats and providing the raw fuel on which every larger animal at the vent ultimately depends."
+        },
+        {
+          "id": "D",
+          "text": "The most celebrated inhabitant of the vents is the giant tube worm, which can grow to more than two metres in length and lives packed in swaying forests around the warmest openings. An adult tube worm has no mouth, no gut and no way of feeding itself in any ordinary sense. Instead its body houses billions of the chemosynthetic bacteria, sheltered inside a specialised organ, and the worm supplies them with the chemicals they require by pumping them through its blood. In return the bacteria feed their host. This intimate arrangement, in which each partner depends utterly on the other, is called symbiosis, and it explains how so large an animal can flourish in a place with no conventional food at all."
+        },
+        {
+          "id": "E",
+          "text": "The tube worms share their world with a strange menagerie: blind white crabs, ghostly shrimp with light-sensing patches on their backs, and clams the size of dinner plates. Conditions only centimetres apart can differ wildly, from near-freezing seawater to fluids hot enough to melt lead, and the animals arrange themselves along these gradients with great precision. Nothing here is permanent. A vent may pour out its riches for a few decades and then fall silent as the plumbing beneath it shifts, condemning the entire community to death. The inhabitants must therefore be able to disperse, sending their larvae drifting through the dark ocean in search of the next eruption, often many kilometres away, so that the species outlives any single chimney."
+        },
+        {
+          "id": "F",
+          "text": "Beyond their strangeness, hydrothermal vents carry a deeper significance. Because they offer energy, warmth and the right chemistry with no need for sunlight at all, many scientists suspect that life on Earth may have begun in just such a setting, and that comparable vents beneath the ice of distant moons could harbour life elsewhere in the solar system. Yet the vents are now under threat. The metal-rich chimneys are precisely the deposits that mining companies hope to exploit, and a single mining operation could obliterate a community that took centuries to assemble. Researchers warn that we may be destroying these ecosystems before we have even begun to understand them, sacrificing an irreplaceable natural laboratory for a short-term supply of ore."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "layout": "notes",
+          "title": "Hydrothermal vents — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Vents were first discovered near the Galapagos in the year ______.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "1977"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A dates the submersible discovery to 1977."
+            },
+            {
+              "number": 2,
+              "prompt": "Vents form along undersea mountain ranges called mid-ocean ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "ridges"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'the great undersea mountain ranges known as mid-ocean ridges'."
+            },
+            {
+              "number": 3,
+              "prompt": "The descending water can be heated above four hundred degrees ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Celsius"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'sometimes exceeding four hundred degrees Celsius'."
+            },
+            {
+              "number": 4,
+              "prompt": "The darkest, most mineral-rich chimneys are known as black ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "smokers"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'are known as black smokers for the sooty clouds they belch'."
+            },
+            {
+              "number": 5,
+              "prompt": "Vent microbes obtain energy through a process called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "chemosynthesis"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'microbes that practise chemosynthesis'."
+            },
+            {
+              "number": 6,
+              "prompt": "The bacteria draw energy above all from hydrogen ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "sulphide",
+                "sulfide"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'above all from hydrogen sulphide'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "The 1977 expedition anticipated finding abundant life on the seabed.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: they were 'expecting to find little more than bare volcanic rock', so the discovery astonished them."
+            },
+            {
+              "number": 8,
+              "prompt": "Sunlight reaches the depth at which the vents were found.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: at that depth 'no sunlight can penetrate'."
+            },
+            {
+              "number": 9,
+              "prompt": "Black smokers are the hottest of all hydrothermal chimneys.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B calls them the darkest and most mineral-rich, but never says they are the hottest."
+            },
+            {
+              "number": 10,
+              "prompt": "Hydrogen sulphide would kill most ordinary creatures.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C describes it as 'a substance that would kill most ordinary creatures'."
+            },
+            {
+              "number": 11,
+              "prompt": "Adult giant tube worms feed themselves through a mouth.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: an adult tube worm 'has no mouth, no gut and no way of feeding itself in any ordinary sense'."
+            },
+            {
+              "number": 12,
+              "prompt": "A vent community can persist unchanged for thousands of years.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: a vent lasts 'a few decades and then fall silent', killing the community."
+            },
+            {
+              "number": 13,
+              "prompt": "Mining companies want to extract the minerals contained in the chimneys.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the chimneys are 'precisely the deposits that mining companies hope to exploit'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "The necktie: four centuries of a strange garment",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Of all the garments in the modern wardrobe, few are as peculiar as the necktie. It keeps no part of the body warm, protects nothing, carries nothing and can, if caught in machinery, throttle the person wearing it. By any practical measure it is entirely useless. And yet for the better part of four centuries a strip of patterned silk knotted at the throat has been the near-universal badge of the respectable man, worn to weddings and funerals, to courtrooms and boardrooms, by bankers and schoolboys alike. The tie's history is a story of how an accident of military fashion hardened into a rule of dress, and of how that rule, having conquered the world, is now quietly loosening its grip."
+        },
+        {
+          "id": "B",
+          "text": "The ancestor of the tie arrived in France in the seventeenth century on the necks of foreign soldiers. During the Thirty Years' War, regiments of Croatian mercenaries served the French crown, and around their throats they wore knotted lengths of cloth, partly for warmth and partly as a mark of their regiment. Parisians, ever alert to novelty, were taken with the look and adopted it, and the new accessory took its name, cravate, from a French rendering of the word for Croat. The young king Louis XIV, a man devoted to display, made the fashion his own, and what had begun as a soldier's practical scarf became an ornament of the most fashionable court in Europe, imitated across the continent."
+        },
+        {
+          "id": "C",
+          "text": "Through the eighteenth century the neckwear of gentlemen grew steadily more elaborate and more tyrannical. Fashionable men wound stiffened bands of linen, called stocks, so high and so tight that turning the head became difficult, and a whole vocabulary of folds and knots emerged, each with its own name and its own devotees. To tie one's neckcloth badly was to advertise a want of breeding. The most extreme dandies competed to invent ever more intricate arrangements, and manuals were published instructing the ambitious in dozens of approved styles. Comfort was never the point; the elaborate neckcloth announced that its wearer was a man of leisure who need not labour with his hands, and could afford to spend an hour each morning at his mirror."
+        },
+        {
+          "id": "D",
+          "text": "The tie we would recognise today emerged only in the later nineteenth century, and it was the product of a more hurried age. As middle-class men poured into offices, they wanted neckwear that could be put on quickly and would stay in place through a working day. The answer was a long, narrow strip fastened with a simple slip knot borrowed, so the story goes, from the way a horse's reins were secured — a knot still called the four-in-hand. Mass production in the textile factories made such ties cheap and abundant, and the garment shed most of its aristocratic associations to become the ordinary uniform of the clerk and the commuter."
+        },
+        {
+          "id": "E",
+          "text": "The modern tie owes its comfortable drape to a New York tie-maker named Jesse Langsdorf, who in the 1920s patented a method of cutting the cloth at an angle of forty-five degrees to the weave — the so-called bias cut — and stitching the tie together from three separate pieces. Cut in this way, the tie hung straight without twisting and sprang back into shape after each knotting. Langsdorf's innovation was so successful that virtually every quality tie has since been made on the same principle, an unusual case of a fashion accessory whose basic engineering has scarcely changed in a hundred years, however wildly its patterns and widths have swung."
+        },
+        {
+          "id": "F",
+          "text": "For most of the twentieth century the tie was compulsory, but its shape was in constant flux, and those shifts carried meaning. Wide ties gave way to narrow ones and back again, each swing a signal of the times: the flamboyant broad ties of the nineteen-seventies, the sober slim ties of the corporate eighties. A tie could mark belonging — to a school, a regiment, a club, whose colours were woven into its stripes — or it could mark rebellion, worn deliberately loose or garishly bright. To knot a tie became a small daily ritual by which a man signalled which tribe he wished to be seen joining, and read the same signals on the men around him."
+        },
+        {
+          "id": "G",
+          "text": "In recent decades the rule has begun to dissolve. The rise of casual dress in technology companies, where a chief executive in a plain grey shirt could be worth billions, drained the tie of much of its old authority, and sales have fallen steeply across the developed world. Many offices that once demanded a tie now require nothing, and a generation is growing up that may knot one only for weddings and job interviews. Yet reports of the tie's death are probably premature. The garment survives wherever people wish to signal seriousness, respect or ceremony, and that impulse shows no sign of fading. The strange strip of silk has outlived every prediction of its demise, and very likely it will outlive the next one too."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A borrowing from foreign soldiers"
+            },
+            {
+              "key": "ii",
+              "text": "Discomfort worn as a badge of rank"
+            },
+            {
+              "key": "iii",
+              "text": "A simple knot for a busy age"
+            },
+            {
+              "key": "iv",
+              "text": "The cut that shaped every modern tie"
+            },
+            {
+              "key": "v",
+              "text": "Colours, widths and what they signalled"
+            },
+            {
+              "key": "vi",
+              "text": "The health hazards of tight collars"
+            },
+            {
+              "key": "vii",
+              "text": "Reviving forgotten styles of knot"
+            },
+            {
+              "key": "viii",
+              "text": "Why the tie may soon vanish"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B tells how Croatian mercenaries brought the knotted cloth to France, giving the cravat its name."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C describes tight, uncomfortable stocks worn to advertise leisure and breeding."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D explains the quick four-in-hand knot suited to the hurried office worker."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E covers Langsdorf's bias cut, the engineering still used in every quality tie."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F is about shifting widths and woven colours as social signals."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "The word 'cravat' comes from",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a French version of the word for Croat."
+                },
+                {
+                  "key": "B",
+                  "text": "the surname of a French general."
+                },
+                {
+                  "key": "C",
+                  "text": "an old term for a woollen scarf."
+                },
+                {
+                  "key": "D",
+                  "text": "the name of a Parisian tailor."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the name came 'from a French rendering of the word for Croat'."
+            },
+            {
+              "number": 20,
+              "prompt": "The elaborate neckcloths of the eighteenth century were designed above all to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "keep the wearer warm in cold weather."
+                },
+                {
+                  "key": "B",
+                  "text": "show that the wearer did no manual work."
+                },
+                {
+                  "key": "C",
+                  "text": "protect expensive shirts from dirt."
+                },
+                {
+                  "key": "D",
+                  "text": "allow the head to turn more freely."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the neckcloth announced 'a man of leisure who need not labour with his hands'."
+            },
+            {
+              "number": 21,
+              "prompt": "The four-in-hand knot is said to have been inspired by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a style worn by the French court."
+                },
+                {
+                  "key": "B",
+                  "text": "the rigging of sailing ships."
+                },
+                {
+                  "key": "C",
+                  "text": "the way a horse's reins were tied."
+                },
+                {
+                  "key": "D",
+                  "text": "a knot used by mountain climbers."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the slip knot was borrowed 'from the way a horse's reins were secured'."
+            },
+            {
+              "number": 22,
+              "prompt": "Jesse Langsdorf's method of making ties involved",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "weaving the silk in a single continuous piece."
+                },
+                {
+                  "key": "B",
+                  "text": "cutting the cloth diagonally and using three pieces."
+                },
+                {
+                  "key": "C",
+                  "text": "stiffening the tie with an inner metal wire."
+                },
+                {
+                  "key": "D",
+                  "text": "printing patterns after the tie was sewn."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: he cut the cloth 'at an angle of forty-five degrees' and stitched it 'from three separate pieces'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: from battlefield to boardroom",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "Croatian soldiers wore knotted cloth partly for warmth and partly as a mark of their ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "regiment"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'partly as a mark of their regiment'."
+            },
+            {
+              "number": 24,
+              "prompt": "In the eighteenth century, men wore stiffened linen bands called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "stocks"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'stiffened bands of linen, called stocks'."
+            },
+            {
+              "number": 25,
+              "prompt": "Langsdorf's technique of cutting silk diagonally is known as the ______ cut.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bias"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'the so-called bias cut'."
+            },
+            {
+              "number": 26,
+              "prompt": "The ______ woven into a tie's stripes could show membership of a school or club.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "colours",
+                "colors"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: a tie could mark belonging to a club 'whose colours were woven into its stripes'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "Should homework be abolished in primary school?",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Every few years a school somewhere announces that it has abolished homework, and the decision is greeted with a mixture of applause and alarm. Exhausted parents cheer; anxious ones fret that their children will fall behind. The campaign against homework has gathered real momentum, particularly for the primary years, and its advocates present a case that can sound unanswerable: young children, they say, gain nothing academically from work sent home, and lose a great deal in stress and stolen play. I have come to think that these campaigners are half right — right about most of what is wrong with homework, but wrong about the remedy they propose. The choice we are usually offered, keep the mountain of worksheets or scrap homework altogether, is a false one, and both options fail the children they claim to serve."
+        },
+        {
+          "id": "B",
+          "text": "The evidence they cite is real. The most influential review of the research, drawing together decades of studies, found that in primary school the link between homework and academic achievement is close to zero; only in the secondary years does a measurable benefit appear, and even then a modest one. Younger children, it seems, simply do not learn much from the exercises that arrive in their bookbags. Meanwhile the costs are easy to see: tearful evenings, families turned into reluctant enforcers, and a slow souring of the child's appetite for learning. Critics add that homework eats into the sleep, exercise and unstructured play on which healthy development depends, and that the youngest pupils, still learning to concentrate, are the least equipped to sit down alone with a task once the school day is over."
+        },
+        {
+          "id": "C",
+          "text": "Up to a point I would not defend it either. A great deal of what is set as primary homework is, frankly, worthless: photocopied worksheets that drill what was already understood in class, projects that quietly become tests of how much time and money a parent can supply, tasks whose only measurable outcome is family friction. If the abolitionists wish to sweep all of this away, they will hear no protest from me. The mistake is to assume that because most homework is bad, all work done at home must be, and so to reach for an outright ban rather than a better design of what children are asked to do."
+        },
+        {
+          "id": "D",
+          "text": "For there is one activity that survives every objection, and that is reading. Children who read at home, or are read to, for a few minutes each day acquire vocabulary, background knowledge and a taste for books at a rate that classroom time alone cannot match, and the effect is largest precisely in the early years the abolitionists most wish to protect. To call this reading 'homework' may seem a stretch, but a nightly expectation to open a book is exactly what it amounts to. A blanket ban on homework, clumsily worded, risks sweeping away the one home practice whose value is beyond serious dispute, and doing so in the name of the very children it would harm most."
+        },
+        {
+          "id": "E",
+          "text": "The fairness argument, too, is less one-sided than it first appears. Homework is often condemned for widening the gap between rich and poor, since better-off children have quiet rooms, books and educated adults on hand to help them. This much is true. But it does not follow that abolishing homework closes the gap; it may merely hide it. The advantaged child will still be read to, taken to museums and steeped in conversation, whether or not the school sets any tasks; it is the disadvantaged child who loses the one structured nudge towards home learning that a modest, well-designed assignment can supply. Remove that scaffold, and the gap does not vanish — it simply stops being the school's responsibility and becomes invisible in the statistics."
+        },
+        {
+          "id": "F",
+          "text": "The sensible conclusion is neither the status quo nor abolition, but reform. Schools should scrap the worksheets and the elaborate projects, and replace them with a single, humble expectation: that every child spends a short time each day reading something they enjoy. Such a policy would cost nothing, ask little of exhausted families, and rest on the firmest evidence in the whole field. To ban homework outright is to mistake a problem of quality for a problem of quantity — to notice, rightly, that most homework is bad, and to conclude, wrongly, that the answer is none at all. Reform of this kind demands more thought than a headline-grabbing ban, which is perhaps why bans remain tempting; a ban is easy to announce, while a good policy must be designed, explained and quietly maintained. The answer is less homework, and better."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "Campaigns to abolish primary-school homework have grown stronger in recent years.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the campaign 'has gathered real momentum, particularly for the primary years'."
+            },
+            {
+              "number": 28,
+              "prompt": "The writer believes the anti-homework campaigners are entirely mistaken.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The writer says they are 'half right', agreeing with much of their diagnosis."
+            },
+            {
+              "number": 29,
+              "prompt": "Research shows that homework strongly raises achievement in primary school.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: in primary school the link to achievement is 'close to zero'."
+            },
+            {
+              "number": 30,
+              "prompt": "Most of the homework currently set in primary schools is worthwhile.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: much of it is 'worthless' busywork the writer would happily discard."
+            },
+            {
+              "number": 31,
+              "prompt": "Reading at home helps young children more than it helps older ones.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the effect of home reading 'is largest precisely in the early years'."
+            },
+            {
+              "number": 32,
+              "prompt": "Abolishing homework would close the gap between richer and poorer pupils.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: abolition 'does not follow' as a cure and 'may merely hide' the gap."
+            },
+            {
+              "number": 33,
+              "prompt": "Teachers should be paid more for setting daily reading tasks.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "The writer never discusses teachers' pay."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 34,
+              "prompt": "The most influential research review found that in primary school the effect of homework on achievement is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "close to zero."
+                },
+                {
+                  "key": "B",
+                  "text": "modest but consistent."
+                },
+                {
+                  "key": "C",
+                  "text": "larger than in secondary school."
+                },
+                {
+                  "key": "D",
+                  "text": "impossible to measure."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the link 'is close to zero', with benefit appearing only later."
+            },
+            {
+              "number": 35,
+              "prompt": "The writer concedes that much primary homework",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "is too difficult for young children."
+                },
+                {
+                  "key": "B",
+                  "text": "has little or no real value."
+                },
+                {
+                  "key": "C",
+                  "text": "is set too infrequently to help."
+                },
+                {
+                  "key": "D",
+                  "text": "should be marked more carefully."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: a great deal of it is 'frankly, worthless'."
+            },
+            {
+              "number": 36,
+              "prompt": "Why does the writer argue that abolishing homework may not reduce inequality?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Poorer families would refuse to cooperate with schools."
+                },
+                {
+                  "key": "B",
+                  "text": "Advantaged children keep learning at home anyway, while disadvantaged ones lose a structured prompt."
+                },
+                {
+                  "key": "C",
+                  "text": "Wealthier schools would simply reintroduce homework."
+                },
+                {
+                  "key": "D",
+                  "text": "Homework has never affected richer and poorer pupils differently."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the advantaged child learns at home regardless, while the disadvantaged child loses 'the one structured nudge'."
+            },
+            {
+              "number": 37,
+              "prompt": "What is the writer's overall recommendation?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Keep homework exactly as it is now."
+                },
+                {
+                  "key": "B",
+                  "text": "Ban all homework in primary school."
+                },
+                {
+                  "key": "C",
+                  "text": "Replace worksheets and projects with a short daily reading habit."
+                },
+                {
+                  "key": "D",
+                  "text": "Leave the decision entirely to individual parents."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: scrap worksheets and projects and expect 'a short time each day reading something they enjoy'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 38,
+              "prompt": "The writer judges the anti-homework campaigners to be only ______ right.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "half"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'these campaigners are half right'."
+            },
+            {
+              "number": 39,
+              "prompt": "Reading at home gives children vocabulary, ______ knowledge and a love of books.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "background"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: home reading builds 'vocabulary, background knowledge and a taste for books'."
+            },
+            {
+              "number": 40,
+              "prompt": "A well-designed assignment can offer a disadvantaged child one structured ______ towards home learning.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "nudge"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the disadvantaged child loses 'the one structured nudge towards home learning'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

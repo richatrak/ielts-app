@@ -1,0 +1,768 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Papyrus, Shopping Trolleys & Travel",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "From papyrus to parchment: the first information technologies",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Every civilisation that has learned to write has confronted the same practical question: what should it write on? Long before silicon and screens, the answer shaped how knowledge was stored, priced and shared, and the materials that carried the first bureaucracies and literatures deserve to be understood as genuine information technologies. Clay tablets served Mesopotamia well, but they were heavy and awkward to transport; wax-coated boards suited schoolroom exercises rather than permanent archives. It was in Egypt, along the marshy margins of the Nile, that the ancient world found its first lightweight, portable and relatively affordable writing surface, one that would dominate Mediterranean record-keeping for close to four thousand years."
+        },
+        {
+          "id": "B",
+          "text": "That surface was papyrus, manufactured from a tall reed-like plant that once grew in dense stands in the shallows of the Nile delta. Workers harvested the stems, removed the green outer rind and cut the white pith into thin strips. These were laid side by side in a first layer, and a second layer was placed on top at right angles to the first. The sheet was then pressed, and the plant's own sticky sap bonded the layers together as they dried in the sun, so that no additional adhesive was normally required. Finally the dried sheet was polished with a smooth stone or a piece of shell until it presented an even face that would take ink cleanly and without blotting."
+        },
+        {
+          "id": "C",
+          "text": "Egypt guarded its advantage carefully. Because the plant flourished nowhere else in comparable quantity, papyrus became one of the country's most profitable exports, and buyers from societies all around the Mediterranean depended on Egyptian workshops for their supplies. Individual sheets were pasted edge to edge into rolls that could extend to ten metres or more, and scribes wrote in narrow columns, unrolling with one hand while rolling up with the other. Convention, together with the roughness of the vertical fibres on the back, meant that in ordinary use only one side of a roll received writing. Papyrus was light and convenient, but in damp climates it grew brittle and crumbled, and few rolls survived for long outside Egypt's dry air."
+        },
+        {
+          "id": "D",
+          "text": "The great rival to papyrus was born, according to a story recorded by the Roman writer Pliny, out of jealousy between libraries. The kings of Egypt, anxious that the growing collection at Pergamum in Asia Minor might one day eclipse the celebrated library of Alexandria, are said to have banned the export of papyrus to the city. Deprived of their usual material, the craftsmen of Pergamum perfected an alternative made from the skins of sheep, goats and calves. The skins were soaked in a solution of lime to loosen hair and fat, stretched taut on a wooden frame, and scraped repeatedly with a curved knife until they became thin, pale and flexible. The finished product took its name, parchment, from the city that refined it."
+        },
+        {
+          "id": "E",
+          "text": "Whatever the truth of Pliny's tale, parchment possessed real advantages. It accepted ink on both of its faces, tolerated folding, and could be gathered into the stacked, stitched pages of the codex, the direct ancestor of the modern book, which readers could open at any point rather than unrolling from the beginning. It also endured: parchment manuscripts more than a thousand years old remain supple today. The price of this durability was paid in livestock. Producing a single large Bible could consume the skins of several hundred animals, and the finest grade, vellum, made from calfskin, was reserved for the most prestigious commissions."
+        },
+        {
+          "id": "F",
+          "text": "Such expense encouraged thrift. When a text fell out of fashion, scribes often scraped or washed the old ink from the parchment and wrote something new over it. These recycled pages, known as palimpsests, have become accidental treasure chests, because faint traces of the erased writing usually survive beneath the later text. Using ultraviolet and multispectral imaging, modern scholars have recovered works believed lost forever, including a mathematical treatise by Archimedes that had spent centuries hidden underneath the prayers of a medieval service book."
+        },
+        {
+          "id": "G",
+          "text": "Neither material survived the arrival of a Chinese invention. Paper, made from macerated plant fibre, travelled westwards along trade routes through the Islamic world, where mills refined its manufacture, and reached Europe centuries later, undercutting parchment in price and papyrus in versatility. By the eleventh century the Egyptian workshops had effectively ceased production. Yet the older technologies left their signature on the languages of their successors: the English word paper descends directly from papyrus, and the ordinary Greek term for a book, biblion, gave its name to the most widely printed book of all, the Bible."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "Making the first writing surfaces",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Papyrus: white pith of the plant cut into thin ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "strips"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: workers 'cut the white pith into thin strips'."
+            },
+            {
+              "number": 2,
+              "prompt": "The two layers were bonded by the plant's own sticky ______ as the sheet dried",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "sap"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'the plant's own sticky sap bonded the layers together as they dried'."
+            },
+            {
+              "number": 3,
+              "prompt": "The surface was polished with a smooth ______ or a piece of shell",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "stone"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'polished with a smooth stone or a piece of shell'."
+            },
+            {
+              "number": 4,
+              "prompt": "Parchment: animal skins were first soaked in a solution of ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lime"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'soaked in a solution of lime to loosen hair and fat'."
+            },
+            {
+              "number": 5,
+              "prompt": "The skins were then stretched on a wooden ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "frame"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'stretched taut on a wooden frame'."
+            },
+            {
+              "number": 6,
+              "prompt": "Finally they were scraped with a curved ______ until thin and flexible",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "knife"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'scraped repeatedly with a curved knife until they became thin, pale and flexible'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Scribes normally wrote on both sides of a papyrus roll.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C states that in ordinary use 'only one side of a roll received writing'."
+            },
+            {
+              "number": 8,
+              "prompt": "Papyrus sheets were joined together to produce rolls of considerable length.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: sheets were 'pasted edge to edge into rolls that could extend to ten metres or more' — a paraphrase of considerable length."
+            },
+            {
+              "number": 9,
+              "prompt": "The library of Alexandria employed more copyists than any other institution of its time.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Alexandria's library is mentioned only as a rival to Pergamum; nothing is said about how many copyists it employed."
+            },
+            {
+              "number": 10,
+              "prompt": "Unlike papyrus, parchment could carry text on each of its two surfaces.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: parchment 'accepted ink on both of its faces', whereas papyrus was written on one side only."
+            },
+            {
+              "number": 11,
+              "prompt": "A complete large Bible could be made from the skins of just a few animals.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E says a single large Bible 'could consume the skins of several hundred animals'."
+            },
+            {
+              "number": 12,
+              "prompt": "Earlier writing was sometimes deliberately removed from parchment so that the surface could be reused.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: scribes 'scraped or washed the old ink from the parchment and wrote something new over it' — the palimpsest practice."
+            },
+            {
+              "number": 13,
+              "prompt": "Chinese merchants carried paper directly to Europe.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G says paper travelled 'through the Islamic world' and reached Europe centuries later, not directly from China."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "The reluctant adoption of the shopping trolley",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Few objects glide through modern life as unnoticed as the shopping trolley. Every supermarket on earth keeps a fleet of them, and every customer knows, without instruction, how to use one. It seems the most natural device imaginable — an invention so obvious that it must surely have been welcomed the moment it appeared. The historical record says otherwise. When the trolley was introduced in the United States in the late 1930s, shoppers greeted it with indifference and, in some quarters, open hostility, and its inventor was driven to one of the stranger marketing campaigns in the history of retailing simply to persuade his customers to touch it."
+        },
+        {
+          "id": "B",
+          "text": "The inventor was Sylvan Goldman, owner of the Humpty Dumpty chain of grocery stores in Oklahoma City. In the 1930s his customers carried wire baskets over their arms as they moved along the shelves, and Goldman, watching them closely, identified a pattern with direct consequences for his income: purchasing stopped when the basket was full or when its weight became uncomfortable. Shoppers who might happily have bought more headed for the till the moment their arms began to ache. The ceiling on each sale, he realised, was set not by the customer's appetite or budget but by the carrying capacity of a small basket."
+        },
+        {
+          "id": "C",
+          "text": "The solution came to him one evening in 1937 as he sat in his office looking at a wooden folding chair. If the seat were raised and a second shelf added beneath it, the chair could hold two baskets; if wheels were fitted to the legs, it could be pushed rather than carried. Working with Fred Young, a maintenance employee, Goldman developed a metal frame on castors that supported two removable wire baskets, one above the other. The frames folded flat and the baskets stacked, so several dozen could be stored in a modest area near the entrance. He called his invention the folding basket carrier."
+        },
+        {
+          "id": "D",
+          "text": "Goldman expected enthusiasm; he met refusal. Men would not touch the carrier, because pushing it seemed to them a public admission of weakness — a confession that a wire basket had become too heavy for a grown man to carry. Women rejected it for a different reason: the wheeled frame reminded them of a pram, and having pushed prams for years at home, they saw no reason to push another around a grocery store. Only elderly customers, grateful for the support, took to the device willingly. Goldman's gleaming fleet of carriers stood largely idle by the entrance while shoppers filed past them to pick up baskets, exactly as they had always done."
+        },
+        {
+          "id": "E",
+          "text": "Goldman's response showed a shrewd grasp of social psychology decades before the discipline had a name for the phenomenon. He hired models — presentable men and women of various ages — and paid them to push loaded carriers around his stores while posing as ordinary shoppers. Real customers, seeing people apparently much like themselves using the device without embarrassment, began to copy them. He also stationed a greeter at the entrance whose sole duty was to offer each arriving customer a carrier and demonstrate its use. Resistance dissolved with remarkable speed: within a few years the carriers had paid for themselves many times over, and the royalties from Goldman's patents eventually made him one of the wealthiest men in Oklahoma."
+        },
+        {
+          "id": "F",
+          "text": "The design that finally conquered the world, however, owed as much to a later rival. In 1946 Orla Watson, an inventor working in Kansas City, did away with folding frames and removable baskets by giving each trolley a fixed basket with a hinged rear gate. When one trolley was pushed against the back of another, the gate swung forward and the second trolley slid partly inside the first. Thanks to this telescoping principle, a long row of nested trolleys occupied little more floor space than a single one, and staff no longer needed to fold or unstack anything at all. Watson's arrangement became the industry standard, and the trolleys in use today differ from his in detail rather than in principle."
+        },
+        {
+          "id": "G",
+          "text": "Once accepted, the trolley quietly redesigned the supermarket around itself. Aisles widened so that two trolleys could pass each other; checkout lanes were rebuilt so that a trolley could roll through them; and car parks expanded, because a family that fills a trolley needs a vehicle to carry the shopping home. Retailers also discovered a simple arithmetic: the bigger the trolley, the more customers buy, since a half-empty trolley seems to invite further purchases. Later refinements, from the fold-out child seat to the swivelling castors fitted in Europe, altered details rather than fundamentals. The invention that shoppers once refused to touch had become, almost invisibly, the engine of the modern supermarket."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A space-saving design that required no folding"
+            },
+            {
+              "key": "ii",
+              "text": "Observation reveals what limits each sale"
+            },
+            {
+              "key": "iii",
+              "text": "Inspiration from an item of furniture"
+            },
+            {
+              "key": "iv",
+              "text": "A courtroom battle over who owned the idea"
+            },
+            {
+              "key": "v",
+              "text": "Hired shoppers make a novelty acceptable"
+            },
+            {
+              "key": "vi",
+              "text": "Pride and memory as obstacles to adoption"
+            },
+            {
+              "key": "vii",
+              "text": "Why customers preferred smaller shops"
+            },
+            {
+              "key": "viii",
+              "text": "Rising manufacturing costs threaten the invention"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B describes Goldman watching customers and realising that basket capacity, not budget, capped each sale."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C explains how a wooden folding chair inspired the first basket carrier."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "vi",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D describes men's pride and women's memories of prams as the reasons for rejection."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E is about paying models to pose as shoppers so that the carrier looked normal."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F describes Watson's nesting design, which saved floor space without any folding or unstacking."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "Watching his customers, Goldman concluded that the amount they bought was limited by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the prices he charged for his goods."
+                },
+                {
+                  "key": "B",
+                  "text": "the capacity and weight of the baskets they carried."
+                },
+                {
+                  "key": "C",
+                  "text": "the time they were willing to spend in the store."
+                },
+                {
+                  "key": "D",
+                  "text": "the arrangement of the shelves along the aisles."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the ceiling on each sale was 'the carrying capacity of a small basket', with shoppers stopping when it grew heavy."
+            },
+            {
+              "number": 20,
+              "prompt": "Many male customers refused the folding basket carrier because they",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "doubted that the metal frames were strong enough."
+                },
+                {
+                  "key": "B",
+                  "text": "did not want to appear incapable of carrying a basket."
+                },
+                {
+                  "key": "C",
+                  "text": "found the device too complicated to fold."
+                },
+                {
+                  "key": "D",
+                  "text": "objected to being approached by a greeter."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: pushing the carrier seemed 'a public admission of weakness' — that a basket was too heavy for a grown man."
+            },
+            {
+              "number": 21,
+              "prompt": "Goldman's hired shoppers changed customers' behaviour because they",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "handed out free samples from their carriers."
+                },
+                {
+                  "key": "B",
+                  "text": "explained discounts available to carrier users."
+                },
+                {
+                  "key": "C",
+                  "text": "made using the device look like normal behaviour."
+                },
+                {
+                  "key": "D",
+                  "text": "blocked access to the pile of wire baskets."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: customers saw 'people apparently much like themselves using the device without embarrassment' and began to copy them."
+            },
+            {
+              "number": 22,
+              "prompt": "According to the writer, the key advantage of Watson's 1946 design was that it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "allowed trolleys to nest together without being folded."
+                },
+                {
+                  "key": "B",
+                  "text": "used far cheaper materials than Goldman's carrier."
+                },
+                {
+                  "key": "C",
+                  "text": "carried twice as many baskets as earlier models."
+                },
+                {
+                  "key": "D",
+                  "text": "was easier for elderly customers to push."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the telescoping gate let trolleys slide inside one another, so 'staff no longer needed to fold or unstack anything'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: selling the trolley",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "Goldman's first design was inspired by a folding ______ in his office.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "chair"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the idea came as he sat 'looking at a wooden folding chair'."
+            },
+            {
+              "number": 24,
+              "prompt": "Many women disliked the carrier because it reminded them of a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pram"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'the wheeled frame reminded them of a pram'."
+            },
+            {
+              "number": 25,
+              "prompt": "To overcome resistance, Goldman paid ______ to push loaded carriers while pretending to shop.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "models"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'He hired models... and paid them to push loaded carriers around his stores while posing as ordinary shoppers.'"
+            },
+            {
+              "number": 26,
+              "prompt": "In Watson's design, a hinged rear ______ swung forward so that one trolley could slide inside another.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "gate"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: each trolley had 'a hinged rear gate' that swung forward when another trolley was pushed against it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "Does travel really broaden the mind?",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "'Travel broadens the mind' may be the most confidently repeated proverb in the English language. Politicians commend a year abroad to school-leavers; universities advertise exchange programmes as machines for manufacturing global citizens; and the tourism industry, which moves well over a billion people across international borders every year, has adopted the saying as an unofficial slogan. The claim is treated not as a hypothesis but as a certainty, exempt from the demands for evidence that we would impose on any other assertion about how minds change. That exemption should make us suspicious. The proverb survives, I will argue, largely on repetition rather than scrutiny, and the truth it gestures towards is narrower, more conditional and altogether more interesting than the version printed on gap-year brochures."
+        },
+        {
+          "id": "B",
+          "text": "Consider first what most travel actually involves. The sociologist Erik Cohen observed half a century ago that the modern tourist moves inside what he called an environmental bubble: a portable envelope of familiar food, familiar language and familiar company that accompanies the traveller wherever the aeroplane lands. The bubble is not an accident; it is the industry's core product. Resorts are engineered to reproduce home with better weather. Guided tours convert foreign cities into sequences of photogenic stops, each timed to the minute. Cruise passengers can circle the entire planet while sleeping every night in the same bed. Insulated in this way, tourists inspect difference through glass without ever being touched by it, and there is little reason to expect a mind to be broadened by an experience so carefully padded. The encounters that might genuinely unsettle a stereotype are precisely the ones the itinerary is designed to prevent."
+        },
+        {
+          "id": "C",
+          "text": "The research literature reinforces the doubt. Psychologists who study the effects of international experience report with striking consistency that simply going abroad changes very little: personality, values and creative capacity remain much as they were before departure. The travel that does leave a mark looks quite different. In a series of studies of students and professionals, researchers found measurable gains in creative problem-solving among people who had lived in another country and adapted to its routines — working alongside its inhabitants, learning its language, absorbing its unwritten rules — and no comparable gains among those who had merely visited. Crucially, it was the depth of engagement, not the breadth of the itinerary, that predicted the benefit: one country deeply inhabited outperformed a dozen countries briefly collected. A passport full of stamps, in other words, is evidence of movement, not of growth."
+        },
+        {
+          "id": "D",
+          "text": "None of this shows that travel is worthless; it shows that the proverb gets the causality wrong. Journeys do not broaden minds automatically, in the way that sunlight darkens skin. They offer opportunities that an already curious mind will exploit and an incurious one will not even notice. The traveller who eats where local people eat, blunders through the local language and accepts regular doses of confusion is doing cognitive work that no tour operator can perform on her behalf; the traveller who photographs the cathedral and retreats to the hotel bar is doing none. I have watched two colleagues take up the same posting abroad: one returned transformed, the other returned with complaints about the plumbing. Travel, on the evidence, functions less as a cause of openness than as an amplifier of whatever openness a person brings to it."
+        },
+        {
+          "id": "E",
+          "text": "There is also something quietly insulting in the proverb's implication. If travel were genuinely necessary for breadth of mind, the majority of human beings — for whom intercontinental flights remain an unaffordable luxury — would be condemned to narrowness, a conclusion as false as it is condescending. The philosopher Immanuel Kant famously never journeyed more than a hundred miles from his home city of Königsberg, yet he lectured with authority on the geography and customs of nations he would never see, and few would call his mind narrow. Meanwhile, airports are full of frequent flyers who return from every continent with their prejudices intact, carrying home the very stereotypes they departed with. Openness can be built through books, through friendships that cross communities, and through the patient effort of imagining lives unlike one's own; mileage is neither necessary for it nor sufficient."
+        },
+        {
+          "id": "F",
+          "text": "The proverb therefore deserves revision rather than retirement. Travel supplies raw material of unrivalled richness: languages overheard, meals mistrusted and then loved, certainties mislaid somewhere between the airport and an unfamiliar street. But the material does not assemble itself into wisdom. The broadening is work performed by the traveller — through attention and humility, and a willingness to be wrong in public — while the journey merely provides unusually good conditions for doing that work. A curious person can grow in her own street; an incurious one can circle the planet and come home unchanged. The mind is broadened not by where it goes, but by what it is prepared to do when it gets there."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "The claim that travel improves the mind is seldom subjected to serious examination.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the proverb is 'exempt from the demands for evidence' and survives 'on repetition rather than scrutiny'."
+            },
+            {
+              "number": 28,
+              "prompt": "Mass tourism usually brings travellers into unsettling contact with unfamiliar ways of life.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B argues the opposite: the environmental bubble is designed to prevent precisely such unsettling encounters."
+            },
+            {
+              "number": 29,
+              "prompt": "Brief visits abroad appear to have little effect on a person's creative abilities.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: studies found 'no comparable gains among those who had merely visited'."
+            },
+            {
+              "number": 30,
+              "prompt": "The number of different countries a person visits is the best predictor of what travel achieves.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C says it was 'the depth of engagement, not the breadth of the itinerary' that predicted the benefit."
+            },
+            {
+              "number": 31,
+              "prompt": "Younger travellers adapt to foreign cultures more easily than older ones.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "The studies mention students and professionals, but the writer never compares adaptation across age groups."
+            },
+            {
+              "number": 32,
+              "prompt": "A person can develop a broad mind without ever leaving home.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E cites Kant, who barely travelled, and says openness can be built through books and friendships; mileage is not necessary."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "The writer refers to Cohen's idea of an environmental bubble in order to show that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "tourists deliberately avoid learning foreign languages."
+                },
+                {
+                  "key": "B",
+                  "text": "the tourism industry is engineered to protect customers from difference."
+                },
+                {
+                  "key": "C",
+                  "text": "cruise holidays offer poorer value than guided tours."
+                },
+                {
+                  "key": "D",
+                  "text": "modern travel is more comfortable than it used to be."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "The bubble is 'the industry's core product', insulating tourists so that unsettling encounters are prevented."
+            },
+            {
+              "number": 34,
+              "prompt": "What did the studies of students and professionals find?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Visiting many countries raised creativity more than living in one."
+                },
+                {
+                  "key": "B",
+                  "text": "Creative gains occurred only in those who had immersed themselves in another culture."
+                },
+                {
+                  "key": "C",
+                  "text": "Personality changed noticeably after even short trips abroad."
+                },
+                {
+                  "key": "D",
+                  "text": "Learning a language had no effect on problem-solving."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Gains in creative problem-solving appeared among those who had lived in and adapted to another country, not among mere visitors."
+            },
+            {
+              "number": 35,
+              "prompt": "The writer mentions Immanuel Kant in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "show that a broad mind does not depend on travelling."
+                },
+                {
+                  "key": "B",
+                  "text": "argue that philosophy is best pursued in one place."
+                },
+                {
+                  "key": "C",
+                  "text": "prove that long-distance travel was once too dangerous."
+                },
+                {
+                  "key": "D",
+                  "text": "criticise scholars who rely on second-hand accounts."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Kant barely left Königsberg yet 'few would call his mind narrow' — travel is not necessary for breadth of mind."
+            },
+            {
+              "number": 36,
+              "prompt": "Which of the following best summarises the writer's conclusion?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "The proverb about travel should be abandoned altogether."
+                },
+                {
+                  "key": "B",
+                  "text": "Travel guarantees growth provided the journey lasts long enough."
+                },
+                {
+                  "key": "C",
+                  "text": "What travel achieves depends on the effort and attitude of the traveller."
+                },
+                {
+                  "key": "D",
+                  "text": "Reading is a more reliable route to openness than travelling."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the broadening 'is work performed by the traveller'; the journey merely provides good conditions for it."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "Cohen described the tourist as moving inside an environmental ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bubble"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'the modern tourist moves inside what he called an environmental bubble'."
+            },
+            {
+              "number": 38,
+              "prompt": "Research showed that benefits depended on the ______ of a traveller's engagement with another culture.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "depth"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'it was the depth of engagement, not the breadth of the itinerary, that predicted the benefit'."
+            },
+            {
+              "number": 39,
+              "prompt": "According to the writer, travel supplies raw ______ which the traveller must turn into wisdom.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "material"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'Travel supplies raw material of unrivalled richness... the material does not assemble itself into wisdom.'"
+            },
+            {
+              "number": 40,
+              "prompt": "Broadening the mind requires ______ and humility on the traveller's part.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "attention"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the work is done 'through attention and humility, and a willingness to be wrong in public'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

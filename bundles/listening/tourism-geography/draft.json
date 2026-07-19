@@ -1,0 +1,1180 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "title": "Practice Test — Tourism & Geography",
+  "targetBand": "9",
+  "promptVersion": "1.0",
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A traveller telephones a tour operator to book a guided coastal walking holiday",
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the booking form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Summit & Shore Walks — Booking Form",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Customer surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Fielding"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "He spells his surname F-I-E-L-D-I-N-G, with a G on the end."
+            },
+            {
+              "number": 2,
+              "prompt": "Tour chosen: the ______ ridge walk",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "coastal"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "He picks the coastal walk over the mountain summits route."
+            },
+            {
+              "number": 3,
+              "prompt": "Length of tour: ______ days",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "four",
+                "4"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s007",
+                "p1_s008"
+              ],
+              "explanation": "He wants the full four-day version, not the three-day one."
+            },
+            {
+              "number": 4,
+              "prompt": "Month of travel: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "June"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "Work commitments mean it must be June rather than the July he first wanted."
+            },
+            {
+              "number": 5,
+              "prompt": "Size of group: ______ people",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "six",
+                "6"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "The group is now six, down from the original eight."
+            },
+            {
+              "number": 6,
+              "prompt": "Difficulty grade: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "moderate"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "The walk is graded moderate, with five or six hours on foot each day."
+            },
+            {
+              "number": 7,
+              "prompt": "Provided each day: a packed ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lunch"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "A packed lunch is provided and carried, but not breakfast or dinner."
+            },
+            {
+              "number": 8,
+              "prompt": "Essential item to bring: walking ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "boots"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "Sturdy walking boots are the one essential; other gear can be hired."
+            },
+            {
+              "number": 9,
+              "prompt": "Meeting point: the old stone ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bridge"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "The group meets at the old stone bridge, not the visitor centre."
+            },
+            {
+              "number": 10,
+              "prompt": "Deposit: £______ per person",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "fifty",
+                "50"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "A deposit of fifty pounds per person is required to hold the places."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tour operator",
+          "voice": "en-NZ-MollyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Traveller",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good afternoon, you're through to Summit and Shore Walks, Rebecca speaking. How can I help you today?"
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Hello, yes. I'd very much like to book onto one of your guided walking tours this summer, assuming there's still a space or two left."
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "I'm sure we can find you something lovely. Let me just take a few details as we go. Could I start with your name, please?"
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Of course. It's Fielding. Mark Fielding. That's F-I-E-L-D-I-N-G. It often gets written down as Fielden, but there's definitely a G on the end."
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Thank you, Fielding ending in a G, I've got that. And which of our tours had particularly caught your eye when you were browsing?"
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Well, I was genuinely torn between the mountain summits route and the coastal ridge walk. In the end I think I'll go for the coastal one, if I'm honest, because I'm not sure my knees are quite up to all those summits any more."
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "A very wise choice, and I promise you the views are every bit as spectacular. Now, the coastal walk runs over four days in total, although we do also offer a shorter three-day version if that fits your schedule better."
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "No, no, the full four days is exactly what I'm after. I want to make a proper holiday of it while I've got the time booked off work."
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Perfect. And when were you hoping to travel with us? We run this particular route once a month, all the way from May right through until September."
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "I'd initially set my heart on July, but once I looked properly at the work calendar it'll realistically have to be June in the end."
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "June works beautifully; the wildflowers are at their best then, actually. And how many of you will be walking altogether?"
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "There'll be six of us in the group. It was originally going to be eight, but two of the others have since dropped out, so we're down to six now."
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Six is an ideal number for one of our small groups. I should mention that this walk is graded as moderate. There's nothing technical or exposed about it, but you'll be on your feet for a good five or six hours a day, so a reasonable level of fitness helps."
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Moderate sounds about right for the six of us. And is the food all sorted out, or are we expected to fend for ourselves each day?"
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "A packed lunch is provided every single day and, better still, it's carried along the route for you. You will, though, need to arrange your own breakfast and your evening meal at the various inns we stay in."
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "Good to know that lunch is included at least. And what should we all make sure to bring along with us?"
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "The one absolute essential is a sturdy pair of walking boots. Trainers simply won't do on the loose stone of the ridge. Almost everything else, from waterproofs to rucksacks, you can hire directly from us if you'd rather not buy."
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "Boots, noted, and happily we've all got our own already. Where exactly do we meet up on that first morning?"
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "We all gather at the old stone bridge in the village, and I must stress it's the bridge, not the visitor centre as our website used to say. That meeting point changed last season and it still catches people out."
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "The old stone bridge, right, I've made a note. And what sort of time should we be there by?"
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "Nine o'clock sharp, please, and do try not to be late, because the tide times genuinely dictate when we're able to set off along the first stretch of shoreline."
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "Understood, nine on the dot. And how do I actually go about securing the booking for all six of us?"
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "We ask for a deposit of fifty pounds per person to hold the places, with the remaining balance due one month before you travel. I can take that deposit right now if it's convenient."
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Fifty pounds each, that's fine by me. Can I pay by card straight over the phone with you today?"
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "Absolutely you can. And do let me know of any dietary requirements within the group, so we can make sure those packed lunches suit everybody."
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "One of the six is vegetarian, and I think another avoids nuts, but I'll email you the full details across this evening to be safe."
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "Perfect, my address will be on your confirmation. One final tip from me: do pack a good set of waterproofs whatever the forecast promises, because the coast out here is wonderfully unpredictable."
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "B",
+          "text": "Waterproofs it is, then. Thank you so much for all your help, Rebecca, you've made that really painless."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A ranger gives an orientation talk to visitors arriving at a national park",
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "Blackthorn Fell is most famous for",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "its waterfalls."
+                },
+                {
+                  "key": "B",
+                  "text": "its ancient woodland."
+                },
+                {
+                  "key": "C",
+                  "text": "its rare orchids."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002",
+                "p2_s003"
+              ],
+              "explanation": "The park is renowned for its ancient oak woodland; the waterfalls are modest and the orchids hard to see."
+            },
+            {
+              "number": 12,
+              "prompt": "The ranger advises visitors to leave their cars",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "at the main gate car park."
+                },
+                {
+                  "key": "B",
+                  "text": "down in the village."
+                },
+                {
+                  "key": "C",
+                  "text": "near the summit."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004",
+                "p2_s005"
+              ],
+              "explanation": "He advises against the main gate car park and recommends parking in the village; the summit has no parking."
+            },
+            {
+              "number": 13,
+              "prompt": "The new facility introduced this season is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a campsite."
+                },
+                {
+                  "key": "B",
+                  "text": "a second cafe."
+                },
+                {
+                  "key": "C",
+                  "text": "a shuttle bus."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s006",
+                "p2_s007"
+              ],
+              "explanation": "The shuttle bus is the new facility; the campsite and second cafe did not go ahead."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO things does the ranger say are strictly forbidden in the park?",
+          "options": [
+            {
+              "key": "A",
+              "text": "letting dogs off the lead"
+            },
+            {
+              "key": "B",
+              "text": "lighting open fires"
+            },
+            {
+              "key": "C",
+              "text": "having a picnic"
+            },
+            {
+              "key": "D",
+              "text": "cycling on the lanes"
+            },
+            {
+              "key": "E",
+              "text": "using a camping stove"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "B"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s009",
+            "p2_s010",
+            "p2_s011"
+          ],
+          "explanation": "Dogs off the lead and open fires are both forbidden; picnics, lane cycling and camping stoves are all explicitly allowed."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the ranger say about each trail or area? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "fully accessible for wheelchairs"
+            },
+            {
+              "key": "B",
+              "text": "closed for the nesting season"
+            },
+            {
+              "key": "C",
+              "text": "best for seeing wildflowers"
+            },
+            {
+              "key": "D",
+              "text": "steep and strenuous"
+            },
+            {
+              "key": "E",
+              "text": "visited by guided tour only"
+            },
+            {
+              "key": "F",
+              "text": "offers boat trips"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the lakeside trail",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "The lakeside trail is flat and fully accessible for wheelchairs and pushchairs."
+            },
+            {
+              "number": 17,
+              "prompt": "the north crag",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "The north crag is closed until the peregrine chicks fledge in July."
+            },
+            {
+              "number": 18,
+              "prompt": "the meadow path",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "The meadow path is a carpet of wildflowers at this time of year."
+            },
+            {
+              "number": 19,
+              "prompt": "the summit route",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s016"
+              ],
+              "explanation": "The summit route is steep, strenuous and only for the properly equipped."
+            },
+            {
+              "number": 20,
+              "prompt": "the ancient oak wood",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s017"
+              ],
+              "explanation": "The oak wood can only be visited on a ranger-led guided tour."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Park ranger",
+          "voice": "en-GB-SoniaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Morning, everybody, and a very warm welcome to Blackthorn Fell National Park. My name's Gareth, I'm one of the rangers here, and I'll only keep you a couple of minutes before you head off to explore for yourselves."
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "Now, plenty of parks in this country are famous for a single dramatic peak or a great glittering lake, and visitors often turn up here expecting our waterfalls, which are perfectly pleasant but honestly rather modest. What Blackthorn is genuinely renowned for, and what draws botanists from right across Europe, is its ancient woodland, some of the very oldest surviving oak forest anywhere in the region."
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "So if you only manage to see one thing today, do make it that old wood. The rare orchids that people always ask me about are, I'm afraid, extremely hard to spot and flower only very briefly, so please don't pin all your hopes on those."
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "A quick word about arriving, because it causes absolutely endless confusion. You'll all have seen the large car park right beside the main gate as you came in. I'd strongly advise you not to use it, because it fills up completely by nine in the morning and the exit at the end of the day is a genuine nightmare."
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "Instead, my firm advice is to leave your car down in the village and take the short footpath up from there. It's a mere ten minutes on foot, it's completely free, and you'll thank me when the time comes to leave. The summit itself, I should add, has no parking whatsoever."
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "There's one genuinely exciting change this season that I really want to flag up for you. In previous years, getting around the park meant either a very long walk indeed or nothing at all, but we have now introduced a shuttle bus that loops between all the main sites every half an hour."
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "We did also look seriously into opening a campsite and a second little cafe this year, but I'm sorry to say neither of those came off in the end, so please don't rely on either being here. The shuttle, though, is very much up and running, and it's entirely free with your entry ticket."
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "Right, before you set off, there are some firm rules that I do have to run through with you, and I'd ask you to take these genuinely seriously, because this is a fragile, living landscape and most certainly not a theme park."
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "First, and most importantly of all, you must keep your dogs on a lead at absolutely all times. We have ground-nesting birds and grazing sheep everywhere, and every single year, very sadly, we lose animals to dogs that were let off the lead just for a moment."
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "Second, please stay strictly on the marked paths throughout. The temptation to cut a quick corner across the open heather is completely understandable, but the erosion it causes takes literally decades to heal, and you may well be trampling the very rare plants you came all this way to admire."
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "You are, I should reassure you, perfectly welcome to stop and have a picnic, and lighting a small camping stove for a brew is absolutely fine. It's open fires and barbecues that are strictly forbidden, given the enormous fire risk up here. And cycling is allowed too, but only ever on the surfaced lanes, never on the footpaths."
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "Right, let me quickly point you towards the various trails, because each one has its own distinct character, and one or two of them are closed or restricted at the moment that you'll want to know about."
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "The lakeside trail is much our gentlest option, entirely flat and lovely and firm underfoot, and I'm delighted to say it is now fully accessible for wheelchairs and pushchairs alike, all the way round."
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "The north crag, sadly, is completely off-limits just at the moment. It's the nesting season for our precious peregrine falcons, so the whole of that crag is closed right off until the chicks have safely fledged, which should be some time in July."
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "The meadow path is absolutely the one for you if you love your flowers. At this exact time of year it's a complete carpet of wildflowers from end to end, and it's very well worth the small detour it takes."
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "The summit route, by contrast, I'd only really recommend to the properly equipped among you. It's genuinely steep, it's strenuous, and the weather up on the top can turn against you in a matter of minutes, so please don't attempt it in trainers or without a map."
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "And the ancient oak wood, which is our real jewel, you can only visit as part of one of our ranger-led guided tours, purely to protect the delicate ground flora. Those tours leave from this very hut at eleven o'clock and again at two."
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "Right, that's me done rambling. Do grab yourselves a map on the way out, keep those dogs close, and please come and ask me if you've any questions at all. Enjoy the fell, everybody."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan the report for a geography field trip",
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The field trip will focus on studying",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "glacial landforms."
+                },
+                {
+                  "key": "B",
+                  "text": "coastal erosion."
+                },
+                {
+                  "key": "C",
+                  "text": "river processes."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002",
+                "p3_s003"
+              ],
+              "explanation": "They chose coastal erosion at Salt Cove over the glacial valley and last year's river study."
+            },
+            {
+              "number": 22,
+              "prompt": "Their main method of data collection will be",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a visitor questionnaire."
+                },
+                {
+                  "key": "B",
+                  "text": "sediment sampling."
+                },
+                {
+                  "key": "C",
+                  "text": "measuring river flow."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s005",
+                "p3_s006"
+              ],
+              "explanation": "Sediment sampling is the main method; the visitor questionnaire was dropped."
+            },
+            {
+              "number": 23,
+              "prompt": "The tutor asks them to improve their",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "field-sketch maps."
+                },
+                {
+                  "key": "B",
+                  "text": "referencing."
+                },
+                {
+                  "key": "C",
+                  "text": "aims."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s008",
+                "p3_s009"
+              ],
+              "explanation": "The tutor is happy with the maps but wants the inconsistent referencing tightened up."
+            },
+            {
+              "number": 24,
+              "prompt": "The biggest challenge they expect is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the weather."
+                },
+                {
+                  "key": "B",
+                  "text": "access to the site."
+                },
+                {
+                  "key": "C",
+                  "text": "a lack of equipment."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s012",
+                "p3_s013"
+              ],
+              "explanation": "The weather is the main worry; access and equipment are both already sorted."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who will write each section, or what is its status? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lucy will write it"
+            },
+            {
+              "key": "B",
+              "text": "Sam will write it"
+            },
+            {
+              "key": "C",
+              "text": "written jointly"
+            },
+            {
+              "key": "D",
+              "text": "moved to an appendix"
+            },
+            {
+              "key": "E",
+              "text": "writer still undecided"
+            },
+            {
+              "key": "F",
+              "text": "already completed"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the methodology",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "Lucy will write the methodology as she designed the sampling procedure."
+            },
+            {
+              "number": 26,
+              "prompt": "the field-sketch maps",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "Sam will do the field-sketch maps and diagrams, his strength."
+            },
+            {
+              "number": 27,
+              "prompt": "the introduction",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "The introduction will be written jointly as it frames the whole report."
+            },
+            {
+              "number": 28,
+              "prompt": "the raw data tables",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s019"
+              ],
+              "explanation": "The data tables are being moved to an appendix at the back."
+            },
+            {
+              "number": 29,
+              "prompt": "the conclusion",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s021"
+              ],
+              "explanation": "They have not yet decided who will write the conclusion."
+            },
+            {
+              "number": 30,
+              "prompt": "the health-and-safety section",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s022"
+              ],
+              "explanation": "Sam has already drafted the health-and-safety section, so it is complete."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-AU-WilliamNeural"
+        },
+        {
+          "id": "B",
+          "role": "Lucy (student)",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "C",
+          "role": "Sam (student)",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right you two, let's use this time to plan out the report for your geography field trip properly. Just remind me where exactly you're heading and what it is you'll be studying while you're there."
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We're going down to Salt Cove for three days. We had toyed for a while with studying the glacial valley up north instead, but we've now settled quite firmly on coastal erosion along the cliffs down there."
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "C",
+          "text": "Yeah, the river study our year did last time was decent enough, but the coast gives us far more dramatic change to actually measure over quite a short stretch of shoreline."
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "A",
+          "text": "That's sound reasoning, and I'm pleased you've narrowed it right down. Coastal erosion it is, then. So how exactly are you planning to gather your data once you're on site?"
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "C",
+          "text": "Our main method is going to be sediment sampling. We'll collect and then sort the beach material at set intervals along the whole bay, to see how it grades itself by size from one end to the other."
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "We had also thought about handing out a questionnaire to the visitors on the beach, but in the end that felt a bit tangential to the physical processes we care about, so we quietly dropped that idea."
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "Good instinct, keep it tightly focused on the geomorphology itself. Now, I've had a proper look over your draft plan, and there is one particular area that I really do want you to strengthen before you go."
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "B",
+          "text": "Is it the maps? I'll be the first to admit that my field sketches are still a little bit rough around the edges."
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "The maps are actually perfectly fine. No, my concern is your referencing, which really lets the whole thing down. You're citing your sources quite inconsistently, and at this level that simply throws away easy marks. Do tighten it right up."
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "C",
+          "text": "That's fair enough, we'll sort the referencing out properly this time and settle on one consistent style throughout."
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Please do. Now, thinking ahead, what do the two of you anticipate being your single biggest headache out there in the field?"
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "B",
+          "text": "Honestly? The weather, without a doubt. If there's a real storm the tides get genuinely dangerous, and we simply won't be able to get down onto the beach to take any samples at all."
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "C",
+          "text": "Access itself isn't a worry, thankfully, because the landowner has already given us written permission, and we've managed to borrow every bit of equipment we need from the department stores already."
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "A",
+          "text": "So it really all comes down to the forecast in the end. Do build a spare contingency day into your schedule if you possibly can. Right, let's carve up the actual writing. Who is taking on what?"
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "B",
+          "text": "I'll take on the methodology section, since I was the one who designed the whole sampling procedure in the first place, so it makes sense for me to explain it."
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "C",
+          "text": "And I'll handle all the field-sketch maps and the annotated diagrams. That's honestly much more my strength than churning out pages of prose."
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "That's a sensible split. And what about the introduction, the bit that sets out your aims and the underlying theory?"
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "B",
+          "text": "We're actually going to write the introduction together, the two of us, because it frames the entire report and we both feel we want a proper say in how it's pitched."
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "C",
+          "text": "The raw data tables, though, we've decided to shift right into an appendix at the very back, so that all those numbers don't clutter up the main line of argument."
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "Very wise. Examiners always prefer a nice clean narrative with the raw numbers tucked safely away at the back. And who's taking the conclusion?"
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "C",
+          "text": "We honestly haven't decided who's writing the conclusion yet, to be totally straight with you. We'll only settle that between us once we can see how the actual results turn out."
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "B",
+          "text": "Oh, and there's the health-and-safety section too. Sam's already drafted that whole thing, the tides, the cliff falls, the lot, so that one is basically done and dusted."
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "A",
+          "text": "Excellent, and that's precisely the box the department cares about the very most. Send me that safety section first of all, then, and let's arrange to meet up again the moment you're back from the coast."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on volcanoes and plate tectonics",
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "layout": "notes",
+          "title": "Volcanoes and Plate Tectonics — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The Earth's rigid outer shell is broken into a dozen or so ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "plates"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "The outer shell is broken into enormous slabs called plates."
+            },
+            {
+              "number": 32,
+              "prompt": "The plates drift on the partly molten rock of the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "mantle"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The plates ride on the hot, partly molten rock of the mantle."
+            },
+            {
+              "number": 33,
+              "prompt": "Most volcanoes occur along plate ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "boundaries"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "The majority of volcanoes cluster along the boundaries where plates meet."
+            },
+            {
+              "number": 34,
+              "prompt": "Where plates pull apart, we find ______ boundaries.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "divergent"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Plates pulling apart form divergent boundaries where magma wells up."
+            },
+            {
+              "number": 35,
+              "prompt": "Where one plate sinks beneath another, the process is called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "subduction"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "A dense plate forced beneath another undergoes subduction."
+            },
+            {
+              "number": 36,
+              "prompt": "Molten rock is called ______ while it is still underground.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "magma"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Underground the molten rock is magma; it becomes lava once erupted."
+            },
+            {
+              "number": 37,
+              "prompt": "Explosive eruptions hurl clouds of fine ______ into the atmosphere.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "ash"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "Explosive eruptions throw vast clouds of fine ash high into the air."
+            },
+            {
+              "number": 38,
+              "prompt": "Runny lava builds broad, gently sloping ______ volcanoes.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "shield"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "Runny lava spreads out to form shield volcanoes such as Hawaii's."
+            },
+            {
+              "number": 39,
+              "prompt": "Hawaii sits over a stationary ______ in the middle of a plate.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "hotspot"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "Hawaii lies over a stationary hotspot, a plume of hot material."
+            },
+            {
+              "number": 40,
+              "prompt": "Scientists detect the resulting tremors using instruments called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "seismometers"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s014"
+              ],
+              "explanation": "Sensitive seismometers detect the earthquakes caused by rising magma."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Right, let's get started. This week's lecture is all about volcanoes, and to understand them properly we first have to understand the restless surface of our planet, which is the domain of plate tectonics."
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "The key idea is deceptively simple. The Earth's rigid outer shell is not one continuous, unbroken piece; instead it is broken up into a dozen or so enormous slabs that we call plates. Think of them, if you like, as the cracked shell of a boiled egg."
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "Now, these plates are very much not fixed in place. They drift, extraordinarily slowly, riding along on the hot, partly molten rock of the mantle beneath them, moving at roughly the speed your own fingernails grow."
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "And here is the crucial connection for today's topic. The overwhelming majority of the world's volcanoes are found not scattered randomly at all, but concentrated tightly along the boundaries where two of these great plates meet each other."
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "There are a few genuinely different kinds of boundary, and the type largely determines the kind of volcano you end up with. Where two plates are actively pulling apart from one another, we have what are termed divergent boundaries, and here magma simply wells up gently to fill the widening gap, mostly along the deep ocean floor."
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "Far more violent are the boundaries where two plates are instead colliding head-on. Where a dense oceanic plate is forced downwards beneath a lighter continental one, in a process known as subduction, the descending rock melts and then feeds the explosive volcanoes that build up above it."
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "This brings us neatly to some vocabulary that students constantly muddle up in their essays. While it is still down underground, the molten rock is correctly called magma. Only once it has actually erupted out onto the surface do we rename it lava. It's the same material, just at a different address, if you like."
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "The most dangerous eruptions of all are the explosive ones, which hurl vast, choking clouds of fine ash miles high into the atmosphere, grounding aircraft across entire continents and blanketing whole regions in grey."
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "The very shape of a volcano actually tells you a great deal about how it tends to erupt. Where the lava is very runny and flows away easily, it spreads right out to build the broad, gently sloping shield volcanoes, exactly like those that make up the Hawaiian islands."
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "Where the lava is instead thick and sticky, by sharp contrast, it piles up steeply into the classic cone-shaped mountains that most people picture when they hear the word, and crucially these tend to erupt far, far more violently."
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "Now, not every single volcano obligingly sits on a plate boundary, and this genuinely puzzled geologists for a very long time. Hawaii, for one famous instance, sits right in the very middle of a plate, directly over what we call a stationary hotspot, a rising plume of exceptionally hot material welling up from deep within the Earth."
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "As the plate above slides slowly over that fixed hotspot, it behaves rather like a sheet of paper being drawn steadily over a candle flame, punching out a whole chain of volcanic islands one after another, with each island in the chain older than the last."
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "So, given all this, how on earth do we go about forecasting an eruption and saving lives? The honest answer is that reliable prediction remains genuinely very difficult indeed, but we are certainly far from being helpless in the face of it."
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "In the run-up to an eruption, rising magma forces its way upwards and physically swells the ground above it. Scientists detect the resulting small earthquakes and tremors using extremely sensitive instruments called seismometers, and a sudden swarm of these little quakes is one of the very best early warnings we have."
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "Alongside that, they carefully measure the subtle bulging of the volcano's flanks with tiltmeters, and they continually monitor the gases quietly seeping out of the summit, because the chemistry of those gases reliably changes in the days just before an eruption."
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "So, to draw all the threads together for you: volcanoes are absolutely not random disasters, but rather a direct and readable expression of the moving plates beneath our very feet, and by learning to read their warning signs we are slowly teaching ourselves to live alongside them a great deal more safely."
+        }
+      ]
+    }
+  ]
+}

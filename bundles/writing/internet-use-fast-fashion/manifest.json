@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "section": "writing",
+  "id": "writing/internet-use-fast-fashion",
+  "title": "Practice Test — Internet Use & Fast Fashion",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:21.137Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The table below shows the percentage of people using the internet every day in one country, by age group, in 2010, 2017 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "table",
+        "title": "Daily internet use by age group (%), 2010–2024",
+        "columns": [
+          "Age group",
+          "2010",
+          "2017",
+          "2024"
+        ],
+        "rows": [
+          [
+            "16–24",
+            "85",
+            "96",
+            "98"
+          ],
+          [
+            "25–44",
+            "72",
+            "90",
+            "96"
+          ],
+          [
+            "45–64",
+            "48",
+            "74",
+            "88"
+          ],
+          [
+            "65 and over",
+            "14",
+            "41",
+            "67"
+          ],
+          [
+            "All adults",
+            "55",
+            "78",
+            "89"
+          ]
+        ]
+      },
+      "guidance": "Report the universal upward trend, contrast the near-saturated younger groups (whose growth slowed after 2017) with the oldest group's dramatic rise from a very low base, and note how the gap between the youngest and oldest narrowed from 71 to 31 percentage points."
+    },
+    {
+      "task": 2,
+      "prompt": "Fast fashion — inexpensive clothing produced rapidly in response to the latest trends — causes serious damage to the environment. Some people think consumers should take the main responsibility for changing this situation, while others believe it lies with the clothing industry itself.\n\nDiscuss both these views and give your own opinion.",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Present the case for consumer responsibility (demand drives production, buying habits can change) and for industry responsibility (control over materials, supply chains and marketing), then take and defend a clear position, ideally acknowledging where regulation fits in."
+    }
+  ]
+}

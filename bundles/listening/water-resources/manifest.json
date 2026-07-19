@@ -1,0 +1,1419 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/water-resources",
+  "title": "Practice Test — Water Resources",
+  "targetBand": "9",
+  "createdAt": "2026-07-06T00:05:19.999Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A new customer telephones a water company to set up an account and report a leak",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Customer adviser",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Customer",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good afternoon, Vale Water customer services, Fiona speaking. How can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 7488
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Hello. I've just moved into a new house and I need to set up a water account. The previous owners left me almost no paperwork whatsoever, so I'm rather starting from scratch here. I've also spotted what looks like a leak in the garden, so I wanted to report that at the same time if I can.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 18024
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Of course, I can deal with both for you in one go. I'll just pull the property up on our system while we talk, so do bear with me for a moment. Let's get the account set up first, and then I'll take the details of the leak afterwards. Could I start with the address of the property, please?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 19512
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Yes, it's 47 Hartley Lane. That's Hartley spelt H-A-R-T-L-E-Y, and then Lane.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 7032
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Let me just read that back — number 47, Hartley Lane, H-A-R-T-L-E-Y. And could I take your name as well?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 9552
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "It's Marcus Delaney. The surname's often misspelt, so I'll give you it — D-E-L-A-N-E-Y.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 6576
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Thank you, Mr Delaney. And what date did you actually move in? We'll begin billing you from that day rather than from today.",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 9408
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "We moved in on the third of June, so just under a fortnight ago now.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 4488
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "The third of June, that's noted. Now, do you happen to know whether the property is on a meter, or whether you'll be paying a fixed annual charge?",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 9864
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "It's definitely metered — there's a little meter box just inside the front gate, by the hedge.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 5544
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "That's helpful. If you're able to read it to me now, I can set your opening figure straight away. You'll see a row of black digits first, and then some red ones — I only need the black ones, please.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 14640
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Let me see. The black numbers read one, nine, four, oh, six — so nineteen thousand four hundred and six. I'll write it down as 19406.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 11352
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Perfect, that's your opening reading recorded. Now, how would you prefer to pay? The great majority of our customers choose a monthly direct debit, but you can also pay quarterly by card if you'd rather have more control.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 15576
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Let's go with the monthly direct debit, I think. It's much easier to budget for than a big quarterly bill.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 7272
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "A sensible choice. I'll email the mandate over for you to confirm. Right, now let's turn to that leak you mentioned. Whereabouts in the garden is it exactly?",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 12720
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "It's near the outside tap by the back wall. There's water bubbling up through the soil, and the whole patch of ground around it is completely waterlogged.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 9192
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "That does sound like a genuine leak rather than rainwater. Can I just check — is the water clear, or is it at all dirty or discoloured?",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 10224
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "No, it's perfectly clear, thankfully. It just looks like ordinary tap water welling up out of the ground.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 7656
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "That's reassuring, because it suggests a supply pipe rather than a drain. I'll book an engineer to come out and take a proper look. The earliest slot we have available is Thursday morning.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 13200
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "Thursday morning is fine by me. Do you know roughly what time they'd arrive?",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 5568
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "The engineer will phone before setting off, but I'd allow for any time between eight and twelve, to be safe. Someone will need to be at home to let them in and grant access to the garden.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 12336
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "That's no problem, I'll make sure my wife is in that morning. Is there anything I ought to do in the meantime?",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 6984
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "Just keep everyone well away from the waterlogged patch, and if it suddenly gets dramatically worse, do ring our emergency line. Otherwise, sit tight and we'll see you on Thursday.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 13080
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "One last thing that's been worrying me — will I be charged for all the water that's been leaking away underground?",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 6024
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "No, please don't worry about that. Once a leak has been confirmed and repaired, we apply what's called a leak allowance, so you won't pay for the water that was lost. I'll add a note to your account right now.",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 14496
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "Oh, that's a real relief, I must say. I'd been quietly dreading a huge bill on top of everything else, so you've genuinely put my mind at rest. Thank you very much indeed for all your help this afternoon.",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 13512
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Vale Water — New Account and Leak Report",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Address: 47 ______ Lane",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Hartley"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The address is 47 Hartley Lane, spelt H-A-R-T-L-E-Y."
+            },
+            {
+              "number": 2,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Delaney"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "The customer spells his surname D-E-L-A-N-E-Y."
+            },
+            {
+              "number": 3,
+              "prompt": "Date moved in: ______ June",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "third",
+                "3rd"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "He moved in on the third of June."
+            },
+            {
+              "number": 4,
+              "prompt": "Meter box location: just inside the front ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "gate"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "The meter box is just inside the front gate, by the hedge."
+            },
+            {
+              "number": 5,
+              "prompt": "Opening meter reading: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "19406"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "The black digits give an opening reading of 19406."
+            },
+            {
+              "number": 6,
+              "prompt": "Payment method: monthly ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "direct debit"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013",
+                "p1_s014"
+              ],
+              "explanation": "He chooses a monthly direct debit rather than paying quarterly by card."
+            },
+            {
+              "number": 7,
+              "prompt": "Leak location: near the outside ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "tap"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "The leak is near the outside tap by the back wall."
+            },
+            {
+              "number": 8,
+              "prompt": "Appearance of the water: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "clear"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s018"
+              ],
+              "explanation": "The water is clear, suggesting a supply pipe rather than a drain."
+            },
+            {
+              "number": 9,
+              "prompt": "Engineer's visit: ______ morning",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Thursday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "The earliest available slot is Thursday morning."
+            },
+            {
+              "number": 10,
+              "prompt": "Charging: customer will receive a leak ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "allowance"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s025"
+              ],
+              "explanation": "A leak allowance means he will not pay for the water that was lost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A guide gives an orientation talk to visitors at a reservoir and water-treatment visitor centre",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Visitor centre guide",
+          "voice": "en-GB-ThomasNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Hello everyone, and a very warm welcome to the Blackmoor Reservoir Visitor Centre. I'm Tom, and before you head off to explore, let me tell you a bit about the site and how to get the most from your visit today.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 12216
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "First, a common misconception I like to clear up straight away. A lot of people assume Blackmoor is a natural lake, but it isn't at all — the entire reservoir is artificial, created back in the eighteen-seventies when this valley was dammed to supply the growing city downstream.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 16392
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "In fact, if the water level drops low enough during a really dry summer, you can still make out the ruins of the old village that was flooded when the dam was first built. It's a rather haunting sight when it appears.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 12480
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "The reservoir doesn't just store the water, of course. Right next door to it is the treatment works, where the raw water is cleaned up to drinking standard before it ever enters the supply. Sadly the works themselves are closed to the public, for security reasons, but our exhibition here explains the whole process.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 19056
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "Let me quickly walk you through how we make the water safe, because it's rather more involved than most people imagine. It happens in a series of distinct stages, one after another.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 10920
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "The very first stage is screening, where all the large debris — branches, leaves, the odd unfortunate fish — is simply filtered out by a set of metal grilles across the intake. Nothing clever, just a physical barrier.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 13752
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "Next comes a genuinely clever step, where chemicals are added that make the tiny suspended particles clump together into much larger clots, which then sink slowly to the bottom of the tank. That settling process removes most of the cloudiness from the water.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 14664
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "The water then trickles down through deep beds of sand, which trap the finer particles that the settling stage missed. It's remarkably effective, and it's essentially the very same method the Victorians relied on more than a century ago.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 13584
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "Only right at the very end is a small, carefully controlled dose of chlorine added, to kill off any remaining bacteria and to keep the water safe all the way along the pipes to your tap at home.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 10992
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "Now, on to what you can actually do here today, because there's rather a lot on offer. Let me point you in the right direction depending on what you're most interested in.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 9984
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "For families with young children, I'd head straight for the interactive gallery upstairs. There are pumps and channels and little sluice gates the youngsters can play with — they do tend to get thoroughly soaked, so it's just as well we provide waterproof aprons at the door.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 15144
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "If you're a keen walker, the perimeter path right around the whole reservoir is a good nine miles, with some genuinely spectacular views from the far shore. Do allow yourself at least three hours if you plan to go all the way round.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 13584
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "Birdwatchers among you should make for the northern hide. The shallow inlets at that end of the water attract huge numbers of overwintering ducks and geese, and we've even had ospreys stop off on migration in the last few springs.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 12840
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "Those of you who are interested in the engineering side of things really shouldn't miss the guided tour of the dam itself, which runs twice daily, at eleven and again at two. You go right inside the dam wall — it's not one for the claustrophobic, mind you.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 14472
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "And if you simply fancy a sit-down and a nice cup of tea, the café out on the terrace has easily the best view on the whole site, looking straight down the full length of the water. It's the perfect spot to end your visit.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 12648
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "A few practical notes before I let you all go. Swimming in the reservoir is strictly forbidden, I'm afraid — the water is far colder and much deeper than it looks, and there are dangerous currents near the dam itself.",
+          "audio": "audio/p2_s016.mp3",
+          "durationMs": 12984
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "Dogs are very welcome on the perimeter path, but they must be kept on a lead at all times, because we share this land with a working sheep farm and the ewes are lambing just now.",
+          "audio": "audio/p2_s017.mp3",
+          "durationMs": 9840
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "The car park machine takes cards only these days — no cash at all, I'm afraid — so do please bear that in mind on your way out this afternoon.",
+          "audio": "audio/p2_s018.mp3",
+          "durationMs": 8928
+        },
+        {
+          "id": "p2_s019",
+          "speaker": "A",
+          "text": "And the toilets are behind the café, not, as the old signs still stubbornly suggest, next to the car park. We keep meaning to take those wretched signs down, but somehow never get round to it.",
+          "audio": "audio/p2_s019.mp3",
+          "durationMs": 12144
+        },
+        {
+          "id": "p2_s020",
+          "speaker": "A",
+          "text": "Right, I think that's everything. Do grab a map from the rack by the door, and please come and find me if you've any questions at all. Enjoy your day here at Blackmoor.",
+          "audio": "audio/p2_s020.mp3",
+          "durationMs": 11256
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "Blackmoor Reservoir was",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a natural lake."
+                },
+                {
+                  "key": "B",
+                  "text": "created by damming a valley."
+                },
+                {
+                  "key": "C",
+                  "text": "built within the last fifty years."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "The reservoir is artificial, made when the valley was dammed in the 1870s, not a natural lake."
+            },
+            {
+              "number": 12,
+              "prompt": "The water treatment works are",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "open for guided tours."
+                },
+                {
+                  "key": "B",
+                  "text": "closed to the public."
+                },
+                {
+                  "key": "C",
+                  "text": "still being built."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The works are closed to the public for security reasons, though the exhibition explains the process."
+            },
+            {
+              "number": 13,
+              "prompt": "Chlorine is added to the water",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "at the very end of the process."
+                },
+                {
+                  "key": "B",
+                  "text": "during the screening stage."
+                },
+                {
+                  "key": "C",
+                  "text": "to make particles clump together."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "A dose of chlorine is added only at the very end; screening is first and clumping uses other chemicals."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO statements about visiting the reservoir does the guide make?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Swimming is not permitted."
+            },
+            {
+              "key": "B",
+              "text": "The café is next to the car park."
+            },
+            {
+              "key": "C",
+              "text": "The car park machine accepts cards only."
+            },
+            {
+              "key": "D",
+              "text": "Dogs are banned from the site."
+            },
+            {
+              "key": "E",
+              "text": "The dam tour runs three times a day."
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s014",
+            "p2_s016",
+            "p2_s017",
+            "p2_s018",
+            "p2_s019"
+          ],
+          "explanation": "Swimming is forbidden and the car park machine takes cards only; dogs are welcome on a lead, the tour runs twice daily, and the café is on the terrace."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "Which type of visitor is each facility best suited to? Choose from the list A–E.",
+          "options": [
+            {
+              "key": "A",
+              "text": "families with young children"
+            },
+            {
+              "key": "B",
+              "text": "keen walkers"
+            },
+            {
+              "key": "C",
+              "text": "birdwatchers"
+            },
+            {
+              "key": "D",
+              "text": "people interested in engineering"
+            },
+            {
+              "key": "E",
+              "text": "anyone wanting a rest and a good view"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the interactive gallery",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "The interactive gallery, with pumps and aprons, suits families with young children."
+            },
+            {
+              "number": 17,
+              "prompt": "the perimeter path",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "The nine-mile perimeter path is recommended for keen walkers."
+            },
+            {
+              "number": 18,
+              "prompt": "the northern hide",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "The northern hide overlooks inlets full of ducks and geese, ideal for birdwatchers."
+            },
+            {
+              "number": 19,
+              "prompt": "the guided dam tour",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "The guided tour inside the dam wall suits people interested in engineering."
+            },
+            {
+              "number": 20,
+              "prompt": "the terrace café",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "The terrace café offers the best view and a rest, for anyone wanting to relax."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students discuss the design of a river water-quality study",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Josh",
+          "voice": "en-AU-WilliamNeural"
+        },
+        {
+          "id": "C",
+          "role": "Nadia",
+          "voice": "en-NZ-MollyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Come in, both of you. So, this is your field study on river water quality. Which river did you settle on?",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 8016
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "The Weir, in the end. We'd been genuinely torn between the Weir and the Calder, but the Weir's much easier for us to get to — there's a bus that drops us right by the bridge, so no long walk with all the kit.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 11280
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "Good — access matters far more than people expect when they're planning fieldwork. And what's the central question you're actually trying to answer?",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 8472
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "Basically, whether the water quality gets noticeably worse as the river passes through the town. So we want to compare a site upstream of the town with one downstream of it, and see what's changed.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 13560
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "A classic upstream-downstream comparison, then. Sensible, and easy to explain to a reader. Now, water quality is a very broad thing — what exactly are you going to measure to capture it?",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 12768
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "We had a long list at first — temperature, dissolved oxygen, nitrates, all sorts. But we've decided to concentrate on the invertebrates living in the riverbed, because they're such a reliable indicator of pollution over time.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 13056
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "That's a strong choice, and a mature one. The little creatures down in the sediment tell you far more about the long-term conditions than a one-off chemical reading ever could, since a chemical test only captures that one single moment.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 13416
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "Exactly, that was our thinking. Certain species simply can't survive in polluted water, so if they're present upstream but missing downstream, that tells us something real has happened.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 13104
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Precisely the logic. So how are you actually going to sample them out in the river?",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 5616
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "B",
+          "text": "We'll use the standard kick-sampling method — you disturb the riverbed with your foot for a set time and catch whatever floats up in a net held just downstream of you.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 8256
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "And how will you make sure the two sites are genuinely comparable? That's exactly where these studies so often fall down, and where the examiner will look hardest.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 9696
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "We're going to keep the sampling effort identical at both — the same net, exactly the same three minutes of kicking at each site, and we'll try hard to pick stretches with a similar depth and flow.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 12456
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "Very good. Standardising the effort like that is exactly the right instinct. Now, what's worrying you most about the whole thing at this stage?",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 9456
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "B",
+          "text": "Honestly, it's identifying the creatures. Some of the smaller larvae look almost identical to one another, and I'm really not confident we'll name them correctly out on the riverbank.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 10056
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "That's a very fair worry, and an extremely common one. My advice would be not to try to identify them by the river at all — collect them in labelled sample pots and bring them back to the lab, where you've got the microscopes and a proper key to hand.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 14112
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "C",
+          "text": "Oh, that's a really good idea. It would take an enormous amount of pressure off us on the day itself.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 7512
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "It also means you can have a second person independently check each identification, which genuinely strengthens your results. Now, let's divide up the preparation, because there's quite a bit to organise between you.",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 13056
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "A",
+          "text": "There's the sampling equipment to sort out, the permission from the landowner, the identification key, a safety plan, the statistical analysis afterwards, and someone to write up the method section. Who's taking what?",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 13080
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "B",
+          "text": "I'll chase the landowner's permission — my uncle actually farms near the upstream site, so he can tell me exactly who I need to ask and how to reach them.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 8208
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "That's a very useful connection to have. And the equipment — the nets, the sample pots, the sorting trays and so on?",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 7800
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "C",
+          "text": "I'll sort the equipment out. I'll check what's already in the lab store and put in an order for anything that turns out to be missing.",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 9360
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "A",
+          "text": "Good, that's the equipment settled. Now, the identification key is quite specialist and easy to get wrong. I think that one's really best left to me; I've got a well-regarded one I can photocopy for the pair of you.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 13800
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "B",
+          "text": "Thanks, that would be far better than the two of us guessing which one to buy off the internet.",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 4800
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "A",
+          "text": "The safety plan is important too — rivers can be genuinely dangerous places. Josh, could you and Nadia do that one jointly, since you'll both be down on the bank together?",
+          "audio": "audio/p3_s024.mp3",
+          "durationMs": 10776
+        },
+        {
+          "id": "p3_s025",
+          "speaker": "C",
+          "text": "Yes, we'll do the safety plan between the two of us. We were going to walk both sites this weekend anyway, so we can note down all the hazards while we're there.",
+          "audio": "audio/p3_s025.mp3",
+          "durationMs": 11760
+        },
+        {
+          "id": "p3_s026",
+          "speaker": "A",
+          "text": "Perfect. Now the statistics — Nadia, you mentioned you'd done a stats module last year, so would you be happy to lead on the statistical analysis once all the data's finally in?",
+          "audio": "audio/p3_s026.mp3",
+          "durationMs": 10680
+        },
+        {
+          "id": "p3_s027",
+          "speaker": "C",
+          "text": "Yes, the statistics can be mine. I actually rather enjoy that side of things, oddly enough.",
+          "audio": "audio/p3_s027.mp3",
+          "durationMs": 7920
+        },
+        {
+          "id": "p3_s028",
+          "speaker": "A",
+          "text": "Wonderful, that's a weight off. And that just leaves writing up the method section for the report itself. Josh, can I leave that with you?",
+          "audio": "audio/p3_s028.mp3",
+          "durationMs": 9120
+        },
+        {
+          "id": "p3_s029",
+          "speaker": "B",
+          "text": "Yes, I'll take the write-up of the method. I'll draft it as soon as we've finalised exactly what we're doing on the day.",
+          "audio": "audio/p3_s029.mp3",
+          "durationMs": 7104
+        },
+        {
+          "id": "p3_s030",
+          "speaker": "A",
+          "text": "Excellent, that's everything shared out. Send me the plan by Monday and I'll comment on it before you go anywhere near the water.",
+          "audio": "audio/p3_s030.mp3",
+          "durationMs": 7920
+        },
+        {
+          "id": "p3_s031",
+          "speaker": "B",
+          "text": "Great, thanks — that's really clarified everything in my head. We'll get it over to you.",
+          "audio": "audio/p3_s031.mp3",
+          "durationMs": 5880
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The students chose the River Weir mainly because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "it is less polluted than the Calder."
+                },
+                {
+                  "key": "B",
+                  "text": "it is much easier to reach."
+                },
+                {
+                  "key": "C",
+                  "text": "it flows through the town centre."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "They picked the Weir over the Calder because a bus drops them right by the bridge."
+            },
+            {
+              "number": 22,
+              "prompt": "Their study will compare",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "two different rivers."
+                },
+                {
+                  "key": "B",
+                  "text": "sites upstream and downstream of the town."
+                },
+                {
+                  "key": "C",
+                  "text": "the river in summer and in winter."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "They will compare a site upstream of the town with one downstream of it."
+            },
+            {
+              "number": 23,
+              "prompt": "They decided to measure water quality by studying",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "chemical readings."
+                },
+                {
+                  "key": "B",
+                  "text": "riverbed invertebrates."
+                },
+                {
+                  "key": "C",
+                  "text": "water temperature."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "They chose riverbed invertebrates as a reliable long-term indicator over one-off chemical readings."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor advises them to identify the creatures",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "at the riverbank."
+                },
+                {
+                  "key": "B",
+                  "text": "back in the laboratory."
+                },
+                {
+                  "key": "C",
+                  "text": "using a phone app."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "The tutor advises collecting them in pots and identifying them in the lab with microscopes and a key."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who will be responsible for each preparation task? Choose from the list A–E.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Josh"
+            },
+            {
+              "key": "B",
+              "text": "Nadia"
+            },
+            {
+              "key": "C",
+              "text": "the tutor"
+            },
+            {
+              "key": "D",
+              "text": "Josh and Nadia together"
+            },
+            {
+              "key": "E",
+              "text": "a lab technician"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the landowner's permission",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s019"
+              ],
+              "explanation": "Josh will chase permission as his uncle farms near the upstream site."
+            },
+            {
+              "number": 26,
+              "prompt": "the sampling equipment",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s021"
+              ],
+              "explanation": "Nadia will check the lab store and order the equipment."
+            },
+            {
+              "number": 27,
+              "prompt": "the identification key",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s022"
+              ],
+              "explanation": "The tutor will supply a well-regarded identification key."
+            },
+            {
+              "number": 28,
+              "prompt": "the safety plan",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s024",
+                "p3_s025"
+              ],
+              "explanation": "Josh and Nadia will write the safety plan together while walking the sites."
+            },
+            {
+              "number": 29,
+              "prompt": "the statistical analysis",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s026",
+                "p3_s027"
+              ],
+              "explanation": "Nadia will lead the statistics, having done a stats module last year."
+            },
+            {
+              "number": 30,
+              "prompt": "writing up the method",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s028",
+                "p3_s029"
+              ],
+              "explanation": "Josh will write up the method section of the report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the water cycle, water scarcity and desalination",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-US-AriaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good morning. In this lecture I want to move from the natural water cycle to one of the defining challenges of this century — water scarcity — and then to look at desalination as one increasingly popular response to it. It's a topic that touches on physics, on economics and on ethics all at once, so do try to stay with me throughout.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 21120
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Let's set the scene with the cycle itself. The sun's heat is what drives the whole system, causing water to evaporate from the surface of the oceans and rise up into the atmosphere as invisible vapour.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 12648
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "As that vapour cools at altitude, it turns back into tiny liquid droplets — the process we call condensation — and those droplets gather together to form the clouds we see.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 11016
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "Eventually the droplets grow heavy enough to fall as precipitation, whether that's as rain, as snow, or as hail, and the water returns once more to the land and to the sea below.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 11424
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "Some of the water that reaches the land soaks downward and is stored underground in porous rock. These natural underground stores are known as aquifers, and they are absolutely central to the whole scarcity story I'm about to tell you.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 14256
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "The trouble is that in a great many regions we are now drawing water out of these aquifers far faster than the rainfall can possibly replenish them. In other words, the rate of extraction is simply not sustainable in the long run.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 13944
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Now, it's important to be precise about what scarcity actually means here. The planet is not running out of water in any absolute sense — in fact the vast majority of it, well over ninety-seven per cent, sits in the oceans as saltwater.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 15456
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "The problem is that this ocean water is salty, and therefore useless for drinking or for most agriculture without expensive treatment first. Freshwater is the tiny fraction we can actually use directly, and it is very unevenly distributed around the globe.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 16224
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "And the single biggest consumer of that precious freshwater, worldwide, is not industry or households, as students so often guess, but agriculture, which accounts for roughly seventy per cent of everything we withdraw.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 13464
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "So how might we actually increase the supply of usable water? The most talked-about technology by far is desalination — quite simply, the removal of the salt from seawater to make it fit to drink.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 12744
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "The dominant modern method is a process called reverse osmosis. In essence, seawater is forced under enormous pressure through a fine membrane whose pores are simply too small for the salt to pass through, so that fresh water emerges clean on the other side.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 15768
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "It sounds like a perfect solution, and for some arid countries it has genuinely become indispensable. But there are two serious drawbacks that you really must be aware of before you get carried away. I want you to learn to weigh the benefits honestly against these costs, rather than dismissing the technology outright.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 19392
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "The first is energy. Forcing all that water through those tight membranes demands a great deal of power, which makes desalinated water expensive, and, where the electricity happens to come from fossil fuels, rather carbon-intensive as well. This is precisely why you tend to find the very largest plants in wealthy, energy-rich nations.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 21912
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "The second drawback is the waste product it leaves behind. For every litre of fresh water you produce, you're left with a highly concentrated salty residue, known as brine, which is usually just pumped straight back out into the sea.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 14304
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "That brine is considerably denser than normal seawater, so it sinks, and if it isn't dispersed very carefully it can smother the marine life living on the seabed near the outflow pipe. So the environmental cost is real and local. Regulators increasingly insist that the brine be heavily diluted and spread over a wide area before it is ever released.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 22176
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "For that reason, most experts now argue that desalination should really be a last resort, and that the cheapest and greenest response to scarcity is actually to waste far less — in a single word, conservation. Reducing demand almost always beats increasing supply.",
+          "audio": "audio/p4_s016.mp3",
+          "durationMs": 17472
+        },
+        {
+          "id": "p4_s017",
+          "speaker": "A",
+          "text": "We'll pick all this up again next week, when we look at how leaks in ageing distribution networks alone account for a genuinely staggering share of the water we lose every single day. Thank you.",
+          "audio": "audio/p4_s017.mp3",
+          "durationMs": 12144
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "The Water Cycle, Scarcity and Desalination — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The sun's heat causes water to ______ from the oceans.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "evaporate"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "The sun's heat causes ocean water to evaporate into vapour."
+            },
+            {
+              "number": 32,
+              "prompt": "Vapour cools and becomes liquid in a process called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "condensation"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The cooling of vapour into droplets is called condensation."
+            },
+            {
+              "number": 33,
+              "prompt": "Water returns to earth as ______ (rain, snow or hail).",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "precipitation"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "Water falls back as precipitation in the form of rain, snow or hail."
+            },
+            {
+              "number": 34,
+              "prompt": "Underground water stores in porous rock are called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "aquifers"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Underground stores in porous rock are known as aquifers."
+            },
+            {
+              "number": 35,
+              "prompt": "Over ______ per cent of the world's water is in the oceans.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "ninety-seven",
+                "97"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Well over ninety-seven per cent of the planet's water is saltwater in the oceans."
+            },
+            {
+              "number": 36,
+              "prompt": "Salty ocean water is useless without expensive ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "treatment"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "Saltwater is useless for drinking or agriculture without expensive treatment."
+            },
+            {
+              "number": 37,
+              "prompt": "The biggest consumer of freshwater is ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "agriculture"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "Agriculture is the single biggest consumer of freshwater worldwide."
+            },
+            {
+              "number": 38,
+              "prompt": "The main desalination method is reverse ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "osmosis"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "The dominant method is reverse osmosis, forcing water through a membrane."
+            },
+            {
+              "number": 39,
+              "prompt": "The salty waste left by desalination is called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "brine"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s014"
+              ],
+              "explanation": "The concentrated salty residue left behind is known as brine."
+            },
+            {
+              "number": 40,
+              "prompt": "The cheapest, greenest response to scarcity is ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "conservation"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s016"
+              ],
+              "explanation": "The cheapest and greenest response is conservation, i.e. wasting less."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

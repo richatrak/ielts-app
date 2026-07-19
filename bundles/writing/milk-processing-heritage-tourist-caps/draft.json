@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Milk Processing & Heritage Tourist Caps",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "writing",
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The diagram below shows how milk is produced on a dairy farm and processed before being sold in supermarkets.\n\nSummarise the information by selecting and reporting the main features, and describe the stages of the process.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "process",
+        "title": "From dairy farm to supermarket: the production and processing of milk",
+        "description": "Stage 1 — Milking: cows on the dairy farm are milked twice a day (early morning and late afternoon) by automated milking machines; the raw milk flows through sealed pipes into a refrigerated storage tank, where it is cooled to 4°C and held for no more than 48 hours. Stage 2 — Collection: an insulated tanker lorry visits the farm daily, pumps the chilled raw milk on board and delivers it to the processing plant. Stage 3 — Testing: on arrival at the plant, samples from each tanker are tested in an on-site laboratory for bacteria, antibiotic residues and fat content; any load that fails these checks is rejected, while approved milk is transferred to the plant's storage silos. Stage 4 — Pasteurisation: the milk is heated to 72°C for 15 seconds and then rapidly cooled back to 4°C, killing harmful bacteria while preserving flavour and nutrients. Stage 5 — Homogenisation: the pasteurised milk is forced through fine nozzles under high pressure, breaking up the fat globules so that the cream no longer separates and the milk has a uniform texture. Stage 6 — Packaging: machines fill and seal the milk into cartons and plastic bottles of various sizes, each stamped with a use-by date, and the packaged milk is moved into a cold store. Stage 7 — Distribution: refrigerated lorries deliver the packaged milk from the cold store to supermarket distribution centres and then to individual stores, where it is placed in chilled cabinets ready for sale — typically within 24 hours of leaving the processing plant."
+      },
+      "guidance": "Give an overview of the whole cycle (raw milk on the farm to chilled cartons in shops), sequence all seven stages with linkers and passive forms, and highlight the purpose of key steps such as testing, pasteurisation and homogenisation."
+    },
+    {
+      "task": 2,
+      "prompt": "Famous heritage sites attract enormous numbers of visitors. Some people believe that these sites should strictly limit the number of tourists admitted each day, even if this means many visitors are turned away.\n\nTo what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Take a clear position on daily visitor caps, weigh conservation and visitor experience against public access and tourism income, and address the strongest counterargument (e.g. fairness to those turned away or the economic cost to local communities)."
+    }
+  ]
+}

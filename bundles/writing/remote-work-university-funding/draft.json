@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Remote Working & University Funding",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "writing",
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The chart described below shows the percentage of employees who worked mainly from home in one European country between 2000 and 2024, by sector.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "chart_description",
+        "title": "Employees working mainly from home, by sector (line chart)",
+        "description": "The line chart plots three sectors from 2000 to 2024.\n\n• Information & professional services: starts at 8% in 2000, rises gently to 14% by 2015, jumps sharply to 47% in 2020, then settles back to 38% by 2024 — by far the highest line at the end of the period.\n\n• Public administration & education: starts at 5% in 2000, stays almost flat until 2015 (7%), spikes to 30% in 2020, and falls back to 15% by 2024.\n\n• Manufacturing & construction: begins at 2% in 2000 and never exceeds 6%; the 2020 peak (6%) is barely visible, and the line returns to 4% by 2024, the lowest throughout."
+      },
+      "guidance": "Lead with the overview (all sectors peaked in 2020 but at very different scales), contrast the knowledge sector's lasting shift with the near-total return in manufacturing, and quote a handful of key figures rather than every number."
+    },
+    {
+      "task": 2,
+      "prompt": "Some people argue that governments should pay university tuition fees for all students, whatever subject they study. Others believe students themselves should bear the cost of their degrees.\n\nDiscuss both these views and give your own opinion.",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Present each side fairly (public benefit and access vs. cost, fairness to non-graduates and incentive effects) before committing to a clear, justified position — a common middle path is targeted funding for shortage or public-good subjects."
+    }
+  ]
+}

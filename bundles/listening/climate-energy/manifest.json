@@ -1,0 +1,1401 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/climate-energy",
+  "title": "Practice Test — Climate & Energy",
+  "targetBand": "9",
+  "createdAt": "2026-07-04T14:38:25.250Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A homeowner phones a solar company to arrange a quotation for home solar panels",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Solar sales adviser",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Homeowner",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, you've reached BrightRoof Solar, Priya speaking. How can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 6096
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Hello there. I'm thinking about having solar panels fitted at home, and I was hoping to arrange a quotation, if that's possible.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 7440
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Absolutely, I can set that up for you. Let me just take a few details first, if you don't mind. Could I start with your surname?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 8952
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "It's Hartley. Daniel Hartley. That's H-A-R-T-L-E-Y. People sometimes spell it with a double T in the middle, but it's just the single one.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 9552
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Thank you, Hartley with one T. And what sort of property are we looking at, Mr Hartley?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 6384
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Well, our last place was a terraced house, but this one is a detached house, which I gather makes the whole installation rather more straightforward.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 7848
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "It usually does, yes, because there's more uninterrupted roof space to play with. Speaking of which, do you happen to know what your roof is actually covered with?",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 10056
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "I assumed it was tile at first, but the surveyor who came round about the damp told me it's actually slate. Does the material make a difference?",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 7896
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "It affects the type of mounting bracket we use, but slate is completely fine and very common around here. And which direction does the main roof slope face?",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 9816
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "The back of the house, where the biggest slope is, faces south. The front faces north, but I assume you'd want the sunnier side anyway.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 8232
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "South-facing is absolutely ideal, so that's excellent news for your generation figures. Now, roughly how many panels were you imagining?",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 9264
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Our neighbour had ten fitted, but our roof is a good deal bigger, so the rough plan we sketched out was for fourteen. Budget might trim that down, mind you.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 8880
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "We can certainly model both options. As a starting point I'll put fourteen on the form, and we'll refine the exact figure on the day of the survey.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 9120
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "And what size of system does that translate to? I'd read somewhere that four kilowatts was the standard sort of size.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 6624
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "Four kilowatts is the older benchmark, but with fourteen modern panels you'd be looking at closer to five kilowatts, so I'll note down five for now.",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 8496
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "Right, five it is then. And should we be thinking about a battery as well, or is that overkill?",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 6240
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "I'd genuinely recommend it. Adding a battery lets you store the surplus you generate during the day and draw on it in the evening, rather than exporting it back to the grid for very little.",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 10800
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "That does make sense. Let's include the battery in the quotation, then, so I can see the difference it makes.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 6960
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Will do. Now, our surveyor will need to pop out and take a proper look. Which day of the week tends to suit you best?",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 8136
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "I work from home on Thursdays, so a Thursday would be far easier for me than trying to fit it into the weekend.",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 6072
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "Thursday it is, then. And what's the best number to reach you on, the landline or a mobile?",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 6504
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "The mobile, please, rather than the landline, which nobody ever answers. I'll read the full number out to you in just a moment.",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 7944
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "Perfect. One last thing worth mentioning: you may well be eligible for the government grant that covers part of the cost, provided the work is booked before the end of March.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 10176
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "A grant? That's the first I've heard of it, so please do look into that for me, it could make all the difference.",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 6336
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "I'll flag it clearly on your file so the surveyor discusses it with you. In terms of a rough cost, a system of this size usually lands between six and seven thousand pounds before any grant.",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 11832
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "And are the panels themselves guaranteed for long? I'd hate to have to replace them in a few years.",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 5784
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "No need to worry there. The panels come with a warranty of twenty-five years, and the inverter is covered for ten.",
+          "audio": "audio/p1_s027.mp3",
+          "durationMs": 7104
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "B",
+          "text": "Twenty-five years is very reassuring indeed. And how long does the actual installation take, once it's booked?",
+          "audio": "audio/p1_s028.mp3",
+          "durationMs": 6840
+        },
+        {
+          "id": "p1_s029",
+          "speaker": "A",
+          "text": "For a house this size, the fitters are usually finished within two working days, weather permitting. So, to confirm: a detached house, slate roof, south-facing, fourteen panels, plus a battery.",
+          "audio": "audio/p1_s029.mp3",
+          "durationMs": 13368
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the enquiry form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "BrightRoof Solar — Quotation Enquiry",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Customer surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Hartley"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The caller spells his surname H-A-R-T-L-E-Y with a single T."
+            },
+            {
+              "number": 2,
+              "prompt": "Type of property: ______ house",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "detached"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "His new home is a detached house, not the terraced house he mentions from before."
+            },
+            {
+              "number": 3,
+              "prompt": "Roof covering: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "slate"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "He first assumed tile, but the surveyor confirmed the roof is slate."
+            },
+            {
+              "number": 4,
+              "prompt": "Main roof faces: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "south"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "The largest slope, at the back, faces south; the north front is a distractor."
+            },
+            {
+              "number": 5,
+              "prompt": "Number of panels: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "fourteen",
+                "14"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012",
+                "p1_s013"
+              ],
+              "explanation": "They agree on fourteen panels; the neighbour's ten is a distractor."
+            },
+            {
+              "number": 6,
+              "prompt": "System size: ______ kilowatts",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "five",
+                "5"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "Fourteen modern panels give around five kilowatts, correcting the earlier figure of four."
+            },
+            {
+              "number": 7,
+              "prompt": "Also include a ______ in the quote",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "battery"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s018"
+              ],
+              "explanation": "He decides to include a battery so he can compare the difference."
+            },
+            {
+              "number": 8,
+              "prompt": "Best day for surveyor's visit: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Thursday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s020"
+              ],
+              "explanation": "He works from home on Thursdays, so that day suits best."
+            },
+            {
+              "number": 9,
+              "prompt": "May be eligible for a government ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "grant"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "The adviser mentions a government grant available if booked before the end of March."
+            },
+            {
+              "number": 10,
+              "prompt": "Panel warranty: ______ years",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "twenty-five",
+                "25"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s027"
+              ],
+              "explanation": "The panels carry a warranty of twenty-five years; the inverter's ten years is a distractor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A coordinator gives an introductory talk about a community renewable-energy co-operative",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Community energy coordinator",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Thanks so much for coming along this evening, and a warm welcome to this introduction to Hillbrook Community Energy. I'm the volunteer coordinator, and over the next few minutes I want to give you a clear picture of who we are, what we do, and how you might get involved.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 17136
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "Let me start with a little history, because newcomers almost always assume the co-operative was set up to save residents money on their electricity bills. Now, lower bills are a very happy side effect, but that honestly wasn't the founding purpose at all.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 16128
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "Back in 2011, a group of local parents were increasingly frustrated that the village had no practical way of cutting its carbon emissions. The co-operative was born precisely to give the community a hands-on means of reducing those emissions; the financial savings only came along much later.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 18672
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "In the very early days, all of our electricity came from a single second-hand wind turbine up on the hill. To be blunt, it was noisy, it broke down almost constantly, and a fair few of the neighbours came to hate the sight of it.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 15096
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "So a few years ago we changed tack completely. Today, the overwhelming majority of the power we generate comes from rooftop solar, with panels fitted on public buildings right across the parish. The old turbine, you'll be relieved to hear, is long gone.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 17496
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "We did briefly look into a small hydro scheme down on the river, but the licensing proved utterly impossible, so please don't ask me about the water wheel this evening, because it simply never happened.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 12192
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "Now, how do you actually join us? Membership is wonderfully simple, though there is one condition that tends to surprise people. We don't ask you to attend endless committee meetings, and we certainly don't expect you to give up every weekend to volunteer.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 16944
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "What we do ask is that every new member buys at least one share, which is a minimum investment of fifty pounds. That single share makes you a genuine part-owner of the co-operative, and collectively it's what funds our next installation.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 15072
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "In return, members enjoy two very concrete benefits that I'd like to highlight this evening. First, once the co-op moves into profit each year, you receive a modest annual dividend paid on the shares you hold.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 14016
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "And second, and this is easily the more popular one, every member is entitled to a free home energy audit, where one of our trained volunteers comes round to your house and shows you exactly where you're wasting energy and money.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 14328
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "What you don't get, and I really must stress this because it's such a common misunderstanding, is cheaper electricity flowing into your own home. The panels feed the public buildings they sit on, not your private supply.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 14040
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "Right, let me quickly walk you through our various sites, because you'll spot them all on the big map by the door, and it's genuinely worth knowing the current state of play at each one.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 10992
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "The primary school was our very first solar project, and its roof has been generating happily for six years now without a hitch. It's very much our flagship, and it remains fully operational.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 12912
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "The village hall, by contrast, is where we're heading next. The panels have already been ordered, the scaffolding goes up in the spring, and it is firmly the next site in line for installation.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 12336
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "The old mill, sadly, turned out to be a real disappointment. Our structural surveyors found that the ageing timber roof simply couldn't bear the extra weight, so we've had to rule it out altogether as unsuitable.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 13992
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "The sports pavilion is an interesting case. It doesn't carry any panels of its own, but it is where we've installed the large battery that stores surplus power for the entire network to draw on after dark.",
+          "audio": "audio/p2_s016.mp3",
+          "durationMs": 13656
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "And the library, finally, is the one building we don't actually own, so we can't touch its roof. However, the parish council kindly lets us use its back room for all of our public meetings, which is where you'll find us on the first Tuesday of every month.",
+          "audio": "audio/p2_s017.mp3",
+          "durationMs": 16848
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "So that's the whistle-stop tour. Do please take a leaflet on your way out, help yourself to a cup of tea, and come and find me directly if you'd like to sign up as a member tonight.",
+          "audio": "audio/p2_s018.mp3",
+          "durationMs": 12024
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "Hillbrook Community Energy was originally founded in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "lower residents' electricity bills."
+                },
+                {
+                  "key": "B",
+                  "text": "cut the village's carbon emissions."
+                },
+                {
+                  "key": "C",
+                  "text": "create jobs for local people."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002",
+                "p2_s003"
+              ],
+              "explanation": "The founding purpose was to reduce carbon emissions; cheaper bills were only a later side effect."
+            },
+            {
+              "number": 12,
+              "prompt": "Most of the co-operative's electricity now comes from",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a wind turbine."
+                },
+                {
+                  "key": "B",
+                  "text": "rooftop solar panels."
+                },
+                {
+                  "key": "C",
+                  "text": "a river hydro scheme."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "The turbine was scrapped and the majority of power now comes from rooftop solar; the hydro scheme never happened."
+            },
+            {
+              "number": 13,
+              "prompt": "To join the co-operative, every new member must",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "attend monthly meetings."
+                },
+                {
+                  "key": "B",
+                  "text": "volunteer at weekends."
+                },
+                {
+                  "key": "C",
+                  "text": "buy at least one share."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s007",
+                "p2_s008"
+              ],
+              "explanation": "The one condition is buying at least one share; meetings and weekend volunteering are explicitly not required."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO benefits does the coordinator say members receive?",
+          "options": [
+            {
+              "key": "A",
+              "text": "an annual dividend on their shares"
+            },
+            {
+              "key": "B",
+              "text": "a free home energy audit"
+            },
+            {
+              "key": "C",
+              "text": "cheaper electricity at home"
+            },
+            {
+              "key": "D",
+              "text": "free solar panels for their roof"
+            },
+            {
+              "key": "E",
+              "text": "discounted home insulation"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "B"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s009",
+            "p2_s010",
+            "p2_s011"
+          ],
+          "explanation": "Members receive an annual dividend and a free home energy audit; cheaper home electricity is explicitly ruled out as a misunderstanding."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the coordinator say about each site? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "already generating and fully operational"
+            },
+            {
+              "key": "B",
+              "text": "the next site due for installation"
+            },
+            {
+              "key": "C",
+              "text": "ruled out as unsuitable"
+            },
+            {
+              "key": "D",
+              "text": "houses the network battery"
+            },
+            {
+              "key": "E",
+              "text": "used for public meetings"
+            },
+            {
+              "key": "F",
+              "text": "open for guided tours"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the primary school",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "The school was the first project and remains fully operational after six years."
+            },
+            {
+              "number": 17,
+              "prompt": "the village hall",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "Panels are ordered and it is firmly the next site in line for installation."
+            },
+            {
+              "number": 18,
+              "prompt": "the old mill",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "Its timber roof cannot bear the weight, so it was ruled out as unsuitable."
+            },
+            {
+              "number": 19,
+              "prompt": "the sports pavilion",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s016"
+              ],
+              "explanation": "It has no panels but houses the large battery for the whole network."
+            },
+            {
+              "number": 20,
+              "prompt": "the library",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s017"
+              ],
+              "explanation": "The co-op doesn't own it but uses its back room for public meetings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan a coursework project on renewable energy",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Maya (student)",
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "id": "C",
+          "role": "Tom (student)",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, let's use this session to really nail down your group project on renewable energy. Whereabouts have the two of you finally landed on the topic?",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 9384
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We went back and forth on it for ages, honestly. Tom was very keen on offshore wind, and I rather liked the idea of tidal power because it's so wonderfully predictable.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 10920
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "C",
+          "text": "But in the end we've settled on the community solar scheme out at Hillbrook, mainly because it's the one thing we can genuinely get access to, along with its data.",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 9840
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "A",
+          "text": "That's a sensible, grounded choice, and I'm glad you've resisted the temptation to be over-ambitious. Access really is half the battle with projects like these, and far too many groups pick something glamorous that they then can't actually study in any depth. So tell me, where exactly is all your data going to come from?",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 18696
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "C",
+          "text": "Well, we did seriously consider interviewing the engineers who installed the panels, but their diaries turned out to be completely impossible to pin down.",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 9600
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "So instead we're going to use the generation figures the co-op publishes online, a full public dataset stretching back six years. It's far richer than anything we could ever gather ourselves.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 12000
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "Good, that's a much more robust approach, and it saves you an enormous amount of legwork. Now, if I'm being honest with you, the thing that worries me a little is the timescale.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 10776
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "B",
+          "text": "You mean the deadline?",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 2016
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Precisely. Six weeks is really quite tight for the amount of analysis you're describing. The cost certainly isn't a problem, since the data is free, and your sample size looks more than ample; it's purely whether you'll actually finish in time.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 15048
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "C",
+          "text": "Point well taken. We'll build in a bit of slack around the edges.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 5280
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Please do, because examiners can always tell when a report has been rushed together in the final week. Now, turning to the substance of it: in your written report, what are you actually going to argue is the single standout advantage of community solar over all the alternatives you looked at?",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 16272
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "B",
+          "text": "We keep coming back to public support, actually. People feel a real sense of ownership over it, so they champion it locally; that social buy-in seems to matter far more than the pure economics.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 12528
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "C",
+          "text": "I'd half expected us to land on low maintenance as the headline, but honestly the community enthusiasm is the thread that runs through absolutely everything we found.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 9888
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "A",
+          "text": "That's a genuinely mature insight; the social dimension is so often underrated in these analyses. Right, let's divide up the workload properly. Who is doing what?",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 11784
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "C",
+          "text": "I'll take the site visit and write it up afterwards, since I'm out at Hillbrook most weekends anyway walking the dog.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 7248
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "B",
+          "text": "And I'll handle the cost analysis, because spreadsheets are very much my comfort zone. I actually enjoy them.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 7872
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "Excellent. And what about the literature review? That's usually the part that swallows the most time.",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 7536
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "B",
+          "text": "Ah, that one's actually done and dusted already. We finished the whole thing before Christmas, so we can happily tick it off the list.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 9024
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "C",
+          "text": "The interview questions, though, we've decided to drop entirely, now that we're not interviewing anybody. There's simply no point drafting them.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 10056
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "Agreed, cut them out completely. And who is preparing the final presentation?",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 5976
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "B",
+          "text": "We thought we'd put that together jointly, right at the very end, once all the findings are in. A proper shared effort between the two of us.",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 9000
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "C",
+          "text": "There is one more thing, though. The risk assessment for the site visit is a sticking point. We can't submit that one ourselves; it needs your formal sign-off before I'm even allowed up on the roof.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 13080
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "A",
+          "text": "Quite right too, that's health and safety for you, and I'd be failing in my duty if I let you climb up there without it. Send it across to me by email and I'll approve it this week. Is there anything else still outstanding that you want my view on?",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 14928
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "B",
+          "text": "Just the word limit, really. We're told the report should be around four thousand words, and with all the data tables we're worried about overshooting quite badly.",
+          "audio": "audio/p3_s024.mp3",
+          "durationMs": 10008
+        },
+        {
+          "id": "p3_s025",
+          "speaker": "A",
+          "text": "A very common anxiety, but don't fret about it. Tables and figures sit in an appendix and won't count against your total, so you've got far more room than you think for the actual argument.",
+          "audio": "audio/p3_s025.mp3",
+          "durationMs": 11304
+        },
+        {
+          "id": "p3_s026",
+          "speaker": "C",
+          "text": "Oh, that's a relief. In that case I think we genuinely have everything we need to crack on.",
+          "audio": "audio/p3_s026.mp3",
+          "durationMs": 6936
+        },
+        {
+          "id": "p3_s027",
+          "speaker": "A",
+          "text": "Marvellous. Then let's leave it there for today. Send me the risk assessment, keep a close eye on that deadline, and book another slot with me for a fortnight's time so we can review your first draft together.",
+          "audio": "audio/p3_s027.mp3",
+          "durationMs": 13104
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The students have decided to focus their project on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "tidal power."
+                },
+                {
+                  "key": "B",
+                  "text": "offshore wind."
+                },
+                {
+                  "key": "C",
+                  "text": "a community solar scheme."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s002",
+                "p3_s003"
+              ],
+              "explanation": "They chose the Hillbrook community solar scheme; tidal and offshore wind were only considered."
+            },
+            {
+              "number": 22,
+              "prompt": "Their main source of data will be",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "interviews with the engineers."
+                },
+                {
+                  "key": "B",
+                  "text": "a published online dataset."
+                },
+                {
+                  "key": "C",
+                  "text": "their own measurements."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s005",
+                "p3_s006"
+              ],
+              "explanation": "They will use the co-op's published online figures; the engineer interviews fell through."
+            },
+            {
+              "number": 23,
+              "prompt": "The tutor's main concern about the project is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the timescale."
+                },
+                {
+                  "key": "B",
+                  "text": "the sample size."
+                },
+                {
+                  "key": "C",
+                  "text": "the cost."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s007",
+                "p3_s009"
+              ],
+              "explanation": "The tutor worries about the tight six-week timescale; cost and sample size are both fine."
+            },
+            {
+              "number": 24,
+              "prompt": "They will argue the greatest advantage of community solar is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "low maintenance."
+                },
+                {
+                  "key": "B",
+                  "text": "strong public support."
+                },
+                {
+                  "key": "C",
+                  "text": "predictable output."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s012",
+                "p3_s013"
+              ],
+              "explanation": "They settle on public support as the standout advantage, rejecting low maintenance."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who will deal with each task, or what is its status? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Maya will do it"
+            },
+            {
+              "key": "B",
+              "text": "Tom will do it"
+            },
+            {
+              "key": "C",
+              "text": "prepared jointly at the end"
+            },
+            {
+              "key": "D",
+              "text": "already completed"
+            },
+            {
+              "key": "E",
+              "text": "dropped from the plan"
+            },
+            {
+              "key": "F",
+              "text": "needs the tutor's approval"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the site visit",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "Tom will do the site visit as he is at Hillbrook most weekends."
+            },
+            {
+              "number": 26,
+              "prompt": "the cost analysis",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "Maya will handle the cost analysis as spreadsheets are her comfort zone."
+            },
+            {
+              "number": 27,
+              "prompt": "the literature review",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "The literature review is already finished, done before Christmas."
+            },
+            {
+              "number": 28,
+              "prompt": "the interview questions",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s019"
+              ],
+              "explanation": "The interview questions are dropped since no one is being interviewed."
+            },
+            {
+              "number": 29,
+              "prompt": "the final presentation",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s021"
+              ],
+              "explanation": "The presentation will be prepared jointly at the very end."
+            },
+            {
+              "number": 30,
+              "prompt": "the risk assessment",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s022"
+              ],
+              "explanation": "The risk assessment needs the tutor's sign-off before the site visit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on ocean currents and their role in the climate system",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-GB-LibbyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good afternoon, everyone. Today we turn our attention to the oceans, and specifically to the great currents that circulate through them, a system that does far more to govern our climate than most people ever appreciate.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 14256
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Let's begin with what actually sets all this water in motion. At the surface, the currents are largely pushed along by the prevailing winds. But the far more important deep circulation is driven by differences in temperature and in salinity, that is, by how salty the water happens to be.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 19776
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "Because it is powered by both heat and salt together, scientists give this global system a rather grand name: the thermohaline circulation. 'Thermo' stands for temperature and 'haline' for salt, and it forms a single, continuous, planet-spanning loop.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 17688
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "The broad pattern works roughly like this. Warm, relatively light surface water flows steadily away from the equator and travels towards the poles, carrying with it truly enormous quantities of heat energy.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 14184
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "As that water pushes on into much colder regions, it gradually surrenders its warmth to the atmosphere above. And here's the crucial bit: as it cools, the water becomes more dense, heavier, if you prefer to think of it that way, until eventually it sinks down into the deep ocean.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 18648
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "This dramatic sinking, which happens most powerfully in the North Atlantic, then pulls yet more warm water up behind it to take its place, and in this way the whole oceanic conveyor keeps steadily turning, year after year.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 13608
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "The most famous single limb of this entire system, at least for those of us living in Europe, is of course the Gulf Stream. It ferries warmth all the way from the Gulf of Mexico across the Atlantic, and it is the sole reason north-west Europe stays so remarkably mild for its latitude.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 18360
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "Just consider that London actually sits further north than parts of Canada that endure absolutely ferocious winters. Without that steady supply of oceanic warmth, our own climate here would be a great deal harsher than it currently is.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 15840
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "So the first big idea I want you to take away is this: ocean currents distribute heat right around the planet, smoothing out the fierce contrast between the baking tropics and the frozen poles that would otherwise exist.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 14400
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "But heat, importantly, is not the only cargo these currents carry. They also transport dissolved nutrients up from the cold depths, and it is precisely these nutrients that feed the plankton sitting right at the very base of the entire marine food web.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 16848
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "Now we come to the part that genuinely worries climate scientists. As the vast ice sheets of Greenland melt at an accelerating rate, they pour truly enormous amounts of fresh water straight into the North Atlantic.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 14592
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "And that matters enormously, because fresh water is considerably less dense than salty water. Dilute the surface of the ocean in this way and you make it much harder for the water to sink; and if it cannot sink properly, then the whole conveyor inevitably begins to slow down.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 17520
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "A serious weakening of the circulation would not, contrary to what certain disaster films suggest, freeze the entire planet overnight. But it could shift global rainfall patterns quite dramatically, and in particular it could badly disrupt the monsoon on which literally billions of people depend for their crops.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 19920
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "So how on earth do we know any of this is actually happening? For many years the data were frustratingly patchy. But today, researchers track the flow using great arrays of floats that drift along with the currents and radio back precise measurements of temperature and salinity from a whole range of depths.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 20016
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "These clever instruments have already revealed that the circulation is indeed measurably weaker than it was a full century ago, although there remains lively and genuine debate about just how quickly that worrying trend is likely to continue in the decades ahead.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 15408
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "So, to sum the whole thing up: we have a single salt-and-heat engine, quietly redistributing warmth, faithfully feeding the seas, and holding all of our regional climates in a delicate balance that we really would be extremely unwise to take for granted. We'll pick up the consequences for fisheries next week.",
+          "audio": "audio/p4_s016.mp3",
+          "durationMs": 19800
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "layout": "notes",
+          "title": "Ocean Currents and Climate — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "Deep circulation is driven by differences in salinity and ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "temperature"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "The deep circulation is driven by differences in temperature and salinity."
+            },
+            {
+              "number": 32,
+              "prompt": "The whole global system is called the ______ circulation.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "thermohaline"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "Combining heat and salt, the system is named the thermohaline circulation."
+            },
+            {
+              "number": 33,
+              "prompt": "Warm surface water flows away from the equator towards the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "poles"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "Warm surface water travels towards the poles, carrying heat."
+            },
+            {
+              "number": 34,
+              "prompt": "As it cools, the water becomes more ______ and sinks.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "dense"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Cooling makes the water more dense so that it sinks."
+            },
+            {
+              "number": 35,
+              "prompt": "The Gulf Stream keeps north-west Europe unusually ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "mild"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "The Gulf Stream keeps north-west Europe remarkably mild for its latitude."
+            },
+            {
+              "number": 36,
+              "prompt": "Ocean currents distribute ______ around the planet.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "heat"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "The first key idea is that currents distribute heat around the planet."
+            },
+            {
+              "number": 37,
+              "prompt": "Currents also carry ______ that feed the plankton.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "nutrients"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Currents carry dissolved nutrients that feed the plankton at the base of the food web."
+            },
+            {
+              "number": 38,
+              "prompt": "Melting Greenland ice adds ______ water to the North Atlantic.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "fresh"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "Melting ice pours fresh water into the North Atlantic."
+            },
+            {
+              "number": 39,
+              "prompt": "A slower circulation could disrupt the ______ that crops depend on.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "monsoon"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s013"
+              ],
+              "explanation": "A slowdown could disrupt the monsoon on which billions depend for crops."
+            },
+            {
+              "number": 40,
+              "prompt": "Researchers track the flow using arrays of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "floats"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s014"
+              ],
+              "explanation": "Researchers use arrays of drifting floats to track the currents."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

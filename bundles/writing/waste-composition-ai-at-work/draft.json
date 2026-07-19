@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Waste Composition & AI at Work",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "writing",
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The table below shows the composition of municipal waste in one city in 1995 and 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "table",
+        "title": "Composition of municipal waste in one city (%), 1995 and 2023",
+        "columns": [
+          "Waste category",
+          "1995 (%)",
+          "2023 (%)"
+        ],
+        "rows": [
+          [
+            "Organic (food and garden)",
+            "44",
+            "30"
+          ],
+          [
+            "Paper and cardboard",
+            "24",
+            "17"
+          ],
+          [
+            "Plastic",
+            "8",
+            "25"
+          ],
+          [
+            "Glass and metal",
+            "14",
+            "10"
+          ],
+          [
+            "Other (textiles, electronics, mixed)",
+            "10",
+            "18"
+          ]
+        ]
+      },
+      "guidance": "Note that organic waste was the largest share in 1995 and, despite falling sharply, remains the largest category even in 2023 (30% vs plastic's 25%); plastic itself more than tripled to become the second-largest category by 2023 — group the declining categories (organic, paper, glass/metal) against the rising ones (plastic, other), and quote key figures."
+    },
+    {
+      "task": 2,
+      "prompt": "Artificial intelligence is expected to take over many of the jobs currently done by people.\n\nWhat problems does this create, and what solutions can you suggest?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Identify two or three concrete problems (e.g. unemployment among routine workers, widening inequality, loss of income for governments) and pair each with a workable solution (retraining programmes, education reform, taxation or regulation), keeping a clear problem–solution structure."
+    }
+  ]
+}

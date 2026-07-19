@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Cave Art, Street Lighting & Slow Reading",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Reading the Walls: Dating Prehistoric Cave Paintings",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "When painted bison were noticed on the ceiling of a cave at Altamira in northern Spain in 1879, most scholars dismissed them as a modern hoax: the images were judged far too accomplished to be the work of Ice Age hunters. It took a quarter of a century, and the discovery of comparable paintings sealed beneath undisturbed ancient deposits in France, before the academic establishment conceded that the art was genuinely prehistoric. That admission, however, opened a question that has occupied archaeologists ever since. Accepting that a painting is old is one thing; establishing precisely how old is quite another, and for more than a hundred years the answer proved remarkably elusive."
+        },
+        {
+          "id": "B",
+          "text": "For most of the twentieth century, researchers had little choice but to date cave art by its style. Paintings were arranged into sequences on the assumption that techniques evolved steadily, from crude outlines towards shaded, lifelike figures, and a panel was assigned an age according to where its manner of execution appeared to sit in that progression. The approach was ingenious but circular, since the sequence was constructed from the very images it was supposed to date. When independent methods finally became available, several confident stylistic attributions collapsed: certain supposedly late masterpieces turned out to be far older than works classed as primitive, and the neat evolutionary ladder had to be abandoned."
+        },
+        {
+          "id": "C",
+          "text": "The first independent method was radiocarbon dating, which measures the steady decay of a radioactive form of carbon in once-living material. Its application to rock art became practical in the 1980s, when accelerator mass spectrometry reduced the amount of pigment required from grams to a few milligrams, small enough to sample a painting without visibly disfiguring it. Yet the technique has a strict limitation: it works only on pigments that contain carbon. Figures drawn in charcoal can be dated directly, but a vast number of images were made with red ochre, an iron-based mineral that carries no carbon at all and is therefore invisible to the method. Contamination adds further doubt, since older or younger carbon lodged in the porous rock can distort a result by thousands of years."
+        },
+        {
+          "id": "D",
+          "text": "A different clock has since transformed the field. Water seeping through limestone deposits thin crusts of calcite over cave walls, and these layers trap minute traces of uranium, which decays into thorium at a known rate. By measuring the ratio of the two elements, scientists can calculate when a crust formed. Where calcite has grown on top of a painting, the crust must be younger than the image beneath it, so the date provides a minimum age; where paint was applied over an existing crust, the same logic yields a maximum. The method, known as uranium-thorium dating, requires no carbon at all and can reach far beyond radiocarbon's effective limit of roughly fifty thousand years."
+        },
+        {
+          "id": "E",
+          "text": "The results have been startling. In 2018, uranium-thorium analysis of crusts in three Spanish caves indicated that a red ladder-shaped sign, several hand stencils and various painted lines were at least sixty-five thousand years old — some twenty thousand years before modern humans are known to have reached the region. If the dates hold, the artists can only have been Neanderthals, a species long caricatured as incapable of symbolic thought. Comparable techniques applied on the island of Sulawesi in Indonesia have dated a painted wild pig to at least forty-five thousand years ago, quietly displacing Europe from its assumed position as the birthplace of figurative art."
+        },
+        {
+          "id": "F",
+          "text": "Not everyone is persuaded. Critics point out that calcite is not always a closed system: water can wash uranium out of a crust long after it forms, an effect that makes a sample appear older than it really is. Others question whether the tiny areas sampled truly relate to the paintings they overlie. Defenders respond that they analyse each crust layer by layer and discard any sequence whose dates fall out of chronological order, and that consistent results from multiple caves are difficult to explain away. The dispute is conducted in the pages of scientific journals with unusual heat, because what is at stake is nothing less than the identity of the first artists."
+        },
+        {
+          "id": "G",
+          "text": "Dating, ironically, has proved easier to fund than protection. The breath of visitors raises humidity and carbon dioxide inside a cave, encouraging algae and fungi that eat into the pigment; at Lascaux in France the damage became so severe that the cave was closed to the public in 1963, and an exact replica was later built nearby for tourists. Researchers now monitor the originals remotely and enter only rarely, under strict controls. However precisely their age is measured, the paintings remain irreplaceable, and most specialists accept a sobering principle: a date can always be revised, but a destroyed image can never be recovered."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "Dating methods for cave art",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Radiocarbon dating works directly on figures drawn in ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "charcoal"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'Figures drawn in charcoal can be dated directly.'"
+            },
+            {
+              "number": 2,
+              "prompt": "Images made with red ______ contain no carbon and cannot be radiocarbon-dated",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "ochre",
+                "ocher"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'a vast number of images were made with red ochre... invisible to the method.'"
+            },
+            {
+              "number": 3,
+              "prompt": "Water passing through limestone leaves crusts of ______ on cave walls",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "calcite"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'Water seeping through limestone deposits thin crusts of calcite over cave walls.'"
+            },
+            {
+              "number": 4,
+              "prompt": "The uranium trapped in these crusts turns into ______ at a fixed rate",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "thorium"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'uranium, which decays into thorium at a known rate.'"
+            },
+            {
+              "number": 5,
+              "prompt": "A crust that formed over a painting supplies a ______ age for the image",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "minimum"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: a crust on top of a painting means 'the date provides a minimum age'."
+            },
+            {
+              "number": 6,
+              "prompt": "After Lascaux was shut, an exact ______ was constructed for visitors",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "replica"
+              ],
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: 'an exact replica was later built nearby for tourists.'"
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "The Altamira paintings were immediately recognised by scholars as genuine Ice Age art.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A says most scholars dismissed them as a modern hoax, and acceptance took a quarter of a century."
+            },
+            {
+              "number": 8,
+              "prompt": "Stylistic dating rested on the belief that artistic methods developed in a steady progression.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: paintings were sequenced 'on the assumption that techniques evolved steadily' from crude to lifelike."
+            },
+            {
+              "number": 9,
+              "prompt": "Accelerator mass spectrometry increased the quantity of pigment needed for a radiocarbon date.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C states the technique reduced the required sample from grams to a few milligrams."
+            },
+            {
+              "number": 10,
+              "prompt": "Uranium-thorium dating was originally invented for archaeological purposes.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "The passage explains how the method works but never says why or for what field it was originally developed."
+            },
+            {
+              "number": 11,
+              "prompt": "If the 2018 Spanish dates are correct, the paintings cannot have been made by modern humans.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the dates precede modern humans' arrival by some twenty thousand years, so 'the artists can only have been Neanderthals'."
+            },
+            {
+              "number": 12,
+              "prompt": "The scientific community is united in accepting uranium-thorium dates for cave paintings.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F opens 'Not everyone is persuaded' and details critics' objections to the method."
+            },
+            {
+              "number": 13,
+              "prompt": "Visitor numbers at the Lascaux replica have fallen in recent years.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "The replica is mentioned, but nothing is said about how many people visit it or any trend in numbers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "From Gas Lamps to LEDs: A History of Street Lighting",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "For most of urban history, nightfall closed the city down. Respectable citizens hurried home before dark, gates were locked, and anyone abroad after curfew risked both the watchman's suspicion and the robber's knife. Those who could afford it hired link-boys, children who carried flaming torches through the streets for a small fee, though the boys themselves were widely suspected of leading their customers into the hands of thieves. A few municipalities ordered householders to hang a candle or oil lamp outside their doors on moonless nights, but the flames were feeble, expensive to tend and easily extinguished by wind and rain. Illumination, such as it was, remained a private duty rather than a public service."
+        },
+        {
+          "id": "B",
+          "text": "The transformation began with coal gas. In the 1790s the Scottish engineer William Murdoch lit first his own house and then an entire factory in Birmingham with gas produced by heating coal, and in 1807 a stretch of Pall Mall in London became the first street in the world to be lit by the new fuel. Sceptics abounded — one eminent scientist reportedly scoffed that piping flammable gas beneath a city was madness — yet within a generation the doubters were comprehensively routed. By the 1820s London had tens of thousands of gas lamps fed by hundreds of miles of underground mains, and every ambitious city in Europe and North America was laying pipes of its own."
+        },
+        {
+          "id": "C",
+          "text": "Gaslight rewrote the rhythms of urban life. Shops stayed open into the evening, theatres and restaurants multiplied, and a night-time economy appeared in districts that darkness had previously abandoned. The lamps required an army of lamplighters, who walked fixed rounds at dusk with long poles to open the gas cocks and returned at dawn to close them, a trade that survived in some cities well into the twentieth century. Contemporaries credited the glowing streets with reducing crime, and while modern historians argue that this effect is difficult to separate from the spread of professional police forces during the same period, the association between lighting and safety took deep root in the public mind."
+        },
+        {
+          "id": "D",
+          "text": "Electricity announced itself brutally. The first electric street lights, arc lamps installed in Paris and London in 1878, produced a dazzling blue-white glare so intense that some American cities mounted them on high towers to spread the punishing brightness over a wider area; pedestrians complained that the light was fit for lighthouses, not pavements. The gentler incandescent bulb, commercialised in the following decade, suited human eyes far better, and its adoption was accelerated by a simple economic fact: an electric lamp needed no nightly visit from a lamplighter. The gas companies fought back with the incandescent gas mantle, which multiplied the brightness of their flames, and the two technologies competed street by street for nearly half a century."
+        },
+        {
+          "id": "E",
+          "text": "The economics of the twentieth century favoured efficiency above all, and the winner was sodium. Low-pressure sodium lamps, introduced in the 1930s, converted electricity into visible light more efficiently than any rival, and their characteristic orange glow became the universal signature of the post-war night. That glow, however, was almost monochromatic: beneath it, cars, clothing and skin were reduced to indistinguishable shades of amber, and colours could not be told apart at all. Astronomers tolerated sodium precisely because its narrow band of light was easy to filter out of telescope observations, an accommodation they would later remember with something close to regret."
+        },
+        {
+          "id": "F",
+          "text": "The latest revolution is solid-state. Light-emitting diodes consume a fraction of the power of the lamps they replace, last for decades and can be dimmed or brightened remotely, and cities have converted to them at extraordinary speed since the 2010s. Yet the first generation of LED street lights emitted light rich in blue wavelengths, which scatters more readily in the atmosphere and brightens the night sky far beyond city limits. Physicians warned that blue-rich light suppresses melatonin, the hormone that regulates sleep, and biologists documented disoriented migrating birds and hatchling turtles crawling towards car parks instead of the sea. Several cities that installed harsh white LEDs subsequently paid to retrofit warmer ones."
+        },
+        {
+          "id": "G",
+          "text": "The response has been a quiet rethinking of what street lighting is actually for. The dark-sky movement, once a lobby of amateur astronomers, now advises governments on shielding fixtures so that light falls on the pavement rather than the heavens, and a growing number of towns switch their lamps off, or dim them sharply, in the small hours. Engineers no longer boast of banishing the night, as their Victorian predecessors did, but of illuminating it precisely: enough light, where it is needed, when it is needed, and no more. After two centuries of ever-brighter streets, the most modern idea in the field is deliberate darkness."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "Efficiency triumphs at the cost of colour"
+            },
+            {
+              "key": "ii",
+              "text": "Aiming for precision rather than ever more brightness"
+            },
+            {
+              "key": "iii",
+              "text": "A new fuel overcomes its critics"
+            },
+            {
+              "key": "iv",
+              "text": "The danger of explosions in underground pipes"
+            },
+            {
+              "key": "v",
+              "text": "Cheap to run but troubling for health and wildlife"
+            },
+            {
+              "key": "vi",
+              "text": "New evening habits and a belief about crime"
+            },
+            {
+              "key": "vii",
+              "text": "A harsh debut followed by a long commercial rivalry"
+            },
+            {
+              "key": "viii",
+              "text": "The rising price of gas forces a change"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B describes the arrival of coal gas and how the sceptics were 'comprehensively routed' within a generation."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "vi",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C covers evening shopping and entertainment plus the popular association between lighting and falling crime."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "vii",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D opens with the brutal glare of arc lamps and ends with gas and electricity competing 'street by street for nearly half a century'."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E explains that sodium won on efficiency while rendering the world in monochrome amber."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F details the low running costs of LEDs alongside warnings about sleep hormones, birds and turtles."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "According to the passage, link-boys were widely suspected of",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "charging more than their service was worth."
+                },
+                {
+                  "key": "B",
+                  "text": "cooperating with criminals against their customers."
+                },
+                {
+                  "key": "C",
+                  "text": "starting fires with their torches."
+                },
+                {
+                  "key": "D",
+                  "text": "ignoring the city's curfew regulations."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the boys were 'widely suspected of leading their customers into the hands of thieves'."
+            },
+            {
+              "number": 20,
+              "prompt": "The writer identifies which economic advantage of the incandescent electric bulb over gas?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It did not require nightly attention from a worker."
+                },
+                {
+                  "key": "B",
+                  "text": "It was considerably cheaper to manufacture."
+                },
+                {
+                  "key": "C",
+                  "text": "It used fuel that cities could produce locally."
+                },
+                {
+                  "key": "D",
+                  "text": "It lasted far longer before needing replacement."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'an electric lamp needed no nightly visit from a lamplighter'."
+            },
+            {
+              "number": 21,
+              "prompt": "Astronomers accepted sodium street lighting because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "its orange colour did not reach the upper atmosphere."
+                },
+                {
+                  "key": "B",
+                  "text": "it was switched off during observation hours."
+                },
+                {
+                  "key": "C",
+                  "text": "its narrow band of light could be filtered from observations."
+                },
+                {
+                  "key": "D",
+                  "text": "it was dimmer than the lamps it replaced."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: sodium's 'narrow band of light was easy to filter out of telescope observations'."
+            },
+            {
+              "number": 22,
+              "prompt": "What did some cities do after adopting the first generation of LED street lights?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "They returned to sodium lamps at great expense."
+                },
+                {
+                  "key": "B",
+                  "text": "They spent money replacing them with warmer lighting."
+                },
+                {
+                  "key": "C",
+                  "text": "They restricted LEDs to major roads only."
+                },
+                {
+                  "key": "D",
+                  "text": "They sued the manufacturers over health effects."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: cities that installed harsh white LEDs 'subsequently paid to retrofit warmer ones'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "Gas companies answered the electric bulb with the incandescent gas ______, which greatly brightened their flames.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "mantle"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'The gas companies fought back with the incandescent gas mantle, which multiplied the brightness of their flames.'"
+            },
+            {
+              "number": 24,
+              "prompt": "Under sodium light, objects and people appeared only in shades of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "amber"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'cars, clothing and skin were reduced to indistinguishable shades of amber'."
+            },
+            {
+              "number": 25,
+              "prompt": "Doctors cautioned that blue-rich light interferes with ______, the hormone controlling sleep.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "melatonin"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'blue-rich light suppresses melatonin, the hormone that regulates sleep'."
+            },
+            {
+              "number": 26,
+              "prompt": "The dark-sky movement recommends ______ fixtures so that light is directed at the ground.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "shielding"
+              ],
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: the movement 'advises governments on shielding fixtures so that light falls on the pavement rather than the heavens'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "The Case for Slow Reading",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "We are reading more words than any generation in history, and arguably reading them worse. The average knowledge worker consumes a torrent of messages, posts and headlines each day, and eye-tracking studies show how it is done: the gaze sweeps across the first line, drops down the left margin, samples a phrase here and a keyword there, and moves on. Researchers who watch these darting patterns describe them not as reading but as scanning, a triage exercise in which text is assessed rather than absorbed. My contention is that this habit, harmless in small doses, is quietly becoming our default mode of engaging with the written word — and that when it does, we lose something for which no gain in efficiency can compensate."
+        },
+        {
+          "id": "B",
+          "text": "The loss is easier to specify than critics of screen culture usually manage. Reading is not a natural capacity like speech; the brain has no dedicated organ for it, and must assemble a reading circuit from regions that evolved for vision, language and memory. That circuit is plastic, which is to say it is shaped by whatever we habitually do with it. Give it years of patient, linear attention to demanding prose and it learns to hold a long argument in mind, to notice ambiguity, to run the inner voice that sounds out rhythm and irony. Give it years of skimming and it learns, with equal obedience, to sample and skip. The medium is never merely a container for reading; it is a training regime."
+        },
+        {
+          "id": "C",
+          "text": "The experimental record, though young, points in a consistent direction. When readers are given the same text on paper and on screen, comprehension of individual sentences is broadly similar, but performance diverges on tasks that require reconstructing the order of events or tracing how one idea depends on another. In one widely discussed study, readers of a short mystery story on a pocket screen were markedly worse at placing the plot's events in sequence than those who read the identical story in print. Screen readers also proved poorer judges of their own understanding, confidently predicting scores they then failed to achieve. Speed, it seems, is seductive: the fluent glide of skimming feels like mastery precisely because it never lingers long enough to collide with what it has missed."
+        },
+        {
+          "id": "D",
+          "text": "Let me concede at once what the enthusiasts of speed will otherwise seize upon. Skimming is not a disease of the digital age; scholars have skimmed for as long as there have been more books than lifetimes, and a researcher who ploughed word by word through every paper in her field would never publish anything. Nor is the screen inherently hostile to thought: the same tablet that invites skittering attention can hold an annotated critical edition of Milton. I am not proposing that we abolish the scan, which is a legitimate and sometimes essential tool. I am proposing that we stop mistaking it for the whole of reading, and that we notice how rarely, left to our devices, we now shift out of it."
+        },
+        {
+          "id": "E",
+          "text": "What would the alternative look like? Not a nostalgic retreat to some golden age of the book, which never existed, but a deliberate practice, cultivated the way we now cultivate physical exercise precisely because daily life no longer supplies it. Some readers schedule an uninterrupted hour with print and leave the phone in another room; some join slow-reading groups that take a chapter a week; schools in several countries have reintroduced sustained silent reading after discovering that pupils could decode fluently yet could not follow an extended argument. The common element is friction: slow readers place small obstacles in the way of their own haste, because they have learned that haste is now the path of least resistance."
+        },
+        {
+          "id": "F",
+          "text": "The deepest argument for slow reading, though, has little to do with test scores. Long-form prose is one of the few technologies we possess for inhabiting a mind that is not our own — for following another person's reasoning through hesitation, qualification and revision, at a pace that allows resistance as well as assent. A culture that skims everything will still have information in abundance; what it will lack is the patience on which both scholarship and sympathy depend. The reading brain took humanity millennia to build and takes each child years to acquire. It would be a strange bargain to trade it away for the convenience of never being bored."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "People today encounter less written text than previous generations did.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The writer states the opposite: 'We are reading more words than any generation in history.'"
+            },
+            {
+              "number": 28,
+              "prompt": "Occasional skimming does no real damage.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The writer calls the habit 'harmless in small doses'; the objection is to its becoming the default."
+            },
+            {
+              "number": 29,
+              "prompt": "The way we habitually read determines what the reading circuit becomes good at.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the circuit 'is plastic... shaped by whatever we habitually do with it', learning either sustained attention or sampling and skipping."
+            },
+            {
+              "number": 30,
+              "prompt": "In the mystery study, screen readers assessed their own comprehension accurately.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C says screen readers were 'poorer judges of their own understanding', predicting scores they failed to achieve."
+            },
+            {
+              "number": 31,
+              "prompt": "Reintroducing sustained silent reading has raised pupils' examination results.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Schools' reasons for reintroducing silent reading are given, but no examination outcomes of the change are reported."
+            },
+            {
+              "number": 32,
+              "prompt": "Scanning should be abandoned as a way of dealing with text.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "The writer explicitly says 'I am not proposing that we abolish the scan, which is a legitimate and sometimes essential tool.'"
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "Eye-tracking research is cited in paragraph A to show that on-screen readers typically",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "read the opening of a text and then abandon it."
+                },
+                {
+                  "key": "B",
+                  "text": "sample fragments of a text rather than absorbing it."
+                },
+                {
+                  "key": "C",
+                  "text": "read faster than they do on paper."
+                },
+                {
+                  "key": "D",
+                  "text": "concentrate mainly on unfamiliar vocabulary."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The darting gaze 'samples a phrase here and a keyword there' — assessment rather than absorption."
+            },
+            {
+              "number": 34,
+              "prompt": "In paragraph D, the writer makes which concession to defenders of rapid reading?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Skimming long predates digital technology and is often necessary."
+                },
+                {
+                  "key": "B",
+                  "text": "Screens now display text more clearly than paper does."
+                },
+                {
+                  "key": "C",
+                  "text": "Most scholarly papers do not deserve careful reading."
+                },
+                {
+                  "key": "D",
+                  "text": "Slow reading is impractical for anyone in employment."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "The writer concedes scholars 'have skimmed for as long as there have been more books than lifetimes' and calls the scan sometimes essential."
+            },
+            {
+              "number": 35,
+              "prompt": "According to the writer, the practices described in paragraph E all involve",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "abandoning digital devices entirely."
+                },
+                {
+                  "key": "B",
+                  "text": "reading aloud in organised groups."
+                },
+                {
+                  "key": "C",
+                  "text": "deliberately obstructing one's own tendency to hurry."
+                },
+                {
+                  "key": "D",
+                  "text": "returning to the reading habits of the past."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Their common element is friction: 'slow readers place small obstacles in the way of their own haste'."
+            },
+            {
+              "number": 36,
+              "prompt": "The writer's final argument is that slow reading matters chiefly because it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "improves performance in formal assessments."
+                },
+                {
+                  "key": "B",
+                  "text": "lets us follow and inhabit another person's thinking."
+                },
+                {
+                  "key": "C",
+                  "text": "protects children from excessive screen time."
+                },
+                {
+                  "key": "D",
+                  "text": "preserves the commercial market for printed books."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: long-form prose is a technology 'for inhabiting a mind that is not our own', and the case 'has little to do with test scores'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "Researchers describe the darting movement of readers' eyes not as reading but as ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "scanning"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: researchers 'describe them not as reading but as scanning'."
+            },
+            {
+              "number": 38,
+              "prompt": "The reading circuit is ______, meaning it is moulded by whatever we regularly do with it.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "plastic"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'That circuit is plastic, which is to say it is shaped by whatever we habitually do with it.'"
+            },
+            {
+              "number": 39,
+              "prompt": "Readers of the mystery on a small screen struggled to put the plot's events in ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "sequence",
+                "order"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: screen readers were 'markedly worse at placing the plot's events in sequence'; the same finding is also described as 'reconstructing the order of events'."
+            },
+            {
+              "number": 40,
+              "prompt": "What every slow-reading practice shares is ______ — small self-imposed obstacles to haste.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "friction"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'The common element is friction: slow readers place small obstacles in the way of their own haste.'"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

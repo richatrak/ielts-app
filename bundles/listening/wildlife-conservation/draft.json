@@ -1,0 +1,1151 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "title": "Practice Test — Wildlife Conservation",
+  "targetBand": "9",
+  "promptVersion": "1.0",
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A prospective volunteer phones Brackenmere Wildlife Park to register for the volunteer programme",
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the volunteer registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Brackenmere Wildlife Park — Volunteer Registration",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Harrington"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The caller spells the surname Harrington with a double R."
+            },
+            {
+              "number": 2,
+              "prompt": "Village: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Ashwell"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "He lives in a village called Ashwell near the reservoir."
+            },
+            {
+              "number": 3,
+              "prompt": "Preferred day for shift: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Saturday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "He rejects Sunday and settles on Saturday."
+            },
+            {
+              "number": 4,
+              "prompt": "Area preferred: the ______ reserve",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "wetland"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "He considers the aviary but chooses the wetland."
+            },
+            {
+              "number": 5,
+              "prompt": "Relevant background: trained as a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "teacher"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s014"
+              ],
+              "explanation": "He trained as a teacher and ran school trips."
+            },
+            {
+              "number": 6,
+              "prompt": "Additional skill: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "photography"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "He is a keen amateur at photography."
+            },
+            {
+              "number": 7,
+              "prompt": "Transport to the site: by ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bicycle"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s018"
+              ],
+              "explanation": "He will come by bicycle along the towpath."
+            },
+            {
+              "number": 8,
+              "prompt": "Must bring: sturdy ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "boots"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "The ground is muddy, so sturdy boots are required; vests and gloves are provided."
+            },
+            {
+              "number": 9,
+              "prompt": "Induction date: ______ March",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "19",
+                "nineteenth"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "The session on the fifth has passed, so the next is the nineteenth of March."
+            },
+            {
+              "number": 10,
+              "prompt": "Heard about the park from a notice in the ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "library"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s026"
+              ],
+              "explanation": "He saw a notice pinned up in the library."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Volunteer coordinator",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Prospective volunteer",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, you've reached the volunteer office at Brackenmere Wildlife Park. This is Priya speaking — how can I help you today?"
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Oh, hello. I saw a notice in the local library saying you were looking for volunteers, and I'd love to get involved. I wasn't sure whether I needed to fill anything in first."
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "You've done exactly the right thing by ringing. I'll take your details over the phone and set up a record for you, then we'll invite you to an induction. Could I start with your full name?"
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Certainly. It's Daniel Harrington. The surname is spelled H-A-double R-I-N-G-T-O-N — people quite often write it with only one R, so I always spell it out."
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Thank you, Harrington with the double R, I've got that. And a contact number where we can reach you during the day?"
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Yes, it's oh-seven-nine-double-six, then four-one-three, then two-oh-eight."
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Lovely. Now, whereabouts do you live? I ask because some of our sites are a fair distance out, and we like to match people to somewhere convenient."
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "I'm over in a village called Ashwell — that's near the reservoir, so actually not far from your wetland site at all."
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Ashwell, perfect. Which day of the week would suit you best for a regular shift? Most volunteers commit to one fixed day."
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "During the week I'm tied up with work, so it would have to be the weekend. I did wonder about Sunday, but on reflection Saturday works far better for me."
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "Saturday it is. And is there a particular area of the park you'd most like to be placed in? We have the aviary, the reptile house, and the wetland reserve."
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "I did toy with the idea of the aviary, because I love birds, but honestly what draws me most is the wetland — I could happily spend all day out there."
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "That's a popular choice. Do you have any relevant background or previous experience we should note down?"
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Well, I trained as a teacher and spent years running school trips, so I'm comfortable talking to groups. I thought that might come in useful for the guided walks."
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "Absolutely, that's exactly the sort of thing we're crying out for. I'll put teaching down as your main strength. Any practical skills on top of that?"
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "I'm a keen amateur at photography — I take a lot of wildlife shots — so if you ever need images for the newsletter, do call on me."
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "I'll make a note of the photography; our communications team will be thrilled. Now, how do you plan to get to us? Parking can be tight at the wetland gate."
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "You'll be pleased to hear I won't be adding to the traffic. I'll come by bicycle — it's a pleasant ride along the towpath and it keeps me fit."
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Wonderful, a bicycle is ideal, and there's a rack just inside the gate. A few practical things to bring: the ground gets very muddy, so you'll need sturdy boots at all times."
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "Boots, understood. I've got a decent pair already. Anything else on the list?"
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "We provide the high-visibility vests and gloves, so don't worry about kitting yourself out for those. Just bring a packed lunch and plenty of water, especially in the warmer months, because the nearest shop is a fair walk from the reserve and there's nowhere on site to buy anything. Now, let me get you booked onto an induction session."
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "Great. When's the next one?"
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "We run them monthly. There was one on the fifth, which has been and gone, so the next available session is on the nineteenth of March. Does that suit?"
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "The nineteenth is fine. I'll put it in my diary right away."
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "Marvellous. And finally, how did you say you heard about us? I like to record it so we know which adverts are working."
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "As I mentioned, it was a notice pinned up in the library — that's what prompted me to ring."
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "The library, I'll jot that down. That's everything I need for now, Daniel. We'll post you a welcome pack, and we'll see you on the nineteenth. Thanks so much for volunteering."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A ranger gives an introductory talk to visitors at Saltmarsh Wetland Nature Reserve",
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "Before the 1970s, the reserve was",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "an area of farmland."
+                },
+                {
+                  "key": "B",
+                  "text": "a natural salt marsh."
+                },
+                {
+                  "key": "C",
+                  "text": "a coastal defence works."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "It was working farmland until the sea defences were breached and the marsh reformed."
+            },
+            {
+              "number": 12,
+              "prompt": "The ranger says the reserve's main purpose is to protect",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "rare plants."
+                },
+                {
+                  "key": "B",
+                  "text": "migrating birds."
+                },
+                {
+                  "key": "C",
+                  "text": "offshore seals."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004",
+                "p2_s005"
+              ],
+              "explanation": "The migratory flocks give the site its importance, not the plants or seals."
+            },
+            {
+              "number": 13,
+              "prompt": "To see the largest flocks, visitors should come in",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "summer."
+                },
+                {
+                  "key": "B",
+                  "text": "spring."
+                },
+                {
+                  "key": "C",
+                  "text": "winter."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "Summer is quietest; the birds arrive in autumn and winter."
+            },
+            {
+              "number": 14,
+              "prompt": "The best light for photography is in the",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "early morning."
+                },
+                {
+                  "key": "B",
+                  "text": "middle of the day."
+                },
+                {
+                  "key": "C",
+                  "text": "late afternoon."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "The light is behind you and best at dawn; afternoon means shooting into the sun."
+            },
+            {
+              "number": 15,
+              "prompt": "A recent change means visitors must now",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "book their visit in advance."
+                },
+                {
+                  "key": "B",
+                  "text": "keep to the marked paths."
+                },
+                {
+                  "key": "C",
+                  "text": "pay an entry fee."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "Free roaming disturbed nesting birds, so visitors must keep to marked paths."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "matching",
+          "instruction": "What does the ranger say about each viewing point? Choose from the list A–F. You may use any letter once only.",
+          "options": [
+            {
+              "key": "A",
+              "text": "gives the best overall view of the reserve"
+            },
+            {
+              "key": "B",
+              "text": "is the best place to see a bittern"
+            },
+            {
+              "key": "C",
+              "text": "is accessible for wheelchair users"
+            },
+            {
+              "key": "D",
+              "text": "has little to see at present"
+            },
+            {
+              "key": "E",
+              "text": "is closed for repairs"
+            },
+            {
+              "key": "F",
+              "text": "requires advance booking"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the Tower Hide",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "Being high up, it gives a sweeping panorama across the whole lagoon."
+            },
+            {
+              "number": 17,
+              "prompt": "the Reedbed Hide",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "It is the one spot with a real chance of glimpsing the bittern."
+            },
+            {
+              "number": 18,
+              "prompt": "the Foreshore Hide",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "It is the only hide reachable by a level path suitable for wheelchairs."
+            },
+            {
+              "number": 19,
+              "prompt": "the Meadow Screen",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "It is newly built, the planting is immature, and there is little to see this season."
+            },
+            {
+              "number": 20,
+              "prompt": "the visitor centre",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "The guided walk leaves from the centre; among these areas it is the one linked to an organised, timed activity rather than free access."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Reserve ranger",
+          "voice": "en-GB-LibbyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "A very warm welcome, everyone, to Saltmarsh Wetland Nature Reserve. My name's Fiona, and I'm one of the rangers here — I've worked on this stretch of coast for the best part of fifteen years, so if there's anything I can't tell you about it, it probably isn't worth knowing. Before you head off along the trails, let me give you a quick orientation, because a little planning really does help you make the most of your visit."
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "First, a little history, because people are always surprised by it. This whole reserve was, until the nineteen-seventies, a working area of farmland — drained fields grazed by cattle. It was only when the sea defences were deliberately breached that the salt water flooded back in and the marsh reformed."
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "So although it looks utterly wild and ancient, what you're standing in is really a restored landscape, engineered over about fifty years. That's an important point, because it shows habitats can be brought back, not merely protected."
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Now, the single most important thing I want you to take away today concerns the birds. We are, above all, a site for migrating birds. Tens of thousands of them stop here to feed and rest on their journeys, and that is the reason the reserve exists at all."
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "People sometimes assume our priority is the rare plants, or the seals you'll occasionally spot offshore, and lovely though those are, it's the migratory flocks that give this place its international importance."
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "A word about timing, since I'm often asked. If it's the big spectacular flocks you're after, don't come in summer — that's actually our quietest stretch for numbers. The birds pour in during autumn and winter, so a cold, crisp January morning will take your breath away."
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "For photographers, one practical tip: the light is behind you, and therefore best, in the early morning. Come at dawn if you possibly can. By late afternoon you'll be shooting straight into the sun, which is far less flattering."
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "Let me also flag a change to how we manage access. We used to let people roam freely everywhere, but we've learned that disturbs the nesting birds badly, so we now ask you to keep strictly to the marked paths at all times."
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "Right, let me take you round the four main hides and viewing points, because each one offers something quite different, and it really is worth planning your route before you set off rather than wandering at random. The full circuit is about three miles on the flat, and you should allow a good two hours if you want to linger at each stop, which I'd thoroughly recommend."
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "We'll start with the Tower Hide, the tall wooden structure straight ahead of you. Because it's so high up, it gives you a sweeping panorama across the entire lagoon — it's the place to grasp the sheer scale of the reserve in one glance."
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "The Reedbed Hide, down the eastern path, is a completely different experience. It's tucked low among the reeds, and it's the one spot where, if you sit patiently and quietly, you stand a real chance of glimpsing our secretive bittern."
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "Then there's the Foreshore Hide, out towards the sea wall. I'd single that one out for anyone who struggles with walking, as it's the only hide reachable by a level, surfaced path suitable for wheelchairs and pushchairs."
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "And finally the Meadow Screen, over on the western edge. It's newly built and still settling in, so I'll be honest — the planting around it hasn't matured yet, and frankly there's not a great deal to see there this season. Give it a year or two."
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "A few housekeeping points before I let you loose. The café by the car park closes at four sharp, so do grab your tea before then. The toilets are only at the visitor centre — there are none out on the trails. And please, no dogs beyond the gate, even on a lead."
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "If you'd like to learn more, our volunteers run a free guided walk from the centre at eleven each morning, and there's a small exhibition upstairs on the history of the reclamation. Do enjoy your day, keep to the paths, and if you see anything unusual, jot it down in the sightings book by the door."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan a species-monitoring field project",
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The students have decided to monitor",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "bats."
+                },
+                {
+                  "key": "B",
+                  "text": "water voles."
+                },
+                {
+                  "key": "C",
+                  "text": "great crested newts."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "They considered bats and water voles but settled on the great crested newt."
+            },
+            {
+              "number": 22,
+              "prompt": "Their main reason for this choice is that the species",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "can be surveyed close by on campus."
+                },
+                {
+                  "key": "B",
+                  "text": "is easy to identify."
+                },
+                {
+                  "key": "C",
+                  "text": "has never been studied before."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "Conservation value aside, the main reason is the ponds are on campus, saving travel time."
+            },
+            {
+              "number": 23,
+              "prompt": "They rejected netting because it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "is too expensive."
+                },
+                {
+                  "key": "B",
+                  "text": "requires a licence."
+                },
+                {
+                  "key": "C",
+                  "text": "harms the animals."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s008"
+              ],
+              "explanation": "Netting a protected species needs a licence they could not obtain in time."
+            },
+            {
+              "number": 24,
+              "prompt": "Maya's greatest concern about torchlight counting is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the cost of equipment."
+                },
+                {
+                  "key": "B",
+                  "text": "the effect of the weather."
+                },
+                {
+                  "key": "C",
+                  "text": "the risk of miscounting."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "Rain or wind could leave the dataset too thin, which worries her most."
+            },
+            {
+              "number": 25,
+              "prompt": "The tutor advises them to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "schedule extra survey nights."
+                },
+                {
+                  "key": "B",
+                  "text": "change their species."
+                },
+                {
+                  "key": "C",
+                  "text": "shorten the project."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "He advises building in far more survey nights so wash-outs do not sink them."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who is responsible for each task, or what is its status? Choose from the list A–F. You may use any letter once only.",
+          "options": [
+            {
+              "key": "A",
+              "text": "already completed"
+            },
+            {
+              "key": "B",
+              "text": "waiting for the tutor's approval"
+            },
+            {
+              "key": "C",
+              "text": "shared by Maya and Tom"
+            },
+            {
+              "key": "D",
+              "text": "handled by Tom alone"
+            },
+            {
+              "key": "E",
+              "text": "left until the end"
+            },
+            {
+              "key": "F",
+              "text": "cancelled"
+            }
+          ],
+          "items": [
+            {
+              "number": 26,
+              "prompt": "the literature review",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "Tom gathered the papers, so it can be ticked off already."
+            },
+            {
+              "number": 27,
+              "prompt": "the risk assessment",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "It cannot be finalised until the supervisor approves it."
+            },
+            {
+              "number": 28,
+              "prompt": "the night surveys",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s017"
+              ],
+              "explanation": "Maya and Tom share them on alternate weeks."
+            },
+            {
+              "number": 29,
+              "prompt": "the data analysis",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "Tom has claimed the statistics side for himself."
+            },
+            {
+              "number": 30,
+              "prompt": "the final presentation",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s019"
+              ],
+              "explanation": "They agreed to leave the slides until the very end."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-RyanNeural"
+        },
+        {
+          "id": "B",
+          "role": "Maya",
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Tom",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, come in you two, sit down, sit down. So this is our planning meeting for the field project, and the deadline for your proposal is creeping up on us, isn't it? I've read the rough outline you emailed over the weekend, and there's plenty of promise in it, but a fair few gaps to fill in too. Talk me through where you've actually got to — Maya, why don't you kick us off?"
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "Well, we spent ages agonising over which species to monitor. We flirted with mapping the local bat population, and then with the water voles along the stream, but in the end we've settled firmly on the great crested newt."
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "Interesting choice. Why the newt over the others?"
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "Partly because it's a protected species, so there's real conservation value in the data, but mostly for a practical reason: the ponds are right on campus, so we can survey them repeatedly without the travel eating into our time."
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "Good, and I'm pleased you say so — practicality matters far more than students ever expect. I've seen no end of gorgeous project designs collapse simply because the site was two hours away and nobody could get there twice a week. Keeping it local is half the battle won. Now, how are you actually going to count them? That's the crux of any monitoring project, and it's where most proposals are weakest."
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "We looked at three methods. There's daytime netting, there's bottle-trapping, and there's torchlight counting at night. We were quite taken with netting at first."
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "But?"
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "But netting turns out to need a licence for a protected species, and we'd never get one in time. So we've decided to go with torchlight counting — you simply walk the pond edge after dark and count the eyes shining back at you. It's cheap and it needs no permit."
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Sensible. What's the biggest weakness you can see in that approach? I want you thinking critically about it before your examiner does."
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "B",
+          "text": "Honestly, the weather. Torch counts are hopeless in rain or wind, and if we get a run of bad nights, our whole dataset could be too thin to mean anything. That's the thing that genuinely worries me."
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "A fair worry, and a mature one — I'm glad you've spotted it yourselves rather than waiting for me to point it out. My advice would be to build in far more survey nights than you think you strictly need, so that a few wash-outs don't sink the whole enterprise. Redundancy is your friend here. Aim for, say, double the nights, and treat any decent-weather evening as a bonus rather than the plan."
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "That's genuinely reassuring, thank you. We were half afraid you'd tell us the whole method was too flimsy. Shall we run through who's doing what, so you can see it's all properly covered and nothing's fallen through the cracks?"
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "Please do. Let's go task by task."
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "B",
+          "text": "The background reading, the literature review, is basically done. Tom pulled all the papers together last month, so we can tick that one off already."
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "C",
+          "text": "Then the risk assessment — working near water at night obviously needs one — but that can't be finalised until you, as our supervisor, have checked and approved it."
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "A",
+          "text": "Understood, send it to me and I'll sign it off promptly. What about the fieldwork itself, the actual counting?"
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "B",
+          "text": "Maya and I will share the night surveys between us — we'll take alternate weeks so neither of us burns out. That part we're handling jointly."
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "C",
+          "text": "The data analysis, the statistics side, is squarely mine. I actually enjoy wrestling with the numbers, so I've claimed it."
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "B",
+          "text": "Which leaves the final presentation. We reckoned there's no point polishing slides until all the results are in, so we've agreed to leave that right until the very end."
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "That's a remarkably clean division of labour, and I'm impressed you've thrashed it out between yourselves without any prompting from me. One last thing before you dash off — do please keep a shared logbook of every single survey night, weather conditions and all, right down to the cloud cover and moon phase if you can manage it. Examiners genuinely love to see that you've tracked and questioned your own method as you went, rather than presenting it as if it all ran perfectly. It's often the difference between a good mark and a brilliant one. Right, off you go, and the very best of luck with it."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on coral reef ecology and the threats facing marine ecosystems",
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "layout": "notes",
+          "title": "Coral Reef Ecology — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "Reefs support around a ______ of all marine species.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "quarter"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "Reefs are home to roughly a quarter of all marine species."
+            },
+            {
+              "number": 32,
+              "prompt": "The reef is built by a tiny animal called the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "polyp"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The polyp secretes the limestone skeleton that builds the reef."
+            },
+            {
+              "number": 33,
+              "prompt": "The polyp's skeleton is made of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "limestone"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "Each polyp secretes a hard skeleton of limestone."
+            },
+            {
+              "number": 34,
+              "prompt": "The coral lives in partnership with plant-like ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "algae"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "Microscopic algae live inside the polyp's tissues."
+            },
+            {
+              "number": 35,
+              "prompt": "The algae make food for the coral through ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "photosynthesis"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "Through photosynthesis the algae produce sugars that feed the coral."
+            },
+            {
+              "number": 36,
+              "prompt": "The algae also give a healthy coral its ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "colour",
+                "color"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "The resident algae give healthy coral its brilliant colour."
+            },
+            {
+              "number": 37,
+              "prompt": "When water is too warm, the coral turns ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "white"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Having expelled its algae, the coral turns a ghostly white."
+            },
+            {
+              "number": 38,
+              "prompt": "This loss of colour is called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bleaching"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "The phenomenon is known as bleaching."
+            },
+            {
+              "number": 39,
+              "prompt": "Dissolved carbon dioxide lowers the water's pH, causing ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "acidification"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "The chemical shift is known as acidification."
+            },
+            {
+              "number": 40,
+              "prompt": "Excess ______ washed from farmland triggers smothering seaweed blooms.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "fertiliser",
+                "fertilizer"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "Too much fertiliser runs off to the coast and triggers seaweed blooms."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good afternoon. Today I want to look closely at coral reefs — ecosystems that occupy a tiny fraction of the ocean floor yet support an astonishing share of all marine life. Understanding how they work, and why they are faltering, is one of the central challenges of marine biology."
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Let me begin with a figure that never fails to surprise students. Although reefs cover well under one per cent of the sea floor, they provide a home for roughly a quarter of all marine species. That extraordinary concentration is why biologists so often call the reef the rainforest of the sea."
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "So what actually builds a reef? The architect is a tiny animal called the polyp, a soft-bodied creature related to the jellyfish. Each polyp secretes a hard skeleton of limestone beneath itself, and over centuries, as generation piles upon generation, those skeletons accumulate into the vast stony structures we recognise as a reef."
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "But the polyp does not act alone, and this partnership is the key to everything that follows. Living inside its tissues are microscopic plant-like organisms called algae. Through photosynthesis, the algae produce sugars that feed the coral, and in return the coral gives the algae shelter and nutrients. It is a textbook example of mutual dependence."
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "Crucially, it is these resident algae that give a healthy coral its brilliant colour. The coral animal itself is essentially transparent; the greens, browns and golds you see in a thriving reef are the pigments of the algae living within."
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "Now we come to the problem, and it begins with temperature. When the surrounding water grows too warm, even by a degree or two sustained over some weeks, the relationship breaks down. The stressed coral expels the algae from its tissues."
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Because the colour came from those algae, the coral that remains turns a stark, ghostly white. This is the phenomenon we call bleaching, and it has become the defining image of reefs in crisis. A bleached coral is not yet dead, but it is starving, having lost its main source of food."
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "If cooler conditions return quickly, the coral can recruit new algae and recover. But if the heat persists, the outcome is fatal, and across the world we are now seeing bleaching events strike more often and last longer than at any time on record."
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Warming is not the only threat, however. A second, more insidious process is under way in the chemistry of the water itself. The ocean absorbs a large portion of the carbon dioxide we emit, and as that gas dissolves it forms an acid, steadily lowering the water's pH."
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "This ongoing shift is known as acidification, and its danger is subtle. More acidic water makes it far harder for corals to build their limestone skeletons in the first place; in extreme cases it can even begin to dissolve existing reef structure. So while warming attacks the living partnership, acidification undermines the very foundation."
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "On top of these global forces sit a host of local pressures. Chief among them is pollution washing off the land. When farmers apply too much fertiliser, the excess is carried by rivers to the coast, where it triggers blooms of seaweed that smother the coral and block its light."
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "Overfishing compounds the harm. Strip a reef of the fish that graze the seaweed, and that same smothering vegetation spreads unchecked. Add careless tourism, anchors, and coastal construction, and you see why reefs so rarely face a single enemy at a time."
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "It is not, though, a counsel of despair, and I want to end on the responses that are showing promise. The most immediate protective tool is the reserve — designating areas where fishing and development are banned outright, allowing fish stocks and coral to recover in peace."
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "More ambitiously, scientists are now experimenting with restoration. In underwater nurseries they grow fragments of coral on frames and later transplant them onto damaged reefs, speeding up a recovery that would otherwise take decades. It is painstaking work, but early results are genuinely encouraging."
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "Ultimately, though, no reserve or nursery can succeed unless we tackle the root cause, and that means cutting our carbon emissions. Local action buys time; only global action buys a future. We'll pick up that theme, and the policy debates around it, in next week's session."
+        }
+      ]
+    }
+  ]
+}

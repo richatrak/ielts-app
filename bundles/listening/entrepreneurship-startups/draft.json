@@ -1,0 +1,1180 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "title": "Practice Test — Entrepreneurship & Startups",
+  "targetBand": "9",
+  "promptVersion": "1.0",
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A person telephones to register for a free small-business advice service",
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Enterprise Advice Service — Client Registration",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Okafor"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The client's surname is Okafor, spelled O-K-A-F-O-R with a single F."
+            },
+            {
+              "number": 2,
+              "prompt": "Type of business: a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bakery"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "He wants to turn his home baking into a proper bakery."
+            },
+            {
+              "number": 3,
+              "prompt": "Current stage: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pre-launch"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "He has recipes and a name but no sales yet, so he calls himself pre-launch."
+            },
+            {
+              "number": 4,
+              "prompt": "Adviser: Ravi ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Sharma"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s009"
+              ],
+              "explanation": "Food businesses are handled by the adviser Ravi Sharma."
+            },
+            {
+              "number": 5,
+              "prompt": "Appointment day: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Wednesday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "Ravi's sessions and the booked appointment are on a Wednesday."
+            },
+            {
+              "number": 6,
+              "prompt": "Appointment time: ______ o'clock",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "ten",
+                "10"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "The appointment is booked for ten o'clock in the morning."
+            },
+            {
+              "number": 7,
+              "prompt": "Location: the ______ Business Hub",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Northgate"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "The meeting is at the main office, the Northgate Business Hub."
+            },
+            {
+              "number": 8,
+              "prompt": "Floor: ______ floor",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "third",
+                "3"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "The office is on the third floor of the hub."
+            },
+            {
+              "number": 9,
+              "prompt": "Bring: photo ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "identification"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "He must bring photo identification to complete registration."
+            },
+            {
+              "number": 10,
+              "prompt": "Free evening workshop topic: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "marketing"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "The most popular free workshop is on marketing, especially social media."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Advice service coordinator",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Prospective client",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, Enterprise Advice Service, Fiona speaking. Are you perhaps calling to register for one of our free advice sessions today?"
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Yes, please, that's exactly it. A friend of mine recommended you, actually. She said you helped her get her little business off the ground, and I'm only just starting out myself."
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "We'd be very glad to help you. The whole service is completely free, funded by the council, so there's genuinely nothing at all for you to pay. Let me set up a record for you first. Can I take your name?"
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "It's Daniel Okafor. The surname is the one people struggle with, that's Okafor, spelled O-K-A-F-O-R. It's a Nigerian name, and it's very often misspelt with two F's, but it's really just the single one."
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "O-K-A-F-O-R, got it, a single F right at the end. And could you tell me just a little about the sort of business you've got in mind at this stage?"
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Sure. I've been baking at home for friends and family for years now, and I'd really love to turn it into a proper bakery, cakes to begin with, and then perhaps bread a little further down the line."
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "How exciting for you. And at roughly what stage would you say you are with it all, is it just an idea, are you already trading, or somewhere in between the two?"
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "I haven't actually sold anything officially just yet, so I suppose I'd honestly call myself pre-launch. I've got the recipes and even a name settled, but as yet no premises and certainly no paying customers."
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Well, pre-launch is honestly the ideal time to come and talk to us, before you commit any of your own money. Now, our advisers each specialise in different areas. For food businesses, you'll really want to see Ravi Sharma, who used to run a restaurant himself for years."
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "Oh, that sounds absolutely perfect for what I need. When do you think I might be able to come in and see him, then?"
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "Ravi runs his sessions on a Wednesday. The next free appointment I can see on his diary is on Wednesday the 15th, at ten o'clock in the morning. Would that time suit you at all?"
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Wednesday the 15th at ten, let me just write that down. Yes, that works really rather well for me, as it happens."
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Lovely, I'll book you straight in with Ravi for then. The meeting itself takes place at our main office, that's the Northgate Business Hub, and you'll want the third floor once you're inside."
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Northgate Business Hub, up on the third floor, understood. Is there anything in particular I ought to bring along with me on the day?"
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "It helps enormously if you can bring along a simple cash-flow forecast, even a rough one scribbled on a single sheet is fine. Ravi will then go through it properly with you and point out anything you might have missed."
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "A cash-flow forecast, right, understood. I'll certainly do my very best to put something sensible together before then."
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "And do please remember to bring some photo identification along too, just so that we're able to complete your formal registration properly on the day itself."
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "No problem at all, I'll dig out my passport. Is there anything else on offer to me while I'm registered with you, out of interest?"
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Yes, indeed. As a registered client you're very welcome to attend any of our free evening workshops. The most popular one at the moment is the one on marketing, especially the sessions on using social media to reach your local customers."
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "Oh, that would be genuinely useful for someone like me, thank you. I'll definitely try to make it along to one of those."
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "I'll email you all the details this afternoon. Your client reference is B3047, that's the letter B followed by three-oh-four-seven, so do quote that number whenever you get in touch with us in future."
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "B3047, I've got that written down safely. Thank you so much for all of this, Fiona, you really have been an enormous help to me today."
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "You're very welcome indeed, Daniel. We'll look forward to seeing you on the 15th, then, and the very best of luck with getting the bakery going."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A manager gives an introductory talk to new tenants of a startup incubator and co-working space",
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "Kiln Yard was founded mainly in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "find investment for founders."
+                },
+                {
+                  "key": "B",
+                  "text": "give practical support to new founders."
+                },
+                {
+                  "key": "C",
+                  "text": "provide luxury office space."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002",
+                "p2_s003"
+              ],
+              "explanation": "The manager says finding investment is not the heart of it; the mission is practical support in the early months."
+            },
+            {
+              "number": 12,
+              "prompt": "In surveys, members say they value most",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the fast wifi."
+                },
+                {
+                  "key": "B",
+                  "text": "the networking evenings."
+                },
+                {
+                  "key": "C",
+                  "text": "the mentoring."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s005",
+                "p2_s006"
+              ],
+              "explanation": "Mentoring is described as the jewel in the crown; networking comes only a close second."
+            },
+            {
+              "number": 13,
+              "prompt": "To book a meeting room, members must",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "email the manager."
+                },
+                {
+                  "key": "B",
+                  "text": "use the app."
+                },
+                {
+                  "key": "C",
+                  "text": "ask at reception."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "Rooms are booked only through the Kiln Yard app, not by emailing the manager."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO things are included in the basic membership?",
+          "options": [
+            {
+              "key": "A",
+              "text": "round-the-clock building access"
+            },
+            {
+              "key": "B",
+              "text": "free legal advice"
+            },
+            {
+              "key": "C",
+              "text": "unlimited printing"
+            },
+            {
+              "key": "D",
+              "text": "a registered mailing address"
+            },
+            {
+              "key": "E",
+              "text": "on-site parking"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "D"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s010",
+            "p2_s011",
+            "p2_s012"
+          ],
+          "explanation": "Basic membership includes 24-hour access and a registered mailing address; printing is limited, parking is absent, and legal advice is a premium add-on."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the speaker say about each area of the building? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "is open to the general public"
+            },
+            {
+              "key": "B",
+              "text": "is for silent, focused work"
+            },
+            {
+              "key": "C",
+              "text": "requires a safety induction"
+            },
+            {
+              "key": "D",
+              "text": "can be hired for private events"
+            },
+            {
+              "key": "E",
+              "text": "is available without booking"
+            },
+            {
+              "key": "F",
+              "text": "is reserved for staff only"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the ground-floor cafe",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "The cafe is open to the general public as well as members."
+            },
+            {
+              "number": 17,
+              "prompt": "the quiet zone",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "The quiet zone is strictly for heads-down, focused work only."
+            },
+            {
+              "number": 18,
+              "prompt": "the workshop (maker space)",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s016"
+              ],
+              "explanation": "Using the maker space equipment requires a short safety induction first."
+            },
+            {
+              "number": 19,
+              "prompt": "the events hall",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s017"
+              ],
+              "explanation": "Members can hire the events hall after hours for their own launches."
+            },
+            {
+              "number": 20,
+              "prompt": "the phone booths",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s018"
+              ],
+              "explanation": "The phone booths are first come, first served, with no booking needed."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Incubator manager",
+          "voice": "en-NZ-MollyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Morning, everyone, and a very warm welcome to Kiln Yard. It's great to see so many new faces here today; you're now part of one of the busiest startup communities in the whole city, and I want to spend ten minutes helping you settle in properly."
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "A little bit of history first. Kiln Yard isn't just a property company dressed up as something trendier, whatever you may have heard. We were founded, six years ago now, with one very clear purpose: to help first-time founders get their ideas to market without drowning in overheads."
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "People do sometimes assume our main job is to find you investment. We can certainly introduce you to funders, that's true, but honestly that's not really the heart of what we do here; the mission has always been practical, hands-on support through those fragile early months."
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "So what do you actually get for your membership? Well, it buys you a desk, of course, but I'd say the desk is genuinely the least of it, and not the reason most of you will stay."
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "When we survey our existing members about what they value most about being here, the answer is almost never the furniture, or even the free coffee. Overwhelmingly, it's the mentoring, the chance to sit down, once a fortnight, with someone who has actually built and sold a company before."
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Networking evenings come a fairly close second in those surveys, and the wifi, I'm pleased to report, hardly ever attracts a complaint these days. But mentoring is very much the jewel in the crown, so do book your sessions early, before they all go."
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "Now, a practical matter that absolutely everyone asks me about at some point: the meeting rooms. We have six of them dotted about the building, and I'll be honest, they do get snapped up remarkably quickly."
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "Please don't just wander in and camp in one for the afternoon, and please, whatever you do, don't email me about it, because I simply won't see the message in time. Everything is done through the Kiln Yard app; open it up, pick your room, pick your slot, and it's yours. The app really is the only way that works."
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "Let me now run quickly through what's actually included in your basic membership, because there's genuinely rather more to it than most people first realise when they sign up."
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "First off, the building is open right around the clock, so you get full 24-hour access with your key card, which means the night owls among you are more than welcome. Second, you can use us as your official business address; a registered mailing address is included, and that looks far more professional to clients than a flat number."
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "Now, printing, I should warn you, is not unlimited; you get a set monthly allowance and then pay a small amount after that. And there's no parking at all on site, I'm afraid, since this is slap bang in the city centre. So please don't count on either of those two things."
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "We do also run a free legal surgery, which people love, but I should be clear that it's a paid add-on for the premium tier only, not part of the basic package, so I'll set that one firmly to one side for today."
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "Right, let me point you around the actual building now, floor by floor, so that you all know exactly what each of the main spaces is really for."
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "The ground-floor cafe is open to the general public as well as to members, so it's a great spot to meet a client informally, but do bear in mind that absolutely anyone can walk in off the street, so keep your genuinely confidential chats for somewhere else."
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "The quiet zone up on the first floor is exactly what it sounds like: no phone calls, no meetings, and no chit-chat whatsoever. It's strictly for heads-down, focused work only, and I promise you we really do enforce that rule firmly."
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "The workshop on the second floor is our maker space, so that's 3D printers, laser cutters, the whole lot really. You will need to complete a short safety induction before you're allowed to use any of the equipment, so do sign yourself up for one of those this week."
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "The events hall right up on the top floor is where we hold our lively Friday demo nights, and members are also very welcome to hire it out after hours for their own product launches, at what I think is a genuinely fair rate."
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "And then, dotted around each and every floor, you'll find the little phone booths, essentially tiny soundproof pods. Do grab one of those for a private call, rather than disturbing the whole room; they're first come, first served, and there's no booking needed for them at all."
+        },
+        {
+          "id": "p2_s019",
+          "speaker": "A",
+          "text": "So that's really the whole tour in a nutshell. Your key cards are all waiting for you over at the front desk, the mentoring sign-up goes live on the app from today, and my door, figuratively speaking at least, is always genuinely open to you."
+        },
+        {
+          "id": "p2_s020",
+          "speaker": "A",
+          "text": "Welcome aboard, every one of you, and I honestly can't wait to see just what you all manage to build for yourselves here at Kiln Yard over the coming year."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students discuss a business-plan coursework project",
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The business the plan is built around is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a food-delivery app."
+                },
+                {
+                  "key": "B",
+                  "text": "a subscription clothing service."
+                },
+                {
+                  "key": "C",
+                  "text": "a zero-waste refill shop."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "They reject the delivery app and clothing subscription and commit to a zero-waste refill shop."
+            },
+            {
+              "number": 22,
+              "prompt": "Their chosen target market is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "students."
+                },
+                {
+                  "key": "B",
+                  "text": "young professionals."
+                },
+                {
+                  "key": "C",
+                  "text": "retired people."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "Students are too price-sensitive, so they aim at young professionals with disposable income."
+            },
+            {
+              "number": 23,
+              "prompt": "The main weakness the tutor identifies is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "unrealistic financial projections."
+                },
+                {
+                  "key": "B",
+                  "text": "a weak marketing section."
+                },
+                {
+                  "key": "C",
+                  "text": "an overly broad concept."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s009"
+              ],
+              "explanation": "The tutor praises the marketing and concept but says the wildly optimistic financials need a reality check."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor tells them they must add",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a competitor analysis."
+                },
+                {
+                  "key": "B",
+                  "text": "customer interviews."
+                },
+                {
+                  "key": "C",
+                  "text": "a working prototype."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "The plan lacks a competitor analysis, which the tutor asks them to add."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What is the current status of each section of the plan? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "already finished"
+            },
+            {
+              "key": "B",
+              "text": "still needs more data"
+            },
+            {
+              "key": "C",
+              "text": "Lucia's task"
+            },
+            {
+              "key": "D",
+              "text": "Tom's task"
+            },
+            {
+              "key": "E",
+              "text": "requires the tutor's feedback"
+            },
+            {
+              "key": "F",
+              "text": "left until the end"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the executive summary",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "Lucia finished the executive summary over the weekend."
+            },
+            {
+              "number": 26,
+              "prompt": "the market research",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "The market research is drafted but still needs more survey data."
+            },
+            {
+              "number": 27,
+              "prompt": "the financial forecast",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s018",
+                "p3_s019"
+              ],
+              "explanation": "The financial forecast is assigned to Lucia, who is better with spreadsheets."
+            },
+            {
+              "number": 28,
+              "prompt": "the marketing plan",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s021"
+              ],
+              "explanation": "Tom takes on the marketing plan as it is his strength."
+            },
+            {
+              "number": 29,
+              "prompt": "the risk section",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s023",
+                "p3_s024"
+              ],
+              "explanation": "The half-started risk section needs the tutor's feedback."
+            },
+            {
+              "number": 30,
+              "prompt": "the appendix",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s026"
+              ],
+              "explanation": "The appendix is left until the very end once everything else is locked down."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Lucia (student)",
+          "voice": "en-AU-NatashaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Tom (student)",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "So, let's review where your business-plan coursework has actually got to so far. Just remind me, would you, exactly what venture you decided in the end to build the whole plan around?"
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We spent absolutely ages agonising over this, honestly. We first considered a food-delivery app, and then for a while a subscription clothing service, but we've finally committed to a zero-waste refill shop, where you bring your own containers and buy household goods loose, by weight."
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "A very timely idea indeed, given everything at the moment. And what was it, out of interest, that finally made you drop the other two ideas you'd been toying with?"
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "Well, the delivery app market felt utterly, hopelessly crowded already, and the clothing subscription had these absolutely nightmarish logistics behind it. The refill shop is far simpler and it fits the sustainability angle that we both genuinely care about."
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "Good, solid reasoning there. And who exactly are you selling to? Do be precise about this, because 'everyone' is really not a market, as I keep telling people every single year."
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "We went round in circles on that one too, I'll admit. Our very first instinct was students, mainly because we are students ourselves, but they're honestly far too price-sensitive. So we're aiming instead at young professionals, people in their late twenties and thirties, with a bit of disposable income and a liking for the ethical story."
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "That's a very much more defensible target market, I'd say. Now, I've read through your draft carefully, and I do want to be entirely candid with you about the one real weak spot in it."
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "Oh, please do, we'd honestly much rather hear about it now from you than discover it later in the marking, when it's far too late to fix."
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Well, your marketing section is perfectly fine, and the core concept is admirably clear. The real problem, I'm afraid, is the financials. Your projected sales are wildly, wildly optimistic; you've got the shop breaking even in month two, which simply will not happen. Those numbers need a serious reality check."
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "B",
+          "text": "That's completely fair, actually. I think we probably got a little bit carried away with ourselves once the spreadsheet started looking exciting."
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "And there's one thing you're missing from the plan entirely: there's no competitor analysis anywhere in it. You mention your rivals in passing once or twice, but you never actually study them. Do add a proper section comparing your two or three main competitors, their prices, their range, and their weaknesses."
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "Right, a full competitor analysis, understood. That would really help strengthen the whole case for why there's genuinely room in the market for us at all."
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "Precisely so. Now, let's divide up all the remaining work between you and just check carefully what's already done. The executive summary, first of all, where's that up to?"
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "B",
+          "text": "Oh, the executive summary is completely finished, happily. I wrote the whole thing up properly over the weekend, so we can take that one straight off the list right now."
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "Excellent, that's one down. And the market research section, how is that one looking at the moment?"
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "C",
+          "text": "The market research is drafted, more or less, but it honestly still needs quite a bit more data before it's solid. We've got a batch of survey responses still to add, once the very last few finally trickle in."
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "Fair enough. Now, who's taking on the financial forecast, given that it clearly needs by far the most surgery of anything here?"
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "C",
+          "text": "Lucia is honestly far better with spreadsheets than I could ever hope to be, so the financial forecast really ought to be hers, I reckon."
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "B",
+          "text": "Yes, I'm more than happy to take that on. I'll rebuild the whole set of numbers again completely, right from the ground up this time."
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "Good, that's sorted. And what about the marketing plan itself, who's picking that one up between the two of you?"
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "C",
+          "text": "I'll gladly take the marketing plan on myself, since that's rather more my strength anyway. So the marketing section is definitely mine to write up."
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "A",
+          "text": "The risk section is the one people so often forget about entirely, of course. What's actually happening with that at the moment, then?"
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "B",
+          "text": "The risk section is only really half-started, if I'm honest. Could you possibly look over what we've already got before we take it any further? We're genuinely not sure we've identified the right risks yet."
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "A",
+          "text": "Of course, no problem at all. Just send it across to me and I'll give you some proper feedback on it before the end of this week."
+        },
+        {
+          "id": "p3_s025",
+          "speaker": "C",
+          "text": "Brilliant, thank you. So that really just leaves the appendix and the final set of presentation slides for us to sort out, doesn't it?"
+        },
+        {
+          "id": "p3_s026",
+          "speaker": "B",
+          "text": "Let's leave the appendix right until the very end, shall we, once everything else is completely locked down and we know what actually needs to go into it."
+        },
+        {
+          "id": "p3_s027",
+          "speaker": "A",
+          "text": "A very sensible plan indeed. Get me those revised financials and the risk section first of all, and then we'll all meet up again together next Thursday to see where we are."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on consumer behaviour and the psychology of marketing",
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD for each answer.",
+          "layout": "notes",
+          "title": "The Psychology of Marketing — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The academic field is called consumer ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "behaviour"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "The field is formally called consumer behaviour, spanning economics and psychology."
+            },
+            {
+              "number": 32,
+              "prompt": "Most purchasing decisions are driven by ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "emotion"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "Decisions are driven by emotion, with reasons constructed afterwards."
+            },
+            {
+              "number": 33,
+              "prompt": "Relying on the first number seen is called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "anchoring"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Anchoring is judging later prices against the first number encountered."
+            },
+            {
+              "number": 34,
+              "prompt": "Adding an unattractive third option creates the ______ effect.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "decoy"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "The decoy effect uses a deliberately unattractive option to steer the choice."
+            },
+            {
+              "number": 35,
+              "prompt": "Warnings that stock is low rely on ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "scarcity"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "Scarcity exploits the fear of missing out to prompt quick action."
+            },
+            {
+              "number": 36,
+              "prompt": "Reviews and ratings work through ______ proof.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "social"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "Social proof means we follow the visible behaviour of the crowd."
+            },
+            {
+              "number": 37,
+              "prompt": "Free samples create obligation through ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "reciprocity"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Reciprocity is the instinct to return a favour after accepting a gift."
+            },
+            {
+              "number": 38,
+              "prompt": "Rewards schemes are designed to build ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "loyalty"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "Points cards and rewards schemes are built to create customer loyalty."
+            },
+            {
+              "number": 39,
+              "prompt": "Regret felt after a purchase is buyer's ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "remorse"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "Buyer's remorse is the regret that follows an impulsive or costly purchase."
+            },
+            {
+              "number": 40,
+              "prompt": "Crossing the ethical line leads to ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "manipulation"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s014"
+              ],
+              "explanation": "Unethical marketing crosses into manipulation, exploiting psychological weaknesses."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-US-AriaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good afternoon. Today's lecture is all about the hidden machinery of the ordinary shopping trip, the psychology of marketing, and why it is that we so often end up buying things we never actually intended to."
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "The formal academic name for this whole field is consumer behaviour, and it sits right at the crossroads of economics and psychology. For decades, economists rather comfortably assumed that we were all rational agents, coolly weighing up costs against benefits. The evidence, it turns out, says otherwise."
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "In reality, the overwhelming majority of our purchasing decisions are driven by emotion, and not by careful, deliberate calculation at all. We tend to decide with our feelings first, and then, only afterwards, we busily construct rational-sounding reasons to justify the choice we've already made."
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "Let me take you through some of the most powerful levers that marketers routinely pull, because once you can actually name them, you can genuinely begin to resist them in your own daily life."
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "The first of these is anchoring. The very first number we happen to encounter quietly sets a reference point in our minds, and everything that comes afterwards is then judged against it. Show a customer a two-hundred-pound coat first, and a hundred-and-twenty-pound one straight after looks like a genuine bargain, even if that price is still a great deal for a coat."
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "This is exactly why shops so very often display their highest-priced item right at the entrance. That opening figure becomes the anchor, and it then quietly distorts every single judgement that follows it around the store."
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Closely related to this is the decoy effect. When a seller really wants to steer you towards one particular option, they cleverly introduce a third, deliberately unattractive one. Faced with a small popcorn at three pounds and a large at seven, you might well hesitate; but add a medium at six-fifty, and suddenly the large one looks like obvious sense. That medium is the decoy, and it exists purely to make the large seem reasonable."
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "Then there is scarcity. Nothing sharpens a desire quite like the nagging sense that something is just about to run out completely. 'Only three left in stock', 'offer ends at midnight', these messages ruthlessly exploit our deep human discomfort at the very thought of missing out, and they push us to act before we've properly thought it through."
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Another absolute heavyweight is social proof. We are, at heart, herd animals, and we instinctively look to others around us to tell us what is safe and sensible to do. That is precisely why customer reviews, star ratings and 'best-seller' labels are so remarkably effective; the visible presence of the crowd quietly reassures us and lowers our guard."
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "A rather subtler one is reciprocity, the deeply rooted human instinct to return a favour once one has been done for us. When a shop cheerfully hands you a free sample, it is very much not merely being generous; it is quietly creating a small sense of obligation in you. Having accepted the little gift, we feel a gentle pull to buy, and a great many of us duly do."
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "Beyond that single moment of sale, marketers also play a much longer game. They work extremely hard to build loyalty, because a customer who comes back again and again is worth far, far more than one who simply buys once and vanishes. Points cards, memberships and elaborate rewards schemes all exist to turn a one-off buyer into a comfortable habit."
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "But the story doesn't always end there quite so happily. After an especially impulsive or expensive purchase, a great many people experience what we call buyer's remorse, that sinking sense of regret that creeps in once the initial excitement fades and the bill finally arrives. Clever brands try hard to head this off with reassuring follow-up messages and generous returns policies."
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "Now, I want to be clear that none of these techniques is inherently sinister in and of itself. Persuasion is, after all, a perfectly normal and ancient part of commerce. But there is most certainly a line to be drawn here, and where exactly it falls really does matter a great deal."
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "The ethical marketer informs the customer and then honestly persuades them; the unethical one, by contrast, crosses over into outright manipulation, deliberately exploiting known weaknesses in our psychology to make us act squarely against our own genuine interests. Knowing precisely where that line falls is the real responsibility of anyone who chooses to work in this field."
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "So, as you wander around a supermarket this coming week, do try to spot these various devices quietly at work: the anchor sitting by the door, the decoy on the shelf, the little countdown clock ticking away online. Naming them, honestly, is the very first step towards seeing them all clearly for what they are."
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "Then next week, we'll look closely at how the modern digital platforms have utterly supercharged every single one of these effects, quietly tracking your behaviour and personalising the pressure applied to you in ways that the old high-street shop could never once have dreamed of managing."
+        }
+      ]
+    }
+  ]
+}

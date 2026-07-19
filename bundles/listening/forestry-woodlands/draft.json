@@ -1,0 +1,1192 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "title": "Practice Test — Forestry & Woodlands",
+  "targetBand": "9",
+  "promptVersion": "1.0",
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A person telephones a community woodland to book a place on a tree-planting volunteering day",
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the booking form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Ashdown Community Woodland — Volunteer Booking",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Whitlock"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The caller spells his surname W-H-I-T-L-O-C-K with no final 'e'."
+            },
+            {
+              "number": 2,
+              "prompt": "Session booked: the ______ day",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "planting"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "He chooses the big planting day rather than the bramble-clearing session."
+            },
+            {
+              "number": 3,
+              "prompt": "Date: Saturday ______ November",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "22nd",
+                "22"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s007",
+                "p1_s008"
+              ],
+              "explanation": "He books the 22nd, not the 8th which is for clearing brambles."
+            },
+            {
+              "number": 4,
+              "prompt": "Meeting point: the ______ car park",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lower"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s009"
+              ],
+              "explanation": "The group starts from the lower car park, not the visitor centre."
+            },
+            {
+              "number": 5,
+              "prompt": "Arrival time: for quarter past ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "nine",
+                "9"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "Volunteers must arrive for quarter past nine for the safety briefing."
+            },
+            {
+              "number": 6,
+              "prompt": "Essential footwear: waterproof ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "boots"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "A sturdy pair of waterproof boots is described as essential."
+            },
+            {
+              "number": 7,
+              "prompt": "Provided on the day: tools and ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "gloves"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "Tools are provided and gloves are handed out on the day."
+            },
+            {
+              "number": 8,
+              "prompt": "Volunteers should bring a packed ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lunch"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "There is no café, so a packed lunch is needed."
+            },
+            {
+              "number": 9,
+              "prompt": "Also bring a full ______ (no water on site)",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bottle"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "There is no drinking water on site so a full bottle is required."
+            },
+            {
+              "number": 10,
+              "prompt": "Complete beforehand: an ______ form",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "insurance"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "All volunteers must complete an insurance form before the day."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Volunteer coordinator",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Caller",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, you've reached the Ashdown Community Woodland volunteering line. Rowan speaking — how can I help you today?"
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Oh, hello. I saw a poster about your tree-planting days and I'd love to come along and give a hand over the winter."
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "That's wonderful to hear — we always need extra pairs of hands at this time of year. It's a genuinely rewarding thing to get involved in, and honestly the wood has never looked better for all the effort. Let me take a few details and get you booked onto a session. Could I start with your full name?"
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Of course. It's Daniel Whitlock. The surname is spelt W-H-I-T-L-O-C-K — people often add an extra 'e' at the end, but there isn't one."
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "W-H-I-T-L-O-C-K, lovely, no 'e' on the end. And which of our sessions were you hoping to join, Daniel?"
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "I think there was one in November? I'm free most weekends around then, so anything that month would suit me. A friend of mine came along to one of your days last year and honestly hasn't stopped raving about it since."
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "We've two November dates left. There's Saturday the 8th, which is mostly clearing brambles and old fencing, and then Saturday the 22nd, which is our big planting day. The planting one is far and away the most popular."
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "The planting day sounds perfect. Let's say the 22nd, then, if there's still room."
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "There is, I'll put you down for it. Now, a quick word about where we meet, because it catches people out. Most assume we gather at the main visitor centre, but for this session we actually start from the lower car park, down by the river."
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "The lower car park, not the visitor centre — got it. I'll make a careful note of that, because I'd hate to turn up at the wrong end of the site and miss everyone. And is there a particular time I should aim to arrive?"
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "We ask everyone to arrive for quarter past nine, so we can run through the safety briefing before we set off. The work itself usually finishes around three in the afternoon."
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Quarter past nine, that's fine. Should I bring any particular kit with me on the day?"
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "The main thing is footwear — the ground down there gets very muddy, so a sturdy pair of waterproof boots is essential. Wellingtons are fine too, but ordinary trainers really won't do."
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Waterproof boots, understood. What about tools, and do I need my own gloves?"
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "All the spades and planting tools are provided, and we hand out gloves on the day, so there's no need to buy your own. Do bring a packed lunch, though, as there's no café at that end of the wood."
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "I'll make up some sandwiches, then, and maybe throw in a flask of coffee. I do like to be thoroughly prepared, so it's good to know all of this well in advance. Is there anything else I ought to know before I turn up?"
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "One thing that surprises people — there's no drinking water on site at all, so please bring a full bottle with you. And do dress in layers; it can be surprisingly cold once you stop moving about."
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "A full bottle and warm layers, noted. And is there anything I have to sign or fill in beforehand?"
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Just one form. Because you'll be handling tools, we ask all volunteers to complete an insurance form, which I'll email over to you this afternoon. If you could return it before the day, that would be ideal."
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "That's no trouble at all, I'll send it straight back once it arrives. I check my inbox constantly, so it certainly won't be left sitting there unanswered for days on end. What email address shall I give you?"
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "Let me take yours down now. Go ahead whenever you're ready."
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "It's daniel, then a full stop, then whitlock, at greenmail dot co dot uk. All lower case."
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "Lovely. And in case the weather turns and we have to call the whole thing off, is there a mobile number I can reach you on?"
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Yes, it's oh-seven-nine-four-four, six-one-three, two-eight-five."
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "Let me read that back: 07944 613 285. That's you all booked in, Daniel. We'll see you on the 22nd at the lower car park for quarter past nine."
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "Brilliant, thank you so much for your help. I'm really looking forward to it."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A guide gives an orientation talk to visitors arriving at a woodland visitor centre",
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The visitor centre building was originally",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a tourist information office."
+                },
+                {
+                  "key": "B",
+                  "text": "a sawmill."
+                },
+                {
+                  "key": "C",
+                  "text": "a farmhouse."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "The building was originally a working sawmill, though visitors assume it was purpose-built for tourists."
+            },
+            {
+              "number": 12,
+              "prompt": "The guide recommends the green trail for visitors who",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "want the best views."
+                },
+                {
+                  "key": "B",
+                  "text": "have a pushchair or wheelchair."
+                },
+                {
+                  "key": "C",
+                  "text": "are keen birdwatchers."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "The green trail is level and surfaced, ideal for a pushchair or wheelchair; views suit the red trail and birdwatching the blue."
+            },
+            {
+              "number": 13,
+              "prompt": "Part of the red trail is sometimes closed because it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "becomes boggy after rain."
+                },
+                {
+                  "key": "B",
+                  "text": "is used by school groups."
+                },
+                {
+                  "key": "C",
+                  "text": "is too steep to be safe."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "The heath section gets boggy after rain and has been closed several times this spring."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO animals does the guide say visitors are most likely to see?",
+          "options": [
+            {
+              "key": "A",
+              "text": "fallow deer"
+            },
+            {
+              "key": "B",
+              "text": "wild boar"
+            },
+            {
+              "key": "C",
+              "text": "pied flycatchers"
+            },
+            {
+              "key": "D",
+              "text": "pine martens"
+            },
+            {
+              "key": "E",
+              "text": "golden eagles"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s010",
+            "p2_s011",
+            "p2_s012",
+            "p2_s013"
+          ],
+          "explanation": "Deer are the best chance and flycatchers a proud population; pine martens are only seen if very lucky, wild boar are not present, and eagles are not mentioned."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the guide say about each facility? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "open to the public only during workshops"
+            },
+            {
+              "key": "B",
+              "text": "no longer safe and fenced off"
+            },
+            {
+              "key": "C",
+              "text": "where you buy the parking ticket"
+            },
+            {
+              "key": "D",
+              "text": "serves food until early afternoon"
+            },
+            {
+              "key": "E",
+              "text": "free and open at all times"
+            },
+            {
+              "key": "F",
+              "text": "in a separate block past the picnic area"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the café",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "The café serves hot meals until half past two, i.e. early afternoon."
+            },
+            {
+              "number": 17,
+              "prompt": "the shop",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "The shop is where you buy the parking ticket while the machine is broken."
+            },
+            {
+              "number": 18,
+              "prompt": "the toilets",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p2_s016"
+              ],
+              "explanation": "The toilets are in the separate block past the picnic area."
+            },
+            {
+              "number": 19,
+              "prompt": "the bird hide",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s017"
+              ],
+              "explanation": "The hide is free to use and always open."
+            },
+            {
+              "number": 20,
+              "prompt": "the education barn",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s019"
+              ],
+              "explanation": "The barn is open to the public only when a workshop is running."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Woodland guide",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Good morning everyone, and a warm welcome to the Wychwood Forest Visitor Centre. My name's Gareth, and I'll give you a quick overview of what's here before you head out into the woods on your own."
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "A little history to begin with. A lot of visitors assume this centre was purpose-built for tourists, but in fact the timber-framed building you're standing in was originally a working sawmill. It only became a visitor centre about fifteen years ago, when the sawmill finally closed down."
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "The forest itself is far older than the centre, of course. Parts of it are classified as ancient woodland, which means they've been continuously wooded since at least the year sixteen hundred — that's the official cut-off ecologists use."
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Now let me talk you through the trails, because choosing the right one really does make all the difference to your day. We have three waymarked routes, and each is marked with a different coloured arrow on the posts."
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "The green trail is the shortest, at just under two kilometres. It's fully surfaced and level the whole way round, so it's the one I'd recommend without hesitation if you have a pushchair with you, or if anyone in your group uses a wheelchair."
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "The blue trail is our middle option, around five kilometres, and it loops right the way around the central lake. If you're keen on birdwatching, this is the one to pick — there's a hide about halfway round, looking out over the water."
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "The red trail is the most demanding of the three, at nearly nine kilometres, and it climbs steeply up to the ridge. The views from the top are magnificent, but I'd only attempt it if you're reasonably fit and you've got decent boots on."
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "A word of warning about that red trail, though. The final section, where it crosses the open heath, can get extremely boggy after rain, and we've had to close it more than once already this spring. So do check the board by the front door before you set off."
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "Right, on to wildlife, which is what most of you have really come to see. The forest is home to an impressive range of species, and the season makes an enormous difference to what you're likely to spot on any given day."
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "At this time of year, your best chance by a mile is the fallow deer, which gather out in the clearings early in the morning. They're remarkably tolerant of people, but please do keep any dogs on a lead when you're near them."
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "We're also rightly proud of our population of pied flycatchers — a small migratory bird that nests in the wooden boxes you'll see fixed to the oak trees all along the blue trail. They're a real conservation success for us."
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "And if you're very lucky, and very quiet, you might just glimpse a pine marten. They were reintroduced here about eight years ago, and although they're mostly nocturnal, they're very occasionally seen at dusk near the old boundary wall."
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "One creature I should mention that you definitely won't see is the wild boar. Despite all the rumours in the local paper last month, we simply don't have any here, so you needn't worry on that score at all."
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "Let me finish with the practicalities — the facilities dotted around the site. The café here in the main building serves hot meals right up until half past two, and I can heartily recommend the soup on a cold day like this."
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "The shop next door stocks maps, guidebooks and the usual souvenirs, and, importantly, it's where you buy your parking ticket if you haven't already done so. The machine out in the car park has been out of order for weeks, I'm afraid."
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "The toilets, including accessible ones and a baby-changing room, are in the separate block just past the picnic area — not, as an awful lot of people expect, inside this main building."
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "The bird hide on the blue trail I've already mentioned; it's completely free to use and it's always open, day and night, though I'll warn you it does get rather busy at weekends."
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "The old fire tower up on the ridge is sadly no longer safe to climb, so it's now fenced off entirely. Please don't be tempted to slip through the barrier for a photograph — the structure really isn't sound."
+        },
+        {
+          "id": "p2_s019",
+          "speaker": "A",
+          "text": "And finally the education barn, over by the car park, is used for visiting school groups and for our weekend craft workshops, so it's only open to the general public when a workshop happens to be running."
+        },
+        {
+          "id": "p2_s020",
+          "speaker": "A",
+          "text": "Right, that's more than enough from me. Do pick up a trail leaflet on your way out, keep an eye on the weather, and above all enjoy the forest."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan the design of a woodland survey project",
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The students changed their project to focus on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the growth rate of young oaks."
+                },
+                {
+                  "key": "B",
+                  "text": "the effect of tree density on plant variety."
+                },
+                {
+                  "key": "C",
+                  "text": "changes in trunk width."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s003"
+              ],
+              "explanation": "They shifted from growth rates to how tree density affects the variety of woodland-floor plants."
+            },
+            {
+              "number": 22,
+              "prompt": "They decided to collect their data by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "photographing the canopy."
+                },
+                {
+                  "key": "B",
+                  "text": "using quadrats and counting species by hand."
+                },
+                {
+                  "key": "C",
+                  "text": "measuring trunk width."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "They chose quadrats counted by hand over estimating cover from photographs."
+            },
+            {
+              "number": 23,
+              "prompt": "They increased the number of quadrats to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "twenty."
+                },
+                {
+                  "key": "B",
+                  "text": "thirty."
+                },
+                {
+                  "key": "C",
+                  "text": "three."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "The number rose from an initial twenty to thirty, across three areas of the wood."
+            },
+            {
+              "number": 24,
+              "prompt": "Priya is most worried about",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the reliability of photographs."
+                },
+                {
+                  "key": "B",
+                  "text": "making the quadrat placement random."
+                },
+                {
+                  "key": "C",
+                  "text": "the steep, slippery banks."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "Her main concern is keeping the placement genuinely random rather than skewed."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who will be responsible for each task? Choose from the list A–E.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Priya"
+            },
+            {
+              "key": "B",
+              "text": "Callum"
+            },
+            {
+              "key": "C",
+              "text": "the tutor"
+            },
+            {
+              "key": "D",
+              "text": "all three together"
+            },
+            {
+              "key": "E",
+              "text": "a lab technician"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the equipment",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "Priya offers to book the tape measures and quadrat frames."
+            },
+            {
+              "number": 26,
+              "prompt": "the risk assessment",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "Callum takes the risk assessment, with help from his sister."
+            },
+            {
+              "number": 27,
+              "prompt": "the identification guide",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s020",
+                "p3_s021"
+              ],
+              "explanation": "Priya defers to the tutor, who will supply the standard guide."
+            },
+            {
+              "number": 28,
+              "prompt": "the data spreadsheet",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s022"
+              ],
+              "explanation": "Callum will build the data template as he is best with spreadsheets."
+            },
+            {
+              "number": 29,
+              "prompt": "the maps",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s023"
+              ],
+              "explanation": "Priya will draw up the maps of where each quadrat sits."
+            },
+            {
+              "number": 30,
+              "prompt": "the final presentation",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s025"
+              ],
+              "explanation": "They will tackle the presentation together at the very end."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Priya",
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "id": "C",
+          "role": "Callum",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, Priya, Callum — let's nail down the design of your woodland survey before you head out into Bramble Wood next week. Where have you got to with it?"
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "Well, we started off wanting to measure how fast the young oaks are growing, but we've realised that's actually really hard to do properly in a single term."
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "C",
+          "text": "Yeah, so we've shifted the focus completely. Instead of growth rates, we're now looking at how the density of the trees affects the variety of plants growing on the woodland floor."
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "A",
+          "text": "That's a sensible pivot — biodiversity against canopy density is far more achievable in the time you've got. What made you drop the growth-rate idea in the end?"
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "B",
+          "text": "Mainly that you'd need at least a full year of data before you'd see any meaningful change in trunk width. We simply haven't got that long, so it felt pointless."
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "A",
+          "text": "Quite right, and I'd have steered you away from it too. So how are you actually planning to collect your data on the day?"
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "C",
+          "text": "We did think about photographing the canopy and estimating the cover from the images, but in the end we've decided to lay out quadrats and count the species inside each one by hand."
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "B",
+          "text": "The quadrat method is a bit more labour-intensive, admittedly, but it's much more reliable than trying to judge cover from photos, especially under a really thick canopy where the light's poor."
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "I completely agree. Now, how many quadrats are you thinking of laying out, and whereabouts in the wood?"
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "C",
+          "text": "Our first plan was twenty, but after reading a couple of similar published studies we've bumped it up to thirty, spread evenly across the three main areas of the wood."
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Thirty is a good number — that's enough for the statistics to actually mean something. Just make sure you place them genuinely at random, rather than picking nice-looking spots, or you'll bias the whole thing from the start."
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "B",
+          "text": "That's honestly the bit I'm most worried about — making sure the placement is properly random, and not accidentally skewed towards the easy-to-reach corners."
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "There's a very simple fix for that: use a random number generator to produce your grid coordinates before you go. I'll show you a free tool afterwards that does exactly that."
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "C",
+          "text": "Brilliant, that would save an awful lot of arguing on site about where to put them."
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "Now let's sort out who's doing what, because a project like this falls apart without clear roles. There's quite a list to get through — the equipment, the risk assessment, the identification guide, the data spreadsheet, the maps, and the final presentation."
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "B",
+          "text": "I'm happy to sort out the equipment — booking the tape measures, the quadrat frames and all the rest of it out of the department store cupboard."
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "Good, the equipment's yours then. And the risk assessment? Bramble Wood has some steep, slippery banks down by the stream, so that one genuinely matters."
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "C",
+          "text": "I'll take the risk assessment on. My sister actually works in health and safety, so she can give me a few pointers on filling the form in properly."
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "A",
+          "text": "Excellent, that's reassuring. Now, the plant identification guide is absolutely crucial — you'll be hopeless in the field without a good one. Priya, weren't you saying you'd tracked one down?"
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "B",
+          "text": "I was, but honestly I think that's something you'd be far better placed to recommend than me. I wouldn't have a clue which of the field guides is actually reliable and up to date."
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "A",
+          "text": "Fair enough — leave the identification guide with me and I'll dig out the standard one we trust. What about the spreadsheet for recording all your results?"
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "C",
+          "text": "Callum's much better with spreadsheets than either of us, so we agreed he'd build the data template before we go out."
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "B",
+          "text": "That's right, the spreadsheet's his job. And I said I'd draw up the maps showing exactly where each quadrat sits, since I rather enjoy that sort of thing."
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "A",
+          "text": "Lovely, that's the maps covered. And the presentation at the very end of it all?"
+        },
+        {
+          "id": "p3_s025",
+          "speaker": "C",
+          "text": "We thought we'd tackle the presentation together, right at the end, once we can actually see what the data's showing us."
+        },
+        {
+          "id": "p3_s026",
+          "speaker": "A",
+          "text": "A wise decision. Put all of that into your project plan and email it over to me by Friday, and I'll sign it off so you can get going."
+        },
+        {
+          "id": "p3_s027",
+          "speaker": "B",
+          "text": "Will do. Thanks, that's been really helpful — I feel much clearer about the whole thing now."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the carbon cycle and the role of forests",
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "The Carbon Cycle and Forests — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "Trees remove carbon dioxide from the air through ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "photosynthesis"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "Trees capture carbon dioxide through the process of photosynthesis."
+            },
+            {
+              "number": 32,
+              "prompt": "A growing forest acts as a carbon ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "sink"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "A growing forest is described as a carbon sink."
+            },
+            {
+              "number": 33,
+              "prompt": "When trees die, carbon returns to the air through ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "decomposition"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "Stored carbon is returned to the atmosphere through decomposition."
+            },
+            {
+              "number": 34,
+              "prompt": "A very old, balanced forest is described as carbon ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "neutral"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "A mature forest in equilibrium is described as carbon neutral."
+            },
+            {
+              "number": 35,
+              "prompt": "Globally, most forest carbon is stored in the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "soil"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "More carbon is stored in forest soil than in the trees themselves."
+            },
+            {
+              "number": 36,
+              "prompt": "Forests absorb about ______ per cent of human carbon emissions each year.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "twenty-five",
+                "25"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "Forests absorb roughly twenty-five per cent, or a quarter, of human emissions."
+            },
+            {
+              "number": 37,
+              "prompt": "Tropical forest loss is driven mainly by the expansion of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "agriculture"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Rainforest loss is driven largely by the expansion of agriculture."
+            },
+            {
+              "number": 38,
+              "prompt": "A natural woodland stores more carbon than a single-species ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "plantation"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "A diverse natural woodland stores more than a single-species plantation."
+            },
+            {
+              "number": 39,
+              "prompt": "A new woodland may take about ______ years to reach full capacity.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "fifty",
+                "50"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s014"
+              ],
+              "explanation": "A newly planted woodland may take fifty years or more to mature as a store."
+            },
+            {
+              "number": 40,
+              "prompt": "The top policy priority should be ______ of existing forests.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "conservation"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s016"
+              ],
+              "explanation": "The clear priority must be conservation first, restoration second."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good afternoon. Today I want to examine the carbon cycle, and in particular the part that the world's forests play in regulating the carbon dioxide in our atmosphere. It's a story of balance, and of how easily that balance can be tipped."
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Let's begin with the basic mechanism. Through the process of photosynthesis, trees draw carbon dioxide out of the air and, using the energy of sunlight, lock the carbon away in their wood, their leaves and their roots. It is, if you like, a slow and steady form of capture."
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "For this reason we describe a young, growing forest as a carbon sink — that is, a system which absorbs considerably more carbon than it releases. As long as it is expanding, it is quietly pulling carbon down out of the sky."
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "But it's crucial to understand that a forest is not a sink forever. As the trees mature and eventually die, the carbon that was stored inside them is gradually returned to the atmosphere through decomposition — the slow rotting of fallen wood by fungi and bacteria."
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "In fact, a very old, undisturbed forest may reach a kind of equilibrium, in which the carbon absorbed by fresh growth is roughly cancelled out by the carbon released from decay. We describe such a mature forest as carbon neutral — it is neither gaining nor losing overall."
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "Now, where exactly is all this carbon held? Most people picture it locked up in the trunks of the trees, but that's really only half the story. Globally, considerably more carbon is actually stored in the forest soil than in the trees standing above it."
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "This is precisely why disturbing the ground is so damaging. When a forest is cleared and the soil beneath it is ploughed up or allowed to erode, that hidden reservoir is released, often far exceeding the carbon lost from the trees themselves. The damage below ground is easy to overlook."
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "Let's put some numbers on the scale of all this. It's estimated that the world's forests absorb around a quarter — roughly twenty-five per cent — of all the carbon dioxide produced by human activity each and every year. That is an enormous service, and one we receive entirely free of charge."
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Deforestation, then, is doubly harmful. Not only do we lose the future absorption that those trees would have provided over their lifetimes, but the act of clearing them, especially by burning, releases all their stored carbon back into the air at once."
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "The tropics are very much the front line here. The rate of loss in tropical rainforest remains alarmingly high, and it is driven largely by the relentless expansion of agriculture — the clearing of forest to make way for crops and grazing."
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "There is, however, a more hopeful side to this story, and that is the potential of restoration. Planting new trees, and simply allowing degraded woodland to recover on its own, can pull very significant amounts of carbon back down over time."
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "But a note of caution is needed here, because the type of forest matters enormously. A diverse, natural woodland stores far more carbon, and holds onto it far more securely, than a single-species plantation grown purely for timber."
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "Plantations also tend to be harvested on a short cycle, which means the carbon they capture is released again within just a few decades, rather than being locked safely away for centuries. Speed of turnover really does undermine their value."
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "There's also the plain question of time. Trees are slow. A newly planted woodland may take fifty years or even longer to reach its full capacity as a carbon store, so planting today is really an investment in the fairly distant future."
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "Which brings me to a key policy point that I want you to remember. Protecting the mature forests we already have is, in carbon terms, far more valuable than planting new ones — because a forest that already exists is holding carbon we simply cannot afford to release."
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "So, to summarise: forests are a vital but genuinely fragile regulator of atmospheric carbon, and the clear priority must be conservation first, and restoration second. We'll look at how carbon is actually measured out in the field next week."
+        }
+      ]
+    }
+  ]
+}

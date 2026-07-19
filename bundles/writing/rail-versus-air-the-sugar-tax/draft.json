@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Rail versus Air & the Sugar Tax",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "writing",
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The line chart below shows the distance travelled by domestic passengers by rail and by air in one country between 1995 and 2023, measured in billions of passenger-kilometres.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "chart_description",
+        "title": "Domestic passenger-kilometres travelled by rail and by air, 1995–2023 (billions)",
+        "description": "A line chart with two series plotted from 1995 to 2023; the vertical axis shows billions of passenger-kilometres (0–100). RAIL: begins at 55 billion in 1995, rises gently to 58 billion in 2000 and 62 billion in 2005, then climbs more steadily to 70 billion in 2010 and 78 billion in 2015, peaking at 84 billion in 2019. It then falls abruptly to 42 billion in 2020, before recovering strongly to 65 billion in 2021 and reaching a new high of 88 billion in 2023. AIR: begins at 28 billion in 1995, grows rapidly to 40 billion in 2000, 55 billion in 2005 and 68 billion in 2010 — overtaking rail for the first time in around 2012 — then continues upward to 80 billion in 2015 and a peak of 92 billion in 2019, the highest point on the chart. It then collapses to 20 billion in 2020, recovering only partially to 45 billion in 2021 and 71 billion in 2023, remaining well below both its 2019 peak and the rail figure. Overall: both modes grew for most of the period, air faster than rail until 2019; after the sharp 2020 fall, rail rebounded above its previous peak while air did not, so rail ended the period ahead of air (88 billion versus 71 billion)."
+      },
+      "guidance": "Report the long upward trends for both modes, air's faster growth and overtaking of rail around 2012, the dramatic fall in 2020, and the contrasting recoveries — rail surpassing its 2019 peak by 2023 while air remained below both its peak and rail."
+    },
+    {
+      "task": 2,
+      "prompt": "Some people believe that governments should place a tax on sugary drinks and foods in order to combat obesity.\n\nTo what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Take a clear position on sugar taxation, develop two or three reasons with examples (e.g. public health costs, changed purchasing behaviour), and engage with the strongest counterargument, such as the regressive burden on low-income households or the limits of price signals on behaviour."
+    }
+  ]
+}

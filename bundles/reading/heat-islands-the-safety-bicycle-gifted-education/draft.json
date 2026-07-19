@@ -1,0 +1,768 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Heat Islands, the Safety Bicycle & Gifted Education",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Urban heat islands: why cities run hot",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Anyone who has left a city on a warm evening and felt the air freshen within a few kilometres has experienced one of the oldest documented findings in urban science. Cities are consistently warmer than the countryside around them, a phenomenon known as the urban heat island. It was first measured systematically in the 1810s by Luke Howard, an amateur meteorologist better remembered for giving the clouds their names, who compared readings taken inside London with those from rural stations nearby and found the capital reliably warmer, above all after dark. Two centuries later, his observation holds for almost every sizeable settlement on earth, from tropical megacities to towns inside the Arctic Circle."
+        },
+        {
+          "id": "B",
+          "text": "The most important cause lies underfoot. Construction materials such as asphalt, brick and concrete are dense, dark and dry, and they behave quite unlike soil and vegetation when the sun strikes them. A dark road surface has a low albedo, meaning that it reflects only a small fraction of incoming solar radiation and absorbs the remainder as heat. Throughout the day these materials bank enormous quantities of energy in their mass, and after sunset they release it slowly back into the air. Rural ground cools quickly once the sun goes down; a city, in effect, continues radiating from millions of tonnes of warmed stone until morning."
+        },
+        {
+          "id": "C",
+          "text": "Urban geometry compounds the problem. Tall buildings lining narrow streets create what climatologists call urban canyons, in which heat radiated from one wall is intercepted by the wall opposite instead of escaping to the sky, while the same enclosed streets block the wind that would otherwise carry warmth away. To this trapped solar energy the city adds heat of its own making: engines, furnaces, cooking and electrical equipment all discharge waste heat directly into the streets. Air conditioning is a particularly perverse contributor, since every degree of cooling delivered indoors is paid for by hot exhaust pumped outdoors, warming the very air the machines are struggling against."
+        },
+        {
+          "id": "D",
+          "text": "A third factor is what cities lack. In open country, a large share of the sun's energy is spent not on heating the air but on evaporating water from leaves and damp soil. Plants act as natural cooling systems through evapotranspiration, the process by which water drawn up from the roots escapes through pores in the foliage, absorbing heat as it turns to vapour. Sealed surfaces put an end to all this: rain that falls on a car park is channelled into drains within minutes rather than lingering where it could cool the ground. Where vegetation is scarce, virtually all the energy arriving from the sun ends up warming the air instead."
+        },
+        {
+          "id": "E",
+          "text": "The consequences go well beyond discomfort. Because the heat island is strongest at night, city dwellers enduring a heatwave are denied the after-dark relief that allows the human body to recover, and mortality climbs accordingly, with elderly people and those with heart conditions especially at risk. Hotter nights also drive up electricity demand for cooling, straining power grids at precisely the moment they are least able to cope, and higher temperatures accelerate the chemical reactions that generate ground-level ozone, degrading the air still further. Economists have begun to count the cost in lost working hours as well as in hospital admissions."
+        },
+        {
+          "id": "F",
+          "text": "Measuring the effect precisely is more complicated than it sounds. Satellites can map the temperature of roofs and roads across an entire metropolis in a single pass, but the surface readings they capture can differ sharply from the air temperature people actually experience in the street below. Researchers have therefore built block-by-block maps using networks of inexpensive sensors mounted on lamp posts, supplemented by volunteers carrying instruments on bicycles. These fine-grained surveys reveal that the heat island is not a smooth dome of warmth but a patchwork, with leafy districts sometimes cooler than suburbs lying many kilometres further out."
+        },
+        {
+          "id": "G",
+          "text": "None of this is irreversible, and because the causes are local, so are many of the remedies. Coating roofs with reflective materials bounces solar energy back towards space before it can be stored, and paler road surfaces do the same at ground level. Planting street trees restores both shade and evaporative cooling, and studies suggest that a mature canopy can lower the surrounding air temperature by several degrees on a hot afternoon. Cities from Melbourne to Medellín have adopted ambitious greening targets, treating trees not as decoration but as infrastructure — a recognition that the thermostat of a city is, to a surprising degree, in its own hands."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "Why cities stay warm",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Dark road surfaces reflect little sunlight because they have a low ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "albedo"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B states that a dark road surface 'has a low albedo', reflecting only a small fraction of solar radiation."
+            },
+            {
+              "number": 2,
+              "prompt": "Tall buildings along narrow streets form urban ______, which stop heat escaping to the sky",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "canyons"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: climatologists call these formations 'urban canyons', where radiated heat is intercepted by opposite walls."
+            },
+            {
+              "number": 3,
+              "prompt": "Engines, furnaces and electrical equipment discharge ______ heat into city streets",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "waste"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: such equipment 'all discharge waste heat directly into the streets'."
+            },
+            {
+              "number": 4,
+              "prompt": "Plants cool the surrounding air through a process called ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "evapotranspiration"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D names the cooling process 'evapotranspiration', in which water escaping from foliage absorbs heat."
+            },
+            {
+              "number": 5,
+              "prompt": "Heat speeds up the reactions that produce ground-level ______, making air quality worse",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "ozone"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: higher temperatures 'accelerate the chemical reactions that generate ground-level ozone'."
+            },
+            {
+              "number": 6,
+              "prompt": "Detailed maps combine fixed sensors with instruments carried by volunteers on ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bicycles"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: sensor networks were 'supplemented by volunteers carrying instruments on bicycles'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Luke Howard's reputation today rests chiefly on work other than his study of city temperatures.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A says Howard is 'better remembered for giving the clouds their names' than for his London measurements."
+            },
+            {
+              "number": 8,
+              "prompt": "The urban heat island effect is confined to settlements in warm parts of the world.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A says the effect holds almost everywhere, 'from tropical megacities to towns inside the Arctic Circle'."
+            },
+            {
+              "number": 9,
+              "prompt": "Luke Howard published his temperature comparisons in a scientific journal.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The passage describes his measurements but never says where or whether they were published."
+            },
+            {
+              "number": 10,
+              "prompt": "Air conditioning lowers the overall temperature of the streets outside buildings.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C says indoor cooling is 'paid for by hot exhaust pumped outdoors', warming the street air."
+            },
+            {
+              "number": 11,
+              "prompt": "Water landing on paved areas is removed before it can help cool the surface.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: rain on a car park is 'channelled into drains within minutes rather than lingering where it could cool the ground'."
+            },
+            {
+              "number": 12,
+              "prompt": "Elderly city residents are more likely than younger people to own air conditioners.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E mentions the elderly as vulnerable to heat, but says nothing about who owns air conditioners."
+            },
+            {
+              "number": 13,
+              "prompt": "Temperatures recorded by satellites always agree with the air temperatures felt at street level.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F says satellite surface readings 'can differ sharply' from the air temperature people experience in the street."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "The safety bicycle and the freedom it brought",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "For most of the 1870s, cycling was a spectacle rather than a means of transport. The dominant machine of the day, known as the ordinary and later mocked as the penny-farthing, mounted its rider on top of a front wheel that could measure over a metre and a half across. Because the pedals were bolted directly to that wheel's axle, the only way to travel faster was to make the wheel itself bigger. Perched high above the road, with his weight almost directly over the front hub, the rider risked being pitched headfirst onto the ground at every pothole or stray dog — a fall known grimly in the clubs as 'taking a header'. Cycling consequently remained the preserve of athletic young men with a taste for danger."
+        },
+        {
+          "id": "B",
+          "text": "The machine that changed everything emerged from Coventry in 1885. John Kemp Starley, a manufacturer who had learned the trade in his uncle's workshop, unveiled the Rover, which he advertised as a 'safety' bicycle in pointed contrast to its perilous predecessor. Its two wheels were nearly equal in size, and its pedals drove the rear wheel through a chain, so that gearing rather than wheel diameter now determined speed. The rider sat low between the wheels and could reach the ground with both feet. Within a few years Starley had also settled on the diamond frame, an arrangement of triangulated steel tubes so strong, light and simple that it has never been bettered and remains standard today."
+        },
+        {
+          "id": "C",
+          "text": "One discomfort remained. No longer cushioned by an enormous flexing wheel, the small-wheeled safety transmitted every ripple of the road to its rider, and early models were unkindly compared to the bone-shaking machines of an earlier generation. The remedy came from Belfast in 1888, when John Boyd Dunlop, a veterinary surgeon with no connection whatever to the cycle trade, fitted his young son's tricycle with air-filled tubes of rubber and canvas to ease the boy's rides over cobbled streets. The pneumatic tyre turned the safety bicycle from a clever design into a comfortable one, and the racing men who had jeered at Dunlop's 'sausage tyres' stopped laughing when riders using them began winning."
+        },
+        {
+          "id": "D",
+          "text": "Falling prices completed what engineering had begun. The earliest safeties cost several months of an ordinary wage, but during the 1890s assembly methods borrowed from the arms industry, interchangeable parts and ferocious competition among hundreds of makers in Britain, France and the United States drove costs relentlessly downwards, and a healthy second-hand market grew beneath them. A machine soon came within the reach of clerks, shop assistants and factory hands, and the resulting boom was extraordinary: American plants alone were producing more than a million bicycles a year by the middle of the decade. For the first time, ordinary people possessed a private vehicle faster than walking, cheaper than a horse, and in need of no feeding, stabling or rails."
+        },
+        {
+          "id": "E",
+          "text": "No group felt the change more sharply than women. Convention had kept respectable middle-class women physically close to home and socially under supervision, and both constraints dissolved at a stroke, for a chaperone on foot could hardly keep pace with a rider. Cycling also demanded practical clothing, and the machine achieved more in a decade than dress reformers had managed in half a century, making the divided skirt and other 'rational' garments familiar sights on public roads — to the fury of traditionalists, who denounced lady cyclists from pulpits and newspaper columns alike. The American campaigner Susan B. Anthony declared that bicycling had done more to emancipate women than anything else in the world, because it gave them 'a feeling of freedom and self-reliance'."
+        },
+        {
+          "id": "F",
+          "text": "Quieter effects ran deeper still. Historians of population have observed that in rural districts the geographical range of courtship was once set by how far a suitor could comfortably walk; the bicycle multiplied that radius several times over, and parish registers show villagers increasingly marrying partners from settlements well beyond their own. Geneticists have even credited the machine, only half in jest, with refreshing the bloodlines of the European countryside. Workers could now live further from factories than a walk allowed, country doctors and midwives reached their patients sooner, and the lobbying of cyclists' associations for smoother surfaces produced the improved roads that motor cars would shortly claim as their own."
+        },
+        {
+          "id": "G",
+          "text": "The safety bicycle's reign as the fastest thing on the average road was brief, yet the industry it created outlived the boom. Its hard-won techniques of light, strong metalwork — tubular frames, ball bearings, chain drives and pneumatic tyres — flowed straight into the infant motorcycle, motor car and aircraft trades, and it is no accident that the Wright brothers financed and equipped their first flying experiments from the profits of their bicycle shop. Nor did the machine itself disappear. A century and a quarter after Starley's Rover, cities anxious about congestion and climate are rediscovering that the diamond-framed bicycle remains the most efficient device yet built for turning human effort into motion."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "Comfort supplied by an outsider to the trade"
+            },
+            {
+              "key": "ii",
+              "text": "Wider horizons for courtship, work and care"
+            },
+            {
+              "key": "iii",
+              "text": "The dangers that limited the first cycling craze"
+            },
+            {
+              "key": "iv",
+              "text": "Falling prices put the machine within common reach"
+            },
+            {
+              "key": "v",
+              "text": "A layout that has never been superseded"
+            },
+            {
+              "key": "vi",
+              "text": "New clothing and mobility loosen supervision of women"
+            },
+            {
+              "key": "vii",
+              "text": "Official attempts to license and regulate cyclists"
+            },
+            {
+              "key": "viii",
+              "text": "How bicycle profits paid for the first motor cars"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B presents the Rover and its diamond frame, which 'has never been bettered and remains standard today'."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C describes Dunlop, a veterinary surgeon 'with no connection whatever to the cycle trade', solving the comfort problem."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D is about mass production driving costs down until clerks and factory hands could afford a machine."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "vi",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E covers the end of chaperonage and the spread of 'rational' dress among women cyclists."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F describes wider marriage ranges, longer commutes and faster medical visits in the countryside."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "Riders of the 'ordinary' were frequently injured because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the machines were carelessly manufactured."
+                },
+                {
+                  "key": "B",
+                  "text": "their weight sat high and almost directly over the front wheel."
+                },
+                {
+                  "key": "C",
+                  "text": "they raced each other at reckless speeds."
+                },
+                {
+                  "key": "D",
+                  "text": "the pedals often broke away from the axle."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: perched high 'with his weight almost directly over the front hub', the rider risked being pitched headfirst."
+            },
+            {
+              "number": 20,
+              "prompt": "What was the significance of the chain drive on Starley's Rover?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It allowed the front wheel to be made even larger."
+                },
+                {
+                  "key": "B",
+                  "text": "It meant speed no longer depended on the size of the wheels."
+                },
+                {
+                  "key": "C",
+                  "text": "It made the machine lighter than any earlier design."
+                },
+                {
+                  "key": "D",
+                  "text": "It removed the need for the rider to pedal continuously."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: with the chain, 'gearing rather than wheel diameter now determined speed'."
+            },
+            {
+              "number": 21,
+              "prompt": "The writer mentions Dunlop's profession in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "explain why his early tyres were unreliable."
+                },
+                {
+                  "key": "B",
+                  "text": "show that the tyre was originally a medical device."
+                },
+                {
+                  "key": "C",
+                  "text": "emphasise that the breakthrough came from outside the cycle industry."
+                },
+                {
+                  "key": "D",
+                  "text": "suggest that racing cyclists distrusted educated men."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Dunlop is introduced as 'a veterinary surgeon with no connection whatever to the cycle trade', underlining his outsider status."
+            },
+            {
+              "number": 22,
+              "prompt": "According to the passage, campaigning by cyclists' associations resulted in",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the first legal limits on motor traffic."
+                },
+                {
+                  "key": "B",
+                  "text": "better road surfaces that motorists later took over."
+                },
+                {
+                  "key": "C",
+                  "text": "the appointment of more doctors in country districts."
+                },
+                {
+                  "key": "D",
+                  "text": "cheaper bicycles for rural workers."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: cyclists' lobbying 'produced the improved roads that motor cars would shortly claim as their own'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: a machine remakes society",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "Starley eventually adopted the ______ frame, whose triangulated tubes are still standard.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "diamond"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: Starley 'settled on the diamond frame, an arrangement of triangulated steel tubes'."
+            },
+            {
+              "number": 24,
+              "prompt": "The ______ tyre turned the safety bicycle from a clever design into a comfortable one.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pneumatic"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'The pneumatic tyre turned the safety bicycle from a clever design into a comfortable one.'"
+            },
+            {
+              "number": 25,
+              "prompt": "A ______ walking behind could not keep up with a woman on a bicycle.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "chaperone"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'a chaperone on foot could hardly keep pace with a rider'."
+            },
+            {
+              "number": 26,
+              "prompt": "Cheap transport meant employees could live further from ______ than walking distance.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "factories"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'Workers could now live further from factories than a walk allowed.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "Does gifted education work?",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Every school system that sorts children must sooner or later answer an awkward question: what should be done with those who learn fastest? The commonest answer, adopted with striking uniformity across otherwise very different countries, is the gifted programme — a selective stream offering enriched material, a quicker pace and, implicitly, a superior future. The idea trades on an appealing logic: talent is a national resource, resources are wasted when neglected, and so the ablest minds must be identified early and cultivated separately. I want to argue that this settled confidence is misplaced — not because able children deserve no special attention, but because the machinery we have built for finding and labelling them rests on assumptions that the evidence, examined closely, declines to support."
+        },
+        {
+          "id": "B",
+          "text": "Consider first how the gifted are found. Most programmes admit children on the strength of a test sat once, typically at seven or eight years old, as though ability were a fixed quantity that a single morning's performance could reveal. Yet development at that age is notoriously uneven, and a child born in the wrong month competes against classmates nearly a year more mature. More troubling still, entry correlates strongly with parental income and education. Affluent parents request assessments, engage tutors and buy practice papers; commercial coaching for admission tests has become an industry in its own right. The predictable result is that selective streams recruit heavily from comfortable postcodes while equally able children elsewhere are never even put forward — a sorting of families quite as much as of minds."
+        },
+        {
+          "id": "C",
+          "text": "The label itself does quiet damage in both directions. Children told they are gifted often absorb the idea that intelligence is a fixed endowment from which achievement should flow without strain; confronted later by genuine difficulty, some conclude that struggle is evidence the label was an error, and quietly abandon challenges that an unlabelled child would simply work through. Psychologists describe this as a fixed mindset, and it has been documented repeatedly in high-ability groups. The unselected majority, meanwhile, receive the complementary message — that whatever they later accomplish, the official verdict on their minds was delivered at eight. The cruellest feature of the arrangement is its permanence: reassessment is rare, and so a judgement passed on a small child hardens into a fact about a large one."
+        },
+        {
+          "id": "D",
+          "text": "What, then, do the selected actually gain? The question is harder to answer than enthusiasts suppose, because gifted programmes enrol precisely the children who would have flourished anywhere, and comparing their results with everyone else's therefore flatters the programme rather than testing it. The more careful studies exploit admission cut-offs, comparing pupils who scored just above the entry threshold with near-identical peers who scored just below it. Their findings are deflating. Across several large American school districts, these marginal entrants showed little or no later advantage in achievement, university entrance or earnings over the near-misses taught in ordinary classrooms. The programmes, on this evidence, certify ability far more effectively than they cultivate it."
+        },
+        {
+          "id": "E",
+          "text": "None of this shows that all differentiation is misguided. A small number of children are so far beyond their age group that ordinary lessons genuinely waste their time, and for them the research tells a different story: radical acceleration — simply moving a child up to work alongside older pupils in the subjects where they excel — shows consistent and lasting benefits, at negligible cost to schools and, despite persistent fears, no general damage to social adjustment. My objection is not to giving able children more demanding work. It is to a bureaucratic apparatus that decides once, in early childhood and by a blunt instrument, who is entitled to such work, and then defends that decision for a decade regardless of what the child becomes."
+        },
+        {
+          "id": "F",
+          "text": "A defensible alternative would look quite different. It would group pupils by present attainment in each subject rather than by a global verdict on the child, so that one could be advanced in mathematics and unremarkable in reading without contradiction. It would reassess often, moving children in both directions as they change, so that no placement could congeal into an identity. And it would extend enrichment — the open-ended projects and demanding questions currently rationed to the chosen few — into every classroom, on the sensible ground that nobody can know in advance in whom it will catch fire. Schools ought to be in the business of growing ability wherever it appears, not of issuing lifetime passports to those who happened to display it first."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "Gifted programmes take a broadly similar form in many different countries.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A says the gifted programme has been 'adopted with striking uniformity across otherwise very different countries'."
+            },
+            {
+              "number": 28,
+              "prompt": "A test taken once in early childhood gives a dependable measure of a person's ability.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "The writer objects that programmes treat ability 'as though' one morning's performance could reveal it, while development is uneven."
+            },
+            {
+              "number": 29,
+              "prompt": "Companies that coach children for admission tests should be prohibited.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "The writer notes that coaching has become an industry but never says whether it should be banned."
+            },
+            {
+              "number": 30,
+              "prompt": "Selection can harm the children who are rejected as well as those who are chosen.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C argues the label 'does quiet damage in both directions', hurting the selected and the unselected majority."
+            },
+            {
+              "number": 31,
+              "prompt": "Comparing gifted-programme pupils with all other pupils exaggerates the programmes' effectiveness.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D says such comparison 'flatters the programme rather than testing it', since the selected would have flourished anywhere."
+            },
+            {
+              "number": 32,
+              "prompt": "Moving a child into an older class is too costly for most schools to consider.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E says radical acceleration brings lasting benefits 'at negligible cost to schools'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "In the second paragraph, one criticism the writer makes of admission testing is that it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "uses material that is too difficult for young children."
+                },
+                {
+                  "key": "B",
+                  "text": "treats one early performance as a permanent measure of ability."
+                },
+                {
+                  "key": "C",
+                  "text": "depends on teachers' personal impressions of pupils."
+                },
+                {
+                  "key": "D",
+                  "text": "selects more children than the programmes can teach."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "The writer objects that a test 'sat once' is treated as revealing a fixed quantity, despite uneven development."
+            },
+            {
+              "number": 34,
+              "prompt": "According to the writer, some children labelled gifted later avoid difficult tasks because they",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "believe that having to struggle proves the label was mistaken."
+                },
+                {
+                  "key": "B",
+                  "text": "are given work that is far below their real level."
+                },
+                {
+                  "key": "C",
+                  "text": "fear losing their place in the selective stream."
+                },
+                {
+                  "key": "D",
+                  "text": "receive too little encouragement from teachers."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: some conclude 'struggle is evidence the label was an error' and abandon challenges."
+            },
+            {
+              "number": 35,
+              "prompt": "Why does the writer favour studies based on admission cut-offs?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "They include far more pupils than other research designs."
+                },
+                {
+                  "key": "B",
+                  "text": "They follow children over a longer period of time."
+                },
+                {
+                  "key": "C",
+                  "text": "They compare pupils who are almost identical apart from selection."
+                },
+                {
+                  "key": "D",
+                  "text": "They were carried out in several different countries."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Such studies compare those just above the threshold 'with near-identical peers who scored just below it'."
+            },
+            {
+              "number": 36,
+              "prompt": "Which of the following best summarises the writer's overall position?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Gifted programmes should be enlarged to admit more children."
+                },
+                {
+                  "key": "B",
+                  "text": "Grouping pupils by ability should be abandoned entirely."
+                },
+                {
+                  "key": "C",
+                  "text": "One-off selection should give way to flexible, subject-based provision."
+                },
+                {
+                  "key": "D",
+                  "text": "Acceleration should be reserved for children from poorer families."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F proposes grouping by present attainment in each subject, frequent reassessment and enrichment for all."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "Commercial ______ for entrance tests has grown into an industry of its own.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "coaching"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'commercial coaching for admission tests has become an industry in its own right'."
+            },
+            {
+              "number": 38,
+              "prompt": "Psychologists use the term fixed ______ for the belief that intelligence is an unchangeable endowment.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "mindset"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'Psychologists describe this as a fixed mindset.'"
+            },
+            {
+              "number": 39,
+              "prompt": "Placing a child with older pupils in their strongest subjects is called radical ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "acceleration"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E defines 'radical acceleration' as moving a child up to work alongside older pupils."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer wants ______, such as open-ended projects, to be available in every classroom.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "enrichment"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the system 'would extend enrichment... into every classroom'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

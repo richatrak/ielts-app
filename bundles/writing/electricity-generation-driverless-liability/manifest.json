@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "section": "writing",
+  "id": "writing/electricity-generation-driverless-liability",
+  "title": "Practice Test — Electricity Generation & Driverless Liability",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:20.813Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The table below shows the percentage of electricity generated from four sources in one country in 2000, 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "table",
+        "title": "Electricity generation by source (% of total), 2000–2020",
+        "columns": [
+          "Source",
+          "2000",
+          "2010",
+          "2020"
+        ],
+        "rows": [
+          [
+            "Coal",
+            "52",
+            "38",
+            "14"
+          ],
+          [
+            "Natural gas",
+            "22",
+            "30",
+            "36"
+          ],
+          [
+            "Nuclear",
+            "18",
+            "20",
+            "17"
+          ],
+          [
+            "Renewables",
+            "8",
+            "12",
+            "33"
+          ]
+        ]
+      },
+      "guidance": "Report the reversal in the mix: coal's steep decline from over half to a small share, the steady rise of gas to become the largest source, renewables' fourfold surge (overtaking coal after 2010), and nuclear's near-constant share; note that each year's figures total 100%."
+    },
+    {
+      "task": 2,
+      "prompt": "Driverless cars are beginning to appear on public roads. Some people think that when a driverless car causes an accident, the manufacturer of the vehicle should be held responsible, while others believe the responsibility should lie with the owner.\n\nDiscuss both these views and give your own opinion.",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Present the case for manufacturer liability (the software makes the decisions; incentives for safer design) and for owner responsibility (duty to maintain and supervise the vehicle; parallels with conventional car ownership), then give and justify a clear personal position."
+    }
+  ]
+}

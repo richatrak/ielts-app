@@ -1,0 +1,1383 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/music-performance",
+  "title": "Practice Test — Music & Performance",
+  "targetBand": "9",
+  "createdAt": "2026-07-05T23:40:38.898Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A person enrols in individual music lessons at a community music school by telephone",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Enrolments registrar",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Prospective student",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good afternoon, you've come through to the Harborne Community Music School. My name is Diane, and I look after all our new enrolments. How can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 10344
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Oh, hello Diane. I'm hoping to sign up for some individual lessons this term, that is, assuming you've still got a place or two left for a newcomer.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 8904
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "You're in luck, actually — a couple of spaces opened up only last week. Let me take a few details and get you booked in properly. Could I start with your full name, please?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 11208
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Of course. It's Marcus Whitlock. The first name is the ordinary spelling, and the surname is Whitlock, that's W-H-I-T-L-O-C-K. People very often leave the T out, but there really is one tucked away in the middle.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 13320
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "W-H-I-T-L-O-C-K, lovely, I've got that down. And which instrument were you hoping to take up with us this coming term?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 8568
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Well, I dabbled with the piano as a boy, and for a while I was rather tempted by the guitar, but what I've really set my heart on is learning the cello.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 8184
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "The cello, a wonderful instrument, and rather in demand this year, I have to say. Would you describe yourself as an improver, or are you starting entirely from scratch?",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 10488
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "I'd call myself a complete beginner on the cello, honestly, although I can still read music reasonably well from my old piano days, so I'm not entirely lost.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 9048
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "That background will certainly help. Now, our cello tutor teaches on two evenings a week, there's a Tuesday group and a Thursday group. Do you have a preference between the two?",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 11280
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "Thursdays are awkward for me, I'm afraid, because I'm so often kept late at the office. So if it's all the same to you, I'll go for the Tuesday evening slot instead.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 9600
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "Tuesday it is. On Tuesdays the free times are at half past five, at quarter to seven, and at eight o'clock on the dot. Which of those three appeals to you most?",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 10824
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "The half-five one is a little too early for me to make it right across town after work, so let's say quarter to seven, that's 6.45, if I've understood you correctly.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 9096
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Yes, 6.45, that's perfect. Each session then runs for a full fifty minutes, so you'd be finished and away by around half past seven. Your teacher will be Ms Aldridge.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 12288
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Could you possibly spell the teacher's name out for me? I'd like to make quite sure I've got it written down properly for my diary.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 6864
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "Certainly, it's Aldridge, that's A-L-D-R-I-D-G-E. She's one of our most experienced members of staff, and she has performed with two national orchestras over the years.",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 11352
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "Brilliant, she sounds very well qualified. And what am I looking at in terms of the overall cost for a single term of lessons?",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 7344
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "Each term of weekly lessons comes to 120 pounds altogether. It was 140 last year, but we've managed to hold it down a little for both returning families and brand-new starters.",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 12216
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "That's rather more reasonable than I'd feared, to be honest. Is there anything in particular I ought to bring along with me to that very first lesson?",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 8376
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "The school lends out cellos to all its beginners, so you needn't rush out and buy one straightaway. Do bring a notebook, though, for jotting down your practice tasks each week.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 10704
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "A notebook, I'll be sure to. I don't suppose there are any reductions or discounts available, are there? Money's a little tight for me at the moment, I must admit.",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 10080
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "There are indeed. We offer a concession for students in full-time education, so you'd simply need to show us a valid student card when you come in on the first evening.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 9648
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "Well, that happens to apply to me, so that's a real relief. And whereabouts in the building do the lessons themselves actually take place?",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 7824
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "All the strings lessons are held upstairs in Studio 4, that's the second door on your left once you reach the first-floor landing at the top of the main staircase.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 9144
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Studio 4, upstairs, second on the left. I think that's just about everything I need to know from you for now, then.",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 7632
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "Wonderful. I'll pop a confirmation email across to you this afternoon, with all the term dates and a note about parking, and we'll look forward to seeing you a week on Tuesday.",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 9840
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "Thank you so very much for all your help, Diane. I'm really rather looking forward to finally getting started with it all.",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 7392
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the enrolment form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Harborne Community Music School — Enrolment",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Whitlock"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The caller gives his surname as Whitlock, spelled W-H-I-T-L-O-C-K."
+            },
+            {
+              "number": 2,
+              "prompt": "Instrument chosen: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cello"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "He rejects the piano and guitar and settles on the cello."
+            },
+            {
+              "number": 3,
+              "prompt": "Level: complete ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "beginner"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "He describes himself as a complete beginner on the cello."
+            },
+            {
+              "number": 4,
+              "prompt": "Lesson day: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Tuesday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "He rules out Thursday and chooses the Tuesday evening slot."
+            },
+            {
+              "number": 5,
+              "prompt": "Start time: ______ p.m.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "6.45"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012",
+                "p1_s013"
+              ],
+              "explanation": "Quarter to seven is confirmed as 6.45, not the earlier half-five slot."
+            },
+            {
+              "number": 6,
+              "prompt": "Teacher: Ms ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Aldridge"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013",
+                "p1_s015"
+              ],
+              "explanation": "The teacher is named as Ms Aldridge, spelled A-L-D-R-I-D-G-E."
+            },
+            {
+              "number": 7,
+              "prompt": "Cost per term: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "120"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "The term costs 120 pounds now, reduced from last year's 140."
+            },
+            {
+              "number": 8,
+              "prompt": "Bring to first lesson: a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "notebook"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "Cellos are lent out, but students should bring a notebook for practice tasks."
+            },
+            {
+              "number": 9,
+              "prompt": "Concession available for full-time ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "students"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s021"
+              ],
+              "explanation": "A concession is offered for students in full-time education."
+            },
+            {
+              "number": 10,
+              "prompt": "Lessons held in: Studio ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "4",
+                "four"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "The strings lessons take place upstairs in Studio 4."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A director gives an introductory talk to new members of a concert hall and music centre",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Membership director",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Good evening everyone, and a very warm welcome to Rivermead Concert Hall and Music Centre. For those of you who've just taken out membership, this short talk should help you find your feet before your first concert with us.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 14064
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "People are often surprised to learn how old this building actually is. Many assume it started life as a cinema, given the rather grand frontage, but in fact it was put up in the 1890s as the town's covered market hall, and only became a concert venue after the war.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 17400
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "The market traders are long gone, of course, but if you glance up at the great iron roof beams you can still make out the hooks where the old produce stalls once hung their painted signs.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 11040
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Now, on to membership itself. There are a number of perks that come with it, and I want to be entirely honest with you about which of them actually save you real money.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 10536
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "You'll get a modest discount at the bar, and free programme booklets, both of which are pleasant enough. But the real value, by some considerable distance, lies in the ticket prices; members pay up to a third less than the public rate, and get first refusal on the popular concerts.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 17328
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Parking, I'm afraid, is not included in any of this, so please don't count on that as a saving. The multi-storey car park next door charges members and non-members exactly the same rate.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 13248
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "A quick word on booking, because this is the thing that trips people up more than anything else. For concerts that are still weeks away, our website is far and away the easiest and quickest route.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 12744
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "However, and this is the genuinely useful tip, if you're after a seat at the very last minute, on the day of the performance itself, don't bother with the website at all, as it won't show returns. Ring the box office by phone instead; the staff there can see seats that have only just been handed back.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 19152
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "We've invested a good deal in the building this season, and there are two particular additions that I'm especially proud to tell you about this evening.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 8784
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "The first is a professional recording studio down in the basement, which members can book at a generously reduced hourly rate. The second is a dedicated children's music room on the ground floor, packed with percussion for our very youngest visitors.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 15528
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "We did toy with the idea of a rooftop cafe and a larger car park as well, but both of those proved far too costly for the moment, so they remain firmly on the wish list rather than the finished floor plan.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 12576
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "Let me now take you fairly quickly through the various performance spaces, so that you know exactly what tends to happen where in the building.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 8544
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "The Main Auditorium, the big room you all came in through this evening, is where we stage the full orchestral concerts; it seats a thousand people and boasts a genuinely splendid acoustic.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 11640
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "The Glass Room, up on the first floor, is a far more intimate affair; it's ideal for solo recitals and quiet song evenings, and it seats around eighty at a comfortable squeeze.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 11688
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "The Cellar Studio, downstairs, is sadly shut at the moment. The damp got into it rather badly over the winter, so it's closed for refurbishment and won't reopen until the spring at the earliest.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 13176
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "The Garden Pavilion, out at the back beyond the courtyard, is where we put on our free lunchtime performances every single Wednesday, and those are open to absolutely anyone who cares to wander in off the street.",
+          "audio": "audio/p2_s016.mp3",
+          "durationMs": 13200
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "And the Rehearsal Hall, right up on the top floor, is one that members themselves can hire by the hour to practise in, provided of course that you book the slot well ahead of time.",
+          "audio": "audio/p2_s017.mp3",
+          "durationMs": 10752
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "That, in a nutshell, is the whistle-stop tour of the place. Do pick up a printed floor plan from the front desk on your way through, and please enjoy your very first season with us here at Rivermead.",
+          "audio": "audio/p2_s018.mp3",
+          "durationMs": 13080
+        },
+        {
+          "id": "p2_s019",
+          "speaker": "A",
+          "text": "Oh, one more thing before you drift off: your membership card doubles as a library ticket for our extensive sheet-music collection, which an awful lot of people manage to overlook. You can borrow up to ten scores at any one time, entirely free of charge.",
+          "audio": "audio/p2_s019.mp3",
+          "durationMs": 16584
+        },
+        {
+          "id": "p2_s020",
+          "speaker": "A",
+          "text": "And should you ever find yourself hopelessly lost in the corridors, our stewards all wear the bright green sashes, so just wave one of them down and they'll happily point you in the right direction.",
+          "audio": "audio/p2_s020.mp3",
+          "durationMs": 12000
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The building was originally constructed as",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a cinema."
+                },
+                {
+                  "key": "B",
+                  "text": "a covered market hall."
+                },
+                {
+                  "key": "C",
+                  "text": "a concert venue."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "Though it looks like a cinema, it was built in the 1890s as the town's covered market hall."
+            },
+            {
+              "number": 12,
+              "prompt": "For members, the greatest financial saving is on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "car parking."
+                },
+                {
+                  "key": "B",
+                  "text": "drinks at the bar."
+                },
+                {
+                  "key": "C",
+                  "text": "ticket prices."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s005",
+                "p2_s006"
+              ],
+              "explanation": "The bar discount is minor and parking is not included; the real value is up to a third off ticket prices."
+            },
+            {
+              "number": 13,
+              "prompt": "To obtain a seat at the very last minute, members should",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "use the website."
+                },
+                {
+                  "key": "B",
+                  "text": "telephone the box office."
+                },
+                {
+                  "key": "C",
+                  "text": "come to the hall in person."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "The website hides returns, so for same-day seats members should ring the box office by phone."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO facilities have been added to the centre this season?",
+          "options": [
+            {
+              "key": "A",
+              "text": "a recording studio"
+            },
+            {
+              "key": "B",
+              "text": "a children's music room"
+            },
+            {
+              "key": "C",
+              "text": "a rooftop cafe"
+            },
+            {
+              "key": "D",
+              "text": "a larger car park"
+            },
+            {
+              "key": "E",
+              "text": "a gift shop"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "B"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s010",
+            "p2_s011"
+          ],
+          "explanation": "The two new additions are a basement recording studio and a children's music room; the rooftop cafe and larger car park were only considered."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the speaker say about each performance space? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "stages large orchestral concerts"
+            },
+            {
+              "key": "B",
+              "text": "is suited to solo recitals"
+            },
+            {
+              "key": "C",
+              "text": "is currently closed for refurbishment"
+            },
+            {
+              "key": "D",
+              "text": "hosts free lunchtime events"
+            },
+            {
+              "key": "E",
+              "text": "can be hired by members for practice"
+            },
+            {
+              "key": "F",
+              "text": "is reserved for school groups"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the Main Auditorium",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "The Main Auditorium is where full orchestral concerts are staged."
+            },
+            {
+              "number": 17,
+              "prompt": "the Glass Room",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "The intimate Glass Room is ideal for solo recitals and song evenings."
+            },
+            {
+              "number": 18,
+              "prompt": "the Cellar Studio",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "The Cellar Studio is closed for refurbishment after winter damp."
+            },
+            {
+              "number": 19,
+              "prompt": "the Garden Pavilion",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s016"
+              ],
+              "explanation": "The Garden Pavilion hosts free lunchtime performances every Wednesday."
+            },
+            {
+              "number": 20,
+              "prompt": "the Rehearsal Hall",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s017"
+              ],
+              "explanation": "Members can hire the Rehearsal Hall by the hour to practise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan a music-therapy research project",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Priya (student)",
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "id": "C",
+          "role": "Sam (student)",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, let's pin down this music-therapy project of yours before you go charging off any further. Where exactly have the two of you landed on the focus for the study?",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 9888
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We went back and forth quite a bit, to be honest. At first we liked the idea of working with hospital patients recovering from surgery, and then briefly with schoolchildren, but we've settled on using music to ease anxiety in care-home residents, particularly older adults living with dementia.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 17928
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "A worthwhile population, and a very well-documented one in the literature. What was it that drew you to that particular group in the end, rather than the other two?",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 9816
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "Honestly, there's a care home barely five minutes from campus that's really keen to take part, so access is genuinely realistic for us. And the existing research suggests the effects there can be quite striking.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 13776
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "Access really is half the battle with fieldwork, so that's a sensible reason. Now, tell me about the music itself: what kind of music are you actually planning to use in the sessions?",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 11376
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "We debated having local musicians come in and play live, which would be lovely but almost impossible to standardise across sessions. We also seriously considered generic, off-the-shelf relaxation recordings.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 13416
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "C",
+          "text": "In the end, though, we're going with personalised playlists, so songs that each resident chose themselves, or that their families picked out for them, from back when they were young.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 11832
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "A",
+          "text": "That's a strong choice; the personal connection to the music tends to matter enormously with this group. So what is it that worries you most about the design as it stands?",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 10200
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "B",
+          "text": "The thing that keeps nagging away at me is measurement. It's easy enough to say that someone seems calmer, but pinning that down objectively, rather than just relying on our own subjective impressions, feels really rather hard.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 13440
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "A",
+          "text": "You're quite right to flag that one up. Subjective impressions on their own simply won't convince a sceptical examiner reading your report at the end.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 9168
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "C",
+          "text": "We did wonder about the small sample size too, and a bit about getting ethics approval through in time, but those two feel a good deal more manageable to us.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 9840
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "A",
+          "text": "Then here's my main suggestion for you: alongside the staff questionnaires, take some physiological measures, heart rate, say, before and after each session. Some hard numbers like that will strengthen the whole thing considerably.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 13776
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "B",
+          "text": "Oh, that's a great idea. A quick pulse reading is fast and completely non-invasive, so the residents themselves really shouldn't mind it at all.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 9744
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "A",
+          "text": "Good. Well, let's sort out exactly who is doing what from here, and check carefully where each separate piece of the work currently stands.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 8856
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "B",
+          "text": "The literature review is basically done, thankfully. We finished writing it up properly last week, so we can safely tick that one off the list altogether.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 10224
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "C",
+          "text": "Recruiting the residents is still very much up in the air, to be honest. We simply can't confirm any numbers at all until the home's manager sits down and meets with us.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 10728
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "That's understandable, given the circumstances. Do keep me informed the moment you have any kind of firm figure to work with on that front.",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 8640
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "C",
+          "text": "Shall we split the rest of it up between us? Priya, you're surely the obvious person to draw up the consent forms, given you took the whole ethics module last year.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 11088
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "B",
+          "text": "Yes, happy to. I'll write the consent forms myself and get them across to you, professor, for a proper look before we hand anything out.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 9600
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "C",
+          "text": "And I'll gladly take on the data analysis once the readings actually start coming in. Statistics really don't frighten me the way they seem to frighten everyone else.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 10272
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "B",
+          "text": "What about the trickier business of actually scheduling all the music sessions inside the home itself? That feels like it might be out of our hands.",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 9024
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "A",
+          "text": "That's the one thing you genuinely can't fix by yourselves, I'm afraid. The timetable of sessions will simply have to wait for the manager's approval, so just pencil it in loosely and stay flexible for now.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 12432
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "C",
+          "text": "Right, that only really leaves the slides for the final presentation to sort out between the three of us, doesn't it?",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 7464
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "B",
+          "text": "Let's leave the slides right until the very end, shall we, once we actually have some real results that are worth putting up and showing people.",
+          "audio": "audio/p3_s024.mp3",
+          "durationMs": 8040
+        },
+        {
+          "id": "p3_s025",
+          "speaker": "A",
+          "text": "A thoroughly sensible plan all round. Send me those consent forms as soon as they're drafted, and we'll reconvene as a group in a fortnight to review progress.",
+          "audio": "audio/p3_s025.mp3",
+          "durationMs": 10128
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The students decide to study the effect of music on anxiety among",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "hospital patients recovering from surgery."
+                },
+                {
+                  "key": "B",
+                  "text": "residents of a care home."
+                },
+                {
+                  "key": "C",
+                  "text": "primary schoolchildren."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "After considering surgical patients and schoolchildren, they settle on care-home residents with dementia."
+            },
+            {
+              "number": 22,
+              "prompt": "The music used in the study will be",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "performed live by musicians."
+                },
+                {
+                  "key": "B",
+                  "text": "standard relaxation recordings."
+                },
+                {
+                  "key": "C",
+                  "text": "playlists chosen by each participant."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "They reject live music and generic recordings in favour of personalised playlists chosen by residents or families."
+            },
+            {
+              "number": 23,
+              "prompt": "Priya is most concerned about",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the small sample size."
+                },
+                {
+                  "key": "B",
+                  "text": "measuring the effect objectively."
+                },
+                {
+                  "key": "C",
+                  "text": "obtaining ethics approval."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s009",
+                "p3_s011"
+              ],
+              "explanation": "Her main worry is objective measurement; sample size and ethics are described as more manageable."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor recommends that they also",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "include physiological measures."
+                },
+                {
+                  "key": "B",
+                  "text": "add a control group."
+                },
+                {
+                  "key": "C",
+                  "text": "shorten each session."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "The tutor advises adding physiological measures such as heart rate before and after sessions."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What is the current status of each task? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "already finished"
+            },
+            {
+              "key": "B",
+              "text": "numbers not yet confirmed"
+            },
+            {
+              "key": "C",
+              "text": "Priya's responsibility"
+            },
+            {
+              "key": "D",
+              "text": "Sam's responsibility"
+            },
+            {
+              "key": "E",
+              "text": "waiting for the manager's approval"
+            },
+            {
+              "key": "F",
+              "text": "left until the end"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the literature review",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "The literature review was completed last week and can be ticked off."
+            },
+            {
+              "number": 26,
+              "prompt": "recruiting the residents",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "Recruitment numbers cannot be confirmed until the home's manager meets them."
+            },
+            {
+              "number": 27,
+              "prompt": "the consent forms",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s018",
+                "p3_s019"
+              ],
+              "explanation": "Priya will draw up the consent forms because she took the ethics module."
+            },
+            {
+              "number": 28,
+              "prompt": "the data analysis",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s020"
+              ],
+              "explanation": "Sam will handle the data analysis once the readings come in."
+            },
+            {
+              "number": 29,
+              "prompt": "scheduling the sessions",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s022"
+              ],
+              "explanation": "The session timetable must wait for the care-home manager's approval."
+            },
+            {
+              "number": 30,
+              "prompt": "the presentation slides",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s024"
+              ],
+              "explanation": "The slides are left until the very end, once results are ready."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the science of sound and acoustics",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good morning. Today we turn to acoustics, the physics of sound, and in particular how sound behaves in the spaces we build for music. It's a field where physics and architecture meet in some genuinely fascinating ways.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 13824
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Let's begin with what sound actually is. At heart, sound is a mechanical disturbance travelling through a medium. When a cello string vibrates, it pushes and pulls on the surrounding air, sending out pressure waves, regions where the air is momentarily squeezed together and then thinned out again.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 17424
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "It's worth stressing that nothing is carried along except the disturbance itself; the individual air molecules merely jostle back and forth about their resting positions. This is precisely why sound cannot cross a vacuum, with no medium at all, there is quite simply nothing there to compress.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 16488
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "So how fast do these waves actually move? In air, at ordinary room temperature, sound travels at roughly 340 metres per second, which is fast by everyday standards, but an absolute snail's pace next to light. That very gap is what lets you count the seconds between a lightning flash and its thunder.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 18792
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "Interestingly, the medium itself matters enormously here. Sound travels faster through liquids than through gases, and faster still through solids, where the particles are packed so tightly together that they pass the vibration on almost instantly. Put your ear to a railway track and you'll hear the train long before the air brings it to you.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 19512
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "Now, two properties define any pure musical tone: its frequency and its amplitude. Frequency, the number of oscillations per second, is measured in hertz, and it governs what we perceive as pitch. The more cycles there are per second, the higher the note sounds to our ears.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 16992
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "To give you a firm anchor, the standard orchestral tuning note, the A above middle C, is conventionally set to 440 hertz. When the oboist sounds that single note at the start of a concert, the entire orchestra tunes itself carefully to match.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 15144
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "Amplitude, by contrast, corresponds to loudness, and loudness is measured in decibels, on a scale that is logarithmic, so that every ten-decibel step actually represents a tenfold increase in sound energy. That's precisely why a whisper and a rock concert sit so very far apart on it.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 17088
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "So much for sound out in the open air. But what happens when we deliberately trap it inside a building? This is exactly where the discipline of architectural acoustics really earns its keep as a serious branch of engineering.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 14136
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "When a sound wave strikes a hard surface, plaster, glass or stone, a great deal of it simply bounces back. In a large hall, these reflections reach your ear a fraction of a second after the direct sound, and the cumulative result is reverberation, the lingering wash of sound that carries on even after the source has stopped.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 18192
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "A little of this is highly desirable; it gives music warmth and body and a sense of grandeur. But too much of it, and speech quickly turns to an unintelligible mush. The whole art of hall design lies in getting that delicate balance exactly right for the purpose.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 15816
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "The key figure that engineers chase is what we call the reverberation time, essentially how long it takes a sound to die away to inaudibility. For a concert hall devoted to orchestral music, the ideal reverberation time is about two seconds; for a lecture theatre, where clarity of speech is paramount, you'd want a good deal less.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 18672
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "So how do we tame an excessive echo? Largely through the careful choice of surfaces. Hard, flat materials reflect the sound; soft, porous ones do precisely the opposite. Curtains, carpets, upholstered seats and indeed the audience themselves all encourage absorption, soaking up the sound energy and quietly converting it into a tiny amount of heat.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 21888
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "This is exactly why a hall can sound so very different when empty and when full. A packed audience is, acoustically speaking at least, one enormous bank of absorbers, which is something conductors learn to allow for.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 12888
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "Before we finish, just a brief word on the biology of all this. The outer ear funnels these travelling pressure changes inward, the eardrum then vibrates in sympathy, and deep inside the head a small spiral organ called the cochlea converts that motion into the nerve signals your brain finally reads as sound.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 16752
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "And nature, of course, got there long before any of our engineers did. Bats, hunting in total darkness, emit rapid high-frequency clicks and read the returning echoes to build up a detailed picture of their surroundings, a remarkable technique we call echolocation, and one that later inspired sonar.",
+          "audio": "audio/p4_s016.mp3",
+          "durationMs": 17064
+        },
+        {
+          "id": "p4_s017",
+          "speaker": "A",
+          "text": "Next week we'll take all of these principles into a real auditorium and measure its reverberation time for ourselves, hands on. Do bring along the reading on wave interference beforehand; we'll be leaning on it very heavily indeed.",
+          "audio": "audio/p4_s017.mp3",
+          "durationMs": 13440
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "The Science of Sound — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "Sound travels through the air as ______ waves.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pressure"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "A vibrating string sends out pressure waves through the air."
+            },
+            {
+              "number": 32,
+              "prompt": "In air, sound travels at roughly ______ metres per second.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "340"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "Sound moves at about 340 metres per second in air at room temperature."
+            },
+            {
+              "number": 33,
+              "prompt": "Frequency, which we perceive as pitch, is measured in ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "hertz"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "Frequency is measured in hertz and determines perceived pitch."
+            },
+            {
+              "number": 34,
+              "prompt": "The orchestral tuning note A is set to ______ hertz.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "440"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "The A above middle C is conventionally tuned to 440 hertz."
+            },
+            {
+              "number": 35,
+              "prompt": "Loudness is measured in ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "decibels"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "Loudness is measured in decibels on a logarithmic scale."
+            },
+            {
+              "number": 36,
+              "prompt": "Sound travels fastest of all through ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "solids"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Sound moves fastest through solids, where particles are tightly packed."
+            },
+            {
+              "number": 37,
+              "prompt": "The lingering wash of sound in a hall is called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "reverberation"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Reflections combine into reverberation, the sound that lingers after the source stops."
+            },
+            {
+              "number": 38,
+              "prompt": "Soft, porous materials encourage ______ of sound.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "absorption"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s013"
+              ],
+              "explanation": "Curtains, carpets and the audience encourage absorption of sound energy."
+            },
+            {
+              "number": 39,
+              "prompt": "The ideal reverberation time for a concert hall is about ______ seconds.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "two",
+                "2"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "An orchestral concert hall aims for a reverberation time of about two seconds."
+            },
+            {
+              "number": 40,
+              "prompt": "Bats navigate in the dark using ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "echolocation"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s016"
+              ],
+              "explanation": "Bats read returning echoes of their clicks, a technique called echolocation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1456 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/agriculture-food",
+  "title": "Practice Test — Agriculture & Food",
+  "targetBand": "9",
+  "createdAt": "2026-07-04T15:10:17.584Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A customer telephones a farm shop to set up a weekly vegetable-box delivery subscription",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Farm shop assistant",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Customer",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good afternoon, Green Acres farm shop, Rosie speaking. How can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 7032
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Hi there. I'd like to set up one of your weekly vegetable boxes, if that's still possible at this time of year?",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 7848
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Absolutely, we'd love to have you on board. Let me take your details and get the subscription set up right now. Can I start with your surname?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 10872
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "It's Whitfield. That's W, H, I, T, F, I, E, L, D — people always want to squeeze an extra E in after the T, but there honestly isn't one.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 15240
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Whitfield, no extra E, got it noted down. Now, we do a few different box sizes — there's a small, a medium, and a large. Which of those would suit you best?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 12744
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Well, there's just the two of us, but we do cook an awful lot from scratch. The small looked a bit mean when I saw it online, so I think I'll go for the medium.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 11112
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "The medium is easily our most popular size, so that's a good choice. Now, which day of the week would you like your deliveries to arrive?",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 9792
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "What are my options in my area? I'm never quite sure what you cover.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 5304
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Let me just check your postcode against the rounds. In your particular area we deliver on Wednesdays and on Fridays.",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 9024
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "Wednesday, please — Friday is always complete chaos in our house with the kids' clubs and everything else going on.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 7536
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "Wednesday it is, then. Your very first box would go out on the 14th of this month — that's genuinely the earliest Wednesday we can slot you in given the round is fairly full.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 12336
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "The 14th is absolutely perfect for us. And can you remind me what the medium box actually costs each week?",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 8016
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "The medium works out at eighteen pounds a week, and that price includes the delivery — there's no separate charge on top for that at all.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 8808
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Eighteen pounds, that's fine by me. Can I also mention if there's anything at all that we simply don't eat?",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 7344
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "Please do — we can happily leave items out and swap in something else of equal value. So what would you like us to avoid putting in?",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 9480
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "Mushrooms, definitely. Nobody in this house will touch them, so please leave the mushrooms out every single week without fail.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 9288
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "Noted, absolutely no mushrooms. We'll substitute something seasonal in their place instead. Now, would you like to add anything at all to the standard box?",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 12144
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "Do you happen to do eggs as well? That would save me a separate trip.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 5232
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "We certainly do — half a dozen free-range eggs is a very popular add-on, so I'll pop eggs onto your weekly order right now.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 9024
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "Lovely, thank you. Add the eggs, then, and we'll see how we get on.",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 6504
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "Now, on delivery day you may well be out at work. Where would you like the driver to leave the box if there's nobody in to take it?",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 8928
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "We've got a covered porch at the front of the house — if they could just pop it in the porch, it'll stay perfectly dry there whatever the weather.",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 8520
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "In the porch, that's noted. And how would you prefer to pay — we can take a card each week, or we can set you up on a direct debit, whichever is easier.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 10944
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Card is much easier for me, thanks. I'll just pay by card each week if that's alright with you.",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 6960
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "No problem whatsoever — we'll take the payment on the card the night before each delivery. Out of interest, did anyone actually refer you across to us?",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 10608
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "Yes, as it happens — my next-door neighbour did. She reckoned there was some sort of discount going if I mentioned that she'd sent me.",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 8856
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "There certainly is. If you enter the referral code HARVEST when you confirm online, you'll get your first four boxes at ten per cent off the usual price.",
+          "audio": "audio/p1_s027.mp3",
+          "durationMs": 10968
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "B",
+          "text": "HARVEST — brilliant, I'll be sure to use that. Thanks ever so much for all your help with this.",
+          "audio": "audio/p1_s028.mp3",
+          "durationMs": 7176
+        },
+        {
+          "id": "p1_s029",
+          "speaker": "A",
+          "text": "It's my pleasure entirely. So, just to confirm it all back to you: that's a medium box, on Wednesdays, starting on the 14th, hold the mushrooms, add the eggs, left in the porch, and paid by card. Welcome to Green Acres!",
+          "audio": "audio/p1_s029.mp3",
+          "durationMs": 17112
+        },
+        {
+          "id": "p1_s030",
+          "speaker": "B",
+          "text": "One quick last question — can I pause the deliveries when we're away on holiday for a fortnight?",
+          "audio": "audio/p1_s030.mp3",
+          "durationMs": 6288
+        },
+        {
+          "id": "p1_s031",
+          "speaker": "A",
+          "text": "Of course you can. Just give us three days' notice through your online account and we'll simply skip that week, with nothing at all to pay.",
+          "audio": "audio/p1_s031.mp3",
+          "durationMs": 9720
+        },
+        {
+          "id": "p1_s032",
+          "speaker": "B",
+          "text": "That's really reassuring. And could I change the box size later on if the medium turns out to be a bit too much for us?",
+          "audio": "audio/p1_s032.mp3",
+          "durationMs": 8136
+        },
+        {
+          "id": "p1_s033",
+          "speaker": "A",
+          "text": "Any time you like — you can switch freely between small, medium and large from one week to the next, with no penalty and no fuss at all.",
+          "audio": "audio/p1_s033.mp3",
+          "durationMs": 9576
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the subscription form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Green Acres — Vegetable Box Subscription",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Customer surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Whitfield"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The customer spells the surname Whitfield, with no extra E."
+            },
+            {
+              "number": 2,
+              "prompt": "Box size chosen: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "medium"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "He chooses the medium box, finding the small too mean."
+            },
+            {
+              "number": 3,
+              "prompt": "Delivery day: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Wednesday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "He picks Wednesday over Friday, which is chaotic for him."
+            },
+            {
+              "number": 4,
+              "prompt": "First delivery date: the ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "14th",
+                "14"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "The first box goes out on the 14th of the month."
+            },
+            {
+              "number": 5,
+              "prompt": "Price per box: £______ per week",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "eighteen",
+                "18"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "The medium box is eighteen pounds a week, including delivery."
+            },
+            {
+              "number": 6,
+              "prompt": "Item to leave out: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "mushrooms"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "He asks for mushrooms to be left out every week."
+            },
+            {
+              "number": 7,
+              "prompt": "Add-on requested: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "eggs"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "He adds free-range eggs to the order."
+            },
+            {
+              "number": 8,
+              "prompt": "Leave box in the ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "porch"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s022"
+              ],
+              "explanation": "The driver should leave the box in the covered porch."
+            },
+            {
+              "number": 9,
+              "prompt": "Payment method: by ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "card"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s024"
+              ],
+              "explanation": "He chooses to pay by card each week rather than by direct debit."
+            },
+            {
+              "number": 10,
+              "prompt": "Referral code: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "HARVEST"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s027"
+              ],
+              "explanation": "The referral code HARVEST gives ten per cent off the first four boxes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A guide gives an introductory talk to visitors arriving at an urban city farm",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "City farm guide",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Morning, everyone, and a very warm welcome to Meadowbank City Farm. My name's Grace and I look after visitor groups, so I'll set the scene a little before I turn you loose to explore.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 12336
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "You might not guess it, standing here among the goats, but this whole site was a derelict railway yard until about fifteen years ago. When the old line finally closed, the land sat contaminated and fenced off for absolutely years.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 15528
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "A determined group of local residents campaigned hard to clean it all up, and after a great deal of soil testing it reopened as the farm you see around you today. So every raised bed here is, quite literally, built on an old railway.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 15408
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "People very often assume a place like this must be run by the council, but in fact we're a completely independent charity. We survive on a patchwork of small grants and, above all else, on our volunteers — we've well over two hundred of them, and only a tiny handful of paid staff.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 18840
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "Entry is free, and we're absolutely determined to keep it that way, though the donation box by the main gate is honestly what keeps the lights on, so please do be generous on your way out.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 11784
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Now, a few ground rules, because they genuinely matter for the animals' welfare. The single most important one by far: please do not feed the animals. It sounds mean, I know, but the wrong food makes them genuinely ill, and we sadly lost a much-loved pony that way.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 18408
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "You're very welcome indeed to stroke the animals in the petting corner under supervision, and you may certainly photograph absolutely anything you like around the site. It really is only the feeding that's strictly off-limits to visitors.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 14544
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "Let me tell you what's happening this weekend, because we've a genuinely packed programme on, especially for the children who've come along today.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 8640
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "There's a lamb-feeding session at eleven — bottle-feeding the orphaned lambs, which is always an enormous hit with everyone — and there's a beekeeping demonstration on in the afternoon, safely behind glass, so it's perfectly safe for little ones.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 15408
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "I should be honest about what's not running today: the tractor rides are off this weekend because the trailer is away being repaired, and the pottery workshop we advertised has unfortunately had to be postponed until next month.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 14136
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "Right, let me orient you around the site itself, and for each area I'll flag up the single most important thing for you to remember about it.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 8952
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "The vegetable gardens are straight ahead of you as you leave here. Everything that's grown in there goes directly to our on-site café, so please do look but don't pick anything — those really are tomorrow's lunches you'd be helping yourself to.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 15144
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "The orchard, off to your right past the pigs, is the one place where you're actively encouraged to help yourself: any windfall apples lying on the ground are completely free for visitors to gather up and take home.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 12552
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "The dairy is a working one and absolutely spotless, and for strict hygiene reasons it's accessible by guided tour only — you can't simply wander in off the path, but there's a tour running on the hour, every hour.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 13080
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "The wildlife pond right at the back is lovely but, importantly, it's completely unfenced, so we do ask that younger children are kept under close supervision the entire time they're anywhere near it.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 12360
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "And the big barn is, I'm afraid, closed to everybody today — it's the one part of the farm currently being re-roofed after the winter storms did their worst, so it's fenced right off for everyone's safety.",
+          "audio": "audio/p2_s016.mp3",
+          "durationMs": 12768
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "The café, I'm very glad to report, is very much open as usual, and just about everything on the menu was either grown or reared within a hundred metres of the very table you'll be sitting at.",
+          "audio": "audio/p2_s017.mp3",
+          "durationMs": 12384
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "And that's your tour, more or less. Do grab a map from the wooden stand by the gate, and my colleagues in the bright green fleeces can answer absolutely anything at all that I've managed to forget. Enjoy your visit.",
+          "audio": "audio/p2_s018.mp3",
+          "durationMs": 14880
+        },
+        {
+          "id": "p2_s019",
+          "speaker": "A",
+          "text": "Oh, and the toilets and the baby-changing room are just past the café on your left, right next to the tool shed, for anyone who needs them before we start.",
+          "audio": "audio/p2_s019.mp3",
+          "durationMs": 10056
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The city farm was created on the site of",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a former landfill."
+                },
+                {
+                  "key": "B",
+                  "text": "a disused railway yard."
+                },
+                {
+                  "key": "C",
+                  "text": "a demolished factory."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "The site was a derelict railway yard before it was cleaned up."
+            },
+            {
+              "number": 12,
+              "prompt": "The farm is funded mainly by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the local council."
+                },
+                {
+                  "key": "B",
+                  "text": "grants and volunteers."
+                },
+                {
+                  "key": "C",
+                  "text": "entrance fees."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "It is an independent charity surviving on grants and, above all, volunteers."
+            },
+            {
+              "number": 13,
+              "prompt": "Visitors are told that they must not",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "stroke the animals."
+                },
+                {
+                  "key": "B",
+                  "text": "feed the animals."
+                },
+                {
+                  "key": "C",
+                  "text": "take photographs."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "Feeding the animals is strictly off-limits; stroking and photography are allowed."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO activities are available this weekend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "a lamb-feeding session"
+            },
+            {
+              "key": "B",
+              "text": "tractor rides"
+            },
+            {
+              "key": "C",
+              "text": "a beekeeping demonstration"
+            },
+            {
+              "key": "D",
+              "text": "a pottery workshop"
+            },
+            {
+              "key": "E",
+              "text": "a sheepdog display"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s009",
+            "p2_s010"
+          ],
+          "explanation": "The lamb-feeding session and beekeeping demonstration are on; tractor rides and the pottery workshop are cancelled, and no sheepdog display is mentioned."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the guide say about each area? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "visitors may pick fruit freely"
+            },
+            {
+              "key": "B",
+              "text": "look but do not pick"
+            },
+            {
+              "key": "C",
+              "text": "accessible by guided tour only"
+            },
+            {
+              "key": "D",
+              "text": "keep young children supervised"
+            },
+            {
+              "key": "E",
+              "text": "closed for repairs"
+            },
+            {
+              "key": "F",
+              "text": "open for meals"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the vegetable gardens",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "Produce goes to the café, so visitors may look but not pick."
+            },
+            {
+              "number": 17,
+              "prompt": "the orchard",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "Visitors are encouraged to take windfall apples freely."
+            },
+            {
+              "number": 18,
+              "prompt": "the dairy",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "For hygiene it is accessible by guided tour only."
+            },
+            {
+              "number": 19,
+              "prompt": "the wildlife pond",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "It is unfenced, so young children must be kept supervised."
+            },
+            {
+              "number": 20,
+              "prompt": "the big barn",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s016"
+              ],
+              "explanation": "It is closed today while being re-roofed after storms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students discuss the design of a soil-quality field study",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-RyanNeural"
+        },
+        {
+          "id": "B",
+          "role": "Leila",
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Sam",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "So, let's review exactly where your soil-quality study has got to so far. Just remind me first what it is you're actually setting out to measure.",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 9024
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We looked at quite a few possibilities at the start — pH, moisture, compaction — but in the end we've focused the whole study on soil organic matter, since that's really the best single indicator of overall fertility.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 13296
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "Organic matter is a very sound choice; it neatly ties everything else together. And how exactly are you going about collecting your samples out in the field?",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 9888
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "We seriously considered a simple random grid to begin with, but we've decided to sample along transects instead — three straight lines running across each field, taking a soil core every ten metres or so.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 11088
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "Transects will capture the variation from the hedgerow through to the field centre very nicely indeed. And how many separate fields are you actually covering in the end?",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 9936
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "Three fields in total — one arable, one under pasture, and one that's been left completely fallow — so that we can properly compare the different land uses against each other.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 10512
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "That's a good, clear contrast to work with. So tell me, what's given the pair of you the most trouble so far in all of this?",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 7968
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "The weather, without a shadow of a doubt. It rained solidly for a whole fortnight, and you simply cannot sample waterlogged soil reliably — the cores just fall apart in your hand as you lift them.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 10944
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "B",
+          "text": "It genuinely wasn't the equipment, and it wasn't getting onto the land either — the farmer has been absolutely lovely about access. It was purely and simply the rain putting us weeks behind schedule.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 12480
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "A",
+          "text": "The weather defeats everyone eventually, I'm afraid. Here's my one main suggestion, though: don't treat this as a one-off exercise. If you possibly can, repeat the whole sampling in a different season, because organic matter genuinely shifts through the year.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 16056
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "C",
+          "text": "We'd honestly only planned the one round of sampling, but a second season would obviously make the findings a great deal stronger and more convincing.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 7776
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "A",
+          "text": "Exactly so. A single snapshot always invites the criticism that you simply caught an unusually wet or dry month. Now, how have the two of you divided up all the work between you?",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 12336
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "B",
+          "text": "The fieldwork we're always doing together, every time — two people to a corer is really a safety matter as much as anything else, so collecting the samples is very much a joint job for us both.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 11688
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "C",
+          "text": "That's right, we both always head out for that part. But the laboratory analysis is entirely mine — I'm running the loss-on-ignition tests to measure the actual organic content of each sample.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 10824
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "B",
+          "text": "And I'm handling all of the statistics once Sam's numbers finally come back from the lab, simply because I'm a good deal more comfortable with the software than he is.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 9408
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "C",
+          "text": "The literature review, happily, is well behind us now — we finished that off completely before we'd even set foot in a single field.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 7560
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "B",
+          "text": "The one thing that's genuinely stuck is the data-sharing agreement with the farm. Nothing at all can be published until you countersign that document for us, professor.",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 10392
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "A",
+          "text": "I'll sort that paperwork out this week; just leave it with me for now. What about the final poster for the departmental symposium at the end of term?",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 9240
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "C",
+          "text": "We honestly haven't decided who's doing the poster yet — we thought we'd sensibly settle that one nearer to the actual deadline, once things are clearer.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 7896
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "B",
+          "text": "And the presentation itself we're deliberately leaving right until the very end, once the results are genuinely all in and we know what we're actually talking about.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 9336
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "A",
+          "text": "Very sensible indeed. So: get a second season of samples in if the weather ever relents, and do send me that agreement so I can sign it. Was there anything else at all?",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 11424
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "C",
+          "text": "No, I think that genuinely covers everything for now — thank you, this has been a really useful session for us both.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 6504
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "A",
+          "text": "Good work, both of you, honestly. Keep me properly posted on how the sampling goes.",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 6720
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "B",
+          "text": "Actually, sorry, one more quick thing — do you think we ought to test for nitrogen as well, or is it wiser to keep it tightly focused?",
+          "audio": "audio/p3_s024.mp3",
+          "durationMs": 8544
+        },
+        {
+          "id": "p3_s025",
+          "speaker": "A",
+          "text": "Keep it firmly focused on the organic matter for now; you can always add a nitrogen analysis in a follow-up study later on if the time genuinely allows for it.",
+          "audio": "audio/p3_s025.mp3",
+          "durationMs": 8976
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The study focuses on measuring",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "soil pH."
+                },
+                {
+                  "key": "B",
+                  "text": "soil organic matter."
+                },
+                {
+                  "key": "C",
+                  "text": "soil moisture."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "They narrowed the study to soil organic matter as the best indicator of fertility."
+            },
+            {
+              "number": 22,
+              "prompt": "They will collect their samples",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "on a random grid."
+                },
+                {
+                  "key": "B",
+                  "text": "along transects."
+                },
+                {
+                  "key": "C",
+                  "text": "only at the field edges."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "They chose transects across each field rather than a random grid."
+            },
+            {
+              "number": 23,
+              "prompt": "The main difficulty they have faced is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "faulty equipment."
+                },
+                {
+                  "key": "B",
+                  "text": "the weather."
+                },
+                {
+                  "key": "C",
+                  "text": "access to the land."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s008"
+              ],
+              "explanation": "The weather, specifically a fortnight of rain, was the main problem, not equipment or access."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor recommends that they",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "add more fields."
+                },
+                {
+                  "key": "B",
+                  "text": "sample again in another season."
+                },
+                {
+                  "key": "C",
+                  "text": "add more chemical tests."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "He advises repeating the sampling in a different season to strengthen the findings."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who is responsible for each task, or what is its status? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Leila alone"
+            },
+            {
+              "key": "B",
+              "text": "Sam alone"
+            },
+            {
+              "key": "C",
+              "text": "both students jointly"
+            },
+            {
+              "key": "D",
+              "text": "already completed"
+            },
+            {
+              "key": "E",
+              "text": "not yet assigned"
+            },
+            {
+              "key": "F",
+              "text": "waiting on the tutor"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "collecting the samples",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "The fieldwork is always done jointly, partly for safety."
+            },
+            {
+              "number": 26,
+              "prompt": "the laboratory analysis",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "Sam alone runs the loss-on-ignition analysis."
+            },
+            {
+              "number": 27,
+              "prompt": "the statistics",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "Leila handles the statistics, being better with the software."
+            },
+            {
+              "number": 28,
+              "prompt": "the literature review",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "The literature review is already completed."
+            },
+            {
+              "number": 29,
+              "prompt": "the data-sharing agreement",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s017"
+              ],
+              "explanation": "Publication waits on the tutor countersigning the agreement."
+            },
+            {
+              "number": 30,
+              "prompt": "the symposium poster",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s019"
+              ],
+              "explanation": "Nobody has been assigned the poster yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the Green Revolution and modern crop science",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-GB-SoniaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Today's lecture concerns the Green Revolution — the extraordinary surge in agricultural output between roughly the 1940s and the 1970s that, more than almost any other single event, reshaped how the world feeds itself.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 13608
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "The story has a genuine central figure. An American agronomist named Norman Borlaug is usually called the father of the Green Revolution, and it was Borlaug's patient wheat-breeding work that really set the whole thing in motion.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 13032
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "The work itself began not in the United States, as you might expect, but down in Mexico, where in the 1940s Borlaug was sent to help a country that could not reliably grow enough grain to feed its own people. It was there in Mexico that the key breakthroughs were actually made.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 16176
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "The breakthrough itself was a genuinely new kind of plant. Borlaug painstakingly bred dwarf varieties of wheat — short, stiff-stemmed plants that could carry a heavy head of grain without toppling straight over, which the taller traditional wheat did quite disastrously.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 15504
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "Those short stems were really the crucial trick of the whole thing. Traditional wheat, if you fed it generously, grew tall and then simply collapsed under its own weight; the new dwarf wheat instead put all its energy into the grain rather than into useless straw.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 14640
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "But these so-called miracle seeds came with strict conditions firmly attached, and this is the part of the story that's very often quietly forgotten. The high-yielding varieties only ever delivered on their promise if they were given plenty of fertiliser.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 14352
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Without generous applications of nitrogen fertiliser, the new plants actually yielded very little more than the old ones they replaced. The seed and the fertiliser were really a single package deal; you genuinely could not have one without the other.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 14232
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "The second condition attached was water. These new varieties positively demanded reliable irrigation, which meant that regions blessed with dependable water supplies benefited enormously, while dry, purely rain-fed areas were very often left behind entirely.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 15696
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Where the whole package genuinely came together, the results were nothing short of staggering. The single most celebrated case of all is India, which stood right on the very brink of a catastrophic famine in the middle of the 1960s.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 13608
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "Within just a few short years of adopting the new varieties, India had not merely managed to feed itself but had actually begun to export surplus grain — a transformation that remarkably few people had ever believed was possible.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 12672
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "For this genuine achievement, Borlaug was awarded the Nobel Peace Prize back in 1970, and he is very often credited, quite plausibly, with having saved as many as a billion lives from outright starvation.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 12360
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "So far, so triumphant — but the entire second half of this lecture is really about the bill that eventually came due, because the Green Revolution's hidden costs were very real indeed.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 10584
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "The first serious criticism concerns biodiversity. By persuading many millions of farmers to plant just a small handful of identical high-yield varieties, the revolution steadily drove out thousands of traditional local crops and thereby sharply reduced biodiversity across whole regions.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 17688
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "That resulting genetic uniformity is genuinely dangerous: a vast field of completely identical plants is essentially a feast simply waiting for a single disease to arrive, whereas the older, diverse traditional fields sensibly hedge their bets against exactly that.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 15480
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "The second major cost was a chemical one. The whole system leaned very heavily on pesticides, and decades of relentless spraying with pesticides has contaminated water supplies, harmed wildlife, and steadily bred resistant insects that are now genuinely hard to control.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 16128
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "And there were serious social costs to reckon with too. The seeds, the fertiliser and the irrigation all cost real money, so wealthier farmers who could readily afford the full package often prospered handsomely, while their poorer neighbours frequently fell even further behind.",
+          "audio": "audio/p4_s016.mp3",
+          "durationMs": 15696
+        },
+        {
+          "id": "p4_s017",
+          "speaker": "A",
+          "text": "So where does modern crop science actually go from here, having painfully learned all of these hard lessons? The emphasis, you'll be glad to hear, has shifted really quite markedly in recent years.",
+          "audio": "audio/p4_s017.mp3",
+          "durationMs": 12120
+        },
+        {
+          "id": "p4_s018",
+          "speaker": "A",
+          "text": "One really major thrust nowadays is breeding for sheer resilience rather than for raw yield alone — in particular, developing new crops that can reliably survive drought, since the increasingly erratic rainfall that a warming climate brings makes drought an ever more common and pressing threat to farmers everywhere.",
+          "audio": "audio/p4_s018.mp3",
+          "durationMs": 16608
+        },
+        {
+          "id": "p4_s019",
+          "speaker": "A",
+          "text": "Another important thrust is precision: using detailed data, satellites and careful soil testing to apply exactly the right amount of water and chemicals, and no more than that, rather than simply drenching entire fields indiscriminately as before.",
+          "audio": "audio/p4_s019.mp3",
+          "durationMs": 14568
+        },
+        {
+          "id": "p4_s020",
+          "speaker": "A",
+          "text": "The overarching goal now, quite rightly, is a food system that is genuinely sustainable — one that can feed a still-growing population without steadily exhausting the soil, the water and the very biodiversity on which all farming ultimately and completely depends.",
+          "audio": "audio/p4_s020.mp3",
+          "durationMs": 15072
+        },
+        {
+          "id": "p4_s021",
+          "speaker": "A",
+          "text": "So as you work through this week's set readings, do try to keep both halves of this story firmly in mind: an astonishing humanitarian triumph on the one hand, and a whole set of environmental debts that we are, even now, still busily paying off on the other.",
+          "audio": "audio/p4_s021.mp3",
+          "durationMs": 14400
+        },
+        {
+          "id": "p4_s022",
+          "speaker": "A",
+          "text": "Next week we turn our attention to genetic modification, the controversial technology that its many advocates like to present as the direct and natural successor to Borlaug's original work. Do please make sure you've done the reading well beforehand.",
+          "audio": "audio/p4_s022.mp3",
+          "durationMs": 14688
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the lecture notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "The Green Revolution — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The father of the Green Revolution was the agronomist Norman ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Borlaug"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "Norman Borlaug is called the father of the Green Revolution."
+            },
+            {
+              "number": 32,
+              "prompt": "The breeding work first began in ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Mexico"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The work began in Mexico, not the United States."
+            },
+            {
+              "number": 33,
+              "prompt": "Borlaug bred short, dwarf varieties of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "wheat"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "He bred dwarf varieties of wheat that would not topple over."
+            },
+            {
+              "number": 34,
+              "prompt": "The new varieties only performed well when given plenty of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "fertiliser",
+                "fertilizer"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "The high-yielding varieties needed generous fertiliser to deliver."
+            },
+            {
+              "number": 35,
+              "prompt": "They also demanded reliable ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "irrigation"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "The varieties required dependable irrigation."
+            },
+            {
+              "number": 36,
+              "prompt": "The most celebrated success was in ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "India"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "India, close to famine, became a grain exporter."
+            },
+            {
+              "number": 37,
+              "prompt": "One criticism is a sharp reduction in ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "biodiversity"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s013"
+              ],
+              "explanation": "Uniform high-yield crops sharply reduced biodiversity."
+            },
+            {
+              "number": 38,
+              "prompt": "The system also relied heavily on ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pesticides"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s015"
+              ],
+              "explanation": "Heavy use of pesticides caused contamination and resistance."
+            },
+            {
+              "number": 39,
+              "prompt": "Modern breeding aims to develop crops that survive ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "drought"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s018"
+              ],
+              "explanation": "A major modern focus is developing crops that survive drought."
+            },
+            {
+              "number": 40,
+              "prompt": "The overarching goal is a food system that is genuinely ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "sustainable"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s020"
+              ],
+              "explanation": "The goal now is a genuinely sustainable food system."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

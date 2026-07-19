@@ -1,0 +1,1405 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/geology-earth-science",
+  "title": "Practice Test — Geology & Earth Science",
+  "targetBand": "9",
+  "createdAt": "2026-07-05T23:33:36.745Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A caller books a residential course at a geology field study centre",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Bookings coordinator",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Caller",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, Craigmoor Field Study Centre, Ffion speaking — how can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 5832
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Oh, hello. I'm hoping to book onto one of your residential geology courses for the autumn, if there's still space.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 6840
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "There is indeed — the autumn programme has only just opened, so you've timed it rather well. Let me set up a booking record for you. Could I take your full name first?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 10440
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Yes, of course. It's Daniel Hetherington.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 3504
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "And could you spell the surname for me? People do tend to get it wrong over the phone.",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 5424
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Certainly — it's H-E-T-H-E-R-I-N-G-T-O-N. Hetherington. Everyone assumes there are two T's in the middle, but there's only the one.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 7824
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "H-E-T-H-E-R-I-N-G-T-O-N, lovely, I've got that. And which of the courses had you set your heart on?",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 7344
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "Well, I was torn between the volcanic-landscapes week and the coastal one, but I've decided on the coastal geology course in the end.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 7104
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "A very popular choice — the cliffs along that stretch are practically a textbook of sedimentary layers. Now, the course runs as a residential block. Were you thinking of the full week, or the shorter option?",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 12840
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "The shorter one, please. That's four nights, isn't it, rather than the full seven?",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 5712
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "That's right, four nights — arriving on the Monday and leaving Friday morning. The seven-night version adds two extra field days out on the estuary, but the four nights cover all the core material.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 11880
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Four nights is plenty for me this time round.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 2712
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Noted. And that particular intake begins on the sixteenth of September — so, the 16, the 16th, which is a Monday. There was an earlier group on the ninth, but I'm afraid that one is now completely full.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 13440
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "The 16th of September actually suits me better anyway.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 3480
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "Great. In terms of where you'll sleep, we've a few single rooms left, but most people on this course take a twin room, sharing with one other participant. Which would you prefer?",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 11088
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "I'll take a twin room — I honestly don't mind sharing, and I imagine it works out a little cheaper.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 5640
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "It is, marginally. Now, a few practical things to bring. The terrain is rough and very often wet, so a sturdy pair of walking boots is absolutely essential — trainers really won't do out there.",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 12648
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "Walking boots, got it. I've a good pair already, thankfully.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 4560
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Perfect. We provide all the technical equipment — the compasses, the sample bags, the hand lenses and so on — but there is one item of safety gear we ask you to supply yourself. You'll need a helmet, the climbing sort, for working beneath the cliffs where loose rock can come down.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 16704
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "A helmet — right, I'll sort one out before I come. Anything else on the kit list I should know about?",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 6192
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "A waterproof jacket, obviously, and a notebook, but honestly it's the boots and the helmet that people forget. Everything else is on the list we'll email across to you.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 10368
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "Brilliant. Now, how do I actually get to you? I'll be coming up by train, I think.",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 6168
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "In that case, don't try to walk from the village — it's miles up a lane. The nearest station is Barmouth, that's B-A-R-M-O-U-T-H, and we run a minibus to collect people from there each afternoon.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 11736
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Barmouth station, and you collect us from there. What time does the minibus go?",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 5160
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "The minibus leaves the station at half past three sharp on the Monday. If you miss it, it's a rather expensive taxi ride, so do aim for an earlier train if you can.",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 10296
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "Half past three — I'll make sure I'm there. And what about the cost of it all?",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 4944
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "The four-night course is 285 pounds all in — that covers your tuition, the accommodation and all of your meals. To hold the place, though, we do ask for a deposit of 50 pounds today, with the balance due four weeks before you arrive.",
+          "audio": "audio/p1_s027.mp3",
+          "durationMs": 14928
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "B",
+          "text": "So 285 in total, and a 50 pound deposit now. That's absolutely fine by me.",
+          "audio": "audio/p1_s028.mp3",
+          "durationMs": 6504
+        },
+        {
+          "id": "p1_s029",
+          "speaker": "A",
+          "text": "Lovely. One last thing — on the very first day the centre kitchen isn't open at midday, so please do bring a packed lunch for that Monday. After that, all your meals are provided as part of the course.",
+          "audio": "audio/p1_s029.mp3",
+          "durationMs": 12576
+        },
+        {
+          "id": "p1_s030",
+          "speaker": "B",
+          "text": "A packed lunch just for the first day. Got it — thank you, that's all really clear.",
+          "audio": "audio/p1_s030.mp3",
+          "durationMs": 5280
+        },
+        {
+          "id": "p1_s031",
+          "speaker": "A",
+          "text": "My pleasure. I'll email the confirmation and the full kit list within the hour. We'll look forward to seeing you on the 16th, Mr Hetherington.",
+          "audio": "audio/p1_s031.mp3",
+          "durationMs": 9528
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the booking form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Craigmoor Field Study Centre — Booking Form",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Hetherington"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004",
+                "p1_s006"
+              ],
+              "explanation": "The caller spells the surname H-E-T-H-E-R-I-N-G-T-O-N, Hetherington."
+            },
+            {
+              "number": 2,
+              "prompt": "Course booked: ______ geology",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "coastal"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "He chooses the coastal geology course, not the volcanic-landscapes one."
+            },
+            {
+              "number": 3,
+              "prompt": "Length of stay: ______ nights",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "four",
+                "4"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010",
+                "p1_s011"
+              ],
+              "explanation": "He books the four-night block rather than the full seven nights."
+            },
+            {
+              "number": 4,
+              "prompt": "Course begins on the ______ of September",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "16"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "The intake starts on the 16th; the earlier group on the ninth is full."
+            },
+            {
+              "number": 5,
+              "prompt": "Accommodation: a ______ room",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "twin"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015",
+                "p1_s016"
+              ],
+              "explanation": "He opts for a shared twin room rather than a single."
+            },
+            {
+              "number": 6,
+              "prompt": "Bring own footwear: walking ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "boots"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "Sturdy walking boots are described as essential."
+            },
+            {
+              "number": 7,
+              "prompt": "Safety item to bring: a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "helmet"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "Participants must supply their own climbing helmet for work beneath the cliffs."
+            },
+            {
+              "number": 8,
+              "prompt": "Nearest railway station: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Barmouth"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "The minibus collects people from Barmouth station."
+            },
+            {
+              "number": 9,
+              "prompt": "Total cost of course: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "285"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s027"
+              ],
+              "explanation": "The all-inclusive price is 285 pounds."
+            },
+            {
+              "number": 10,
+              "prompt": "Deposit payable today: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "50"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s027"
+              ],
+              "explanation": "A deposit of 50 pounds secures the place, with the balance due later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "An orientation talk at a rocks-and-minerals museum",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Museum curator",
+          "voice": "en-GB-LibbyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Good afternoon everyone, and a very warm welcome to the Ravenscar Museum of Rocks and Minerals. I'm Marguerite, one of the curators here, and I'll take about ten minutes to orient you before you go off and explore on your own.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 15168
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "People often assume a collection like ours must have been assembled by the university just across the road, but that really isn't the case. Our founding specimens were actually donated by a local quarrying firm that closed down in the 1960s, and the university connection only came along much later.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 20616
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "The building itself has quite an interesting past, too. You might imagine it was purpose-built as a museum, but no — it started life as the town's Victorian water pumping station, and if you look up you can still see the original cast-iron pillars holding up the roof of the main hall.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 18000
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Now, of everything we hold, visitors always want to know what the single most precious object is. It isn't the enormous amethyst geode by the door, striking though that certainly is. The item our insurers actually worry about most is a small, rather unassuming meteorite fragment in the central case — a piece of rock that is older than the Earth itself.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 23832
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "A quick word on photography, because it comes up constantly. You're very welcome to take photographs throughout the galleries; we simply ask that you switch the flash off, because prolonged flash can fade the labelling and, over the years, some of the more delicate specimens as well.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 17616
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Let me flag a couple of things that are new this season. We've just opened a hands-on discovery zone where you can actually handle real specimens — something we never used to allow at all — and there is now a fluorescence room, where ordinary-looking minerals glow in extraordinary colours under ultraviolet light.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 19896
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "We had very much hoped to launch a café as well this season, but I'm afraid that's been pushed back until the spring, so for today it's the vending machine in the foyer or nothing, sadly.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 12384
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "Right, let me walk you through the layout so that you can plan your visit sensibly, because not everything is open in quite the usual way today.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 9096
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "The ground-floor gallery, which covers the formation of igneous rocks — the ones born from molten material — is open exactly as normal, and it's the natural place for most people to begin.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 12144
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "The gemstone gallery upstairs is our real pride and joy, but access to it is by timed ticket only today, because the space is quite small and it gets dangerously crowded otherwise — so do pick up a slot from the front desk before you head up.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 15288
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "The fossils gallery, over on the first floor, is, I'm very sorry to say, closed altogether this week while we re-case some of the larger specimens, so that particular gallery will have to wait for your next visit.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 14112
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "The mining-history room is open, but it's staffed by our volunteers, who give a short guided talk on the hour. You can't simply wander in and out of that one; you either join the talk or you come back later for the next one.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 14736
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "And the outdoor rock garden, with its enormous boulders brought in from every corner of the region, is free to roam at any time you like, weather permitting — and today, happily, the weather is very much on our side.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 13248
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "A few housekeeping notes before I release you all. The lifts are working perfectly today, so every floor is fully step-free and accessible.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 10440
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "The shop, which sells polished stones and, rather popularly, little bags of fool's gold for the children, is right by the exit and open all day.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 9864
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "If you'd like to test your knowledge as you go, there are free quiz sheets for our younger visitors available at the front desk — do help yourselves.",
+          "audio": "audio/p2_s016.mp3",
+          "durationMs": 9000
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "Please don't touch the specimens anywhere except in that discovery zone I mentioned — the natural oils on our hands slowly damage the crystal surfaces over time, which is why we're so careful.",
+          "audio": "audio/p2_s017.mp3",
+          "durationMs": 11952
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "And finally, if a fire alarm should sound, please leave by the nearest marked exit and gather at the big boulder out in the rock garden. Right — do enjoy the museum, and come and find me if you have any questions at all.",
+          "audio": "audio/p2_s018.mp3",
+          "durationMs": 15192
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The museum's founding collection was donated by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a nearby university."
+                },
+                {
+                  "key": "B",
+                  "text": "a quarrying company."
+                },
+                {
+                  "key": "C",
+                  "text": "a private collector."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "The founding specimens came from a local quarrying firm; the university link came later."
+            },
+            {
+              "number": 12,
+              "prompt": "The curator says the most valuable object in the museum is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "an amethyst geode."
+                },
+                {
+                  "key": "B",
+                  "text": "a meteorite fragment."
+                },
+                {
+                  "key": "C",
+                  "text": "a rare gemstone."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "Insurers worry most about the small meteorite fragment, not the amethyst geode."
+            },
+            {
+              "number": 13,
+              "prompt": "When taking photographs, visitors must",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "ask a curator first."
+                },
+                {
+                  "key": "B",
+                  "text": "turn off the flash."
+                },
+                {
+                  "key": "C",
+                  "text": "avoid the gemstone gallery."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "Photography is allowed throughout provided the flash is switched off."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO features have been added at the museum this season?",
+          "options": [
+            {
+              "key": "A",
+              "text": "a hands-on discovery zone"
+            },
+            {
+              "key": "B",
+              "text": "a café"
+            },
+            {
+              "key": "C",
+              "text": "an ultraviolet fluorescence room"
+            },
+            {
+              "key": "D",
+              "text": "a lecture theatre"
+            },
+            {
+              "key": "E",
+              "text": "a children's playground"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s006",
+            "p2_s007"
+          ],
+          "explanation": "New this season are the hands-on discovery zone and the ultraviolet fluorescence room; the café has been delayed until spring."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the curator say about each area today? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "open as normal"
+            },
+            {
+              "key": "B",
+              "text": "entry by timed ticket only"
+            },
+            {
+              "key": "C",
+              "text": "closed this week"
+            },
+            {
+              "key": "D",
+              "text": "enter only by joining a guided talk"
+            },
+            {
+              "key": "E",
+              "text": "open to roam at any time"
+            },
+            {
+              "key": "F",
+              "text": "closed for the whole season"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the igneous-rocks gallery",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "The ground-floor igneous gallery is open exactly as normal."
+            },
+            {
+              "number": 17,
+              "prompt": "the gemstone gallery",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "Access to the gemstone gallery is by timed ticket only today."
+            },
+            {
+              "number": 18,
+              "prompt": "the fossils gallery",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "The fossils gallery is closed this week for re-casing."
+            },
+            {
+              "number": 19,
+              "prompt": "the mining-history room",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "Visitors must join the volunteers' guided talk to enter the mining-history room."
+            },
+            {
+              "number": 20,
+              "prompt": "the outdoor rock garden",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "The rock garden is free to roam at any time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan a rock-sampling fieldwork project",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-RyanNeural"
+        },
+        {
+          "id": "B",
+          "role": "Priya",
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Tom",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, come in you two, sit yourselves down. Let's nail down the fieldwork plan for your rock-sampling project before you head out next week. Priya, do you want to remind me what the central question actually is now?",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 14040
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "Sure. Originally we wanted to map every rock type in the whole valley, but we realised that was hopelessly broad, so we've narrowed it right down. The project now compares how quickly different rocks weather when they're exposed to the same conditions.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 15936
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "Good — that's a much sharper focus. Weathering rates are genuinely measurable, and you can actually say something conclusive by the end of it. Tom, you looked a little doubtful there.",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 12096
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "No, I'm completely convinced now. I was mainly worried that mapping would swallow the entire term, so comparing weathering feels far more realistic in the time we've actually got.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 11736
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "Agreed. So where exactly are you planning to take your samples from? You mentioned a couple of possible sites last time.",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 8832
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "We did debate the sea cliffs, but access there is genuinely dangerous at high tide, and the old quarry needs a permit we'd never get in time. So we've settled on the exposed riverbank below the weir, where the rock faces are easy and safe to reach.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 15408
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "Sensible. The riverbank is safe, it's public land, and the exposures down there are beautifully varied. Just do check the water level before you set off each day.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 11472
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "That's the plan. My main worry, honestly, is the weather — if it rains heavily the bank gets treacherously slippery and the river comes right up.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 10368
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "It's a fair concern, but I'd say your bigger challenge is consistency. If the three of you measure the same rock in three slightly different ways, your results become meaningless. Standardising your method matters far more than the odd rainy afternoon.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 14880
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "B",
+          "text": "That's a really good point. We should agree exactly how we measure the surface hardness before we start, not improvise it on the day.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 8856
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Precisely — write the protocol first. And can I make one further suggestion? Take a photograph of every single sample point with a scale bar in the shot. You'll thank yourselves enormously when you're writing up months later.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 14904
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "A scale bar in every photo — yes, we honestly hadn't thought of that at all.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 5832
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "It's the little detail students always regret skipping. Now, let's divide the work up so nothing slips through the cracks. Who's doing what? Start with collecting the actual samples in the field.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 13824
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "B",
+          "text": "Well, I'm very happy to take charge of collecting the actual samples out in the field — I've done exactly that on a previous trip, so I know the drill.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 9240
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "Good, so that's Priya on sample collection. And the labelling and cataloguing of everything — that's fiddly, but it's absolutely crucial to get right.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 9528
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "C",
+          "text": "I'll do the labelling. I'm apparently the organised one of us, so keeping the catalogue straight really does suit me best.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 8424
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "Tom on the labelling, then. And what about the site map, showing exactly where each and every sample came from?",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 7608
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "B",
+          "text": "Could Tom possibly take that on as well? He's honestly much better with the mapping software than I could ever be.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 7512
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "C",
+          "text": "Yes, I'm happy to. I'll handle drawing the site map as well as doing the labels.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 6552
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "Fine. Now, the laboratory analysis — the actual hardness and density testing — you can't do that part yourselves, because the equipment really needs proper supervision.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 11232
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "B",
+          "text": "So who's going to run those tests for us, then?",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 3576
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "A",
+          "text": "The lab technician, Sanjay, will run the analysis for you once you bring the samples in. Just book a slot with him well in advance, because he gets very busy near deadlines.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 10920
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "C",
+          "text": "And the photography — we said we'd share that between us, didn't we? Both of us shooting as we go along.",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 7920
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "B",
+          "text": "Yes, the photography is a joint job — we'll both take shots so that we don't miss anything important out there.",
+          "audio": "audio/p3_s024.mp3",
+          "durationMs": 6984
+        },
+        {
+          "id": "p3_s025",
+          "speaker": "A",
+          "text": "And the final write-up at the end of it all?",
+          "audio": "audio/p3_s025.mp3",
+          "durationMs": 2952
+        },
+        {
+          "id": "p3_s026",
+          "speaker": "B",
+          "text": "We'll write that up together, right at the end, once every one of the results is safely in.",
+          "audio": "audio/p3_s026.mp3",
+          "durationMs": 5784
+        },
+        {
+          "id": "p3_s027",
+          "speaker": "A",
+          "text": "A very tidy division of labour. Send me the measurement protocol by Friday and I'll look it over carefully before you set off.",
+          "audio": "audio/p3_s027.mp3",
+          "durationMs": 8208
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The aim of the project is to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "map all the rock types in the valley."
+                },
+                {
+                  "key": "B",
+                  "text": "compare how fast different rocks weather."
+                },
+                {
+                  "key": "C",
+                  "text": "estimate the age of the rocks."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "They narrowed the topic from mapping to comparing weathering rates."
+            },
+            {
+              "number": 22,
+              "prompt": "They will collect their samples from",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the sea cliffs."
+                },
+                {
+                  "key": "B",
+                  "text": "an old quarry."
+                },
+                {
+                  "key": "C",
+                  "text": "the riverbank."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "The cliffs are dangerous and the quarry needs a permit, so they chose the riverbank."
+            },
+            {
+              "number": 23,
+              "prompt": "The tutor believes their greatest challenge will be",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the weather."
+                },
+                {
+                  "key": "B",
+                  "text": "measuring consistently."
+                },
+                {
+                  "key": "C",
+                  "text": "gaining access to the site."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s009"
+              ],
+              "explanation": "The tutor stresses consistency of method over Tom's worry about weather."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor recommends that they",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "include a scale bar in every photo."
+                },
+                {
+                  "key": "B",
+                  "text": "collect far more samples."
+                },
+                {
+                  "key": "C",
+                  "text": "work more quickly."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "He advises photographing every sample point with a scale bar."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who will be responsible for each task? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Priya"
+            },
+            {
+              "key": "B",
+              "text": "Tom"
+            },
+            {
+              "key": "C",
+              "text": "both students together"
+            },
+            {
+              "key": "D",
+              "text": "the lab technician"
+            },
+            {
+              "key": "E",
+              "text": "the tutor"
+            },
+            {
+              "key": "F",
+              "text": "not yet decided"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "collecting the samples",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s014",
+                "p3_s015"
+              ],
+              "explanation": "Priya takes charge of sample collection in the field."
+            },
+            {
+              "number": 26,
+              "prompt": "labelling and cataloguing",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "Tom, the organised one, handles the labelling."
+            },
+            {
+              "number": 27,
+              "prompt": "drawing the site map",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s018",
+                "p3_s019"
+              ],
+              "explanation": "Tom also takes the map because he is best with the software."
+            },
+            {
+              "number": 28,
+              "prompt": "the laboratory analysis",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s022"
+              ],
+              "explanation": "The lab technician, Sanjay, runs the supervised analysis."
+            },
+            {
+              "number": 29,
+              "prompt": "the photography",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s023",
+                "p3_s024"
+              ],
+              "explanation": "Photography is shared between both students."
+            },
+            {
+              "number": 30,
+              "prompt": "the final write-up",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s026"
+              ],
+              "explanation": "They will write up the report together at the end."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on earthquakes and seismology",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good morning. Today's lecture turns from the volcanoes we covered last week to their close cousin in the study of a restless planet — the earthquake. I want to build up from why earthquakes happen, to how we measure them, and finally to how we can learn to live with them.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 15168
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "At the most basic level, an earthquake is the sudden release of energy that has slowly accumulated in the rigid outer shell of the Earth. The rocks of the crust are under relentless stress as the great tectonic plates grind past and against one another year after year.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 14856
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "That stress does not build up forever. It is released, often violently, along a fracture in the rock which we call a fault. Think of a fault as a pre-existing weakness, a kind of scar, along which the two sides can suddenly slip. The San Andreas in California is the textbook example.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 18696
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "When that slip finally occurs, it begins at one specific point below the surface. We call that starting point the focus, sometimes the hypocentre — it is where the rupture actually initiates, and it may lie just a few kilometres down or, in rarer cases, several hundred.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 15576
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "Directly above the focus, up on the ground where people live and work, is the point we call the epicentre. It is the epicentre that the news reports always quote, because it is usually where the shaking, and therefore the damage, is at its most severe.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 14424
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "From the focus, the energy radiates outwards as seismic waves, and these arrive in several distinct types that behave very differently indeed. The first to reach us, and much the fastest, are the primary waves — the P waves — which compress and stretch the rock rather as sound travels through air.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 16632
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Following along behind, more slowly, come the secondary waves, the S waves, which shake the ground from side to side and, crucially, cannot travel through liquid at all. It is precisely this difference in speed and behaviour that lets us probe the Earth's deep interior.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 15240
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "So how do we actually record all of this ground motion? The instrument that detects and traces it is the seismograph. In essence it is a suspended mass that stays almost still through its own inertia while the ground, and the frame around it, moves — and a pen, or nowadays a sensor, records the difference between the two.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 18744
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "For a long time the size of a quake was reported on the famous Richter scale, devised back in the 1930s. But Richter's method saturates for the very largest events, so seismologists today much prefer the moment magnitude scale, which far better captures the true energy of the greatest earthquakes.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 17592
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "Now, a word about where earthquakes actually strike. They are certainly not scattered at random across the globe. The overwhelming majority occur along the plate boundaries — the narrow zones where two plates meet — which is why a map of earthquake locations is, in effect, a map of the plates themselves.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 17688
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "The damage a quake does depends on far more than its raw magnitude, and here the ground itself can play a treacherous role. Loose, water-saturated sediment simply does not sit still; soft ground can dramatically amplify the shaking, so two districts the very same distance from the epicentre may fare completely differently.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 18216
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "In the worst cases the sediment behaves almost like a liquid, a process we call liquefaction, and buildings simply sink or topple over. This is exactly why the underlying geology matters every bit as much as the architecture standing above it.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 14400
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "Where a large quake strikes beneath the sea, there is a further and far-reaching danger. The sudden displacement of the sea floor can launch a tsunami, a train of waves that crosses entire oceans and then rears up to devastating heights as it reaches shallow coastlines.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 14496
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "So can we defend ourselves against all this? We cannot yet predict the exact hour of an earthquake, despite many decades of trying. But we can certainly prepare. Modern engineering now allows tall buildings to sway safely, often mounted on flexible foundations that isolate the whole structure from the ground's violent motion.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 20304
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "And early-warning systems, exploiting the simple fact that those fast P waves outrun the destructive later waves by precious seconds, can now automatically halt trains and lifts before the strong shaking even arrives. Next week, we'll turn to how these very seismic waves reveal the hidden, layered structure deep inside the Earth.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 18264
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "layout": "notes",
+          "title": "Earthquakes and Seismology — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "Stress is released along a fracture called a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "fault"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "Stress is released along a fault."
+            },
+            {
+              "number": 32,
+              "prompt": "The rupture begins underground at the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "focus"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "The rupture starts at the focus, also called the hypocentre."
+            },
+            {
+              "number": 33,
+              "prompt": "The point on the surface directly above is the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "epicentre",
+                "epicenter"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Above the focus lies the epicentre, where shaking is strongest."
+            },
+            {
+              "number": 34,
+              "prompt": "The fastest seismic waves are the ______ waves.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "primary"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "The primary (P) waves arrive first and are fastest."
+            },
+            {
+              "number": 35,
+              "prompt": "Ground motion is recorded by an instrument called a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "seismograph"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "The seismograph records ground motion using a suspended mass."
+            },
+            {
+              "number": 36,
+              "prompt": "Large quakes are now measured on the ______ magnitude scale.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "moment"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "The moment magnitude scale has replaced the older Richter scale."
+            },
+            {
+              "number": 37,
+              "prompt": "Most earthquakes occur along plate ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "boundaries"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "The majority occur along the plate boundaries."
+            },
+            {
+              "number": 38,
+              "prompt": "Soft, wet ground can ______ the shaking.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "amplify"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "Soft sediment can amplify the shaking, worsening damage."
+            },
+            {
+              "number": 39,
+              "prompt": "A quake beneath the sea can launch a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "tsunami"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s013"
+              ],
+              "explanation": "Displacement of the sea floor can launch a tsunami."
+            },
+            {
+              "number": 40,
+              "prompt": "Tall buildings are protected by flexible ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "foundations"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s014"
+              ],
+              "explanation": "Flexible foundations isolate buildings from ground motion."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

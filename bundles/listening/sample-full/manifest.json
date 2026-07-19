@@ -1,0 +1,1162 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/sample-full",
+  "title": "Practice Test — City Life & Nature (Band 9)",
+  "targetBand": "9",
+  "createdAt": "2026-07-04T13:35:48.380Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "Booking a guided coastal heritage walk by phone",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tour agent",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Customer",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good afternoon, Harbourside Heritage Walks, Diane speaking — what can I do for you?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 5568
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Hello, I'm putting together an outing for a group and I wondered if you had space.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 4632
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "I'm sure we can fit you in. Let me start a booking — could I have the name it's under?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 5376
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "It's under Ashworth. A, S, H, W, O, R, T, H. People always want to put a second E in, but there isn't one.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 11040
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Noted, no second E. And roughly how many should I pencil in?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 4992
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "I said six to a colleague earlier, but a couple more have asked to join, so make that eight altogether.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 5832
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Eight it is. Which day were you thinking of?",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 3336
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "We were aiming for the 23rd of March — oh, hang on, that's a Monday and we're not free, so put us down for the 24, the 24th of March.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 8832
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "The 24th, lovely. The guided walk itself begins at 9.15 — the office opens at nine, but do arrive for quarter past.",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 9480
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "And where exactly do we gather?",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 2232
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "People assume it's the harbour, but we actually meet at the old lighthouse, a little further round the bay.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 6072
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Good to know. What's the walk mainly about?",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 3264
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "This particular route concentrates on the town's maritime history — the fishing trade, the lifeboat, that sort of thing.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 7296
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Perfect. And the cost?",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 2376
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "It's 18 pounds each; our own members pay 15, but as a visiting group it'll be the 18.",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 6312
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "Any concessions we should know about?",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 2400
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "We offer a reduction for seniors, so if anyone's over sixty-five, bring proof and I'll adjust it on the day.",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 6840
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "A",
+          "text": "One thing to flag: the path is cobbled and steep in places, so it's really not suitable for anyone with limited mobility.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 7440
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "And whatever the forecast says, sturdy footwear is essential — the rocks near the shore get slippery.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 6096
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "That's all really helpful. I'll let everyone know.",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 3600
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the booking form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Harbourside Heritage Walks — Booking",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Name: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Ashworth"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "Spelled A-S-H-W-O-R-T-H, no second E."
+            },
+            {
+              "number": 2,
+              "prompt": "Group size: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "8",
+                "eight"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "Corrected from six to eight altogether."
+            },
+            {
+              "number": 3,
+              "prompt": "Date: ______ March",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "24"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "Changed from the 23rd to the 24th."
+            },
+            {
+              "number": 4,
+              "prompt": "Walk starts at: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "9.15"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s009"
+              ],
+              "explanation": "Walk begins at 9.15 (office opens at nine)."
+            },
+            {
+              "number": 5,
+              "prompt": "Meeting point: the old ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lighthouse"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "Meet at the lighthouse, not the harbour."
+            },
+            {
+              "number": 6,
+              "prompt": "Focus of walk: ______ history",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "maritime"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "Concentrates on maritime history."
+            },
+            {
+              "number": 7,
+              "prompt": "Cost per person: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "18"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "Visiting group pays 18, not the members' 15."
+            },
+            {
+              "number": 8,
+              "prompt": "Reduction available for ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "seniors"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "A reduction for seniors."
+            },
+            {
+              "number": 9,
+              "prompt": "Not suitable for people with limited ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "mobility"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s018"
+              ],
+              "explanation": "Not suitable for limited mobility."
+            },
+            {
+              "number": 10,
+              "prompt": "Essential to bring: sturdy ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "footwear"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "Sturdy footwear is essential."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A briefing about a restored community arts centre",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Centre director",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Welcome, all, to the Maltings — a building that's had almost as many lives as the town itself.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 6360
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "You'll hear people call it the old brewery, and yes, beer was made here once, but its earliest use was actually as a grain store, and that's the structure you see today.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 9624
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "We deliberately kept the timber frame exposed rather than plastering over it, which is why the acoustics in here are so unusual.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 7512
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Funding is worth a mention. The restoration wasn't paid for by the council, as many assume; the bulk came from a national lottery grant, with local donations making up the rest.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 11184
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "This season we've launched two strands I'm proud of: an evening series of chamber concerts, and a weekend programme of film screenings for families.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 8712
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Now, a quick tour of the spaces and how you can use them. The main hall is booked solid for rehearsals, so it's not available for casual drop-in this term.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 9936
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "The upstairs studio, by contrast, you're welcome to reserve by the hour at the front desk.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 6000
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "The reading room is a place we ask you to keep your voices down — it's our one genuinely silent space.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 6480
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "The courtyard café has just reopened after a refit, so do try it; the coffee's rather good now.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 6408
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "And the cellar gallery, I'm afraid, stays shut until the damp work is finished — hopefully by the summer.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 6408
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The building was originally used as a",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "brewery."
+                },
+                {
+                  "key": "B",
+                  "text": "grain store."
+                },
+                {
+                  "key": "C",
+                  "text": "concert hall."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "Earliest use was a grain store; 'brewery' is the common misconception."
+            },
+            {
+              "number": 12,
+              "prompt": "Most of the restoration was paid for by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the local council."
+                },
+                {
+                  "key": "B",
+                  "text": "a national grant."
+                },
+                {
+                  "key": "C",
+                  "text": "private companies."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The bulk came from a national lottery grant, not the council."
+            },
+            {
+              "number": 13,
+              "prompt": "What is new at the centre this season?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a chamber concert series"
+                },
+                {
+                  "key": "B",
+                  "text": "an art class"
+                },
+                {
+                  "key": "C",
+                  "text": "a pottery workshop"
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "New strands include evening chamber concerts."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO facilities can visitors use freely or by simple booking?",
+          "options": [
+            {
+              "key": "A",
+              "text": "the main hall"
+            },
+            {
+              "key": "B",
+              "text": "the upstairs studio"
+            },
+            {
+              "key": "C",
+              "text": "the courtyard café"
+            },
+            {
+              "key": "D",
+              "text": "the cellar gallery"
+            },
+            {
+              "key": "E",
+              "text": "the reading room storeroom"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s007",
+            "p2_s009"
+          ],
+          "explanation": "The studio can be reserved by the hour and the café has reopened; the hall and gallery are closed."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the director say about each space? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "fully booked this term"
+            },
+            {
+              "key": "B",
+              "text": "can be hired by the hour"
+            },
+            {
+              "key": "C",
+              "text": "must be kept quiet"
+            },
+            {
+              "key": "D",
+              "text": "recently refurbished"
+            },
+            {
+              "key": "E",
+              "text": "closed for repairs"
+            },
+            {
+              "key": "F",
+              "text": "free to book online"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the main hall",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "Booked solid for rehearsals."
+            },
+            {
+              "number": 17,
+              "prompt": "the upstairs studio",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "Reserve by the hour."
+            },
+            {
+              "number": 18,
+              "prompt": "the reading room",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "The silent space; keep voices down."
+            },
+            {
+              "number": 19,
+              "prompt": "the courtyard café",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "Just reopened after a refit."
+            },
+            {
+              "number": 20,
+              "prompt": "the cellar gallery",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "Shut until damp work is finished."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "Two students and a tutor review a project on urban rivers",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-US-GuyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Priya",
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "id": "C",
+          "role": "Daniel",
+          "voice": "en-GB-ThomasNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "So, before you finalise the urban rivers project — Priya, what steered your choice of focus?",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 5880
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We toyed with flooding, and even with recreation, but in the end the pull was water quality, mainly because the long-run datasets were there and the others weren't.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 9504
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "A defensible call. Daniel, the method — walk me through it.",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 5376
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "Rather than take our own samples, which we couldn't do consistently, we leaned on the water authority's published monitoring returns.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 7800
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "B",
+          "text": "What genuinely caught us off guard was the turnaround after the new treatment works came online — the improvement was far steeper than the textbooks predict.",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 8856
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "A",
+          "text": "And for the presentation itself?",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 2832
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "C",
+          "text": "We're stripping back the wall of text and letting the graphs carry the argument — our first draft frankly buried the findings.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 7224
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "A",
+          "text": "Good instincts. Let's appraise the sources one by one, because examiners always probe that.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 6720
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "B",
+          "text": "The authority's returns were far richer than we'd dared hope — pages of detail we hadn't anticipated.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 6336
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "C",
+          "text": "The peer-reviewed papers were a breeze to get hold of through the library portal, no barriers at all.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 5880
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "B",
+          "text": "The newspaper coverage, though, we set aside — most of it predated the treatment works and had simply been overtaken by events.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 8160
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "The oral-history recordings were a headache to make sense of; the sound was muddy and half of it inaudible.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 6264
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "B",
+          "text": "The historical maps, interesting as they were, turned out to have no real bearing on water chemistry.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 6312
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "C",
+          "text": "And the satellite imagery we'd counted on simply wasn't released for our stretch of river.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 5256
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "That's a genuinely rigorous appraisal. Tighten the references and you're there.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 5880
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "They finally focused on water quality because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "long-term data existed for it."
+                },
+                {
+                  "key": "B",
+                  "text": "it was the tutor's suggestion."
+                },
+                {
+                  "key": "C",
+                  "text": "it was easiest to observe."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "The long-run datasets existed where others didn't."
+            },
+            {
+              "number": 22,
+              "prompt": "For data, the students chose to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "collect their own samples."
+                },
+                {
+                  "key": "B",
+                  "text": "rely on official monitoring records."
+                },
+                {
+                  "key": "C",
+                  "text": "run a laboratory experiment."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "They used the water authority's monitoring returns."
+            },
+            {
+              "number": 23,
+              "prompt": "What surprised them most was",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "how quickly quality improved after a treatment works opened."
+                },
+                {
+                  "key": "B",
+                  "text": "how little the data changed."
+                },
+                {
+                  "key": "C",
+                  "text": "how expensive the project became."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s005"
+              ],
+              "explanation": "The improvement after the treatment works was steeper than expected."
+            },
+            {
+              "number": 24,
+              "prompt": "For the presentation they will",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "rely more on graphs and less on text."
+                },
+                {
+                  "key": "B",
+                  "text": "add more written explanation."
+                },
+                {
+                  "key": "C",
+                  "text": "reduce the number of slides."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "Letting the graphs carry the argument, less text."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What do the students conclude about each source? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "more thorough than expected"
+            },
+            {
+              "key": "B",
+              "text": "easy to obtain"
+            },
+            {
+              "key": "C",
+              "text": "overtaken by events"
+            },
+            {
+              "key": "D",
+              "text": "hard to interpret"
+            },
+            {
+              "key": "E",
+              "text": "not relevant"
+            },
+            {
+              "key": "F",
+              "text": "unavailable"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the water authority's records",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s009"
+              ],
+              "explanation": "Far richer/more detailed than hoped."
+            },
+            {
+              "number": 26,
+              "prompt": "the peer-reviewed papers",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "Easy to access via the library."
+            },
+            {
+              "number": 27,
+              "prompt": "the newspaper coverage",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "Predated the works; overtaken by events."
+            },
+            {
+              "number": 28,
+              "prompt": "the oral-history recordings",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "Muddy audio, hard to interpret."
+            },
+            {
+              "number": 29,
+              "prompt": "the historical maps",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "No bearing on water chemistry."
+            },
+            {
+              "number": 30,
+              "prompt": "the satellite imagery",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "Not released for their river stretch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on urban beekeeping",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-GB-LibbyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "In today's session I want to unpick some of the assumptions surrounding urban beekeeping, which has moved from fringe hobby to something of an urban craze.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 9840
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Scale first. At the height of the season a single thriving colony can house in the region of 60,000 individuals — a figure that startles most newcomers.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 11376
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "And though honey dominates the popular imagination, the product with the longest commercial history is in fact wax, used for centuries in candles and sealing.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 10104
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "Why should the city suit bees at all? Counter-intuitively, the dense urban core tends to be warmer than the countryside, an effect that lengthens the foraging season.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 11112
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "Foraging range is often overstated; in practice the great majority of workers keep within a radius of five kilometres of the hive.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 9096
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "The gravest threat is not, as is sometimes claimed, a shortage of flowers, but the pesticides still applied liberally in gardens and parks.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 9552
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "If you want to help without keeping bees, the single most useful plant you can put in is lavender, which they return to again and again.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 8520
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "For the would-be keeper, siting matters enormously: the textbook location is a flat rooftop, well clear of thoroughfares and passers-by.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 9192
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Neglect is the commonest failing, so through the summer you should inspect the colony at least once a week.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 6888
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "On safety I'll be blunt: never open a hive without protective gloves, however experienced you think you are.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 7704
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "The reward comes late in the year — the principal honey harvest falls in autumn, once the colony has built its stores.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 7776
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "So, far from being a rural indulgence, beekeeping may in fact fare rather better on a city rooftop than in a country field.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 8688
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "Urban Beekeeping — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "A peak colony can hold about ______ bees.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "60,000",
+                "60000"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "Around 60,000 individuals at peak."
+            },
+            {
+              "number": 32,
+              "prompt": "The product with the longest commercial history is ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "wax"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "Wax, used for centuries."
+            },
+            {
+              "number": 33,
+              "prompt": "Cities suit bees partly because they are ______ than the countryside.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "warmer"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "The urban core is warmer."
+            },
+            {
+              "number": 34,
+              "prompt": "Most workers stay within a radius of ______ kilometres.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "five",
+                "5"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Within five kilometres of the hive."
+            },
+            {
+              "number": 35,
+              "prompt": "The gravest threat to bees is ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pesticides"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "Pesticides, not a shortage of flowers."
+            },
+            {
+              "number": 36,
+              "prompt": "The most useful plant to grow for bees is ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lavender"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Lavender."
+            },
+            {
+              "number": 37,
+              "prompt": "The ideal site for a hive is a flat ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "rooftop"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "A flat rooftop away from passers-by."
+            },
+            {
+              "number": 38,
+              "prompt": "In summer, inspect the colony at least once a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "week"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "At least once a week."
+            },
+            {
+              "number": 39,
+              "prompt": "Never open a hive without protective ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "gloves"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Always wear protective gloves."
+            },
+            {
+              "number": 40,
+              "prompt": "The main honey harvest falls in ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "autumn"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "The principal harvest is in autumn."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

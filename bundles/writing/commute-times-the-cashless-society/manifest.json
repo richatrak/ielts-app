@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "section": "writing",
+  "id": "writing/commute-times-the-cashless-society",
+  "title": "Practice Test — Commute Times & the Cashless Society",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:20.659Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The table below shows the average one-way commute time (in minutes) and the proportion of commuters travelling by public transport in four major cities in 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "table",
+        "title": "Average one-way commute time (minutes) and share of commuters using public transport, 2010 and 2020",
+        "columns": [
+          "City",
+          "Commute time 2010 (min)",
+          "Commute time 2020 (min)",
+          "Public transport 2010 (%)",
+          "Public transport 2020 (%)"
+        ],
+        "rows": [
+          [
+            "Tokyo",
+            "48",
+            "45",
+            "60",
+            "64"
+          ],
+          [
+            "London",
+            "42",
+            "46",
+            "44",
+            "52"
+          ],
+          [
+            "Jakarta",
+            "51",
+            "58",
+            "22",
+            "30"
+          ],
+          [
+            "Los Angeles",
+            "29",
+            "34",
+            "9",
+            "7"
+          ]
+        ]
+      },
+      "guidance": "Compare both measures across cities: note that Tokyo was the only city where commutes shortened, that public transport use rose everywhere except Los Angeles, and contrast Los Angeles's short car-dominated commutes with Jakarta's long and lengthening journeys."
+    },
+    {
+      "task": 2,
+      "prompt": "In some countries, cash payments are becoming increasingly rare, and it is predicted that physical money could disappear entirely, with all transactions made by card or mobile device.\n\nWhat are the advantages and disadvantages of a completely cashless society?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Cover both sides in balance: benefits such as convenience, lower crime and transparent taxation, against drawbacks such as exclusion of the elderly and unbanked, loss of privacy, and dependence on technology; a clear overall assessment strengthens the conclusion."
+    }
+  ]
+}

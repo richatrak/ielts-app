@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Solar Costs & Adult Retraining",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "writing",
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The chart below shows the average cost of solar photovoltaic panels (in US dollars per watt) and the total installed solar power capacity worldwide (in gigawatts) between 2000 and 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "chart_description",
+        "title": "Average cost of solar panels and global installed solar capacity, 2000–2023",
+        "description": "A combination chart with years 2000, 2005, 2010, 2015, 2020 and 2023 on the horizontal axis. A line plotted against the left-hand axis shows the average cost of solar panels in US dollars per watt: it starts at $5.90 in 2000, edges down to $4.50 in 2005, then drops sharply to $2.20 in 2010 and $0.90 in 2015, before flattening out at $0.38 in 2020 and $0.26 in 2023 — a fall of roughly 95% over the period. Bars plotted against the right-hand axis show total installed solar capacity worldwide in gigawatts: capacity is negligible at first (1.4 GW in 2000 and 5 GW in 2005), reaches 40 GW in 2010, then accelerates dramatically to 230 GW in 2015, 710 GW in 2020 and 1,180 GW in 2023. The two series move in opposite directions, with the steepest growth in capacity occurring after 2015, once panel costs had fallen below one dollar per watt."
+      },
+      "guidance": "Report the inverse relationship between the two series, quantify the roughly 95% fall in cost against the more than 800-fold rise in capacity, and highlight the post-2015 acceleration in installations once costs dropped below $1 per watt."
+    },
+    {
+      "task": 2,
+      "prompt": "Governments should pay adults to retrain when their jobs disappear because of technology.\n\nTo what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Take a clear position, weigh the economic and social case for state-funded retraining against objections such as cost, individual responsibility or employer obligations, and support each point with a developed example."
+    }
+  ]
+}

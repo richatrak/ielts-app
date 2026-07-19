@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Smartphone Ownership & Plastic Bans",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "writing",
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The table below shows the percentage of adults who owned a smartphone in one country in 2012 and 2024, by age group.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "table",
+        "title": "Adults owning a smartphone (%), by age group, 2012 and 2024",
+        "columns": [
+          "Age group",
+          "2012",
+          "2024",
+          "Change (percentage points)"
+        ],
+        "rows": [
+          [
+            "18–29",
+            "66",
+            "98",
+            "+32"
+          ],
+          [
+            "30–49",
+            "59",
+            "96",
+            "+37"
+          ],
+          [
+            "50–64",
+            "34",
+            "85",
+            "+51"
+          ],
+          [
+            "65 and over",
+            "11",
+            "61",
+            "+50"
+          ]
+        ]
+      },
+      "guidance": "Report the universal rise and the narrowing age gap: the youngest groups moved from majority to near-total ownership, while the two oldest groups grew fastest in percentage-point terms yet the 65+ group remained clearly the lowest in both years."
+    },
+    {
+      "task": 2,
+      "prompt": "Some people argue that banning single-use plastic items, such as bags, straws and cutlery, is the best way to reduce plastic pollution.\n\nTo what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Take a clear position on whether bans are the single best measure, weigh them against alternatives (recycling systems, producer responsibility, consumer incentives), and address a counterargument such as the small share of pollution that banned items represent or the cost of substitutes."
+    }
+  ]
+}

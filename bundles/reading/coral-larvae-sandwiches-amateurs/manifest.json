@@ -1,0 +1,751 @@
+{
+  "schemaVersion": 2,
+  "section": "reading",
+  "id": "reading/coral-larvae-sandwiches-amateurs",
+  "title": "Practice Test — Coral Larvae, Sandwiches & Amateurs",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:18.650Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "passages": [
+    {
+      "passage": 1,
+      "title": "How Coral Larvae Find Home by Listening to the Reef",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Most reef-building corals begin life not as the stony, immobile colonies we picture but as microscopic larvae adrift in the open sea. Once or twice a year, on cues tied to the moon and water temperature, entire reefs release clouds of eggs and sperm in a single synchronised spawning. The fertilised embryos develop into swimming larvae barely visible to the naked eye, and for days or even weeks they are carried by currents far from the reef that produced them. Eventually each survivor faces the single most important decision of its short life: where to settle. A larva that fixes itself to the seabed in the wrong place — on bare sand, in murky water, or far from any other corals — has almost no chance of surviving into adulthood, and the whole enterprise of dispersal will have been for nothing."
+        },
+        {
+          "id": "B",
+          "text": "For a long time this raised a puzzle that troubled biologists. The open ocean is vast, featureless and constantly moving, and a coral larva is a weak swimmer with no eyes capable of forming a detailed image. How could such a tiny, near-blind traveller possibly steer itself back to the narrow band of shallow, sunlit rock where corals can thrive? Drifting at random would deliver only a lucky few to a suitable home, far too few to keep a reef supplied with recruits. Chemical traces washed from a reef offered one clue, since larvae are known to respond to certain substances released by coralline algae. But chemicals disperse slowly and are easily scrambled by turbulence, and they could not readily explain how a larva might orient itself while still some distance out at sea."
+        },
+        {
+          "id": "C",
+          "text": "The missing signal, it turns out, is sound. A healthy coral reef is one of the noisiest places in the whole ocean. Snapping shrimp produce a continuous crackle, like fat frying in a pan, as they collapse bubbles with their oversized claws; fish grunt, croak and rasp at one another; and the ceaseless grazing of countless mouths on rock and coral adds a steady background hiss. Together these biological noises create a distinctive underwater soundscape that spills outward into the surrounding water. Unlike a chemical plume, sound travels quickly and over long distances, and it does not depend on the direction of the current. To an organism able to detect it, the collective voice of a reef is a beacon announcing that suitable habitat lies somewhere ahead."
+        },
+        {
+          "id": "D",
+          "text": "To test whether larvae actually use this beacon, researchers turned to a simple but ingenious device: a choice chamber in which young corals could swim towards or away from a loudspeaker. When recordings of reef noise were played, the larvae consistently moved towards the source; when the speaker was silent, they scattered at random. Later experiments carried the idea into the sea itself. Teams built small patches of dead coral rubble on bare sand and fitted some of them with underwater speakers broadcasting the sounds of a thriving reef. The patches that were made to sound alive attracted far more settling larvae than the identical but silent patches nearby. The conclusion was hard to escape: young corals were listening, and were choosing their homes at least partly by ear."
+        },
+        {
+          "id": "E",
+          "text": "Exactly how a creature without ears accomplishes this is still being worked out. Coral larvae have no brain and no recognisable hearing organ, and yet their bodies are covered in tiny hair-like structures called cilia, which they beat to swim. Researchers suspect that these same cilia are set vibrating by the pressure waves of passing sound, giving the larva a crude sense of the noise around it and perhaps of the direction from which it comes. Whatever the precise mechanism, the behaviour is clear enough to be useful. It suggests that hearing, in some rudimentary form, evolved in these animals long before the elaborate ears of fish and mammals appeared, and that the ability to eavesdrop on a habitat is far more widespread in the sea than anyone once assumed."
+        },
+        {
+          "id": "F",
+          "text": "This discovery carries an uncomfortable warning. When a reef is damaged — by warming water, pollution or destructive fishing — its inhabitants die or flee, and the reef falls quiet. A degraded reef therefore broadcasts a far weaker signal, and may fail to summon the very larvae it needs in order to recover, trapping it in a downward spiral of silence and decline. Yet the same principle points to a possible remedy. Conservationists have begun experimenting with underwater loudspeakers that replay the rich sounds of a healthy reef over damaged ones, effectively advertising vacancies to passing larvae and young fish. Early trials suggest that this acoustic enrichment can double the number of fish that take up residence. Restoring a reef, it seems, may partly be a matter of giving it back its voice."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "Coral larvae — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Spawning is triggered by the moon and by the water's ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "temperature"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'cues tied to the moon and water temperature'."
+            },
+            {
+              "number": 2,
+              "prompt": "A larva that settles on bare ______ is unlikely to survive.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "sand"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A lists settling 'on bare sand' among the fatal wrong places."
+            },
+            {
+              "number": 3,
+              "prompt": "Larvae respond to substances given off by coralline ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "algae"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: larvae 'respond to certain substances released by coralline algae'."
+            },
+            {
+              "number": 4,
+              "prompt": "______ shrimp create a continuous crackle with their oversized claws.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "snapping"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'Snapping shrimp produce a continuous crackle... with their oversized claws'."
+            },
+            {
+              "number": 5,
+              "prompt": "In the laboratory, larvae were tested in a ______ chamber next to a loudspeaker.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "choice"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D describes 'a choice chamber in which young corals could swim towards or away from a loudspeaker'."
+            },
+            {
+              "number": 6,
+              "prompt": "Larvae swim using tiny hair-like structures called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cilia"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'tiny hair-like structures called cilia, which they beat to swim'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Coral larvae are powerful swimmers with well-developed eyes.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B calls a larva 'a weak swimmer with no eyes capable of forming a detailed image'."
+            },
+            {
+              "number": 8,
+              "prompt": "Sound reaches a larva more quickly than chemical traces do.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C notes that, unlike a slow-dispersing chemical plume, 'sound travels quickly and over long distances'."
+            },
+            {
+              "number": 9,
+              "prompt": "The sounds a reef makes vary noticeably from season to season.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "The passage describes reef sounds but says nothing about seasonal variation."
+            },
+            {
+              "number": 10,
+              "prompt": "In the choice-chamber test, the larvae moved at random when reef sounds were played.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D says they scattered at random only when the speaker was silent; with reef noise they moved towards it."
+            },
+            {
+              "number": 11,
+              "prompt": "The silent rubble patches drew more settling larvae than the ones fitted with speakers.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D reports the opposite: the sound-emitting patches 'attracted far more settling larvae'."
+            },
+            {
+              "number": 12,
+              "prompt": "Coral larvae have a specialised hearing organ resembling that of a fish.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E states that larvae have 'no recognisable hearing organ'."
+            },
+            {
+              "number": 13,
+              "prompt": "Playing healthy-reef sounds over a damaged reef can raise the number of resident fish.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: acoustic enrichment 'can double the number of fish that take up residence'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "A Portable History of the Sandwich",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Few foods are as unassuming, or as universal, as the sandwich. It requires no cutlery, no plate and no table; it can be eaten while walking, driving or working, and it adapts to almost any ingredient a kitchen happens to contain. In much of the world it is the default lunch, sold everywhere from railway kiosks to expensive delicatessens. Yet this everyday object carries a curious name and a surprisingly tangled history. It is called after an eighteenth-century English aristocrat, but the idea of wrapping food in bread is thousands of years older than his title, and the version most of us eat today owes as much to industrial machinery as to any single inventor. To trace the sandwich is to travel from the gaming tables of Georgian London to the assembly lines of the modern food factory."
+        },
+        {
+          "id": "B",
+          "text": "The familiar origin story concerns John Montagu, the fourth Earl of Sandwich, a busy and reportedly hard-gambling British statesman. According to an account published in the 1770s, the Earl was so unwilling to leave the gaming table that he asked to be brought slices of salted beef between two pieces of toasted bread, so that he could eat with one hand and keep playing without greasing the cards. His companions began ordering 'the same as Sandwich', and the name stuck. Whether the tale is strictly true is doubtful; the Earl was also a hard-working official who spent long hours at his desk, and he may just as easily have eaten his meal there. Either way, it is his name, and not any recipe of his own devising, that has proved to be his lasting legacy."
+        },
+        {
+          "id": "C",
+          "text": "In truth, people had been combining bread and filling for as long as bread itself had existed. Flatbreads folded around meat and herbs were eaten across the ancient Middle East, and a well-known story credits the first-century Jewish sage Hillel with wrapping bitter herbs and lamb in soft bread during Passover. Medieval Europe had its own version, though not one we would find appetising today: diners used thick slabs of stale bread, called trenchers, as edible plates that soaked up the juices from the meat piled on top. The poorer guests ate these gravy-soaked trenchers at the end of the meal, while the wealthy handed theirs to beggars at the gate. The Earl of Sandwich, in short, reinvented rather than invented; his genuine contribution was social, not culinary."
+        },
+        {
+          "id": "D",
+          "text": "What the eighteenth century did contribute was the word and the fashion. Once the term 'sandwich' had entered English it spread rapidly, first among the leisured classes who copied aristocratic habits, and then, as tea rooms and railway buffets multiplied through the nineteenth century, among ordinary travellers who needed food that could be eaten quickly and cleanly. The thin, crustless sandwiches of the Victorian tea table were a mark of refinement; the thick, generously filled ones sold on station platforms were fuel for a working day. The very same simple structure — a filling held between bread — could signal either delicacy or plain sustenance, depending entirely on how it was cut and on what the maker chose to put inside it."
+        },
+        {
+          "id": "E",
+          "text": "The decisive modern change, however, came from machinery. In 1928 an American inventor perfected a machine that could slice a whole loaf evenly and wrap it before it went stale, and pre-sliced bread swiftly became a household staple. Uniform slices made sandwiches faster to assemble and easier to sell in standard sizes, and by the middle of the twentieth century factories were producing millions of wrapped sandwiches to be sold chilled in shops and vending machines. What had once been improvised at a gaming table or packed by hand for a journey became a manufactured product, with its own supply chains, shelf-life calculations and marketing budgets. The sandwich, in other words, had been industrialised just as thoroughly as the sliced bread it was now built from."
+        },
+        {
+          "id": "F",
+          "text": "Meanwhile, almost every food culture had developed a portable bread-and-filling of its own. Vietnam's banh mi married a French colonial baguette to local pork, pickled vegetables and fresh coriander; Denmark refined the open-faced smorrebrod, a single slice of dense rye loaded with fish or meat and eaten with a knife and fork; the eastern Mediterranean filled pockets of pita, and Mexico rolled and stuffed its own soft flatbreads. Purists sometimes argue about which of these creations truly counts as a sandwich, but the debate only underlines the deeper point. The impulse to make a meal portable by pairing it with bread is not remotely English in origin; it is very nearly universal, and the Earl merely lent a convenient English name to a habit the whole world already shared."
+        },
+        {
+          "id": "G",
+          "text": "Today the sandwich underpins an enormous industry. In Britain alone, shoppers are estimated to buy billions of ready-made sandwiches every year, and the sector employs tens of thousands of people in preparation, refrigeration and delivery. Nutritionists scrutinise its salt and calories, retailers compete over ever more elaborate fillings, and environmental campaigners now weigh the packaging and the food miles behind that convenient lunchtime purchase. Yet for all this modern complication, the essential object has scarcely changed in two and a half centuries. It remains what the Earl's companions first ordered on his behalf: something tasty held between two pieces of bread, designed above all to let a busy person carry on with the task in hand while they eat."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A nobleman lends the food his name"
+            },
+            {
+              "key": "ii",
+              "text": "Far older than the aristocrat who named it"
+            },
+            {
+              "key": "iii",
+              "text": "How the word and the habit spread"
+            },
+            {
+              "key": "iv",
+              "text": "The machine that transformed production"
+            },
+            {
+              "key": "v",
+              "text": "Local versions found around the world"
+            },
+            {
+              "key": "vi",
+              "text": "A vast industry built on a simple idea"
+            },
+            {
+              "key": "vii",
+              "text": "The health risks of eating too much bread"
+            },
+            {
+              "key": "viii",
+              "text": "Why home-made sandwiches taste better"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B tells the story of the Earl of Sandwich, whose name — not his recipe — became his legacy."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C shows bread-and-filling long predated the Earl, from Hillel to medieval trenchers."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D describes how the word 'sandwich' and the fashion for eating them spread through society."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E centres on the bread-slicing machine that industrialised sandwich production."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F surveys portable bread-and-filling dishes from around the world."
+            },
+            {
+              "number": 19,
+              "prompt": "Paragraph G",
+              "answer": "vi",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "G describes the huge modern industry the sandwich now supports."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 20,
+              "prompt": "How does the writer regard the traditional story of the Earl and the gaming table?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "as confirmed by the Earl's own letters"
+                },
+                {
+                  "key": "B",
+                  "text": "as of doubtful accuracy"
+                },
+                {
+                  "key": "C",
+                  "text": "as an invention of the Earl's rivals"
+                },
+                {
+                  "key": "D",
+                  "text": "as accepted by all historians"
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says 'Whether the tale is strictly true is doubtful' and offers a rival explanation."
+            },
+            {
+              "number": 21,
+              "prompt": "According to the passage, medieval trenchers were",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "thin crustless slices served at tea."
+                },
+                {
+                  "key": "B",
+                  "text": "slabs of stale bread used as edible plates."
+                },
+                {
+                  "key": "C",
+                  "text": "loaves baked specially for the wealthy."
+                },
+                {
+                  "key": "D",
+                  "text": "wrappers for bitter herbs at Passover."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: diners used 'thick slabs of stale bread, called trenchers, as edible plates'."
+            },
+            {
+              "number": 22,
+              "prompt": "The passage says that pre-sliced bread made sandwiches",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "more expensive to produce."
+                },
+                {
+                  "key": "B",
+                  "text": "faster to assemble and sell in standard sizes."
+                },
+                {
+                  "key": "C",
+                  "text": "less popular with travellers."
+                },
+                {
+                  "key": "D",
+                  "text": "tastier than hand-cut versions."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: uniform slices 'made sandwiches faster to assemble and easier to sell in standard sizes'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: from gaming table to global habit",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "The Earl reportedly asked for slices of salted ______ between two pieces of toasted bread.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "beef"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: he asked for 'slices of salted beef between two pieces of toasted bread'."
+            },
+            {
+              "number": 24,
+              "prompt": "Medieval diners used stale bread called ______ as edible plates.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "trenchers"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C names these slabs of stale bread 'trenchers'."
+            },
+            {
+              "number": 25,
+              "prompt": "Vietnam's banh mi is built on a French colonial ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "baguette"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: banh mi 'married a French colonial baguette' to local ingredients."
+            },
+            {
+              "number": 26,
+              "prompt": "The Danish smorrebrod is made with a single slice of dense ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "rye"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: smorrebrod is 'a single slice of dense rye loaded with fish or meat'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "In Praise of Amateurs",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "The word 'amateur' has fallen on hard times. To call a piece of work amateurish is to damn it: we mean that it is clumsy, unreliable, the product of somebody who does not really know what they are doing. Yet the word's origin tells a very different story. It comes from the Latin word for a lover, and once described someone who pursued a subject purely for the love of it, unburdened by any need to earn a living from the results. I want to defend the amateur in this older sense, and to argue something stronger still: that fields of knowledge are healthier when outsiders are allowed in, and that the enthusiastic non-specialist performs a service the salaried expert frequently cannot."
+        },
+        {
+          "id": "B",
+          "text": "History offers plenty of encouragement. For much of the modern era, science was largely an amateur pursuit. Charles Darwin held no university post and funded his own research; the friar Gregor Mendel worked out the laws of inheritance in a monastery garden; and a great deal of early astronomy, botany and archaeology was carried out by clergymen, landowners and enthusiasts of private means. Nor is this merely a matter of history. Amateur astronomers still discover comets and monitor the variable stars that professionals, with their tightly scheduled telescopes, have no time to watch; birdwatchers supply much of the raw data behind our knowledge of migration and decline; and in recent years volunteers sifting through online images have identified new galaxies and classified wildlife on a scale no salaried research team could ever match."
+        },
+        {
+          "id": "C",
+          "text": "The professional, for all their training, labours under pressures that the amateur escapes entirely. A salaried researcher must publish in order to keep a post, court the funding bodies that pay for the laboratory, and avoid offending the senior figures who review their work. These incentives quietly reward caution and conformity. Whole disciplines can drift into fashions that no insider dares to question, because a career depends on speaking the accepted language and citing the approved names. The very expertise that makes a professional formidable within the rules of a field can also blind them to the possibility that the rules themselves are mistaken. Knowing a great deal about how things are done, they may quietly stop asking whether they ought to be done that way at all."
+        },
+        {
+          "id": "D",
+          "text": "The amateur, owing nobody a career, is free of these constraints. Because their livelihood is not at stake, they can ask the naive question that specialists have trained themselves not to ask, follow an unfashionable hunch for years on end, or wander freely across the borders between disciplines that professionals tend to guard so jealously. Some of the most fertile ideas in science have come from people importing the methods of one field into another, precisely because they were too ignorant of the local conventions to know that such a thing simply was not done. The outsider's ignorance, in this particular sense, is not merely a handicap; it is occasionally an advantage, a source of fresh questions that the well-schooled insider has long since learned to suppress."
+        },
+        {
+          "id": "E",
+          "text": "None of this should be mistaken for a romantic claim that expertise is worthless, or that any confident amateur is the equal of a trained scientist. Most breakthroughs still come from professionals, and for good reason: sustained, disciplined work usually requires the time, the equipment and the accumulated knowledge that only established institutions can provide. The internet, meanwhile, teems with self-taught 'experts' whose confidence far outruns their competence, and a diet of amateur opinion untethered from evidence is a reliable recipe for quackery and conspiracy. I am not urging that we replace the specialist with the enthusiast. I am arguing only that the two genuinely need each other, and that a field which slams its doors on outsiders will slowly lose the capacity to correct itself."
+        },
+        {
+          "id": "F",
+          "text": "That, in the end, is the amateur's real function: not usually to make the great discovery, but to keep the professionals honest. An outsider who asks why, who has no stake in the reigning consensus and no reputation to protect, is a standing reminder that the emperor might have no clothes. Wise institutions understand this perfectly well. They open their data to volunteers, take unsolicited questions seriously, and resist the easy temptation to dismiss every challenge from beyond the guild as mere ignorance. A discipline confident enough to be questioned by lovers of its subject is a discipline likely to stay honest — and, in the deepest sense of that battered old word, it will itself remain a little amateur."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "The term 'amateur' first described people who did something out of love for it.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A traces the word to the Latin for a lover, describing one who pursued a subject 'purely for the love of it'."
+            },
+            {
+              "number": 28,
+              "prompt": "Describing work as 'amateurish' is today a form of praise.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A says that to call work amateurish 'is to damn it'."
+            },
+            {
+              "number": 29,
+              "prompt": "In earlier centuries scientific progress was mainly the achievement of paid professionals.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B states that for much of the modern era 'science was largely an amateur pursuit'."
+            },
+            {
+              "number": 30,
+              "prompt": "Amateur astronomers are more technically skilled than professional ones.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "The writer credits amateurs with watching what professionals cannot, but never compares their technical skill."
+            },
+            {
+              "number": 31,
+              "prompt": "The demands of a career can push professional researchers towards caution and conformity.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C says these career incentives 'quietly reward caution and conformity'."
+            },
+            {
+              "number": 32,
+              "prompt": "The writer thinks amateurs ought to take the place of professional scientists.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E states plainly: 'I am not urging that we replace the specialist with the enthusiast.'"
+            },
+            {
+              "number": 33,
+              "prompt": "Self-taught online 'experts' are generally as competent as trained scientists.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E warns that their 'confidence far outruns their competence'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 34,
+              "prompt": "What is the central argument of the passage?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Amateurs usually make the most important discoveries."
+                },
+                {
+                  "key": "B",
+                  "text": "Fields of knowledge benefit from the involvement of outsiders."
+                },
+                {
+                  "key": "C",
+                  "text": "Professional expertise is largely worthless."
+                },
+                {
+                  "key": "D",
+                  "text": "The dictionary meaning of 'amateur' should be changed."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A states the thesis: fields 'are healthier when outsiders are allowed in'."
+            },
+            {
+              "number": 35,
+              "prompt": "According to the writer, professional researchers tend towards conformity because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "they lack the imagination of amateurs."
+                },
+                {
+                  "key": "B",
+                  "text": "their careers depend on funding and the approval of senior colleagues."
+                },
+                {
+                  "key": "C",
+                  "text": "they are forbidden to cross between disciplines."
+                },
+                {
+                  "key": "D",
+                  "text": "they distrust every new idea on principle."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C ties conformity to the need to secure funding and avoid offending senior reviewers."
+            },
+            {
+              "number": 36,
+              "prompt": "The writer suggests that an outsider's ignorance of a field's conventions",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "always prevents any useful work."
+                },
+                {
+                  "key": "B",
+                  "text": "can occasionally prove to be an advantage."
+                },
+                {
+                  "key": "C",
+                  "text": "is usually exaggerated by professionals."
+                },
+                {
+                  "key": "D",
+                  "text": "matters far less than sheer enthusiasm."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D calls the outsider's ignorance 'occasionally an advantage, a source of fresh questions'."
+            },
+            {
+              "number": 37,
+              "prompt": "In the fifth paragraph, the writer concedes that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "most breakthroughs still come from professionals."
+                },
+                {
+                  "key": "B",
+                  "text": "institutions are generally hostile to volunteers."
+                },
+                {
+                  "key": "C",
+                  "text": "amateurs never produce useful data."
+                },
+                {
+                  "key": "D",
+                  "text": "expertise is a relatively recent invention."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E concedes that 'Most breakthroughs still come from professionals, and for good reason'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 38,
+              "prompt": "The word 'amateur' comes from the Latin word for a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lover"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'It comes from the Latin word for a lover'."
+            },
+            {
+              "number": 39,
+              "prompt": "Gregor Mendel worked out the laws of ______ in a monastery garden.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "inheritance"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: Mendel 'worked out the laws of inheritance in a monastery garden'."
+            },
+            {
+              "number": 40,
+              "prompt": "The amateur's real function, the writer concludes, is to keep the professionals ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "honest"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the amateur's function is 'to keep the professionals honest'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

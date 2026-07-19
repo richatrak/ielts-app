@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "section": "writing",
+  "id": "writing/household-spending-the-purpose-of-zoos",
+  "title": "Practice Test — Household Spending & the Purpose of Zoos",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:20.978Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The table below shows the share of average household spending devoted to housing, food, transport, leisure and other goods and services in one country in 2000 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "table",
+        "title": "Share of household spending by category (%), 2000 and 2022",
+        "columns": [
+          "Category",
+          "2000",
+          "2022"
+        ],
+        "rows": [
+          [
+            "Housing",
+            "22",
+            "31"
+          ],
+          [
+            "Food",
+            "24",
+            "17"
+          ],
+          [
+            "Transport",
+            "14",
+            "15"
+          ],
+          [
+            "Leisure",
+            "9",
+            "12"
+          ],
+          [
+            "Other goods and services",
+            "31",
+            "25"
+          ]
+        ]
+      },
+      "guidance": "Note that housing became the largest single category by 2022 (up 9 points to 31%), overtaking both food (which fell 7 points to 17%) and the 'other' category that had been largest in 2000 (31%, falling to 25%); transport stayed broadly stable and leisure rose modestly."
+    },
+    {
+      "task": 2,
+      "prompt": "Some people regard zoos as cruel and outdated institutions that have no place in the modern world, while others believe they play an essential role in conserving endangered species.\n\nDiscuss both these views and give your own opinion.",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Present the welfare and ethical case against zoos and the conservation and education case for them, each with developed examples, then state and justify a clear personal position that follows logically from the discussion."
+    }
+  ]
+}

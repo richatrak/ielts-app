@@ -1,0 +1,773 @@
+{
+  "schemaVersion": 2,
+  "section": "reading",
+  "id": "reading/bioluminescence-umbrellas-car-free-centres",
+  "title": "Practice Test — Bioluminescence, Umbrellas & Car-free Centres",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:18.501Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Bioluminescence: light-producing life in the deep ocean",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Of all the sensory spectacles the ocean has to offer, few are as strange or as widespread as the living light produced by its own inhabitants. Bioluminescence — the emission of visible light by a living organism — is not a rare curiosity confined to a handful of exotic creatures but the dominant mode of communication in the largest habitat on Earth. Below roughly two hundred metres, where sunlight fades first to a permanent gloom and then to total darkness, the ability to manufacture one's own light becomes an enormous advantage. Careful surveys of the open ocean suggest that the great majority of animals living at these depths can glow, from jellyfish and shrimp to squid and fish, so that in this vast realm darkness is the norm and light a deliberate, meaningful act rather than a mere accident of physics."
+        },
+        {
+          "id": "B",
+          "text": "The light itself is the product of a chemical reaction rather than any borrowed external source. In its simplest form, a molecule known as luciferin reacts with oxygen, a process greatly hastened by an enzyme called luciferase, and the energy released by that reaction escapes as a photon of visible light. Unlike an ordinary electric bulb, which squanders most of its energy as heat, this reaction is remarkably efficient: almost all of the energy emerges as light, which is why biologists routinely describe the glow as cold light. Different groups of organisms have evolved their own distinct versions of luciferin, and in a number of animals the light-making machinery is not built by the creature at all but supplied by colonies of luminous bacteria that live inside special organs, a partnership from which both sides appear to benefit."
+        },
+        {
+          "id": "C",
+          "text": "The distribution of this ability across the tree of life is astonishing. Bioluminescence has arisen quite independently on dozens of separate occasions, a textbook example of what biologists term convergent evolution, in which unrelated lineages arrive at the same solution to a shared problem. On land the trait is comparatively rare, limited to fireflies, certain fungi and a scattering of beetles and worms, but in the sea it is very nearly everywhere. The reason lies in the sheer uniformity of the deep ocean: it is dark, it is enormous, and it offers almost nowhere to hide. In such an environment the manipulation of light — whether to find a mate, to summon a meal, or to avoid becoming one — repays the evolutionary investment many times over, and so the same trick has been reinvented again and again down the ages."
+        },
+        {
+          "id": "D",
+          "text": "Scientists group the countless uses of biological light into three broad purposes: finding food, attracting mates, and mounting a defence against predators. The deep-sea anglerfish, dangling a luminous lure in front of its cavernous jaws, uses light to draw curious prey within reach of its teeth. Others deploy their glow to confuse or startle an attacker. Some deep-sea shrimp, when seized, spew out a cloud of glowing liquid that dazzles a predator while the shrimp itself darts away into the surrounding black. One small squid takes precisely the opposite approach to its shallow-water relatives and releases a luminous mucus instead of dark ink, for a cloud of black would be worthless as a screen in water that is already pitch black to begin with."
+        },
+        {
+          "id": "E",
+          "text": "Perhaps the most elegant strategy of all is counterillumination, a form of camouflage that turns light itself into a cloak of invisibility. An animal hanging motionless in mid-water is betrayed to anything swimming below by its dark silhouette against the faint glow that filters down from the surface. To erase that tell-tale shadow, many fish and squid carry rows of tiny light-producing organs, called photophores, along their undersides, and continually adjust the brightness of these organs to match the light of the water above, effectively rubbing out their own outline. The colour of the light matters greatly too. The overwhelming majority of marine bioluminescence is blue or blue-green, because these wavelengths travel furthest through seawater, and the eyes of deep-sea animals are correspondingly tuned to detect blue above every other colour."
+        },
+        {
+          "id": "F",
+          "text": "A handful of animals break this blue rule in highly revealing ways. One deep-sea dragonfish produces red light, a wavelength that almost no other creature in its lightless world is able to see. Because its intended prey are effectively blind to red, the dragonfish enjoys the equivalent of a private searchlight, illuminating victims that never once notice the beam falling upon them. Studying such adaptations remains genuinely difficult, since hauling delicate deep-sea animals to the surface usually kills them outright and extinguishes their glow, so researchers increasingly rely on remotely operated vehicles carrying extremely sensitive cameras. What these patient expeditions reveal is a hidden visual language, played out continuously in the dark, whose vocabulary of flashes, pulses and steady glows scientists are only just beginning to translate into meaning."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "How living light is made and used",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "A molecule called ______ reacts with oxygen to release light.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "luciferin"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'a molecule known as luciferin reacts with oxygen'."
+            },
+            {
+              "number": 2,
+              "prompt": "The reaction is speeded up by an enzyme known as ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "luciferase"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'a process greatly hastened by an enzyme called luciferase'."
+            },
+            {
+              "number": 3,
+              "prompt": "Because little energy is lost as heat, the glow is often called ______ light.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cold"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: biologists 'describe the glow as cold light'."
+            },
+            {
+              "number": 4,
+              "prompt": "The anglerfish uses a glowing ______ to draw prey towards its jaws.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lure"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the anglerfish is 'dangling a luminous lure in front of its cavernous jaws'."
+            },
+            {
+              "number": 5,
+              "prompt": "Light-producing organs along an animal's underside are called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "photophores"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'tiny light-producing organs, called photophores, along their undersides'."
+            },
+            {
+              "number": 6,
+              "prompt": "Most ocean light is blue because these ______ travel furthest through seawater.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "wavelengths"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'these wavelengths travel furthest through seawater'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Most animals living below about two hundred metres are able to produce light.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'the great majority of animals living at these depths can glow', below roughly two hundred metres."
+            },
+            {
+              "number": 8,
+              "prompt": "The capacity to bioluminesce is more common on land than in the sea.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: on land the trait is 'comparatively rare', but in the sea it is 'very nearly everywhere'."
+            },
+            {
+              "number": 9,
+              "prompt": "The ability to produce light evolved only once in the history of life.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: bioluminescence 'has arisen quite independently on dozens of separate occasions'."
+            },
+            {
+              "number": 10,
+              "prompt": "Deep-sea shrimp release glowing liquid mainly in order to attract mates.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the glowing cloud is a defence that 'dazzles a predator while the shrimp itself darts away'."
+            },
+            {
+              "number": 11,
+              "prompt": "The dragonfish's prey cannot see the red light it produces.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'its intended prey are effectively blind to red', so they never notice the beam."
+            },
+            {
+              "number": 12,
+              "prompt": "Fireflies produce a brighter light than most marine organisms.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Fireflies are mentioned as land-dwelling light producers, but no comparison of their brightness with sea creatures is made."
+            },
+            {
+              "number": 13,
+              "prompt": "Researchers now use remotely operated vehicles to observe glowing animals in place.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: researchers 'increasingly rely on remotely operated vehicles carrying extremely sensitive cameras'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "A social history of the umbrella",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Few everyday objects are so universally recognised and yet so rarely given a second thought as the umbrella. It shelters commuters, shades market traders and punctuates a thousand paintings of rain-swept streets, yet its history stretches back several thousand years and across almost every inhabited continent. The word itself descends from the Latin umbra, meaning shade or shadow, and that origin is a clue to the object's very first purpose. For most of its long existence the umbrella had nothing whatsoever to do with rain: it was a device for blocking the sun, and only comparatively recently did it become the waterproof companion of the damp European city. Its journey from royal sunshade to disposable high-street commodity quietly mirrors far deeper changes in technology, in trade routes and in prevailing social attitudes."
+        },
+        {
+          "id": "B",
+          "text": "The earliest umbrellas were parasols, and they functioned as emblems of power far more than as practical tools. Sculptures and painted reliefs from ancient Egypt, Assyria and India repeatedly show rulers shaded by attendants holding broad ceremonial canopies, the very shadow marking out the status of the figure beneath it. In these hot climates a pale, unweathered complexion signalled that its owner did not toil in the fields under the sun, so protection from that sun carried an unmistakable social meaning. The parasol was therefore less an object that a person carried for themselves than a symbol carried on their behalf by servants — a portable patch of privileged shade that announced rank to everyone who happened to see it pass along the road."
+        },
+        {
+          "id": "C",
+          "text": "It was in ancient China that the umbrella first became genuinely waterproof. Chinese artisans learned to coat their paper parasols with lacquer or oil, producing a canopy that could shed a downpour as readily as it blocked the sunlight, and the collapsible frame so familiar today is frequently traced back to Chinese design. From China the technology travelled along the trade routes to Japan and Korea, where the oiled-paper umbrella became at once a practical object and a refined work of craft, delicately decorated and highly prized. In much of Asia, then, the umbrella was understood from a very early date as a defence against water — a full millennium or more before most Europeans ever thought to put it to that particular use."
+        },
+        {
+          "id": "D",
+          "text": "In Europe the umbrella had a curious social obstacle to overcome, for over a long period it was regarded as an exclusively feminine accessory, and a man seen carrying one in public risked open ridicule. The turning point is conventionally credited to the English traveller and philanthropist Jonas Hanway, who from the 1750s conspicuously carried an umbrella through the streets of London for some thirty years, cheerfully enduring the jeers of coach drivers whose living depended on soaked pedestrians hiring a ride. By the time of his death the sight of a gentleman sheltering under an umbrella had ceased to be in any way remarkable, and for a while such an object was even known colloquially as a Hanway, in tribute to the very man who had at last made it respectable."
+        },
+        {
+          "id": "E",
+          "text": "The early European umbrellas were nonetheless heavy, dripping and awkward, their frames fashioned from wood or whalebone that soaked up water and quickly warped out of shape. The decisive mechanical improvement arrived in 1852, when the Englishman Samuel Fox introduced a frame built from light steel ribs, a design strong enough to withstand a sudden gust of wind yet light enough to be carried with genuine ease. Fox's ribs, with their distinctive grooved cross-section, made the finished umbrella both cheaper to manufacture and far more durable in daily use, and the basic architecture he devised remains plainly visible in almost every umbrella sold today. Later inventors added the folding, telescopic shaft that at last allowed the whole contraption to shrink down to the modest size of a handbag."
+        },
+        {
+          "id": "F",
+          "text": "Throughout its history the umbrella has carried meanings that reach far beyond mere shelter. In many cultures a canopy held aloft above a monarch or a religious figure still signals deep reverence, and processions of state around the world frequently feature elaborately ornamented ceremonial umbrellas. In the twentieth and twenty-first centuries this most modest of objects has even become a badge of political protest: demonstrators have raised umbrellas to shield themselves at once from the weather and from the measures of the authorities, and in more than one city the umbrella has lent its name to an entire protest movement. An article of such thoroughly practical modesty has proved, time and again, to be surprisingly potent as a symbol of something far larger."
+        },
+        {
+          "id": "G",
+          "text": "The modern umbrella is, in a sense, a victim of its own runaway success. Mass production has driven the price so low that the object is now widely treated as disposable, abandoned in bins and gutters at the first strong gust that turns it inside out. Environmental campaigners point out that the typical cheap umbrella, welded together from mixed metal and plastic, is very nearly impossible to recycle, and that many hundreds of millions of them are thrown away every single year across the world. Some designers have responded by returning deliberately to the sturdier, repairable models of the kind Samuel Fox would once have recognised, arguing that the throwaway umbrella is a small but telling emblem of a needlessly wasteful age."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A symbol of authority in the ancient world"
+            },
+            {
+              "key": "ii",
+              "text": "Waterproofing first achieved in the East"
+            },
+            {
+              "key": "iii",
+              "text": "Overcoming prejudice against male users"
+            },
+            {
+              "key": "iv",
+              "text": "A mechanical leap in frame design"
+            },
+            {
+              "key": "v",
+              "text": "Meanings that go beyond keeping dry"
+            },
+            {
+              "key": "vi",
+              "text": "The environmental cost of cheap models"
+            },
+            {
+              "key": "vii",
+              "text": "Where the word came from"
+            },
+            {
+              "key": "viii",
+              "text": "Umbrellas as a modern fashion statement"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B describes parasols as emblems of power marking the status of rulers in the ancient world."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C explains that China first made umbrellas waterproof, well before Europe."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D recounts how Jonas Hanway overcame the prejudice against men carrying umbrellas."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E centres on Samuel Fox's lightweight steel-rib frame, a mechanical advance."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F discusses the umbrella's symbolic meanings, from reverence to protest, beyond shelter."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "In the ancient hot climates described, a pale complexion was valued because it showed that a person",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "belonged to a particular religion."
+                },
+                {
+                  "key": "B",
+                  "text": "did not have to work outdoors under the sun."
+                },
+                {
+                  "key": "C",
+                  "text": "had travelled from a colder country."
+                },
+                {
+                  "key": "D",
+                  "text": "could afford imported cosmetics."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: a pale complexion signalled that its owner 'did not toil in the fields under the sun'."
+            },
+            {
+              "number": 20,
+              "prompt": "The collapsible frame of the umbrella is usually traced back to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Chinese design."
+                },
+                {
+                  "key": "B",
+                  "text": "ancient Egyptian craftsmen."
+                },
+                {
+                  "key": "C",
+                  "text": "Japanese decoration."
+                },
+                {
+                  "key": "D",
+                  "text": "European engineering."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the collapsible frame 'is frequently traced back to Chinese design'."
+            },
+            {
+              "number": 21,
+              "prompt": "Jonas Hanway is chiefly remembered for",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "inventing the folding umbrella."
+                },
+                {
+                  "key": "B",
+                  "text": "importing umbrellas into England."
+                },
+                {
+                  "key": "C",
+                  "text": "making it acceptable for men to carry umbrellas."
+                },
+                {
+                  "key": "D",
+                  "text": "campaigning against coach drivers."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: after Hanway a gentleman with an umbrella 'ceased to be in any way remarkable'."
+            },
+            {
+              "number": 22,
+              "prompt": "Samuel Fox's most important contribution to the umbrella was",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a waterproof paper canopy."
+                },
+                {
+                  "key": "B",
+                  "text": "a frame made of light steel ribs."
+                },
+                {
+                  "key": "C",
+                  "text": "a shaft that folded into a handbag."
+                },
+                {
+                  "key": "D",
+                  "text": "a cheaper method of dyeing the fabric."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: Fox 'introduced a frame built from light steel ribs'."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: from sunshade to street object",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "The English word umbrella comes from the Latin umbra, meaning shade or ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "shadow"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'the Latin umbra, meaning shade or shadow'."
+            },
+            {
+              "number": 24,
+              "prompt": "Chinese artisans made parasols waterproof by coating the paper with lacquer or ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "oil"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: they learned 'to coat their paper parasols with lacquer or oil'."
+            },
+            {
+              "number": 25,
+              "prompt": "Early European umbrella frames were commonly made of wood or ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "whalebone"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: frames were 'fashioned from wood or whalebone'."
+            },
+            {
+              "number": 26,
+              "prompt": "Later inventors added a folding, telescopic ______ so the umbrella could shrink down.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "shaft"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: they added 'the folding, telescopic shaft'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "Should city centres exclude private cars?",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Ask most people whether they would like to live on a quieter, cleaner and safer street, and the answer comes back instantly; ask instead whether private cars should be banned from the centre of their city, and the mood changes at once. The car occupies a peculiar place in modern life, at the same time an object of enormous personal freedom and a source of collective misery. In this essay I want to argue that the largest cities have now reached the point at which their historic cores should be closed to private motor traffic — not in order to punish drivers, whose attachment to their vehicles I understand perfectly well, but because the space, the air and the safety of the many should no longer be quietly sacrificed to the convenience of the comparatively few. The argument, I hope to show, is one of proportion rather than of prejudice."
+        },
+        {
+          "id": "B",
+          "text": "The case rests first of all on plain arithmetic. A private car spends the overwhelming majority of its existence parked, occupying valuable urban land that might otherwise hold housing, trees, or simply room for people to walk. When it does move, it typically carries on average little more than one person, while taking up space that could just as easily transport dozens by bus or by bicycle. Add to this the well-documented harms — air pollution firmly linked to respiratory disease, the constant noise that frays the nerves and disturbs sleep, and the grim toll of collisions, which remain among the leading causes of death for the young — and the private car begins to look like an extraordinarily inefficient, and in places actively dangerous, way of moving a city's inhabitants around."
+        },
+        {
+          "id": "C",
+          "text": "Nor is car-free urban living merely a theorist's daydream. Several European cities have already reclaimed large parts of their centres, and the results are genuinely instructive. When one northern European capital first pedestrianised its main commercial street, the shopkeepers who had confidently predicted their own ruin discovered instead that both footfall and takings actually rose, since people on foot linger, browse and return in a way that people sealed inside cars simply do not. Other cities have widened their pavements, laid out protected cycle lanes and nudged through-traffic onto ring roads, and have gone on to report measurably cleaner air, quieter nights and far busier public squares. The pattern is by now consistent enough that the burden of proof has arguably shifted onto those who would keep the car exactly where it is."
+        },
+        {
+          "id": "D",
+          "text": "Intellectual honesty requires acknowledging the objections, several of which are perfectly serious. A blanket ban would be plainly unjust if it stranded people who cannot easily walk or cycle, and disability groups rightly warn that a carelessly designed scheme can simply trade one form of exclusion for another. Small businesses fear the loss of passing trade and the practical difficulty of receiving their deliveries. Residents living on the fringe of any restricted zone worry, quite understandably, that the traffic will merely be displaced onto their own streets rather than genuinely reduced. These are emphatically not the complaints of the merely selfish; they describe real costs that fall unevenly across a population, and any honest proposal is obliged to meet them squarely rather than wave them impatiently away as the unavoidable price of progress."
+        },
+        {
+          "id": "E",
+          "text": "And yet none of these objections is fatal, provided the policy is designed with real care. Sensible exemptions can be made for residents with disabilities, for emergency vehicles, and for deliveries confined to specified hours of the day, exactly as many existing low-traffic schemes already demonstrate in practice. The fear of merely displaced congestion, though entirely reasonable on its face, turns out to be frequently overstated: studies of dozens of road closures have found that a portion of the traffic does not reappear elsewhere at all but simply evaporates, as some journeys are combined with others, quietly retimed, or abandoned altogether. And the anxiety about lost trade is answered by the very evidence already cited, namely that pedestrians tend to spend at least as freely as motorists once a street has been made pleasant to linger in. Good design, in short, can preserve almost all of the benefits while steadily softening the costs."
+        },
+        {
+          "id": "F",
+          "text": "I am not, let me be perfectly clear, arguing that cars should vanish from the face of the earth, nor even from the city taken as a whole; in the suburbs and across the countryside they will remain more or less indispensable for many years to come. My claim is a good deal narrower, and I think consequently harder to refute: that the dense historic centres of our very largest cities are precisely the places where the private car makes the least practical sense and does the most tangible harm, and where the alternatives — walking, cycling and frequent, reliable public transport — happen to work best of all. To keep such districts open to private traffic is not, in the end, a neutral act but a positive choice to prioritise one group above everyone else. It is a choice we no longer have any real need to make, and I believe, on balance, that we should finally stop making it."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "The writer accepts that cars give their owners a real sense of freedom.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the car is 'an object of enormous personal freedom', an attachment the writer says he understands."
+            },
+            {
+              "number": 28,
+              "prompt": "The writer wants private cars banned from every part of the city.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the writer explicitly denies arguing that cars should vanish from the city 'taken as a whole'."
+            },
+            {
+              "number": 29,
+              "prompt": "The writer regards the objections raised by disability groups as unreasonable.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: disability groups 'rightly warn' about bad design; these are 'not the complaints of the merely selfish'."
+            },
+            {
+              "number": 30,
+              "prompt": "The writer accepts that closing roads can make some traffic disappear altogether.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: a portion of traffic 'simply evaporates', as journeys are combined, retimed or 'abandoned altogether'."
+            },
+            {
+              "number": 31,
+              "prompt": "The writer expects cars to stay necessary in rural areas for some time.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: in the suburbs and countryside cars 'will remain more or less indispensable for many years to come'."
+            },
+            {
+              "number": 32,
+              "prompt": "The writer believes that switching to electric cars would solve most of these problems.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Electric cars are never mentioned anywhere in the passage, so the writer's view on them cannot be known."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "The writer's central argument for closing city centres to cars is that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "driving has become too expensive for most people."
+                },
+                {
+                  "key": "B",
+                  "text": "the needs of the majority should outweigh the convenience of a minority."
+                },
+                {
+                  "key": "C",
+                  "text": "cars are no longer as reliable as public transport."
+                },
+                {
+                  "key": "D",
+                  "text": "city centres were never designed for vehicles."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the space, air and safety of the many should not be 'sacrificed to the convenience of the comparatively few'."
+            },
+            {
+              "number": 34,
+              "prompt": "The writer mentions the pedestrianised commercial street in order to show that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "shopkeepers usually resist any change to the streets."
+                },
+                {
+                  "key": "B",
+                  "text": "banning cars can increase rather than harm local trade."
+                },
+                {
+                  "key": "C",
+                  "text": "northern European cities are wealthier than others."
+                },
+                {
+                  "key": "D",
+                  "text": "pedestrian areas are difficult and costly to maintain."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: after pedestrianisation, footfall and takings rose despite predictions of ruin."
+            },
+            {
+              "number": 35,
+              "prompt": "How does the writer respond to the worry that restricting traffic simply displaces it?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "By dismissing it as a fear invented by drivers."
+                },
+                {
+                  "key": "B",
+                  "text": "By admitting that displacement always occurs."
+                },
+                {
+                  "key": "C",
+                  "text": "By noting that some of the traffic disappears instead of moving elsewhere."
+                },
+                {
+                  "key": "D",
+                  "text": "By arguing that ring roads make the problem worse."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: a portion of traffic 'does not reappear elsewhere at all but simply evaporates'."
+            },
+            {
+              "number": 36,
+              "prompt": "The writer's overall position is best described as",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a call to abolish private cars everywhere."
+                },
+                {
+                  "key": "B",
+                  "text": "a limited case for excluding cars from dense historic centres only."
+                },
+                {
+                  "key": "C",
+                  "text": "a defence of the driver's right to enter any street."
+                },
+                {
+                  "key": "D",
+                  "text": "a neutral survey of the arguments on both sides."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the claim is 'a good deal narrower', targeting only the dense historic centres of the largest cities."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "When moving, a private car on average carries little more than one ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "person"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: a car 'typically carries on average little more than one person'."
+            },
+            {
+              "number": 38,
+              "prompt": "Besides pollution and noise, cars in cities cause many fatal ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "collisions"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B lists 'the grim toll of collisions', a leading cause of death for the young."
+            },
+            {
+              "number": 39,
+              "prompt": "Deliveries could still be permitted if they were confined to specified ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "hours"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: exemptions can be made 'for deliveries confined to specified hours'."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer insists that keeping centres open to cars is a ______, not a neutral act.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "choice"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: doing so 'is not, in the end, a neutral act but a positive choice'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

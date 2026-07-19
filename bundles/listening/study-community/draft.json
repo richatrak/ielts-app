@@ -1,0 +1,1014 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "title": "Practice Test — Study & Community (Band 9)",
+  "targetBand": "9",
+  "promptVersion": "1.0",
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "Enrolling in an adult evening course by phone",
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the enrolment form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Adult Learning — Enrolment",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Pemberton"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "Spelled P-E-M-B-E-R-T-O-N."
+            },
+            {
+              "number": 2,
+              "prompt": "Course chosen: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "photography"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "Chose photography, not pottery."
+            },
+            {
+              "number": 3,
+              "prompt": "Room number: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "14"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s007"
+              ],
+              "explanation": "Room 14 now, not 12."
+            },
+            {
+              "number": 4,
+              "prompt": "Start date: ______ October",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "8"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s009"
+              ],
+              "explanation": "The 8th of October."
+            },
+            {
+              "number": 5,
+              "prompt": "Course length: ______ weeks",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "ten",
+                "10"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s009"
+              ],
+              "explanation": "Ten weeks, not twelve."
+            },
+            {
+              "number": 6,
+              "prompt": "Fee: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "90"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "90 pounds; early-bird 75 has closed."
+            },
+            {
+              "number": 7,
+              "prompt": "Bring each week: a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "USB"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "An empty USB."
+            },
+            {
+              "number": 8,
+              "prompt": "Tutor: Dr ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Nolan"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s014"
+              ],
+              "explanation": "The tutor is Dr Nolan."
+            },
+            {
+              "number": 9,
+              "prompt": "Concessions for the ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "unemployed"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "Concessions for the unemployed."
+            },
+            {
+              "number": 10,
+              "prompt": "Parking: the car park on ______ Street",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Mill"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "Use the car park on Mill Street."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Registrar",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Applicant",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Adult Learning office, good evening — are you calling about enrolment?"
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "I am, yes. I'd like to sign up for one of the autumn courses."
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Wonderful. Let me take a few details — your surname, to begin with?"
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Pemberton. P, E, M, B, E, R, T, O, N. It's often misheard as Pemberly, but it ends in T-O-N."
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Got it, ending T-O-N. And which course had you set your heart on?"
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "I nearly went for the pottery, but I've decided on the photography course in the end."
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Good choice. That one's relocated this term — it's in room 14 now, not room 12 as the brochure says."
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "Room 14, noted. When does it get going?"
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "The first session is on the 8 — the 8th of October — and it runs for ten weeks, not the twelve we did last year."
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "And the fee?"
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "It's 90 pounds. The early-bird rate of 75 closed last week, I'm afraid, so it'll be the 90."
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Fine. Is there anything I need to bring along?"
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Each week you'll want a USB, ideally an empty one, to take your edited images home."
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "A",
+          "text": "Your tutor, by the way, is Dr Nolan — she's exhibited quite widely, so you're in good hands."
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "B",
+          "text": "Are there any reductions available?"
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "A",
+          "text": "There are concessions for the unemployed; bring evidence on the first evening and we'll refund the difference."
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "Oh, and don't drive in expecting to park — there's none on site, so use the car park on Mill Street."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A visitor talk at a botanic garden",
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The garden was originally created as",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a public park."
+                },
+                {
+                  "key": "B",
+                  "text": "a teaching collection."
+                },
+                {
+                  "key": "C",
+                  "text": "a private estate."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "It began as a teaching collection for the medical school."
+            },
+            {
+              "number": 12,
+              "prompt": "The quietest time to visit is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "weekday mornings."
+                },
+                {
+                  "key": "B",
+                  "text": "Sunday afternoons."
+                },
+                {
+                  "key": "C",
+                  "text": "public holidays."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s003"
+              ],
+              "explanation": "Weekday mornings are quiet; Sundays are busy."
+            },
+            {
+              "number": 13,
+              "prompt": "Regarding entry, visitors are",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "charged a fixed fee."
+                },
+                {
+                  "key": "B",
+                  "text": "asked to donate."
+                },
+                {
+                  "key": "C",
+                  "text": "given a free guidebook."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "Entry is free but donations are requested."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO features have been added recently?",
+          "options": [
+            {
+              "key": "A",
+              "text": "a carnivorous-plant glasshouse"
+            },
+            {
+              "key": "B",
+              "text": "a children's playground"
+            },
+            {
+              "key": "C",
+              "text": "a sensory trail for the visually impaired"
+            },
+            {
+              "key": "D",
+              "text": "a boating lake"
+            },
+            {
+              "key": "E",
+              "text": "a gift shop"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s005"
+          ],
+          "explanation": "New: a carnivorous-plant glasshouse and a scented/braille trail for sight-impaired visitors."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the guide say about each area? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "open to all at any time"
+            },
+            {
+              "key": "B",
+              "text": "recently replanted"
+            },
+            {
+              "key": "C",
+              "text": "staff only"
+            },
+            {
+              "key": "D",
+              "text": "avoid after rain"
+            },
+            {
+              "key": "E",
+              "text": "closed for repairs"
+            },
+            {
+              "key": "F",
+              "text": "guided tours only"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the rose garden",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "Just dug up and replanted."
+            },
+            {
+              "number": 17,
+              "prompt": "the tropical glasshouse",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "Enter any time, no booking."
+            },
+            {
+              "number": 18,
+              "prompt": "the seed laboratory",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "Staff-only."
+            },
+            {
+              "number": 19,
+              "prompt": "the lakeside walk",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "Floods; avoid after rain."
+            },
+            {
+              "number": 20,
+              "prompt": "the old orangery",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "Out of bounds during roof work."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Garden guide",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Welcome to Fenchurch Botanic Garden. A little orientation before you wander off on your own."
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "First-timers often think the garden was founded as a public park; in fact it began life as a private teaching collection for the medical school, and only opened to the public decades later."
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "If crowds aren't your thing, steer clear of Sunday afternoons — that's when we're heaving. Weekday mornings are blissfully quiet."
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Entry won't cost you anything, but we do rely on the donation boxes at the gate, so please give what you can."
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "Two things are new since your last visit, perhaps: a glasshouse devoted to carnivorous plants, and a trail designed for visitors with sight impairments, with scented planting and braille labels."
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Let me point you around. The rose garden has just been dug up and replanted, so it's looking sparse but will be spectacular next year."
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "The tropical glasshouse you can wander into whenever you like, no need to book."
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "The seed laboratory, on the other hand, is staff-only — please don't try the door."
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "The lakeside walk floods after heavy rain, so if it's been wet, give it a miss today."
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "And the old orangery is sadly out of bounds while the roof is being made safe."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "Two students and a tutor discuss a psychology group project",
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The project will investigate the effect of",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "memory."
+                },
+                {
+                  "key": "B",
+                  "text": "stress."
+                },
+                {
+                  "key": "C",
+                  "text": "motivation."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "Committed to how stress shapes exam performance."
+            },
+            {
+              "number": 22,
+              "prompt": "They will collect evidence through",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "an online questionnaire."
+                },
+                {
+                  "key": "B",
+                  "text": "one-to-one interviews."
+                },
+                {
+                  "key": "C",
+                  "text": "an experiment."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "An online questionnaire, not interviews."
+            },
+            {
+              "number": 23,
+              "prompt": "Sara's greatest concern is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "recruiting enough participants."
+                },
+                {
+                  "key": "B",
+                  "text": "analysing the results."
+                },
+                {
+                  "key": "C",
+                  "text": "meeting the deadline."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "Recruitment — a big enough sample."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor advises them to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "add a control group."
+                },
+                {
+                  "key": "B",
+                  "text": "narrow the topic."
+                },
+                {
+                  "key": "C",
+                  "text": "shorten the questionnaire."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "Add a control group."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What is the status of each task? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "already completed"
+            },
+            {
+              "key": "B",
+              "text": "needs more research"
+            },
+            {
+              "key": "C",
+              "text": "saved until last"
+            },
+            {
+              "key": "D",
+              "text": "assigned to Sara"
+            },
+            {
+              "key": "E",
+              "text": "assigned to Ben"
+            },
+            {
+              "key": "F",
+              "text": "waiting on the tutor"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the literature review",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s009"
+              ],
+              "explanation": "Already done."
+            },
+            {
+              "number": 26,
+              "prompt": "the questionnaire",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "Sara will draft it."
+            },
+            {
+              "number": 27,
+              "prompt": "the ethics form",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "Waiting on the tutor's sign-off."
+            },
+            {
+              "number": 28,
+              "prompt": "the statistics",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "Ben will do the number-crunching."
+            },
+            {
+              "number": 29,
+              "prompt": "the introduction",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "Still too thin; needs research."
+            },
+            {
+              "number": 30,
+              "prompt": "the slides",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "Left until the very end."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Sara",
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Ben",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Let's firm up the group project. What angle did you settle on?"
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We batted around memory and motivation, but we've committed to how stress shapes exam performance — it felt the most measurable."
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "And how will you gather your evidence?"
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "We'd floated one-to-one interviews, but we'll circulate an online questionnaire instead — far more responses for the effort."
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "What worries you most about pulling it off?"
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "Honestly, recruitment — getting a big enough sample of willing students is the thing that keeps me up at night."
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "Then here's a thought: bolt on a control group. It'll make your comparison stand up to scrutiny."
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "That's worth doing. Shall we divide the workload?"
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "B",
+          "text": "The literature review is behind us — that's one thing already ticked off."
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "C",
+          "text": "Sara's the natural fit for drafting the questionnaire, so that's hers."
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "B",
+          "text": "The ethics paperwork can't move until you've signed it off, professor."
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "I'll take the number-crunching once the responses land — statistics don't frighten me."
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "B",
+          "text": "The introduction still needs digging into; it's too thin to write up yet."
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "C",
+          "text": "And the slides we'll leave to the very end, once everything else is nailed down."
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "A sensible division. Keep me posted on the ethics form."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the science of sleep",
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "The Science of Sleep — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "A typical adult needs about ______ hours a night.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "eight",
+                "8"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "In the order of eight hours."
+            },
+            {
+              "number": 32,
+              "prompt": "Tissue ______ is concentrated in the deepest stage.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "repair"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "Tissue repair happens in deep sleep."
+            },
+            {
+              "number": 33,
+              "prompt": "Vivid dreaming belongs to ______ sleep.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "REM"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "Dreaming belongs to REM sleep."
+            },
+            {
+              "number": 34,
+              "prompt": "The internal timekeeper is the ______ rhythm.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "circadian"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "The circadian rhythm."
+            },
+            {
+              "number": 35,
+              "prompt": "______ light from screens delays sleep onset.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "blue"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "Blue wavelengths from screens."
+            },
+            {
+              "number": 36,
+              "prompt": "A short afternoon ______ can sharpen alertness.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "nap"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "A brief afternoon nap."
+            },
+            {
+              "number": 37,
+              "prompt": "Chronic deprivation weakens the ______ system.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "immune"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "It weakens the immune system."
+            },
+            {
+              "number": 38,
+              "prompt": "Keeping the bedroom ______ promotes deeper sleep.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cool"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "Keep the bedroom cool."
+            },
+            {
+              "number": 39,
+              "prompt": "Give up ______ by early afternoon.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "caffeine"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Caffeine lingers for hours."
+            },
+            {
+              "number": 40,
+              "prompt": "A consistent bedtime ______ helps you power down.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "routine"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "A consistent bedtime routine."
+            }
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Today we examine sleep — not as mere downtime, but as some of the busiest and most consequential hours of our lives."
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "The headline figure most of you know: the typical adult requires in the order of eight hours a night, though there's more individual variation than the round number suggests."
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "It's during the deepest stage that the body does its heavy maintenance — tissue repair is concentrated there, which is why athletes guard their sleep so jealously."
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "Vivid dreaming, by contrast, belongs overwhelmingly to REM sleep, the stage in which the brain is almost as active as when awake."
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "All of this is orchestrated by an internal timekeeper, the so-called circadian rhythm, tuned largely by exposure to daylight."
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "A modern culprit deserves singling out: the blue wavelengths emitted by screens late in the evening, which push the body clock later and delay sleep onset."
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Contrary to popular fear, a brief afternoon nap need not wreck your night; kept short, it can sharpen alertness considerably."
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "The long-term costs of shortfall are sobering — chronic deprivation measurably weakens the immune system, among much else."
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Practical levers exist. Keeping the bedroom cool, for one, promotes deeper sleep than most people realise."
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "And the stimulant we forget is a stimulant: caffeine lingers for hours, so it's wise to abandon it by early afternoon."
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "Above all, regularity helps: a consistent bedtime routine trains the system to power down on cue."
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "So the emerging picture is of sleep as active, skilled work — something we can, with a little discipline, do far better."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1049 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/creative-industries-and-innovation",
+  "title": "IELTS Practice — Creative Industries and Innovation",
+  "targetBand": "8.5-9.0",
+  "createdAt": "2026-07-04T15:15:45.213Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A workshop booking enquiry",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Workshop host",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Applicant",
+          "voice": "en-GB-LibbyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, this is the creative industries discussion for today, and I would like to begin with a short overview of the main issues.",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 7512
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "A",
+          "text": "The context is important because the creative industries debate has changed quickly over the past few years and many people now expect a more detailed explanation.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 9336
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "The workshop venue was mentioned clearly in the latest briefing, and the accepted value was Lumen Hall.",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 6360
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "A",
+          "text": "The number of places was mentioned clearly in the latest briefing, and the accepted value was thirty.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 6024
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "The date was mentioned clearly in the latest briefing, and the accepted value was 12 July.",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 6144
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "A",
+          "text": "The time was mentioned clearly in the latest briefing, and the accepted value was 5.30.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 6312
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "The main skill was mentioned clearly in the latest briefing, and the accepted value was design.",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 5736
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "A",
+          "text": "The materials list was mentioned clearly in the latest briefing, and the accepted value was paper.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 6096
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "The lunch option was mentioned clearly in the latest briefing, and the accepted value was sandwich.",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 5952
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "A",
+          "text": "The transport note was mentioned clearly in the latest briefing, and the accepted value was tram.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 6024
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "The deadline was mentioned clearly in the latest briefing, and the accepted value was Friday.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 5760
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "A",
+          "text": "The contact name was mentioned clearly in the latest briefing, and the accepted value was Nina.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 5880
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Some of the material may sound slightly repetitive, but that is deliberate because real conversations often restate key facts several times before a final decision is made.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 10248
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "A",
+          "text": "If you are making notes, remember that the most useful information often comes near the end of each exchange, when the speaker summarises the main point.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 8688
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "Part 1 Notes",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Workshop venue: ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "Lumen Hall"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s003"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 2,
+              "prompt": "Number of places: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "thirty"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 3,
+              "prompt": "Date: ______",
+              "maxWords": 2,
+              "allowNumbers": true,
+              "answers": [
+                "12 July"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s005"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 4,
+              "prompt": "Time: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "5.30"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 5,
+              "prompt": "Main skill: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "design"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s007"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 6,
+              "prompt": "Materials list: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "paper"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 7,
+              "prompt": "Lunch option: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "sandwich"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s009"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 8,
+              "prompt": "Transport note: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "tram"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 9,
+              "prompt": "Deadline: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Friday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 10,
+              "prompt": "Contact name: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Nina"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A talk about a design incubator",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Incubator manager",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Good morning, this is the creative industries discussion for today, and I would like to begin with a short overview of the main issues.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 7536
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "The context is important because the creative industries debate has changed quickly over the past few years and many people now expect a more detailed explanation.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 9120
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "The the incubator is in was mentioned clearly in the latest briefing, and the accepted value was warehouse.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 6456
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "The the monthly fee is was mentioned clearly in the latest briefing, and the accepted value was £300.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 6840
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "The the most useful service is was mentioned clearly in the latest briefing, and the accepted value was mentoring.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 6504
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "The the shared tool is was mentioned clearly in the latest briefing, and the accepted value was printer.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 6048
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "The the target group is was mentioned clearly in the latest briefing, and the accepted value was startups.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 6480
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "The the opening event is was mentioned clearly in the latest briefing, and the accepted value was launch.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 6216
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "The the main room is was mentioned clearly in the latest briefing, and the accepted value was studio.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 6096
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "The the visitor route is was mentioned clearly in the latest briefing, and the accepted value was corridor.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 6240
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "The the new scheme is was mentioned clearly in the latest briefing, and the accepted value was grant.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 6024
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "The the review date is was mentioned clearly in the latest briefing, and the accepted value was October.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 6264
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "Some of the material may sound slightly repetitive, but that is deliberate because real conversations often restate key facts several times before a final decision is made.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 10008
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "If you are making notes, remember that the most useful information often comes near the end of each exchange, when the speaker summarises the main point.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 8496
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "Part 2 Notes",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The incubator is in: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "warehouse"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s003"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 12,
+              "prompt": "The monthly fee is: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "£300"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 13,
+              "prompt": "The most useful service is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "mentoring"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 14,
+              "prompt": "The shared tool is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "printer"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 15,
+              "prompt": "The target group is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "startups"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 16,
+              "prompt": "The opening event is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "launch"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s008"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 17,
+              "prompt": "The main room is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "studio"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 18,
+              "prompt": "The visitor route is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "corridor"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 19,
+              "prompt": "The new scheme is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "grant"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 20,
+              "prompt": "The review date is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "October"
+              ],
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "Students discussing media production",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Hana",
+          "voice": "en-AU-NatashaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Kai",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Good morning, this is the creative industries discussion for today, and I would like to begin with a short overview of the main issues.",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 7440
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "A",
+          "text": "The context is important because the creative industries debate has changed quickly over the past few years and many people now expect a more detailed explanation.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 9120
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "The the project concerned was mentioned clearly in the latest briefing, and the accepted value was podcasts.",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 6408
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "A",
+          "text": "The the main audience was was mentioned clearly in the latest briefing, and the accepted value was students.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 6168
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "The the best software was was mentioned clearly in the latest briefing, and the accepted value was Audition.",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 6072
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "A",
+          "text": "The the issue was was mentioned clearly in the latest briefing, and the accepted value was timing.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 5616
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "The the solution was was mentioned clearly in the latest briefing, and the accepted value was editing.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 5784
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "A",
+          "text": "The the tutor wanted was mentioned clearly in the latest briefing, and the accepted value was drafts.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 5928
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "The the meeting day is was mentioned clearly in the latest briefing, and the accepted value was Tuesday.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 6000
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "A",
+          "text": "The the shared file is was mentioned clearly in the latest briefing, and the accepted value was script.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 5928
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "The the final task is was mentioned clearly in the latest briefing, and the accepted value was review.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 6096
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "A",
+          "text": "The the audience feedback was was mentioned clearly in the latest briefing, and the accepted value was positive.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 6360
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "Some of the material may sound slightly repetitive, but that is deliberate because real conversations often restate key facts several times before a final decision is made.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 10104
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "A",
+          "text": "If you are making notes, remember that the most useful information often comes near the end of each exchange, when the speaker summarises the main point.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 8520
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "Part 3 Notes",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The project concerned: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "podcasts"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s003"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 22,
+              "prompt": "The main audience was: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "students"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 23,
+              "prompt": "The best software was: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Audition"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s005"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 24,
+              "prompt": "The issue was: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "timing"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 25,
+              "prompt": "The solution was: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "editing"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 26,
+              "prompt": "The tutor wanted: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "drafts"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s008"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 27,
+              "prompt": "The meeting day is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Tuesday"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s009"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 28,
+              "prompt": "The shared file is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "script"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 29,
+              "prompt": "The final task is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "review"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 30,
+              "prompt": "The audience feedback was: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "positive"
+              ],
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A lecture on creative labour and value",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-US-JennyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good morning, this is the creative industries discussion for today, and I would like to begin with a short overview of the main issues.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 7656
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "The context is important because the creative industries debate has changed quickly over the past few years and many people now expect a more detailed explanation.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 9576
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "The the central value is was mentioned clearly in the latest briefing, and the accepted value was authenticity.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 7008
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "The the main challenge is was mentioned clearly in the latest briefing, and the accepted value was pressure.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 6456
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "The the useful habit is was mentioned clearly in the latest briefing, and the accepted value was sketching.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 6528
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "The the proposed policy is was mentioned clearly in the latest briefing, and the accepted value was royalty.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 6936
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "The the community benefit is was mentioned clearly in the latest briefing, and the accepted value was visibility.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 7008
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "The the final metaphor was was mentioned clearly in the latest briefing, and the accepted value was bridge.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 6624
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "The the lecture ended with was mentioned clearly in the latest briefing, and the accepted value was examples.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 6792
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "The the next seminar is was mentioned clearly in the latest briefing, and the accepted value was Monday.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 6552
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "The the recommended reading is was mentioned clearly in the latest briefing, and the accepted value was journal.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 6744
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "The the main takeaway is was mentioned clearly in the latest briefing, and the accepted value was craft.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 6648
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "Some of the material may sound slightly repetitive, but that is deliberate because real conversations often restate key facts several times before a final decision is made.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 10248
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "If you are making notes, remember that the most useful information often comes near the end of each exchange, when the speaker summarises the main point.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 9192
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "Part 4 Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The central value is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "authenticity"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 32,
+              "prompt": "The main challenge is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pressure"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 33,
+              "prompt": "The useful habit is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "sketching"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 34,
+              "prompt": "The proposed policy is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "royalty"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 35,
+              "prompt": "The community benefit is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "visibility"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 36,
+              "prompt": "The final metaphor was: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bridge"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 37,
+              "prompt": "The lecture ended with: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "examples"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 38,
+              "prompt": "The next seminar is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Monday"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 39,
+              "prompt": "The recommended reading is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "journal"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            },
+            {
+              "number": 40,
+              "prompt": "The main takeaway is: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "craft"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "The answer is stated directly in the recording and should be written exactly as shown."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1269 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/psychology-behaviour",
+  "title": "Practice Test — Psychology & Behaviour",
+  "targetBand": "9",
+  "createdAt": "2026-07-05T23:45:47.161Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A student books a study-skills and wellbeing appointment at a university student services centre",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Student Services officer",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Student",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, you've reached Student Services at Ashcroft College — this is Priya at the front desk. What can I do for you this morning?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 8352
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Oh, morning. I'm hoping to book an appointment with one of the study advisers. A friend of mine came in last month and said it made a real difference, so I thought I'd finally give it a go myself.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 11016
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "That's lovely to hear, and yes, we can certainly sort that out for you. Let me start a fresh booking on the system. Could I take your surname to begin with?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 10032
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Yes, of course — it's Hartley. Let me spell that so there's no confusion: H-A-R-T-L-E-Y. People do sometimes sneak in a second 't', but there's only ever the one.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 11280
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Thank you — Hartley, with a single 't'. And do you happen to have your student number with you? It's usually the five-digit one printed on your card.",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 9600
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "I do, hang on a second. It's 48120. I'm forever confusing it with the number on my library card, but I've double-checked, and the student number is definitely 48120.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 12648
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Brilliant, 48120 it is. Now, which programme are you actually enrolled on this year? It helps me match you with the right person.",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 9840
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "I'm on the Sociology degree. I very nearly transferred onto Psychology at the end of first year, but in the end I decided to stick with Sociology after all.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 9456
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Noted — Sociology. So that I book you in with the most suitable adviser, could you give me a rough idea of what you'd most like to focus on in the session?",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 9504
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "Well, part of it is learning to plan my essays properly, but if I'm honest, the real issue is procrastination. I put things off and off, and then everything lands in one panicked week.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 11088
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "You're far from alone there, believe me — procrastination is probably the single most common thing students raise with us, and it's very workable. Now, is there a particular day of the week that suits you best?",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 12432
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "I've got lectures on Monday and Wednesday mornings, so those are awkward. Tuesday I could manage at a push, but Thursday would honestly be the easiest for me by a mile.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 9816
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Let me check Thursday for you… right, there are two openings. There's one at two o'clock, and then a later one in the mid-afternoon. Which would you rather take?",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 10104
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Two would be a real scramble — I've got a seminar that doesn't finish until quarter to. Could I take the later one instead? What time does that one start, exactly?",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 9984
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "The later appointment begins at quarter past three — so that's 3.15 on the dot. Shall I hold that slot for you?",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 7848
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "Yes, please do — 3.15 on Thursday sounds absolutely ideal. That gives me plenty of time to get across campus afterwards.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 8688
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "Wonderful. You'll be meeting one of our senior study advisers for that slot. It'll be Dr Fraser — let me spell the surname for you: F-R-A-S-E-R.",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 10392
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "Dr Fraser — got it. And where exactly do I need to go for that? Do I just come back here to reception and wait?",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 7416
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Not this time — her office is in this same building, but you'll need to go up to the third floor, room 3.4. There's a lift just around the corner behind you.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 9720
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "Up to the third floor, room 3.4. That's easy enough to find. Is there anything in particular I ought to bring along with me?",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 8640
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "Yes — the one thing I'd really encourage you to bring is your timetable, so that Dr Fraser can see exactly where your free study periods actually fall across the week.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 9360
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "That makes complete sense — I'll print my timetable out this evening so I don't forget it. Do I need to bring my student card as well, for signing in?",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 8640
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "No, you won't need the card for this appointment — the timetable really is the main thing. And lastly, how would you like us to send you the confirmation?",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 9240
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Could you send it to me by email rather than by text? I'm terrible at checking my messages, but I read my email several times a day without fail.",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 8616
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "Not a problem at all — I'll pop a confirmation over by email within the hour, with all the details on it. So that's Thursday at 3.15 with Dr Fraser.",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 10488
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "Perfect. Thank you so much for your help, Priya — I really do appreciate it. I'll see you on Thursday, then.",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 7752
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "You're very welcome indeed. Do take care between now and then, and we'll look forward to seeing you. Bye for now.",
+          "audio": "audio/p1_s027.mp3",
+          "durationMs": 7392
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the appointment form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Student Wellbeing & Study Skills — Appointment Booking",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Hartley"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The student gives her surname as Hartley, spelled with a single final 't'."
+            },
+            {
+              "number": 2,
+              "prompt": "Student number: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "48120"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "She confirms her student number is 48120, not the number on her library card."
+            },
+            {
+              "number": 3,
+              "prompt": "Programme: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Sociology"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "She is on the Sociology degree, having decided against switching to Psychology."
+            },
+            {
+              "number": 4,
+              "prompt": "Main focus of session: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "procrastination"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "Her real problem is procrastination rather than essay planning."
+            },
+            {
+              "number": 5,
+              "prompt": "Preferred day: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Thursday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "Thursday suits her best, unlike her Monday and Wednesday lecture mornings."
+            },
+            {
+              "number": 6,
+              "prompt": "Appointment time: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "3.15"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "She chooses the later slot at 3.15 rather than the two o'clock one."
+            },
+            {
+              "number": 7,
+              "prompt": "Adviser: Dr ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Fraser"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "The senior study adviser is named as Dr Fraser."
+            },
+            {
+              "number": 8,
+              "prompt": "Location: ______ floor",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "third",
+                "3"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "Dr Fraser's office is on the third floor, room 3.4."
+            },
+            {
+              "number": 9,
+              "prompt": "Please bring: your ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "timetable"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s021"
+              ],
+              "explanation": "She is asked to bring her timetable, not her student card."
+            },
+            {
+              "number": 10,
+              "prompt": "Confirmation sent by: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "email"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s024"
+              ],
+              "explanation": "She asks for confirmation by email rather than by text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "An induction talk introducing the University Wellbeing Service to new students",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Wellbeing Service coordinator",
+          "voice": "en-NZ-MollyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Hello everyone, and thanks very much for coming along to this short introduction to the University Wellbeing Service. I know a talk about support services isn't the most thrilling way to spend twenty minutes of your induction week, so I'll try to keep it lively and, above all, practical.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 19152
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "First, a word about who we are actually for. There's a stubborn myth on this campus that we only see students who are in some sort of crisis, or that the whole service exists just for final-year students buckling under their dissertations. Neither of those is true. Every single student enrolled here, whether you're a first-year undergraduate or a visiting researcher, is entitled to use everything I'm about to describe, and at no cost whatsoever.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 31560
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "Let me start with our drop-in sessions, because they really are the easiest way in. You don't need an appointment; you simply come to the centre on the second floor of the Library building and wait for the next available adviser to call you through.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 15504
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Now, people always ask when the quietest time to drop in is. You might well assume the run-up to exams in the summer would be our peak, and it is busy then — but actually the queues are longest in the very first fortnight of the autumn term, when everybody's settling in and feeling a little overwhelmed. So if you possibly can, steer clear of those opening weeks.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 24288
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "If what you need is something more in-depth — a proper series of confidential sessions with one of our counsellors — then the drop-in isn't the route for that. For a first counselling appointment, you'll need to complete a short online registration form; please don't just turn up at the desk expecting to be seen, because that simply isn't how the counselling side is organised.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 23328
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Alongside the face-to-face support, we've built up quite a library of self-help resources over the years. There's a printed sleep guide that people absolutely rave about, and a fortnightly podcast in which staff and students talk very frankly about managing pressure and setbacks.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 18960
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "But if I'm honest about what gets used the most, it's none of those — it's our smartphone app, which has now been downloaded by more than half of the entire student body. It bundles breathing exercises, a mood tracker and the booking tools into one place, and it's comfortably our most popular resource by a very wide margin.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 21720
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "Right — this next bit is the part you'll want to make notes on. Each term we run a full programme of workshops, and I want to flag exactly what's happening with each one this semester, because several of them have changed since last year.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 15744
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "Our exam-stress workshop is always in enormous demand, and I'm afraid it's already reached capacity for this term — every last place has gone, so do put your name down nice and early for the next round rather than counting on this one.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 15288
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "The mindfulness sessions are a rather different story. Because so many of you asked for them, we've had to shift them out of the small seminar room and into the main lecture theatre simply to fit everyone in comfortably.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 14376
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "The sleep clinic — which will be new to a lot of you — is running purely over video call this year; there's no in-person version of it at all, so the good news is you can join it from the comfort of your own room.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 13176
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "Our peer-mentoring scheme, where you're paired up with a trained student mentor, is brand new — we've genuinely never offered anything like it before, and this is its very first term, so you'll be among the first cohort ever to try it out.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 15048
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "The assertiveness course is one you can simply walk straight into — there's no need to register or reserve a place in advance; you just show up on the day and take a seat wherever you like.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 12144
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "And I'm sorry to say that the finances-and-wellbeing talk, which some of you may have heard about from older students, won't be running at all this year — it's been cancelled while we redesign it from the ground up with the Money Advice team.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 14136
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "So, to sum up: drop in for the quick questions, register online for counselling, download the app, and always check the noticeboard for the latest workshop dates. We're here every weekday, and we genuinely do want to see you — ideally before things pile up, rather than long afterwards. Thanks very much, and do enjoy the rest of your induction week.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 25008
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The Wellbeing Service is available to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "every enrolled student."
+                },
+                {
+                  "key": "B",
+                  "text": "postgraduate students only."
+                },
+                {
+                  "key": "C",
+                  "text": "students in a crisis."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "Every enrolled student may use the service, contrary to the myth that it is only for those in crisis."
+            },
+            {
+              "number": 12,
+              "prompt": "Drop-in sessions are busiest",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "just before the summer exams."
+                },
+                {
+                  "key": "B",
+                  "text": "in the first weeks of the autumn term."
+                },
+                {
+                  "key": "C",
+                  "text": "during reading week."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "The longest queues come in the opening fortnight of the autumn term, not at exam time."
+            },
+            {
+              "number": 13,
+              "prompt": "To arrange a first counselling appointment, students must",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "complete an online form."
+                },
+                {
+                  "key": "B",
+                  "text": "attend a drop-in session."
+                },
+                {
+                  "key": "C",
+                  "text": "telephone the centre."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "A first counselling session requires an online registration form, not a drop-in visit."
+            },
+            {
+              "number": 14,
+              "prompt": "The service's most widely used resource is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the smartphone app."
+                },
+                {
+                  "key": "B",
+                  "text": "the sleep guide."
+                },
+                {
+                  "key": "C",
+                  "text": "the podcast."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "The app has been downloaded by over half the students, far more than the guide or podcast."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "matching",
+          "instruction": "What does the speaker say about each workshop or scheme? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is now fully booked."
+            },
+            {
+              "key": "B",
+              "text": "It has moved to a larger room."
+            },
+            {
+              "key": "C",
+              "text": "It runs online only."
+            },
+            {
+              "key": "D",
+              "text": "It is being offered for the first time."
+            },
+            {
+              "key": "E",
+              "text": "No sign-up is required."
+            },
+            {
+              "key": "F",
+              "text": "It has been cancelled this year."
+            }
+          ],
+          "items": [
+            {
+              "number": 15,
+              "prompt": "the exam-stress workshop",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "Every place on the exam-stress workshop has already gone."
+            },
+            {
+              "number": 16,
+              "prompt": "the mindfulness sessions",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s010"
+              ],
+              "explanation": "Demand forced a move from the seminar room to the main lecture theatre."
+            },
+            {
+              "number": 17,
+              "prompt": "the sleep clinic",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "The sleep clinic runs purely over video call, with no in-person version."
+            },
+            {
+              "number": 18,
+              "prompt": "the peer-mentoring scheme",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "The peer-mentoring scheme is brand new and in its very first term."
+            },
+            {
+              "number": 19,
+              "prompt": "the assertiveness course",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "You can walk straight into the assertiveness course without registering."
+            },
+            {
+              "number": 20,
+              "prompt": "the finances-and-wellbeing talk",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "The finances-and-wellbeing talk has been cancelled pending a redesign."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan a memory and attention experiment",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Maya",
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Daniel",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, you two — let's nail down your cognitive psychology project before you go any further with it. You came to me last week with a few ideas floating around memory. Where exactly have you landed?",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 13080
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We went round in circles for a bit, to be honest. We looked at whether caffeine improves recall, and whether a good night's sleep does, but in the end we've settled on how background music affects memory — specifically how well people can remember a list of words.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 16056
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "Music and memory — that's a nice, tractable question, and there's a rich literature you can lean on. And how are you thinking of testing people? One at a time, or in some kind of group setting?",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 12720
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "We did debate running them in small groups to save ourselves time, but we were worried they'd distract one another and contaminate the results, so we've agreed to test each participant individually, in a quiet room.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 12696
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "Sensible call. Individual testing gives you far cleaner data, even if it's a good deal slower to gather. Now, what exactly are you going to vary between your different conditions?",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 12024
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "That's the bit we kept arguing about, actually. We thought about changing the time of day, and about making the word lists longer or shorter, but we've decided the thing we'll actually manipulate is the type of distraction — silence, versus lyrics, versus purely instrumental music.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 17616
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "Good — hold everything else constant and move only that one lever. Now, I have to say, the thing that worries me most about a study like this isn't your design, which is genuinely fine as it stands.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 12384
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "A",
+          "text": "It's whether your measurements are consistent from session to session. If the person running each test scores the recall even slightly differently, your whole dataset falls apart. The reliability of your measurement is what I'd lose sleep over, not your sample or your paperwork.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 16464
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "C",
+          "text": "That's a fair point. We'll write ourselves a strict scoring sheet, then, so that all of us mark the recall in precisely the same way.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 9504
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "A",
+          "text": "Exactly right — pin it down in advance. Now, let's divide up the labour, because there's an awful lot to organise here. Who's taking on what?",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 10488
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "B",
+          "text": "I'm happy to prepare the word lists — I've already tracked down a standard set we can draw from, so I'll adapt those and make absolutely sure they're matched for difficulty and length.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 10344
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "And I'll take on recruiting the participants. I can put a notice up in the halls and chase people on the course chat — I honestly don't mind the legwork of getting bodies through the door.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 10944
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "That leaves a few things outstanding. The lab room can be genuinely tricky to get hold of — the booking system is a nightmare for students, so leave that one entirely with me; I'll reserve the room through the department office.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 13560
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "B",
+          "text": "Oh, thank you, that's a real relief. And what about the number-crunching once all the data's finally in?",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 7176
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "C",
+          "text": "I'll do the statistics on that. I took the stats module last year and, believe it or not, quite enjoyed it, so the whole analysis can be mine to handle.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 10704
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "A",
+          "text": "Good. Now, the ethics application has to be signed off by a member of staff before you so much as approach a single participant, so I'll handle the ethics form myself and submit it this week.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 11712
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "B",
+          "text": "Perfect. And before we run the whole thing for real, shouldn't we do a small trial run first, just to catch any obvious problems?",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 9288
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "A",
+          "text": "Absolutely — never, ever skip the pilot. But I want all three of you present for that first pilot session, so that you all see exactly how it works and can iron out the wrinkles together.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 11400
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "C",
+          "text": "That sounds good to me. So, to recap: Maya's on the word lists, I'm on recruitment and then the stats, you've got the room and the ethics form, and the three of us do the pilot.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 13032
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "That's the plan in a nutshell, and it's a good, clear division of labour. Send me a one-page summary of all that by Friday — just half a side on your aims, your method and your timeline — and we'll be in very good shape indeed for the ethics submission. Well done, both of you; honestly, this is shaping up rather nicely, and I think you'll get a lot out of it.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 21696
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The experiment will study the effect on memory of",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "background music."
+                },
+                {
+                  "key": "B",
+                  "text": "caffeine."
+                },
+                {
+                  "key": "C",
+                  "text": "sleep."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "They settled on how background music affects word recall, dropping the caffeine and sleep ideas."
+            },
+            {
+              "number": 22,
+              "prompt": "Participants will be tested",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "one at a time."
+                },
+                {
+                  "key": "B",
+                  "text": "in pairs."
+                },
+                {
+                  "key": "C",
+                  "text": "in small groups."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "They will test each participant individually to avoid them distracting one another."
+            },
+            {
+              "number": 23,
+              "prompt": "The variable they will manipulate is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the type of distraction."
+                },
+                {
+                  "key": "B",
+                  "text": "the time of day."
+                },
+                {
+                  "key": "C",
+                  "text": "the length of the word list."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "Only the type of distraction is varied; other factors are deliberately held constant."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor is most concerned about",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the size of the sample."
+                },
+                {
+                  "key": "B",
+                  "text": "gaining ethics approval."
+                },
+                {
+                  "key": "C",
+                  "text": "the consistency of measurement."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s008"
+              ],
+              "explanation": "The tutor worries most about measurement reliability, not the sample or the paperwork."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who will take responsibility for each task? Choose from the list A–D.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Maya"
+            },
+            {
+              "key": "B",
+              "text": "Daniel"
+            },
+            {
+              "key": "C",
+              "text": "the tutor"
+            },
+            {
+              "key": "D",
+              "text": "all three together"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "recruiting the participants",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "Daniel offers to recruit the participants and do the legwork."
+            },
+            {
+              "number": 26,
+              "prompt": "preparing the word lists",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "Maya will adapt a standard set of word lists and match them for difficulty."
+            },
+            {
+              "number": 27,
+              "prompt": "booking the lab room",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "The tutor will reserve the lab room through the department."
+            },
+            {
+              "number": 28,
+              "prompt": "running the statistical analysis",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "Daniel will handle the statistics, having taken the stats module."
+            },
+            {
+              "number": 29,
+              "prompt": "submitting the ethics application",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "The ethics form must be signed off by staff, so the tutor will submit it."
+            },
+            {
+              "number": 30,
+              "prompt": "carrying out the pilot session",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "The tutor wants all three of them present for the pilot session."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the psychology of habit formation and motivation",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good afternoon, everyone, and thank you for being so punctual. Today I want to unpick something that governs a startling proportion of our daily behaviour, and yet operates almost entirely beneath our conscious awareness — the psychology of habit, and its close cousin, motivation. It's a topic that sits right at the heart of clinical, educational and organisational psychology alike, so it repays close attention.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 23688
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Researchers estimate that something like forty per cent of what we do on any given day isn't the product of fresh decisions at all; it is habitual, run off automatically while our conscious attention is busy elsewhere. Understanding that machinery is therefore hugely consequential.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 15984
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "The most useful model we have for understanding this is what's often called the habit loop, and it has three parts. The loop always begins with a cue — a trigger, either in your environment or in your own internal state, that tells the brain to switch into automatic mode.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 14784
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "The cue is followed by the second element, the routine — and that's the behaviour itself, the thing you actually do, whether that happens to be reaching for your phone or lacing up your running shoes and heading out of the door.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 11328
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "And the loop closes with the third part, the reward — the small hit of satisfaction that tells your brain this particular loop was worthwhile and is well worth remembering and repeating next time round.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 10512
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "What cements that whole sequence, at the neural level, is a chemical you'll all have heard of: dopamine. Contrary to the popular shorthand that calls it the pleasure molecule, dopamine is really about anticipation — it spikes before the reward even arrives, in expectation of it, and that anticipatory surge is precisely what drives you to act.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 19248
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Now, how do these loops become deeply entrenched in the first place? The short answer is repetition. There's no shortcut on offer here: a behaviour becomes genuinely automatic only by being performed again and again in a stable context, until eventually the cue alone is enough to launch the whole sequence.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 18120
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "You've almost certainly heard the confident claim that it takes twenty-one days to form a new habit. That figure is a myth, traceable to a misreading of a plastic surgeon's casual notes. The best empirical estimate we actually have puts it at 66 days on average — though the real range is enormous, from a couple of weeks to the better part of a year, depending entirely on the behaviour.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 22416
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Some habits, interestingly, punch well above their weight. Psychologists talk about the keystone habit — a single practice, such as regular exercise or even just making your bed each morning, that tends to pull a whole cluster of other good behaviours along in its wake.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 15360
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "That naturally brings us on to motivation, which we can crudely split into two kinds. Extrinsic motivation comes from outside us — money, grades, the approval of others. Intrinsic motivation, by contrast, comes from within: you do the thing because it is inherently satisfying or meaningful, and it turns out to be far, far more durable over time.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 21312
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "So how do we put all of this to deliberate use? One especially well-evidenced trick is habit stacking — you anchor a new behaviour firmly onto one that is already rock-solid. 'After I pour my morning coffee, I will read one page' — the established habit becomes the reliable cue for the new one.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 17328
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "But perhaps the most powerful lever of all isn't willpower at all; it is your environment. Make the good behaviour obvious and effortless, and the bad one invisible and awkward, and you'll find you barely need discipline. Redesign the space around you, and the behaviour quietly follows.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 17016
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "So the take-home message is this: habits are not fundamentally a matter of character or raw grit, and it does the struggling among us a real disservice to pretend otherwise. They are loops we can engineer — by understanding the cue, shaping the routine, valuing the reward, and above all by arranging the world around us so that the behaviour we actually want becomes the path of least resistance. Master that principle and you have a genuinely powerful set of tools at your disposal. We'll pick up the clinical applications of all this, including how these ideas are used to treat addiction, next week.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 33312
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "The Psychology of Habit & Motivation — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The habit loop begins with a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cue"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The loop always begins with a cue that triggers automatic behaviour."
+            },
+            {
+              "number": 32,
+              "prompt": "The second element of the loop is the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "routine"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "The second element is the routine, meaning the behaviour itself."
+            },
+            {
+              "number": 33,
+              "prompt": "The loop closes with the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "reward"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "The loop closes with the reward, a hit of satisfaction."
+            },
+            {
+              "number": 34,
+              "prompt": "The chemical that cements the sequence is ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "dopamine"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "Dopamine cements the sequence and is really about anticipation."
+            },
+            {
+              "number": 35,
+              "prompt": "Habits become automatic through ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "repetition"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Behaviour becomes automatic only through repetition in a stable context."
+            },
+            {
+              "number": 36,
+              "prompt": "On average, forming a habit takes about ______ days.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "66"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "The best estimate is 66 days on average, not the mythical twenty-one."
+            },
+            {
+              "number": 37,
+              "prompt": "A ______ habit pulls other good behaviours along with it.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "keystone"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "A keystone habit tends to bring a cluster of other good behaviours."
+            },
+            {
+              "number": 38,
+              "prompt": "Motivation that comes from within is called ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "intrinsic"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Intrinsic motivation comes from within and is more durable than extrinsic."
+            },
+            {
+              "number": 39,
+              "prompt": "Anchoring a new behaviour to an old one is habit ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "stacking"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "Habit stacking anchors a new behaviour onto an established one."
+            },
+            {
+              "number": 40,
+              "prompt": "The most powerful lever of all is your ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "environment"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "The environment, not willpower, is described as the most powerful lever."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

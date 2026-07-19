@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Tourist Arrivals & Urban Green Space",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "writing",
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The table below shows the number of international tourist arrivals (in millions) in four countries in 2010, 2019 and 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "table",
+        "title": "International tourist arrivals (millions), 2010–2023",
+        "columns": [
+          "Country",
+          "2010",
+          "2019",
+          "2023"
+        ],
+        "rows": [
+          [
+            "France",
+            "77.6",
+            "90.9",
+            "100.0"
+          ],
+          [
+            "Spain",
+            "52.7",
+            "83.5",
+            "85.2"
+          ],
+          [
+            "Thailand",
+            "15.9",
+            "39.8",
+            "28.2"
+          ],
+          [
+            "Japan",
+            "8.6",
+            "31.9",
+            "25.1"
+          ]
+        ]
+      },
+      "guidance": "Report the universal growth to 2019, contrast the two European destinations (which exceeded pre-pandemic levels by 2023) with the two Asian ones (which remained well below their 2019 peaks), and highlight Japan's near-fourfold rise from the lowest base."
+    },
+    {
+      "task": 2,
+      "prompt": "Property developers should be required to include public green space in every new housing project.\n\nTo what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Take a clear position, weigh the public benefits (health, community, climate resilience) against the costs of a blanket rule (higher housing prices, unsuitability for small or dense sites), and address the strongest counterargument to your view."
+    }
+  ]
+}

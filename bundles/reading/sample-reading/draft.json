@@ -1,0 +1,766 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Sample Reading (Glass Frogs, Pencils & Handwriting)",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "The Glass Frogs of the American Tropics",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Deep in the rainforests of Central and South America lives a family of amphibians whose most remarkable feature is easy to miss from above. Seen from the canopy side, glass frogs look much like any other small tree frog: lime green, wide-eyed and rarely longer than a human thumbnail. Turn one over, however, and the reason for the common name becomes obvious. The skin of the underside is transparent, a living window onto the animal's internal organs. Through it, an observer can trace the outline of the digestive tract, the liver and, in many species, the delicate branching of blood vessels. This lower-body transparency is unusual even among amphibians, a group already famous for its permeable and versatile skin."
+        },
+        {
+          "id": "B",
+          "text": "There are more than one hundred and fifty recognised species of glass frog, and most are tiny: the majority measure less than three centimetres from snout to vent, and even the giants of the family barely exceed seven. Their smallness is part of their survival strategy, allowing them to sit undetected on the underside of leaves during the day. The transparency goes further than the skin in some species. In the aptly named reticulated glass frog, the muscle layer and the membrane around the abdomen are also clear, so that scientists can watch the heart beating and pushing blood around the body without a single incision. For physiologists, the animals are a naturally occurring laboratory."
+        },
+        {
+          "id": "C",
+          "text": "Reproduction in glass frogs is a precarious, carefully staged affair. Rather than laying eggs in ponds, females deposit their clutches on the surface of leaves that overhang fast-flowing forest streams. The position is no accident. Suspended above the water, the eggs are out of reach of most fish and aquatic insects that would otherwise eat them, yet close enough that the next generation can reach the current the moment it hatches. A female may attach several dozen eggs in a single gelatinous mass, then depart, leaving the developing embryos glistening on the leaf like drops of dew."
+        },
+        {
+          "id": "D",
+          "text": "In most species it is the male who stays behind. He stations himself beside the clutch, sometimes for weeks, chasing away predatory wasps and parasitic flies that attempt to carry off or infest the embryos. Researchers have recorded males guarding two or three clutches from different females at once, an investment of time and energy that is rare among amphibians. The guarding pays off. After roughly two weeks the tadpoles hatch, wriggle free of the jelly and drop into the stream below, where they bury themselves in sediment and continue developing away from the light."
+        },
+        {
+          "id": "E",
+          "text": "For decades biologists assumed the frogs' see-through bellies were simply a by-product of thin skin, with no adaptive story worth telling. That view changed when a research team tested how the animals appear to predators in their natural setting. Because the legs are more translucent than the body, a resting frog's outline appears to soften and blur into the leaf, a phenomenon the team called edge diffusion. When the researchers placed hundreds of artificial frogs made of gelatine — some with translucent legs, some opaque — on leaves in the forest, birds attacked the opaque models noticeably more often. Transparency, it turns out, is not about becoming invisible but about having no clear edges."
+        },
+        {
+          "id": "F",
+          "text": "Glass frogs now face pressures that no camouflage can soften. Their dependence on clean, fast-moving streams makes them early victims of deforestation, agricultural run-off and the damming of rivers, and their permeable skin leaves them exposed to the chytrid fungus that has devastated amphibian populations worldwide. Several species have not been seen for years and are feared extinct, while others survive in fragments of forest smaller than a city park. Conservationists argue that protecting the frogs means protecting whole watersheds, since a species that lives on the leaves above a stream is only ever as healthy as the water running beneath it."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "layout": "notes",
+          "title": "Glass frogs — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Skin on the underside of the body is ______, so internal organs can be seen",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "transparent"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'The skin of the underside is transparent, a living window onto the animal's internal organs.'"
+            },
+            {
+              "number": 2,
+              "prompt": "Most species are under ______ centimetres long",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "three",
+                "3"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'the majority measure less than three centimetres from snout to vent'."
+            },
+            {
+              "number": 3,
+              "prompt": "In the reticulated glass frog, scientists can observe the ______ beating without surgery",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "heart"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'scientists can watch the heart beating... without a single incision.'"
+            },
+            {
+              "number": 4,
+              "prompt": "Eggs are laid on ______ hanging over forest streams",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "leaves"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'females deposit their clutches on the surface of leaves that overhang fast-flowing forest streams.'"
+            },
+            {
+              "number": 5,
+              "prompt": "Male frogs drive away parasitic flies and predatory ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "wasps"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'chasing away predatory wasps and parasitic flies'."
+            },
+            {
+              "number": 6,
+              "prompt": "Hatched tadpoles fall into the ______ and hide in the sediment",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "stream"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'drop into the stream below, where they bury themselves in sediment.'"
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Glass frogs are found only in Central America.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A places them in the rainforests of Central AND South America."
+            },
+            {
+              "number": 8,
+              "prompt": "Glass frogs were first scientifically described in the nineteenth century.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The passage never says when the frogs were first described."
+            },
+            {
+              "number": 9,
+              "prompt": "The whole body of every glass frog species is completely see-through.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Only the underside is transparent in most species; full muscle-layer transparency is limited to some, e.g. the reticulated glass frog."
+            },
+            {
+              "number": 10,
+              "prompt": "In most glass frog species, the male protects the eggs.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'In most species it is the male who stays behind... chasing away predatory wasps.'"
+            },
+            {
+              "number": 11,
+              "prompt": "A male glass frog never guards more than one clutch of eggs at a time.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Researchers have recorded males guarding two or three clutches from different females at once."
+            },
+            {
+              "number": 12,
+              "prompt": "Tadpoles stay on the leaf for several months before entering the water.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "After roughly two weeks the tadpoles hatch and drop into the stream."
+            },
+            {
+              "number": 13,
+              "prompt": "Birds attacked opaque model frogs more often than translucent-legged ones.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'birds attacked the opaque models noticeably more often.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "A Short History of the Pencil",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Few objects are as easily overlooked as the pencil. It costs pennies, needs no power, writes upside down and in freezing weather, and its marks can be undone with a rub of an eraser. Astronauts carried pencils before space-rated pens existed; carpenters, editors and examination candidates still reach for them daily. Yet behind this humble cylinder of wood lies four and a half centuries of geology, war, industrial espionage and clever marketing, involving shepherds in the English hills, a French army officer, a family of American philosophers and a colour that conquered the world. The pencil, in other words, has a biography — and it is anything but dull."
+        },
+        {
+          "id": "B",
+          "text": "The story begins, according to tradition, in the 1560s near Borrowdale in the English Lake District, where a violent storm was said to have uprooted trees and exposed a strange black substance clinging to their roots. Local shepherds found that the soft material left a dark, greasy line and began using it to mark their sheep. The substance was graphite, though for generations it was called black lead because it was assumed to be a form of the metal. The Borrowdale deposit proved to be the purest ever found, so valuable that the mine was flooded between diggings and its output escorted under armed guard to London."
+        },
+        {
+          "id": "C",
+          "text": "Raw graphite, however, is fragile and dirties the fingers, so the first users wrapped their sticks in string, sheepskin or paper, unwinding the covering as the core wore down. The decisive improvement came from Italy, where a couple named Simonio and Lyndiana Bernacotti are credited with hollowing out a stick of juniper wood and inserting the graphite inside — in effect, the first carpentry of the modern pencil. Later craftsmen refined the idea into the method still used today: two grooved slats of wood glued around the core like a sandwich, then cut and shaped into individual pencils."
+        },
+        {
+          "id": "D",
+          "text": "War drove the next breakthrough. In the 1790s, revolutionary France found itself blockaded and cut off from English graphite, and the government asked the engineer and army officer Nicolas-Jacques Conté to find a substitute. His solution, patented in 1795, was to grind impure continental graphite to powder, mix it with fine clay, press the paste into rods and fire them in a kiln. The process not only freed pencil-making from Borrowdale's monopoly; by varying the ratio of clay to graphite, Conté could control exactly how hard or soft, how faint or black, each core would be. Every modern grading scale, from 9H to 9B, descends from that wartime recipe."
+        },
+        {
+          "id": "E",
+          "text": "Across the Atlantic, pencil-making became a family affair. In Concord, Massachusetts, the household of Henry David Thoreau — later famous for his writings on nature and civil disobedience — ran one of America's most respected pencil workshops, and the young Thoreau himself improved the clay-graphite mixture after reading European chemistry. American makers also settled on a distinctive material for the casing: red cedar, prized because it is straight-grained, resists splintering and can be sharpened with almost no effort. By the late nineteenth century, machinery in factories in Germany and the United States was turning out hundreds of millions of pencils a year."
+        },
+        {
+          "id": "F",
+          "text": "The pencil's most familiar costume arrived in the 1890s. At the time, the finest graphite was mined near the Chinese-Siberian border, and the Austro-Hungarian firm Hardtmuth wanted buyers to know its new luxury pencil used it. The company named the pencil Koh-I-Noor after the celebrated diamond and painted it yellow, a colour associated in East Asia with imperial prestige. The gamble worked so well that rivals rushed to copy it, and yellow became visual shorthand for a quality pencil. In the United States even today, roughly three out of four pencils sold are painted yellow, though few of their users could say why."
+        },
+        {
+          "id": "G",
+          "text": "Digital prophets have been announcing the pencil's funeral for decades, yet global production is estimated at well over fifteen billion a year — enough, as enthusiasts like to point out, to circle the earth many times if laid end to end. Designers still sketch with them, musicians still mark scores with them, and no battery, login or update has ever stood between a pencil and a blank page. The pencil survives not out of nostalgia but because it remains a nearly perfect tool: cheap, reliable, erasable and utterly indifferent to progress."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A colour chosen to signal quality"
+            },
+            {
+              "key": "ii",
+              "text": "An accidental discovery put to rustic use"
+            },
+            {
+              "key": "iii",
+              "text": "The environmental cost of pencil manufacture"
+            },
+            {
+              "key": "iv",
+              "text": "Solving the problem of a fragile core"
+            },
+            {
+              "key": "v",
+              "text": "A famous writer's family business"
+            },
+            {
+              "key": "vi",
+              "text": "A shortage that produced the modern recipe"
+            },
+            {
+              "key": "vii",
+              "text": "How pencils are graded for artists"
+            },
+            {
+              "key": "viii",
+              "text": "The first pencil factory in London"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B recounts the storm exposing graphite and shepherds using it to mark sheep — an accidental discovery, rustic use."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C is about wrapping and casing the fragile graphite core in wood."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "vi",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D explains how the wartime blockade led Conté to the clay-graphite process — the modern recipe."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E centres on the Thoreau family's pencil workshop."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F explains the yellow livery chosen to signal premium quality."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "According to the passage, shepherds near Borrowdale first used graphite to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "write records of their flocks."
+                },
+                {
+                  "key": "B",
+                  "text": "mark their sheep."
+                },
+                {
+                  "key": "C",
+                  "text": "waterproof their tools."
+                },
+                {
+                  "key": "D",
+                  "text": "trade with London merchants."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: shepherds 'began using it to mark their sheep'."
+            },
+            {
+              "number": 20,
+              "prompt": "Conté developed his clay-and-graphite process because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "French artists demanded softer pencils."
+                },
+                {
+                  "key": "B",
+                  "text": "the Borrowdale mine had been exhausted."
+                },
+                {
+                  "key": "C",
+                  "text": "France could no longer obtain English graphite."
+                },
+                {
+                  "key": "D",
+                  "text": "kiln technology had recently improved."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: revolutionary France was blockaded and 'cut off from English graphite'."
+            },
+            {
+              "number": 21,
+              "prompt": "American manufacturers favoured red cedar for pencil casings because it",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "was the cheapest wood available."
+                },
+                {
+                  "key": "B",
+                  "text": "gave the pencils a pleasant smell."
+                },
+                {
+                  "key": "C",
+                  "text": "was easy to sharpen and did not splinter."
+                },
+                {
+                  "key": "D",
+                  "text": "grew only in Massachusetts."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: red cedar 'resists splintering and can be sharpened with almost no effort'."
+            },
+            {
+              "number": 22,
+              "prompt": "Hardtmuth painted its Koh-I-Noor pencil yellow in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "suggest the prestige of its Asian graphite."
+                },
+                {
+                  "key": "B",
+                  "text": "make the pencil easier to find on a desk."
+                },
+                {
+                  "key": "C",
+                  "text": "distinguish it from diamond-branded rivals."
+                },
+                {
+                  "key": "D",
+                  "text": "comply with Austro-Hungarian trade law."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: yellow was 'associated in East Asia with imperial prestige', advertising the Chinese-Siberian graphite."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: from mineral to icon",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "The black substance found at Borrowdale was ______, although people long believed it was a kind of lead.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "graphite"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'The substance was graphite, though for generations it was called black lead.'"
+            },
+            {
+              "number": 24,
+              "prompt": "Conté strengthened powdered graphite by combining it with ______ before firing.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "clay"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'mix it with fine clay... and fire them in a kiln.'"
+            },
+            {
+              "number": 25,
+              "prompt": "American pencils were typically encased in red ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cedar"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'a distinctive material for the casing: red cedar'."
+            },
+            {
+              "number": 26,
+              "prompt": "After the success of the Koh-I-Noor, ______ paint became a sign of a high-quality pencil.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "yellow"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'yellow became visual shorthand for a quality pencil.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "Why Handwriting Still Matters",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Walk through any modern office and the sound of writing is the clatter of keys. Most workplaces now produce virtually every document by keyboard, schoolchildren submit homework through portals, and several education systems have quietly reduced the hours devoted to penmanship. To some administrators the logic is obvious: why spend scarce classroom time teaching an old technology? Handwriting, in this view, belongs with the abacus and the slide rule — charming, historic and obsolete. It is a tidy argument, and I want to suggest that it is also profoundly mistaken, not because ink has any moral superiority over pixels, but because of what happens in the brain when a hand forms a letter."
+        },
+        {
+          "id": "B",
+          "text": "The case begins with memory. Writing a letter by hand is a slow, physically distinctive act: each character demands its own sequence of strokes, and repeating those sequences builds what researchers call motor memory, a bodily record of the shape that typing — one identical tap per letter — never creates. The most cited demonstration involved university students taking notes on lectures, some on laptops and some in longhand. The laptop group typed far more words, often transcribing the lecture almost verbatim, yet on later tests of understanding they performed worse. Because writing by hand is slower, the longhand group could not copy; they were forced to select and summarise ideas in their own words, and that effort of compression turned out to be precisely what fixed the material in memory."
+        },
+        {
+          "id": "C",
+          "text": "Brain imaging pushes the argument deeper. When young children draw a letter freehand, scanners show activity spreading across the same reading circuits that light up in literate adults — regions that remain comparatively quiet when the same children type or trace the letter. Forming a character from scratch, complete with its wobbles and corrections, appears to teach the visual system what a letter is in a way that pressing a key does not. Several laboratories have reported that children taught to handwrite letters recognise them faster and more reliably than children taught the same letters through keyboards, an advantage that persists into early reading."
+        },
+        {
+          "id": "D",
+          "text": "None of this means the keyboard is the enemy. Typing is faster for composing long texts, easier to edit, and indispensable for students with motor difficulties such as dysgraphia, for whom assistive technology can be the difference between silence and a voice. I happily concede that most adult writing — including this essay — is better done on a screen, and that a curriculum which sacrificed reading time to drill copperplate flourishes would be making a poor bargain. The question is not whether keyboards belong in classrooms; they plainly do. The question is whether small children should meet the alphabet through their hands before they meet it through a machine."
+        },
+        {
+          "id": "E",
+          "text": "The evidence suggests they should, and that the cost is modest. In one classroom trial, pupils who received short daily handwriting sessions — less than twenty minutes — for a single term not only wrote more legibly but showed measurable gains in letter recognition and in the fluency of their own compositions, producing longer and better-organised texts than classmates who practised on tablets. Nothing in the trial required expensive equipment or specialist teachers; it required only the decision that handwriting is a cognitive tool rather than a decorative craft, and a timetable willing to give it a few minutes a day."
+        },
+        {
+          "id": "F",
+          "text": "Defending handwriting is often dismissed as nostalgia, a sentimental attachment to inkwells and copybooks. That charge misses the point. The value of the pen is not that it connects us to the past but that it recruits the body into the act of learning, and bodies, unlike software, have not been updated for a hundred thousand years. A sensible school system will teach children to type, and type well — and it will also make sure that before their fingers learn the keyboard's shortcuts, their hands have learned the alphabet's shapes. The two skills are not rivals; they are layers, and the older layer is the foundation."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "Most documents in today's workplaces are produced on keyboards.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'Most workplaces now produce virtually every document by keyboard.'"
+            },
+            {
+              "number": 28,
+              "prompt": "Handwriting instruction no longer deserves a place in schools.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The writer calls that view 'profoundly mistaken'."
+            },
+            {
+              "number": 29,
+              "prompt": "In the note-taking study, laptop users recorded fewer words than longhand writers.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "The laptop group 'typed far more words' — the statement reverses the finding."
+            },
+            {
+              "number": 30,
+              "prompt": "Typing and handwriting produce identical patterns of brain activity in children.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "The reading circuits 'remain comparatively quiet' when children type or trace."
+            },
+            {
+              "number": 31,
+              "prompt": "Employers prefer job applicants who have neat handwriting.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Employers' hiring preferences are never discussed."
+            },
+            {
+              "number": 32,
+              "prompt": "For most adult writing, a keyboard is the better tool.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the writer concedes 'most adult writing — including this essay — is better done on a screen'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "Why, according to the writer, did longhand note-takers remember lectures better?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "They recorded more of the lecturer's exact words."
+                },
+                {
+                  "key": "B",
+                  "text": "Slower writing forced them to condense ideas in their own words."
+                },
+                {
+                  "key": "C",
+                  "text": "They spent longer reviewing their notes afterwards."
+                },
+                {
+                  "key": "D",
+                  "text": "Their notes were easier to read than typed ones."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "They 'were forced to select and summarise ideas in their own words', which fixed the material in memory."
+            },
+            {
+              "number": 34,
+              "prompt": "The writer cites brain-imaging research to show that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "children enjoy drawing letters more than typing them."
+                },
+                {
+                  "key": "B",
+                  "text": "tracing letters is as effective as writing them freehand."
+                },
+                {
+                  "key": "C",
+                  "text": "forming letters by hand activates reading networks that typing does not."
+                },
+                {
+                  "key": "D",
+                  "text": "adults and children process letters in different brain regions."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Freehand letter formation engages reading circuits that stay quiet during typing or tracing."
+            },
+            {
+              "number": 35,
+              "prompt": "How does the writer respond to arguments in favour of keyboards?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "By rejecting them as marketing by technology firms."
+                },
+                {
+                  "key": "B",
+                  "text": "By accepting them while limiting the conclusion drawn from them."
+                },
+                {
+                  "key": "C",
+                  "text": "By claiming typing damages children's motor development."
+                },
+                {
+                  "key": "D",
+                  "text": "By arguing keyboards should be kept out of primary classrooms."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D concedes the keyboard's advantages but narrows the question to how children first meet the alphabet."
+            },
+            {
+              "number": 36,
+              "prompt": "What does the writer conclude about handwriting and typing?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Typing should eventually replace handwriting entirely."
+                },
+                {
+                  "key": "B",
+                  "text": "Schools should choose one skill and teach it thoroughly."
+                },
+                {
+                  "key": "C",
+                  "text": "Handwriting is a foundation on which typing can be built."
+                },
+                {
+                  "key": "D",
+                  "text": "Neither skill matters as much as reading."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'they are layers, and the older layer is the foundation.'"
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "Repeating the strokes of each character builds what researchers call ______ memory.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "motor"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'builds what researchers call motor memory'."
+            },
+            {
+              "number": 38,
+              "prompt": "Because they could not copy everything, longhand note-takers had to select and ______ the lecturer's ideas.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "summarise",
+                "summarize"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'forced to select and summarise ideas in their own words'."
+            },
+            {
+              "number": 39,
+              "prompt": "Daily practice improved the ______ of pupils' own written compositions.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "fluency"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'gains in letter recognition and in the fluency of their own compositions'."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer rejects the claim that defending handwriting is mere ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "nostalgia"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'Defending handwriting is often dismissed as nostalgia... That charge misses the point.'"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

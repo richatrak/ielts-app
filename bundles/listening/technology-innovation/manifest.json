@@ -1,0 +1,1435 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/technology-innovation",
+  "title": "Practice Test — Technology & Innovation",
+  "targetBand": "9",
+  "createdAt": "2026-07-04T15:29:06.961Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A student reports a faulty laptop to the campus IT support desk and books a repair",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "IT support advisor",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Student",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, you've reached the campus IT support desk — this is Priya speaking. How can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 6984
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Morning. My laptop has been playing up all week, and a friend on my corridor said I'd be far better off booking it in for a repair with you than paying a fortune at a shop in town.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 9336
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "You've absolutely come to the right place. We handle repairs for all currently registered students, and the labour is free — you'd only ever pay for parts. Let me open a job for you. Could I take your full name to start with?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 13920
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Of course. It's Daniel Hartley — and that's Hartley with a T in the middle, so H, A, R, T, L, E, Y.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 9120
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Thank you, Hartley, H-A-R-T-L-E-Y. I always double-check surnames because our system is terribly fussy about spelling. And are you a member of staff or a student?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 11856
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "A student — second year, if that makes any difference.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 3720
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "It doesn't affect the repair itself, but I do need the department you're registered with for the ticket.",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 5856
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "Right, I'm over in Engineering. Mechanical, specifically, though I doubt the sub-discipline matters much when a fan has packed in.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 8280
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Engineering on its own is plenty, thanks. Now, what make is the machine? So many people just say 'a laptop' and leave me guessing completely in the dark.",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 10320
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "Fair enough — it's a Lenovo. I very nearly bought a Dell, but in the end I went with the Lenovo because the warranty on offer was a good deal longer.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 8424
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "Noted, a Lenovo. And how old is it, roughly speaking?",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 4800
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Just over two years now, so sadly the manufacturer's warranty has already lapsed, which is annoying timing.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 6432
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Not a problem at all — we can still take a good look at it. So, tell me: what is it actually doing, or refusing to do?",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 8328
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "The main complaint is that it keeps overheating. After twenty minutes or so the fan starts roaring, and then the whole machine simply shuts down with no warning whatsoever.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 9216
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "Overheating — that's very often the cooling fan choked with dust, honestly one of the commonest jobs we see in here. Is there anything else worth noting while it's on the bench?",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 10176
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "Now that you ask, yes. The keyboard is temperamental as well — a few of the keys stick, the space bar worst of all.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 7632
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "I'll log the keyboard as a secondary fault, then. Has it ever had liquid spilt on it, or taken a hard knock at any point?",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 8064
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "No spills and no drops whatsoever. It's been thoroughly babied, honestly, which is exactly why the overheating is so maddening.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 8232
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Understood. I'm raising the job right now, and the system has generated a reference for you. It's the letter J followed by four, seven, two, nine — so J4729. Do quote that if you telephone us.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 14808
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "J4729 — got it written down. Will there be anything for me to pay at the end of all this?",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 6696
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "Labour is entirely free, as I mentioned, but if the fan itself needs swapping, that counts as a part. A replacement fan for your particular model comes to around thirty pounds.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 11448
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "Thirty pounds is completely fine by me. But here's my real worry — I've an assignment due, so what on earth do I do without a computer for a few days?",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 8640
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "We've got you covered there. There's a loan tablet available from the library desk for exactly these situations, so you won't be left stranded while yours is with us.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 9600
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "A",
+          "text": "As for turnaround, if you leave it with us today it ought to be ready for collection on Thursday afternoon, assuming the part is in stock.",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 7896
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "B",
+          "text": "Thursday suits me nicely. And where exactly do I go to pick it up — back here at this desk?",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 5856
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "A",
+          "text": "Not here, which does catch people out — all completed repairs are collected from the annexe on Bristow Road, tucked just behind the main library.",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 8448
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "B",
+          "text": "Bristow Road, behind the library. And is there anything at all I need to bring along with me when I come?",
+          "audio": "audio/p1_s027.mp3",
+          "durationMs": 6552
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "A",
+          "text": "Simply bring your student card. We won't hand the machine over without it — security, you understand, since laptops walk otherwise.",
+          "audio": "audio/p1_s028.mp3",
+          "durationMs": 8904
+        },
+        {
+          "id": "p1_s029",
+          "speaker": "B",
+          "text": "That all makes sense. And should I back up my files before I hand it over, just in case something goes wrong?",
+          "audio": "audio/p1_s029.mp3",
+          "durationMs": 6552
+        },
+        {
+          "id": "p1_s030",
+          "speaker": "A",
+          "text": "Always a sensible precaution, though a straightforward fan replacement shouldn't go anywhere near your data. Right — you're all booked in, Daniel. We'll see you on Thursday.",
+          "audio": "audio/p1_s030.mp3",
+          "durationMs": 10728
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the repair booking form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Campus IT — Repair Booking",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Student surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Hartley"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The student gives his name as Daniel Hartley, spelled H-A-R-T-L-E-Y."
+            },
+            {
+              "number": 2,
+              "prompt": "Department: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Engineering"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "He is registered in Engineering (mechanical), and only the faculty is needed."
+            },
+            {
+              "number": 3,
+              "prompt": "Laptop make: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Lenovo"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "He chose a Lenovo, having only nearly bought a Dell."
+            },
+            {
+              "number": 4,
+              "prompt": "Main fault: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "overheating"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s014"
+              ],
+              "explanation": "The primary complaint is that the laptop keeps overheating and shutting down."
+            },
+            {
+              "number": 5,
+              "prompt": "Secondary fault: the ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "keyboard"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "A secondary fault is the temperamental keyboard with sticking keys."
+            },
+            {
+              "number": 6,
+              "prompt": "Repair reference: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "J4729"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "The system generates the reference J4729."
+            },
+            {
+              "number": 7,
+              "prompt": "Cost of replacement fan: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "thirty",
+                "30"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s021"
+              ],
+              "explanation": "Labour is free but a new fan is around thirty pounds."
+            },
+            {
+              "number": 8,
+              "prompt": "Loan device available: a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "tablet"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "A loan tablet is available from the library desk."
+            },
+            {
+              "number": 9,
+              "prompt": "Ready for collection on: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Thursday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s024"
+              ],
+              "explanation": "The laptop should be ready for collection on Thursday afternoon."
+            },
+            {
+              "number": 10,
+              "prompt": "Bring on collection: ______",
+              "maxWords": 2,
+              "allowNumbers": false,
+              "answers": [
+                "student card"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s028"
+              ],
+              "explanation": "He must bring his student card to collect the machine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "An orientation talk introducing a community makerspace and fab lab to new members",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Makerspace coordinator",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Hello everyone, and a very warm welcome to the Kiln Lane Makerspace. I'm Owen, one of the volunteer coordinators, and I'll give you a quick orientation before I let you loose on the equipment.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 11976
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "People are often surprised by the building itself. From the outside you'd guess it was purpose-built, but it actually started life as a textile mill back in the nineteenth century, and a lot of the original ironwork is still holding the roof up over your heads.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 14712
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "It sat empty for decades after the industry left, and there was even a plan at one point to knock it down for a car park, which thankfully fell through. The council eventually leased it to us for a peppercorn rent.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 12480
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Now, the question I'm asked most often is how membership actually works. We used to charge per visit, but we found that put people off experimenting freely, so we've switched entirely to a flat monthly subscription that covers absolutely everything.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 14592
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "There's no joining fee and no charge per machine — once you're a paid-up member, all the tools are yours to use. We do ask you to cover the cost of consumables, things like timber and printer filament, but only ever at cost price.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 14136
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "A quick word on when to come. Weekday afternoons are gloriously empty, whereas Tuesday evenings are absolute bedlam, because that's when all the school clubs descend on us at once. If you want a bit of elbow room, avoid Tuesday nights like the plague.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 15864
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "One firm rule I must stress: the larger machines have to be booked in advance through our website. You can't simply turn up and expect the laser cutter to be free — it's easily the most fought-over tool in the entire building.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 13152
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "Right, let me tell you what's new, because we've had a remarkably busy year of grant applications. Two additions in particular are well worth flagging up to you.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 10200
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "The first is a dedicated electronics laboratory, which we fitted out over the summer — soldering stations, oscilloscopes, the lot. It simply didn't exist at all this time last year, so do take advantage of it.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 13080
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "The second is a textiles studio with industrial sewing machines and a digital embroidery unit, which has proved wildly popular with the local costume-makers and quilters.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 10056
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "I should gently manage expectations on a couple of things people keep asking after. We still haven't got a photography darkroom, despite the persistent rumours, and the café you may have read about online is still just a solitary vending machine, I'm afraid.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 14736
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "Let me walk you through the main zones now so you know the lie of the land, and for each one I'll mention the single thing you most need to remember.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 7680
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "The wood workshop is downstairs to your left. You absolutely cannot use it until you've completed a safety induction with one of the technicians — no exceptions, because frankly that's where the serious injuries tend to happen.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 13248
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "The 3D-printing bay is the polar opposite — it's the most relaxed space we have, and it's the one area we happily open to younger children, provided a parent signs them in at reception first.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 11208
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "The laser-cutting room, as I said, is our great bottleneck, so it's strictly bookable online only. Every slot is timed to the minute, and if you turn up late you forfeit it to the next person in the queue.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 12264
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "Our new electronics lab, being full of delicate and expensive kit, is supervised at all times. There's always a technician on hand, partly to help you and partly to stop anything costly going up in smoke.",
+          "audio": "audio/p2_s016.mp3",
+          "durationMs": 12720
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "And the textiles studio we've very recently doubled in size — we knocked through into the empty room next door only last month, so there's now far more space than the photographs on our website would suggest.",
+          "audio": "audio/p2_s017.mp3",
+          "durationMs": 11448
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "That's the tour in a nutshell, really. Grab a lanyard from the rack by the door, sign yourself into the register, and do come and find me if anything at all is unclear. Enjoy yourselves.",
+          "audio": "audio/p2_s018.mp3",
+          "durationMs": 12840
+        },
+        {
+          "id": "p2_s019",
+          "speaker": "A",
+          "text": "Oh — before I forget, all the offcuts and scrap material live in the free bin by the entrance. Please do rummage through it before you buy anything new; it's genuinely astonishing what people throw out.",
+          "audio": "audio/p2_s019.mp3",
+          "durationMs": 12288
+        },
+        {
+          "id": "p2_s020",
+          "speaker": "A",
+          "text": "And the toilets are along the corridor just past the electronics lab, in case anyone was too polite to ask me directly.",
+          "audio": "audio/p2_s020.mp3",
+          "durationMs": 6984
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The makerspace building was originally",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a warehouse."
+                },
+                {
+                  "key": "B",
+                  "text": "a textile mill."
+                },
+                {
+                  "key": "C",
+                  "text": "a public library."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "The speaker says the building started life as a textile mill in the nineteenth century."
+            },
+            {
+              "number": 12,
+              "prompt": "Membership now requires",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a fee for each visit."
+                },
+                {
+                  "key": "B",
+                  "text": "a flat monthly subscription."
+                },
+                {
+                  "key": "C",
+                  "text": "a one-off joining payment."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "They dropped per-visit charging in favour of a flat monthly subscription."
+            },
+            {
+              "number": 13,
+              "prompt": "To avoid the busiest time, members should not come on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "weekday afternoons."
+                },
+                {
+                  "key": "B",
+                  "text": "Tuesday evenings."
+                },
+                {
+                  "key": "C",
+                  "text": "weekend mornings."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s006"
+              ],
+              "explanation": "Tuesday evenings are bedlam because the school clubs arrive; weekday afternoons are quiet."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO facilities have been added this year?",
+          "options": [
+            {
+              "key": "A",
+              "text": "an electronics laboratory"
+            },
+            {
+              "key": "B",
+              "text": "a photography darkroom"
+            },
+            {
+              "key": "C",
+              "text": "a café"
+            },
+            {
+              "key": "D",
+              "text": "a textiles studio"
+            },
+            {
+              "key": "E",
+              "text": "a wood workshop"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "D"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s009",
+            "p2_s010",
+            "p2_s011"
+          ],
+          "explanation": "The two new additions are the electronics laboratory and the textiles studio; the darkroom and café are explicitly denied and the wood workshop is not new."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the speaker say about each area? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "requires a safety induction first"
+            },
+            {
+              "key": "B",
+              "text": "open to younger children"
+            },
+            {
+              "key": "C",
+              "text": "bookable online only"
+            },
+            {
+              "key": "D",
+              "text": "supervised at all times"
+            },
+            {
+              "key": "E",
+              "text": "recently enlarged"
+            },
+            {
+              "key": "F",
+              "text": "closed for repairs"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the wood workshop",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "It cannot be used until a safety induction is completed."
+            },
+            {
+              "number": 17,
+              "prompt": "the 3D-printing bay",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "It is the one area opened to younger children with a parent."
+            },
+            {
+              "number": 18,
+              "prompt": "the laser-cutting room",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "As the bottleneck, it is strictly bookable online only."
+            },
+            {
+              "number": 19,
+              "prompt": "the electronics lab",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s016"
+              ],
+              "explanation": "Being full of delicate kit, it is supervised at all times."
+            },
+            {
+              "number": 20,
+              "prompt": "the textiles studio",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s017"
+              ],
+              "explanation": "It has just been doubled in size by knocking through next door."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan a robotics coursework project",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Maya",
+          "voice": "en-AU-NatashaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Josh",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, let's nail down your robotics coursework before you all disappear off for reading week and I lose track of you entirely. I've read your rough proposal, and there's a lot to like in it, but a few things still need pinning down today. Where have you got to on the actual task you're attempting?",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 17040
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "We went back and forth for absolutely ages. A maze-solving robot was very tempting, but we've settled on an object-sorting arm in the end, because it lets us show off both the mechanical side and the software.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 13512
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "Sensible — sorting gives you a great deal more to write about than a maze ever would. And what are you planning to build it on?",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 7800
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "We debated Arduino versus Raspberry Pi for a good while. Arduino was the safe, familiar choice, but we've gone with the Raspberry Pi in the end, mainly because we want to run a camera for image recognition.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 12816
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "The Pi is the right call if computer vision is central to your design, though I warn you it'll stretch you. What's worrying you most about the whole build?",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 9192
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "Honestly? It's not the coding, and it's genuinely not the budget — it's the time. We've only got six weeks, and calibration always eats far more of it than anyone ever expects.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 13416
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "Time is the classic killer on projects like these. So here's my strong advice: build a rough prototype first, this week if you possibly can, rather than perfecting the whole design on paper. You'll learn more from one failed pick-up than from a fortnight of neat drawings.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 16656
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "That does make a lot of sense. We were honestly about to spend days on the CAD model before touching anything physical.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 7944
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Resist that urge. A cardboard-and-tape mock-up will tell you in an afternoon whether your gripper geometry even works. Now, how are you splitting the workload between the two of you?",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 11640
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "B",
+          "text": "We've divided it fairly cleanly. Josh is far better with hardware than I am, so the chassis and the mechanical arm are entirely his department.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 10104
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "C",
+          "text": "Happily, yes — I'll take the whole physical build. And Maya's the much stronger programmer, so the control software is hers to own from start to finish.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 9792
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "B",
+          "text": "The sensor wiring, though, we agreed to tackle together, because it sits right on the boundary between our two halves and neither of us fancied owning it entirely alone.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 10224
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "A joint job for the wiring is genuinely wise — that's precisely where the hardware and the software tend to fall out with one another. What about the write-up itself?",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 10176
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "C",
+          "text": "The final report we haven't assigned to anyone yet. We thought we'd leave that particular decision until the build settles down and we can see who actually has the time.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 9768
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "Fair enough, but don't leave it too late in the day. And the risk assessment — you do realise nothing switches on at all until I've personally approved that form?",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 10128
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "B",
+          "text": "Yes, the safety paperwork is already drafted; it's just sitting with you now for your sign-off. We know we can't power anything up until you've approved it.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 10512
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "I'll do it this very evening, then. What about testing — have you given any thought to how you'll actually evaluate whether it succeeds?",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 8544
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "C",
+          "text": "Testing is already under way, oddly enough. We ran a first round on the conveyor belt last week, so that box is genuinely ticked well ahead of schedule.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 10008
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "B",
+          "text": "And the presentation itself we're deliberately saving right until the very end, once we actually have some results that are worth showing off to people.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 9168
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "Good instinct. Leaving the slides till last is exactly right — there's nothing worse than presenting a robot that doesn't yet work in front of an audience.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 9528
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "C",
+          "text": "One thing we wanted to ask you about: is there any budget at all for a second, wide-angle camera? The extra field of view is very tempting.",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 9120
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "A",
+          "text": "There's a little slack in the departmental fund, but do clear it with the lab technician rather than with me. Anything else before you head off?",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 8496
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "B",
+          "text": "No, I think that's genuinely everything for today. Thank you — this has really helped us focus our efforts, and I feel far clearer now about what actually needs doing first and what can safely wait until later.",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 13872
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "A",
+          "text": "My pleasure entirely. Get that prototype built, keep a close eye on the clock, and send me the risk form so I can approve it tonight.",
+          "audio": "audio/p3_s024.mp3",
+          "durationMs": 8784
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The robot the students will build is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a maze-solving robot."
+                },
+                {
+                  "key": "B",
+                  "text": "an object-sorting arm."
+                },
+                {
+                  "key": "C",
+                  "text": "a line-following robot."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "They rejected a maze-solver and settled on an object-sorting arm."
+            },
+            {
+              "number": 22,
+              "prompt": "They have decided to build the robot on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "an Arduino board."
+                },
+                {
+                  "key": "B",
+                  "text": "a Raspberry Pi."
+                },
+                {
+                  "key": "C",
+                  "text": "a commercial Lego kit."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "They chose the Raspberry Pi over Arduino so they can run a camera."
+            },
+            {
+              "number": 23,
+              "prompt": "Maya's greatest concern is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the programming."
+                },
+                {
+                  "key": "B",
+                  "text": "the budget."
+                },
+                {
+                  "key": "C",
+                  "text": "the time available."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "She says it is neither the coding nor the budget but the limited time."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor advises them to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "build a prototype quickly."
+                },
+                {
+                  "key": "B",
+                  "text": "perfect the CAD design first."
+                },
+                {
+                  "key": "C",
+                  "text": "reduce the scope of the project."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "He urges them to build a rough prototype this week rather than perfecting drawings."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "Who is responsible for each task, or what is its status? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Josh alone"
+            },
+            {
+              "key": "B",
+              "text": "Maya alone"
+            },
+            {
+              "key": "C",
+              "text": "both students jointly"
+            },
+            {
+              "key": "D",
+              "text": "already completed"
+            },
+            {
+              "key": "E",
+              "text": "not yet assigned"
+            },
+            {
+              "key": "F",
+              "text": "waiting on the tutor"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the chassis and mechanical arm",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s010",
+                "p3_s011"
+              ],
+              "explanation": "The physical build is Josh's department."
+            },
+            {
+              "number": 26,
+              "prompt": "the control software",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "Maya, the stronger programmer, owns the control software."
+            },
+            {
+              "number": 27,
+              "prompt": "the sensor wiring",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "They agreed to tackle the wiring together."
+            },
+            {
+              "number": 28,
+              "prompt": "the final report",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "The report has not been assigned to anyone yet."
+            },
+            {
+              "number": 29,
+              "prompt": "the risk assessment",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "It is drafted but waiting on the tutor's sign-off."
+            },
+            {
+              "number": 30,
+              "prompt": "the testing",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "A first round of testing is already done, ahead of schedule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the development and history of artificial intelligence",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-US-JennyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good afternoon. Today I want to trace the history of artificial intelligence, because the field's present hype makes a great deal more sense once you appreciate how often it has all been here before.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 11880
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "Although the dream of thinking machines is genuinely ancient, the discipline itself has a surprisingly precise birthday. The term 'artificial intelligence' was coined in 1956 at a summer workshop held at Dartmouth College, and that Dartmouth meeting is where the field's founding ambitions were first laid out.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 18336
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "The intellectual groundwork, though, had been laid a few years earlier. In 1950 the mathematician Alan Turing proposed a now-famous thought experiment for deciding whether a machine could genuinely think — what we still call the Turing test.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 15000
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "The early decades were positively giddy with optimism. Researchers confidently predicted human-level intelligence within a single generation, and funding poured in on the strength of those bold promises.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 12480
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "The promises, needless to say, were not kept. When the grand claims failed to materialise, governments slashed their research budgets, and the field entered a long, bleak period that insiders still call an AI winter.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 14424
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "In fact there were two such winters, one in the mid-1970s and another in the late 1980s, and each of them followed a burst of shameless over-selling. It's a cycle very much worth remembering when you read today's breathless headlines.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 14688
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Between those two slumps came a commercial revival of sorts. During the 1980s, so-called expert systems briefly made real money by encoding the knowledge of human specialists as enormously long lists of rules.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 13464
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "These expert systems could, for instance, help diagnose an infection or configure a mainframe, but they were desperately brittle: step even slightly outside their narrow rules and they collapsed entirely, which is exactly why the boom eventually faded.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 15072
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "A powerfully symbolic milestone arrived in 1997, when IBM's Deep Blue defeated the reigning world champion Garry Kasparov at chess. For the watching public, a computer winning at chess felt like a genuine turning point in history.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 15264
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "Yet Deep Blue was, in all honesty, brute-force calculation rather than anything we would sensibly call understanding — a distinction that matters enormously, and one I'll return to at the end.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 11568
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "The transformation that produced today's systems came from a rather different direction entirely, and crucially it rested on three separate ingredients finally coming together at the same moment.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 11112
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "The first ingredient was data. The explosive rise of the internet meant that, for the very first time, researchers had access to genuinely colossal quantities of data on which to train their models.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 12336
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "The second was raw computing power. Cheap, powerful GPUs — the graphics chips originally designed for video games — turned out to be startlingly good at exactly the sort of mathematics that neural networks demand.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 13704
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "The third ingredient was a family of algorithms called neural networks, an idea loosely modelled on the human brain, in which layers of very simple units learn patterns by gradually adjusting the connections between them.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 12624
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "Neural networks were not remotely new; the underlying theory had been kicking around for decades. What genuinely changed was that the data and the hardware had finally caught up with the mathematics.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 11880
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "The results, once these three finally came together, were nothing short of spectacular. Around 2012, image-recognition systems suddenly leapt ahead, and machine translation and speech recognition followed in remarkably short order.",
+          "audio": "audio/p4_s016.mp3",
+          "durationMs": 15408
+        },
+        {
+          "id": "p4_s017",
+          "speaker": "A",
+          "text": "But I want to end deliberately on a note of caution, because a historian of this field very quickly learns to distrust any unqualified triumph.",
+          "audio": "audio/p4_s017.mp3",
+          "durationMs": 8568
+        },
+        {
+          "id": "p4_s018",
+          "speaker": "A",
+          "text": "One genuinely serious problem is bias. Because these systems learn everything from human-generated data, they faithfully reproduce the bias buried within that data, and sometimes amplify it in ways that are extremely hard to detect afterwards.",
+          "audio": "audio/p4_s018.mp3",
+          "durationMs": 15240
+        },
+        {
+          "id": "p4_s019",
+          "speaker": "A",
+          "text": "A closely related worry is opacity: a large neural network is effectively a black box, and even the engineers who designed it often cannot say precisely why it produced any given answer.",
+          "audio": "audio/p4_s019.mp3",
+          "durationMs": 11424
+        },
+        {
+          "id": "p4_s020",
+          "speaker": "A",
+          "text": "For all these reasons, there are now loud and growing calls for regulation. Many argue that governments simply must impose clear regulation before these systems are trusted with decisions about jobs, loans, or medical care.",
+          "audio": "audio/p4_s020.mp3",
+          "durationMs": 14304
+        },
+        {
+          "id": "p4_s021",
+          "speaker": "A",
+          "text": "So the real lesson of this history is one of humility. Each successive wave of progress has been perfectly genuine, but each has also been badly oversold, and I'd encourage you to hold today's excitement with precisely that mixture of enthusiasm and healthy scepticism.",
+          "audio": "audio/p4_s021.mp3",
+          "durationMs": 16248
+        },
+        {
+          "id": "p4_s022",
+          "speaker": "A",
+          "text": "Next week we'll look in far more detail at how a modern neural network is actually trained, and I'll be asking you to have read the two papers on the reading list before you arrive.",
+          "audio": "audio/p4_s022.mp3",
+          "durationMs": 10128
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the lecture notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "The History of Artificial Intelligence — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The term 'artificial intelligence' was coined in 1956 at a workshop at ______ College.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Dartmouth"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "The term was coined at the Dartmouth workshop in 1956."
+            },
+            {
+              "number": 32,
+              "prompt": "Alan Turing proposed the ______ test for machine thinking (1950).",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Turing"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "Turing's thought experiment is known as the Turing test."
+            },
+            {
+              "number": 33,
+              "prompt": "Cuts in funding led to a bleak period called an AI ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "winter"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "The period of slashed budgets is called an AI winter."
+            },
+            {
+              "number": 34,
+              "prompt": "In the 1980s, ______ systems encoded specialists' knowledge as rules.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "expert"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Expert systems briefly made money by encoding specialist knowledge as rules."
+            },
+            {
+              "number": 35,
+              "prompt": "In 1997, Deep Blue beat the world champion at ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "chess"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "Deep Blue defeated Kasparov at chess."
+            },
+            {
+              "number": 36,
+              "prompt": "The modern revival depended first on access to huge quantities of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "data"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "The first ingredient was colossal quantities of data from the internet."
+            },
+            {
+              "number": 37,
+              "prompt": "Cheap, powerful ______ supplied the necessary computing power.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "GPUs"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s013"
+              ],
+              "explanation": "The second ingredient was cheap, powerful GPUs, the graphics chips from video games."
+            },
+            {
+              "number": 38,
+              "prompt": "Neural networks are loosely modelled on the human ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "brain"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s014"
+              ],
+              "explanation": "Neural networks are loosely modelled on the human brain."
+            },
+            {
+              "number": 39,
+              "prompt": "A serious problem is the ______ reproduced from training data.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bias"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s018"
+              ],
+              "explanation": "Systems reproduce the bias buried in human-generated data."
+            },
+            {
+              "number": 40,
+              "prompt": "There are now growing calls for government ______ of these systems.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "regulation"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s020"
+              ],
+              "explanation": "There are loud calls for clear regulation before AI is trusted with major decisions."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

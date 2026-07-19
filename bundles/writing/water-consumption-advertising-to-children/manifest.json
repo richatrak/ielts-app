@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "section": "writing",
+  "id": "writing/water-consumption-advertising-to-children",
+  "title": "Practice Test — Water Consumption & Advertising to Children",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:21.876Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "tasks": [
+    {
+      "task": 1,
+      "prompt": "The line chart below shows water consumption by three sectors (agriculture, industry and households) in one region between 1980 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "minWords": 150,
+      "suggestedMinutes": 20,
+      "stimulus": {
+        "kind": "chart_description",
+        "title": "Water consumption by sector in the region, 1980–2020 (billion cubic metres per year)",
+        "description": "A line chart with three lines plotted at ten-year intervals (1980, 1990, 2000, 2010, 2020), measured in billion cubic metres of water per year. Agriculture is the highest line throughout: it starts at 60 in 1980, rises to 65 in 1990 and peaks at 68 in 2000, then falls back to 62 in 2010 and 55 in 2020 — ending below its 1980 starting point. Industry is the second line for most of the period: it climbs from 20 in 1980 to 28 in 1990 and a peak of 34 in 2000, then declines to 30 in 2010 and 26 in 2020. Households is the only line that rises continuously: from 8 in 1980 to 12 in 1990, 17 in 2000, 22 in 2010 and 26 in 2020 — more than trebling over the period and drawing level with industry by 2020. Total consumption across the three sectors therefore grows from 88 in 1980 to a high of 119 in 2000 before easing to 107 in 2020."
+      },
+      "guidance": "Report agriculture's dominance and its rise-then-fall around a 2000 peak, contrast industry's similar peak-and-decline shape with households' uninterrupted growth, and highlight that household use trebled to draw level with industry by 2020."
+    },
+    {
+      "task": 2,
+      "prompt": "Advertising aimed at children should be banned.\n\nTo what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedMinutes": 40,
+      "guidance": "Take a clear position, weigh the harms of marketing to an audience that cannot evaluate persuasive intent against counterarguments such as parental responsibility, free expression and the practicality of enforcement, and support each point with a developed example."
+    }
+  ]
+}

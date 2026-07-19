@@ -1,0 +1,777 @@
+{
+  "schemaVersion": 2,
+  "section": "reading",
+  "id": "reading/urban-falcons-vending-machines-failure",
+  "title": "Practice Test — Urban Falcons, Vending Machines & Failure",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:19.986Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Peregrine Falcons: Skyscrapers as Cliffs",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "The peregrine falcon is, by a wide margin, the fastest animal on the planet. In ordinary flapping flight it is merely quick, but when it climbs high above its prey and then folds its wings into a plunging dive known as a stoop, it can exceed three hundred kilometres an hour. At such speeds the bird faces problems that engineers would recognise: the force of the air alone could damage its lungs, and specialised baffles in its nostrils are thought to slow the incoming rush so that it can still breathe. A third, translucent eyelid sweeps across each eye many times a second, clearing debris and moisture without interrupting the falcon's view of the target far below. Everything about the animal, from its stiff, tapered wings to its compact body, has been shaped for the single purpose of overtaking other birds in mid-air."
+        },
+        {
+          "id": "B",
+          "text": "In the wild, peregrines are birds of open country and high places. They hunt over marshes, coastlines and moorland, and they nest on sheer rock faces where few predators can follow. Curiously, the peregrine builds no nest at all. The female simply scrapes a shallow hollow in the gravel or soil of a cliff ledge and lays her eggs directly into it, relying on the height and inaccessibility of the site for protection rather than on any constructed shelter. Such ledges, high on a precipice with a commanding view and a clear flight path, are the ancestral home of the species. A good site may be used by generation after generation of falcons, and ornithologists have records of certain cliff eyries occupied, on and off, for centuries at a stretch."
+        },
+        {
+          "id": "C",
+          "text": "For much of the twentieth century, however, the future of the peregrine looked bleak. After the Second World War, farmers across Europe and North America began using powerful new pesticides, of which the best known was DDT. The chemicals did not usually kill adult falcons outright. Instead they accumulated in the birds' tissues and interfered with the formation of eggshells, so that the eggs the females laid were too thin to bear the weight of an incubating parent and broke long before they could hatch. Population after population collapsed. By the 1960s the peregrine had vanished entirely from the eastern United States and had declined steeply elsewhere. Only after several countries banned the worst of these pesticides during the 1970s did the slow work of recovery finally begin."
+        },
+        {
+          "id": "D",
+          "text": "Part of that recovery took an unexpected form. As numbers rebuilt, some falcons began to appear in the last place anyone had thought to look for a cliff-dwelling hunter: the centre of large cities. To a peregrine, it turns out, a skyscraper is simply a cliff of glass and concrete. The high ledges of office towers, cathedrals, power-station chimneys and bridge supports offer exactly what a rock face does — height, an unobstructed view and a sheer drop that keeps ground predators away. Birds have taken up residence on famous structures from London to New York, sometimes to the delight of office workers who watch them through the windows. The falcons ask nothing of the buildings except a flat, sheltered ledge on which to lay their eggs, and the city obliges without knowing it."
+        },
+        {
+          "id": "E",
+          "text": "The cities offer more than a nesting site; they lay on an abundant supply of food. Urban centres are home to enormous numbers of feral pigeons and starlings, the very medium-sized birds that peregrines are built to catch. Some city falcons have even learned to hunt at night, something rarely seen in the countryside, using the glow of streetlights and floodlit towers to pick out migrating birds passing overhead in the dark. Freed from the seasonal scarcity that limits their rural cousins, urban peregrines often raise more young and occupy smaller territories. The warmth radiating from the built environment, several degrees above that of the surrounding land, may also allow city pairs to begin breeding slightly earlier in the year than birds out on the moors."
+        },
+        {
+          "id": "F",
+          "text": "None of this happened without human help, and the help continues. Conservation groups have fixed wooden trays and gravel-filled boxes to ledges and towers, giving the birds the shallow scrape they prefer and preventing eggs from rolling off smooth concrete. Cameras trained on these boxes stream the birds' domestic lives to a global audience, and the resulting affection has turned the peregrine into an emblem of urban wildlife. Yet the same visibility carries risks. Falcons collide with glass, are struck by vehicles, and occasionally fall foul of pigeon-fanciers who resent losing their racing birds. For the most part, though, the story of the urban peregrine is a rare piece of good news: a species pushed to the brink that has found, in our least natural landscapes, an improbable refuge."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "Peregrine falcon — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "During a dive, specialised ______ in the nostrils are believed to slow the incoming air.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "baffles"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'specialised baffles in its nostrils are thought to slow the incoming rush'."
+            },
+            {
+              "number": 2,
+              "prompt": "A third, translucent ______ cleans each eye without blocking the falcon's view.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "eyelid"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'A third, translucent eyelid sweeps across each eye many times a second'."
+            },
+            {
+              "number": 3,
+              "prompt": "The female lays her eggs in a shallow ______ scraped into the ledge.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "hollow"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'scrapes a shallow hollow in the gravel or soil of a cliff ledge'."
+            },
+            {
+              "number": 4,
+              "prompt": "The pesticide ______ made eggshells too thin to survive incubation.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "DDT"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C names DDT as the best-known pesticide that thinned the eggshells."
+            },
+            {
+              "number": 5,
+              "prompt": "Some urban falcons now hunt at ______, guided by artificial lighting.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "night"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'learned to hunt at night... using the glow of streetlights'."
+            },
+            {
+              "number": 6,
+              "prompt": "Conservationists attach gravel-filled ______ to towers so that eggs do not roll away.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "boxes"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'gravel-filled boxes... preventing eggs from rolling off smooth concrete'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "No other creature can move faster than the peregrine falcon.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A calls it 'the fastest animal on the planet', so nothing moves faster."
+            },
+            {
+              "number": 8,
+              "prompt": "The falcon is unable to breathe while it is diving.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The nostril baffles slow the air 'so that it can still breathe' during the dive."
+            },
+            {
+              "number": 9,
+              "prompt": "Peregrines do not build a nest of their own.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'the peregrine builds no nest at all'."
+            },
+            {
+              "number": 10,
+              "prompt": "Some rock ledges have sheltered falcons across many successive generations.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: a good site 'may be used by generation after generation', with eyries occupied for centuries."
+            },
+            {
+              "number": 11,
+              "prompt": "DDT typically killed adult peregrines within days of contact.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the chemicals 'did not usually kill adult falcons outright'."
+            },
+            {
+              "number": 12,
+              "prompt": "Peregrine numbers in Asia fell more sharply than those in Europe.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "The passage discusses Europe and North America but says nothing about Asia."
+            },
+            {
+              "number": 13,
+              "prompt": "City peregrines tend to rear more chicks than country birds do.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: urban peregrines 'often raise more young' than their rural cousins."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "The Vending Machine: From Holy Water to Hot Noodles",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "The vending machine is such a familiar fixture of modern life that we barely notice it. It stands in station corridors and hotel lobbies, offering drinks, snacks, tickets and, in some countries, an astonishing range of other goods, and it does so at any hour and without a word. Yet the idea behind it — a machine that exchanges a manufactured product for a coin, with no shopkeeper present — is far older than the electricity that lights its displays. Its history stretches back almost two thousand years, and it winds through an ancient temple, the tobacco shops of England, the railway platforms of America and the crowded streets of Japan. Along the way the vending machine has dispensed everything from holy water to steaming bowls of noodles."
+        },
+        {
+          "id": "B",
+          "text": "The earliest known example was described in the first century AD by Hero of Alexandria, a Greek engineer and mathematician famous for his ingenious mechanical devices. Hero's machine dispensed a measured amount of holy water in exchange for a coin dropped through a slot in the top. Inside, the coin fell onto one end of a balanced lever; its weight tipped the lever, which lifted a plug from a spout and allowed water to flow until the coin slid off and the lever swung back into place. The device solved a very practical problem for the temples of the day, where worshippers had reportedly been helping themselves to rather more than their fair share of the sacred liquid. It was, in essence, a coin-operated tap, and its underlying principle would not be improved upon for many centuries."
+        },
+        {
+          "id": "C",
+          "text": "After Hero, the trail goes cold for well over a thousand years. The idea resurfaced in seventeenth-century England, where taverns and inns began to keep coin-operated boxes of tobacco. A customer inserted a coin, which released a lid so that a pinch of tobacco could be taken, though the honesty of the customer was still required to close it again afterwards. These 'honour boxes' were only partly automatic, but they show the persistence of the underlying dream: a sale completed without a seller. Not until the machinery of the industrial age had matured would that dream be fully realised, for the precision engineering, cheap metal springs and standardised coins that mass production made possible were the ingredients that had been missing all along."
+        },
+        {
+          "id": "D",
+          "text": "The first fully automatic commercial vending machine appeared in London in the 1880s. Its inventor, Percival Everitt, built a device that sold postcards and, later, sheets of writing paper, and it was soon installed at railway stations and post offices, where travellers valued being able to buy small items after the counters had closed. The machines proved popular, but they also revealed a problem that has dogged the industry ever since: dishonest users quickly discovered that a coin-shaped disc of metal, or even a cleverly folded piece of paper, could sometimes fool the mechanism. Every improvement in the machine has since been answered by a fresh attempt to cheat it, and the design of coin-recognition systems became an arms race that continues to this day."
+        },
+        {
+          "id": "E",
+          "text": "The technology crossed the Atlantic and flourished. In 1888 the Adams Gum Company installed machines on the platforms of the New York elevated railway, selling fruit-flavoured chewing gum to waiting passengers; these are often called the first vending machines in the United States. Others soon followed, dispensing postage stamps and, in some establishments, offering a gamble as well as a product. By the early twentieth century whole shops staffed by no one at all had opened, their walls lined with little glass-fronted compartments that sprang open when the right coin was inserted. For a time, vending had become not merely a convenience but a form of popular entertainment, a novelty that drew curious crowds."
+        },
+        {
+          "id": "F",
+          "text": "Nowhere, however, did the machine take root as deeply as in Japan. The country has more vending machines per person than any other, and they sell a startling variety of goods: hot and cold drinks from the same unit, canned coffee, fresh eggs, umbrellas, batteries and, famously, hot meals such as ramen noodles served in a steaming bowl. Several explanations are usually offered for this density. Japan has a large population packed into limited space, a lasting preference for cash and convenience, low rates of vandalism that make unattended machines safe to leave on the street overnight, and high labour costs that make automatic selling attractive to retailers. Whatever the true balance of reasons, the machines have become part of the very texture of Japanese urban life."
+        },
+        {
+          "id": "G",
+          "text": "Today the vending machine is quietly reinventing itself once more. Many units no longer accept coins at all, taking payment instead from cards or mobile phones, and the most advanced can track their own stock, adjust prices according to demand or the weather, and alert an operator when they need refilling. Some use cameras and sensors to recognise a customer and charge them automatically as they remove an item, so that the act of buying dissolves almost entirely into the act of taking. In two thousand years the machine has travelled from a temple in Alexandria to the connected devices of the modern street, but its essential promise is unchanged: goods on demand, at any hour, with nobody there to serve you."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A dream revived but only half-automated"
+            },
+            {
+              "key": "ii",
+              "text": "An ancient solution to petty theft"
+            },
+            {
+              "key": "iii",
+              "text": "Unmatched popularity in a single nation"
+            },
+            {
+              "key": "iv",
+              "text": "Crossing the Atlantic and becoming a spectacle"
+            },
+            {
+              "key": "v",
+              "text": "The first true automatic seller and the rise of cheating"
+            },
+            {
+              "key": "vi",
+              "text": "The environmental cost of automatic retailing"
+            },
+            {
+              "key": "vii",
+              "text": "How modern coins are recognised electronically"
+            },
+            {
+              "key": "viii",
+              "text": "The decline of the traditional shopkeeper"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B explains that Hero's machine stopped worshippers from taking more holy water than their share — a fix for petty theft."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C revives the idea in the 'honour boxes', which were only partly automatic and relied on the customer's honesty."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D describes Everitt's first fully automatic machine and the cheating that immediately followed."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E follows the technology across the Atlantic to America, where vending became a form of entertainment."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F explains that Japan has more machines per person than any other country."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "Hero of Alexandria's machine was built mainly in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "display his talent for mechanical invention."
+                },
+                {
+                  "key": "B",
+                  "text": "stop people from taking too much holy water."
+                },
+                {
+                  "key": "C",
+                  "text": "raise additional funds for the temple."
+                },
+                {
+                  "key": "D",
+                  "text": "reduce the number of priests a temple needed."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: worshippers 'had reportedly been helping themselves to rather more than their fair share'."
+            },
+            {
+              "number": 20,
+              "prompt": "The English 'honour boxes' fell short of being fully automatic because they",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "accepted only one kind of coin."
+                },
+                {
+                  "key": "B",
+                  "text": "depended on the customer to close them again."
+                },
+                {
+                  "key": "C",
+                  "text": "were found only in taverns and inns."
+                },
+                {
+                  "key": "D",
+                  "text": "dispensed tobacco rather than water."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'the honesty of the customer was still required to close it again afterwards'."
+            },
+            {
+              "number": 21,
+              "prompt": "Travellers welcomed Percival Everitt's machines chiefly because the machines",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "sold goods once the shop counters had shut."
+                },
+                {
+                  "key": "B",
+                  "text": "were cheaper than the nearby shops."
+                },
+                {
+                  "key": "C",
+                  "text": "offered a far wider choice of postcards."
+                },
+                {
+                  "key": "D",
+                  "text": "could be operated without any coins."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: travellers valued 'being able to buy small items after the counters had closed'."
+            },
+            {
+              "number": 22,
+              "prompt": "Which of the following is NOT given as a reason for the number of vending machines in Japan?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "limited living space"
+                },
+                {
+                  "key": "B",
+                  "text": "low levels of vandalism"
+                },
+                {
+                  "key": "C",
+                  "text": "high labour costs"
+                },
+                {
+                  "key": "D",
+                  "text": "government subsidies"
+                }
+              ],
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F lists space, cash preference, low vandalism and labour costs, but never mentions subsidies."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: two thousand years of automatic selling",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "Inside Hero's device, the coin dropped onto a balanced ______ that lifted a plug.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lever"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'the coin fell onto one end of a balanced lever'."
+            },
+            {
+              "number": 24,
+              "prompt": "In seventeenth-century England, coin-operated boxes dispensed ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "tobacco"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: taverns kept 'coin-operated boxes of tobacco'."
+            },
+            {
+              "number": 25,
+              "prompt": "The Adams Gum Company sold chewing ______ on New York railway platforms.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "gum"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the machines were 'selling fruit-flavoured chewing gum'."
+            },
+            {
+              "number": 26,
+              "prompt": "In Japan some machines even serve hot meals such as ramen ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "noodles"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'hot meals such as ramen noodles served in a steaming bowl'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "Rethinking Failure in Science",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Science likes a winner. The experiments that make headlines, fill textbooks and advance careers are almost always those that found something: a new particle, an effective drug, a confirmed prediction. Experiments that found nothing — that tested a promising idea and watched it fail — are quietly filed away and forgotten. This preference feels so natural that we rarely stop to question it. Yet I want to argue that it is one of the most damaging habits in modern research. A result that disproves a hypothesis is not a failure of science; it is science working exactly as it should. Our refusal to publish such results does not make them worthless. It merely hides them, and in hiding them we distort the very record on which the whole enterprise depends for its self-correction."
+        },
+        {
+          "id": "B",
+          "text": "Researchers have a name for the problem: the file-drawer effect. Imagine twenty laboratories independently testing whether a particular compound cures a disease. If the compound does nothing at all, chance alone will still hand one or two of them an apparently positive result. Those fortunate few write up their findings and are published; the many that saw no effect conclude that they have nothing worth reporting and consign their data to the metaphorical file drawer. Anyone later surveying the published literature sees only the handful of positive studies and comes away convinced that the compound works. The evidence has not been faked, and no single researcher has behaved dishonestly, yet the picture the literature paints is badly, and predictably, wrong. The negative results were the silent majority, and they have simply disappeared from view."
+        },
+        {
+          "id": "C",
+          "text": "The consequences are not merely academic. When negative findings go unpublished, other scientists cannot learn from them, and so they repeat experiments that have already failed, wasting money, animals and years of effort on questions that colleagues elsewhere had quietly answered long before. Medical research is especially vulnerable. A drug trial that shows no benefit, or that reveals a worrying side effect, is precisely the trial that doctors and patients most need to know about; when such trials vanish, treatments can appear safer or more effective than the full evidence would warrant. Reviews that pool many studies to reach a verdict — the meta-analyses on which clinical guidelines increasingly rest — are only ever as trustworthy as the sample of studies they manage to find, and that sample is skewed from the very start."
+        },
+        {
+          "id": "D",
+          "text": "Publication bias also feeds the wider crisis of reliability that has troubled several fields in recent years. When only striking, positive outcomes can be published, researchers are pushed, sometimes without quite admitting it to themselves, towards practices that manufacture such outcomes: testing many variables at once and reporting only those that happened to reach significance, or reframing a chance correlation as though it had been predicted all along. The result is a literature top-heavy with exciting claims that later prove impossible to reproduce. If the same journals were willing to publish careful studies that found no effect, much of the pressure to massage weak data into a publishable shape would quietly ease. The problem, in other words, is cultural before it is ever statistical."
+        },
+        {
+          "id": "E",
+          "text": "None of this means that every negative result deserves a place in print, and it would be foolish to pretend otherwise. A study that found nothing because it was too small, poorly designed or badly executed tells us little, and journals are right to reject it; a shelf of uninformative null results would bury the useful ones as surely as bias now buries the negatives. The real difficulty, which critics of reform rightly stress, is telling a genuine, well-founded absence of effect apart from a mere failure of method. That distinction requires judgement, and judgement takes effort. But the answer to a hard problem of quality control is to do the work of quality control, not to throw away a whole category of evidence simply because some of it is weak."
+        },
+        {
+          "id": "F",
+          "text": "Encouragingly, remedies already exist, and some are being tried. A growing number of journals now offer 'registered reports', in which scientists submit their proposed methods for review and are promised publication before the results are known, so that a study stands or falls on the quality of its design rather than on the drama of its outcome. Others have set up outlets dedicated specifically to null and negative findings, and many funding bodies now require the researchers they support to register their trials in advance and to report the results whatever those results turn out to be. Each of these measures attacks the same target: the lazy assumption that a finding is only worth recording when it happens to be positive."
+        },
+        {
+          "id": "G",
+          "text": "What is ultimately needed, though, is not a new rule but a new attitude. As long as scientists are rewarded for the excitement of their conclusions rather than the rigour of their methods, the file drawer will keep filling. We should teach young researchers that a well-conducted experiment yielding a clear 'no' is a genuine contribution to knowledge, not a stain on a curriculum vitae. Failure, honestly reported, is how a discipline learns where its best ideas run out and where new ones must begin. A science that publishes only its successes is not being optimistic; it is quietly lying to itself about what it actually knows, and then calling the lie progress."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "An experiment that disproves a hypothesis should be counted as a failure.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "The writer states that such a result 'is not a failure of science; it is science working exactly as it should'."
+            },
+            {
+              "number": 28,
+              "prompt": "Withholding negative results damages the record on which science depends.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A argues that hiding such results 'distort[s] the very record on which the whole enterprise depends'."
+            },
+            {
+              "number": 29,
+              "prompt": "Chance alone can produce a positive result even when a compound has no effect.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: if the compound does nothing, 'chance alone will still hand one or two of them an apparently positive result'."
+            },
+            {
+              "number": 30,
+              "prompt": "Meta-analyses are unaffected by which studies happen to reach publication.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "The writer says such reviews are only as trustworthy as their sample, which 'is skewed from the very start'."
+            },
+            {
+              "number": 31,
+              "prompt": "Every negative result ought to be published.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'None of this means that every negative result deserves a place in print'."
+            },
+            {
+              "number": 32,
+              "prompt": "Registered reports have been shown to increase the number of fraudulent studies.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "The passage describes registered reports but says nothing about any effect on fraud."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "The central argument of the passage is that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "most positive findings in science are fraudulent."
+                },
+                {
+                  "key": "B",
+                  "text": "negative results deserve to be published."
+                },
+                {
+                  "key": "C",
+                  "text": "scientists should carry out fewer experiments."
+                },
+                {
+                  "key": "D",
+                  "text": "medical research is more reliable than other fields."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A frames the whole essay around the claim that suppressing negative results is a damaging habit."
+            },
+            {
+              "number": 34,
+              "prompt": "In the file-drawer example, the published literature misleads readers because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the positive studies relied on faked data."
+                },
+                {
+                  "key": "B",
+                  "text": "only the minority of studies that found an effect were published."
+                },
+                {
+                  "key": "C",
+                  "text": "the compound was never tested properly."
+                },
+                {
+                  "key": "D",
+                  "text": "reviewers rejected the strongest studies."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: readers see only the handful of positive studies while the negative majority disappears."
+            },
+            {
+              "number": 35,
+              "prompt": "The writer identifies the central difficulty facing reform as",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "persuading journals to increase their page counts."
+                },
+                {
+                  "key": "B",
+                  "text": "the high cost of running large trials."
+                },
+                {
+                  "key": "C",
+                  "text": "distinguishing a genuine null result from a flawed experiment."
+                },
+                {
+                  "key": "D",
+                  "text": "training researchers to use statistics correctly."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the real difficulty is telling 'a genuine, well-founded absence of effect apart from a mere failure of method'."
+            },
+            {
+              "number": 36,
+              "prompt": "According to the final paragraph, lasting change depends chiefly on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "introducing stricter rules for journals."
+                },
+                {
+                  "key": "B",
+                  "text": "changing what scientists are rewarded for."
+                },
+                {
+                  "key": "C",
+                  "text": "funding a greater number of replication studies."
+                },
+                {
+                  "key": "D",
+                  "text": "reducing the total number of journals."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "G"
+              ],
+              "explanation": "Paragraph G: what is needed is 'not a new rule but a new attitude', since the reward system keeps the file drawer filling."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "In the example, twenty laboratories test whether a ______ cures a disease.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "compound"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'testing whether a particular compound cures a disease'."
+            },
+            {
+              "number": 38,
+              "prompt": "Repeating failed experiments wastes money, animals and ______ of effort.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "years"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'wasting money, animals and years of effort'."
+            },
+            {
+              "number": 39,
+              "prompt": "The writer says the problem is ______ before it is statistical.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cultural"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'the problem, in other words, is cultural before it is ever statistical'."
+            },
+            {
+              "number": 40,
+              "prompt": "Some journals now offer registered ______, reviewed before the results are known.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "reports"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: journals 'offer registered reports... before the results are known'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

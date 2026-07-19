@@ -1,0 +1,1371 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/community-volunteering",
+  "title": "Practice Test — Community Volunteering",
+  "targetBand": "9",
+  "createdAt": "2026-07-06T00:05:20.194Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A person telephones to sign up for a community volunteering scheme",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Volunteer coordinator",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "B",
+          "role": "New volunteer",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good afternoon, you've reached Riverside Community Volunteers — Meera speaking. How can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 8088
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Hi there. I've been meaning to get more involved locally for ages, and I'd really like to sign up as a volunteer with your scheme, if you'll have me.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 8016
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "That's wonderful to hear — we're always absolutely delighted to welcome new volunteers. Let me take a few details and get you registered. Could I start with your surname, please?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 12864
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Yes, of course. It's Hargreaves. That's spelt H-A-R-G-R-E-A-V-E-S. People very often want to add a D on the end, but there honestly isn't one — it just finishes in S.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 11664
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Thank you — Hargreaves, ending in S, no D on the end. And can I ask how you first heard about the scheme? It really helps us to know what's working for us.",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 12216
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "I actually saw a poster about it in the window of the little corner shop. I had thought about looking online at some point, but in the end it was the poster that finally prompted me to pick up the phone.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 10248
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "The posters really do seem to do the trick. Now, we run several very different volunteering roles. There's gardening, driving people to their appointments, helping out in the charity shop, and our befriending scheme.",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 15168
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "I did wonder about the gardening for a moment, but I think the befriending role would suit me best. I'm told I'm a good listener, and I'd really like to help people who feel isolated.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 9888
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Befriending is a lovely choice, and honestly it's the role we most need people for right now. Which day of the week would generally suit you best for your visits?",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 10776
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "I'm tied up on Mondays and Fridays with my job, but Wednesday is completely free for me, so let's say Wednesday if that happens to fit with your schedule.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 8040
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "Wednesday works perfectly. And would you prefer a morning or an afternoon slot? Most of our befrienders find that one or the other suits their routine rather better.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 12288
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "I'm much sharper earlier in the day, so I'll go for the morning if that's at all available. By the afternoon I tend to run out of steam, to be honest with you.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 8784
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "A morning befriender it is, then. Before you can start, though, everyone has to attend a short induction session first. The next one happens to be coming up quite soon.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 12672
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "Great, I'd like to get going as quickly as I possibly can. When exactly is that induction session being held?",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 7008
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "It's on the sixteenth of March, which is a Saturday, running from ten until about one. There was going to be one on the ninth, but that's since been cancelled, so it's the sixteenth now.",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 12456
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "The sixteenth suits me absolutely fine. And whereabouts exactly do I need to go for it? I'm afraid I don't know your building terribly well just yet.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 9264
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "We'll be in the Bramley Room, which is up on the first floor of the community centre. Do be careful not to go to the Oakfield Room downstairs — that's where the first-aid course meets.",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 11832
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "The Bramley Room, first floor — noted. Is there anything in particular I need to bring along with me on the day itself?",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 7464
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Tea and coffee are provided throughout, but the session runs right over the middle of the day, so do bring a packed lunch to keep you going. It's a fairly full and busy morning.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 11424
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "A packed lunch — will do. And is there any paperwork or any checks I should be sorting out beforehand? I imagine there's some sort of vetting for this kind of work.",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 9648
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "There is, yes. Because you'll be visiting people in their own homes, we do need you to provide two references before you can start — ideally people who have known you for a good while.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 12312
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "That's no problem whatsoever. My old manager and a long-standing neighbour would both be very happy to vouch for me. Is there anything else at all I should know about?",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 9624
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "Just the commitment, really. We ask our befrienders for a minimum of two hours a week, so it's genuinely very manageable. And don't worry — any travel costs you have will be fully reimbursed.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 14424
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Two hours a week is easily doable for me. And it's really good to know the travel is covered — that was one small thing I'd been slightly wondering about, actually.",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 8976
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "You're all set, then. I'll email you the joining pack and a little map to the Bramley Room today, and we'll look forward to seeing you at the induction on the sixteenth.",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 11160
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "Brilliant, thank you so much, Meera. I'm really looking forward to getting started and to meeting some of the other volunteers on the day.",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 7800
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "We're so glad to have you on board, Mr Hargreaves. Welcome aboard — it truly does make a real difference to the people we support, honestly it does.",
+          "audio": "audio/p1_s027.mp3",
+          "durationMs": 10680
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "A",
+          "text": "Oh, and one last little tip — do wear something comfortable and casual to the induction; there's a short walk over to see the day centre as part of it, so you'll be on your feet for a bit.",
+          "audio": "audio/p1_s028.mp3",
+          "durationMs": 12048
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Riverside Community Volunteers — Registration",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Hargreaves"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "He spells his surname H-A-R-G-R-E-A-V-E-S, i.e. Hargreaves, with no D."
+            },
+            {
+              "number": 2,
+              "prompt": "Heard about the scheme from a ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "poster"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "He saw a poster in the corner shop window, rather than looking online."
+            },
+            {
+              "number": 3,
+              "prompt": "Volunteering role chosen: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "befriending"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "He picks the befriending role rather than the gardening he first considered."
+            },
+            {
+              "number": 4,
+              "prompt": "Available on (day): ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Wednesday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "Wednesday is free; Mondays and Fridays are taken up with work."
+            },
+            {
+              "number": 5,
+              "prompt": "Preferred slot: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "morning"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "He chooses the morning because he is sharper earlier in the day."
+            },
+            {
+              "number": 6,
+              "prompt": "Induction date: the ______ of March",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "sixteenth",
+                "16"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "The induction is on the sixteenth of March; the ninth was cancelled."
+            },
+            {
+              "number": 7,
+              "prompt": "Induction venue: the ______ Room",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Bramley"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "It is held in the Bramley Room, not the Oakfield Room downstairs."
+            },
+            {
+              "number": 8,
+              "prompt": "Bring: a packed ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "lunch"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "Volunteers should bring a packed lunch as the session runs over midday."
+            },
+            {
+              "number": 9,
+              "prompt": "Must provide: two ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "references"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s021"
+              ],
+              "explanation": "Two references are required before starting home visits."
+            },
+            {
+              "number": 10,
+              "prompt": "Minimum commitment: ______ hours a week",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "two",
+                "2"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "The minimum commitment is two hours a week."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A manager's talk introducing a community centre and its food bank",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Community centre manager",
+          "voice": "en-NZ-MollyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Hello everyone, and thank you all so much for coming along this evening. I'm Karen, the manager here at Elmswood Community Centre, and I've been asked to tell you a bit about what we do — especially our food bank — and, most importantly of all, how you can help us.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 18552
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "Let me clear up the most common misunderstanding straight away. When people picture a food bank, they imagine cupboards crammed with tins, and they assume that what we're always crying out for is more tinned food. In fact, the single most useful thing you can give us is a cash donation, because it lets us buy exactly what's running short, in bulk, at wholesale prices.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 24792
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "That genuinely surprises people, but a pound given to us stretches much, much further than a pound spent in the supermarket. So please don't ever feel your contribution is somehow less worthy if it's money rather than groceries — quite the opposite, I promise you.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 17952
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Now, how does someone actually go about using the food bank? This matters, because you may well know families who need us. You can't simply walk in off the street and collect a parcel; you first need a referral voucher, which comes from a doctor, a social worker, or the local school.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 19848
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "Once you've got hold of that voucher, collection itself is very straightforward, but do please note that our times have recently changed. We used to open for collections on Tuesday mornings, but from now on it will be Thursday afternoons instead, between two and five o'clock.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 18432
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Right, on to the really exciting bit — how you yourselves can lend a hand, because we genuinely could not run this place without our volunteers. There are all sorts of ways to get stuck in, whatever your particular skills or however much spare time you happen to have.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 17688
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "The two roles we are most desperately short of at the moment are these. First, we badly need people to sort and pack donations — checking dates, bagging things up, and keeping the store room in good order. And second, we need drivers to deliver parcels to housebound people who simply can't get to us.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 21120
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "Other kinds of help are very welcome too, of course — the café here always likes an extra pair of hands, and we run the occasional fundraising event — but sorting and driving are really where the pinch is being felt most right now.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 15000
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "I should stress that everything we do here is free at the point of use, and we never, ever turn anyone away simply for lack of money. We rely completely on the generosity of local people and local businesses to keep that particular promise going.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 16560
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "Let me quickly run you through the different parts of the centre now, so that you know what's on offer and where to point people. A few things have changed recently, so do bear with me for a minute.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 13056
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "The community café, over by the main entrance, is really the beating heart of the place — a warm, cheap meal and some good company. The great news is that it has just extended its hours, and it now stays open right the way through until seven in the evening.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 17448
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "Right next to the café is our advice desk, where you can get free, confidential help with debt, benefits and housing problems. That service is in absolutely enormous demand, so it works strictly by appointment only — please don't just turn up on the day hoping to be seen.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 18840
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "Upstairs we run a children's playgroup on three mornings a week. It's tremendously popular, I'm afraid — so popular, in fact, that it is completely full at the moment and there's a waiting list, though do add your name, because spaces genuinely do come up.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 17688
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "We've also got a computer suite at the back, with a dozen machines and free internet, mainly aimed at people doing job searches or filling in online forms. It's always staffed by trained volunteers, so there's someone on hand if the technology suddenly defeats you.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 17784
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "And finally, our clothing exchange, which some of you may not even have heard of before. It's a beautifully simple idea: you bring in clothes you no longer wear, and you take away whatever you happen to need, all completely free of charge — not a penny changes hands.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 18288
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "So that's a whistle-stop tour of Elmswood for you. Whether you can spare an hour a week or a whole day, whether you'd like to sort donations, drive a van, or simply make a donation, there really is a place for you here. Do come and have a chat with me afterwards.",
+          "audio": "audio/p2_s016.mp3",
+          "durationMs": 18528
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The food bank says it most needs donations of",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "tinned food."
+                },
+                {
+                  "key": "B",
+                  "text": "cash."
+                },
+                {
+                  "key": "C",
+                  "text": "clothing."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "Contrary to the tinned-food assumption, cash is most useful because it can be spent in bulk."
+            },
+            {
+              "number": 12,
+              "prompt": "To collect a food parcel, a person must first",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "pay a small fee."
+                },
+                {
+                  "key": "B",
+                  "text": "obtain a referral voucher."
+                },
+                {
+                  "key": "C",
+                  "text": "become a member."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s004"
+              ],
+              "explanation": "You cannot walk in; you first need a referral voucher from a doctor, social worker or school."
+            },
+            {
+              "number": 13,
+              "prompt": "Food parcels can now be collected on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Tuesday mornings."
+                },
+                {
+                  "key": "B",
+                  "text": "Thursday afternoons."
+                },
+                {
+                  "key": "C",
+                  "text": "Saturday mornings."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "Collection has moved from Tuesday mornings to Thursday afternoons."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO volunteer roles are most needed at the moment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "sorting and packing donations"
+            },
+            {
+              "key": "B",
+              "text": "delivering parcels by car"
+            },
+            {
+              "key": "C",
+              "text": "serving in the café"
+            },
+            {
+              "key": "D",
+              "text": "organising fundraising events"
+            },
+            {
+              "key": "E",
+              "text": "helping in the garden"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "B"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s007",
+            "p2_s008"
+          ],
+          "explanation": "The two roles most needed are sorting/packing donations and driving to deliver parcels; café and fundraising help are merely welcome."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the speaker say about each part of the centre? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "has recently extended its opening hours"
+            },
+            {
+              "key": "B",
+              "text": "can only be used by appointment"
+            },
+            {
+              "key": "C",
+              "text": "currently has a waiting list"
+            },
+            {
+              "key": "D",
+              "text": "is staffed by trained volunteers"
+            },
+            {
+              "key": "E",
+              "text": "lets you take items away for free"
+            },
+            {
+              "key": "F",
+              "text": "has closed down for good"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the community café",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "The café has just extended its hours and now closes at seven."
+            },
+            {
+              "number": 17,
+              "prompt": "the advice desk",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "Because it is in such demand, the advice desk works by appointment only."
+            },
+            {
+              "number": 18,
+              "prompt": "the children's playgroup",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "The playgroup is full and currently has a waiting list."
+            },
+            {
+              "number": 19,
+              "prompt": "the computer suite",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "The computer suite is always staffed by trained volunteers."
+            },
+            {
+              "number": 20,
+              "prompt": "the clothing exchange",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "At the clothing exchange you take away what you need free of charge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students discuss a study on the social impact of volunteering",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-ThomasNeural"
+        },
+        {
+          "id": "B",
+          "role": "Anna",
+          "voice": "en-AU-NatashaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Leo",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Right, come in and settle down, both of you. I've read carefully through your draft on the social impact of volunteering, and there's a great deal to like in it, but we do need to tighten several things up today. Let's start with your core research question.",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 15504
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "Thanks. So, our study is about the social impact of volunteering — but we've decided to look specifically at the effect on the volunteers themselves, rather than on the people they help, which is where nearly all of the existing research seems to concentrate.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 15816
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "Good — that's a genuinely under-researched angle, and it's a very sensible way to make your project stand out from the crowd. So how exactly are you proposing to measure that impact in practice?",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 11592
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "We thought long and hard about simply doing a round of one-off interviews, but impact really builds up gradually over time, so instead we're going to run a survey that we repeat with the same volunteers at three separate points across the year.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 12240
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "A repeated survey is exactly the right instrument for a question that's fundamentally about change over time. It's more work, of course, but far more revealing. Now, what's giving you the most trouble as you plan it all out?",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 14304
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "Recruiting people honestly isn't the issue — the centre has loads of volunteers happy to take part. What really worries me is keeping them involved right across all three rounds; people drift away, and if too many drop out then our results simply fall apart.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 16632
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "That's the classic danger with any longitudinal design, and you're wise to see it coming so early. One very practical tip is to build in small reminders, and a little bit of a personal relationship, so that people feel their continued involvement genuinely matters to you.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 15912
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "That's really helpful, we'll definitely factor that in. Was there anything about the design itself that you thought we'd overlooked or missed out completely?",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 9312
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Yes — one rather significant thing. At the moment you're only tracking the volunteers. To claim any real effect at all, you'll need a comparison group of similar people who don't volunteer, otherwise you simply can't rule out other explanations for what you find.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 16128
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "B",
+          "text": "Ah, a control group of non-volunteers. That hadn't actually occurred to us, but it makes complete sense now you say it. We'll see if we can recruit some through the very same neighbourhood.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 12888
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Do. Now let's make sure the practical side of things is under control too. Talk me through where each separate part of the project has actually got to. What about your pilot interviews?",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 12576
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "Oh, those are done and dusted — we've already finished the pilot interviews completely, and they turned out to be incredibly useful for refining the wording of our questions.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 9000
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "Great. Now, honestly, your research question still isn't quite there yet. It's a little too wide as it currently stands — it really still needs narrowing down further before you can properly move forward with it.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 13848
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "B",
+          "text": "We rather suspected as much, to be fair. We'll sharpen it right up this week. What about the ethics approval — that's always the bit that quietly frightens me the most.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 11784
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "Leave the ethics form with me — because it involves repeated contact with the same participants over time, I'll handle the whole submission to the committee myself and keep you both closely posted on progress.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 11136
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "C",
+          "text": "That's a real relief, thank you. Anna, do you want to take on the survey design, given that you're the one who's done all the reading on questionnaire wording?",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 9600
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "B",
+          "text": "Happy to. I'll draft the survey design and circulate it round — so the survey is mine, then. And Leo, you're much better with the software than I am, so the coding is really your department.",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 13848
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "C",
+          "text": "Fair enough — I'll take on the data coding once the first wave of responses starts to come in; I've used that particular analysis package plenty of times, so the coding is my job.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 9792
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "B",
+          "text": "And what about the poster for the departmental showcase at the end — should we get a head start on that as well?",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 6480
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "No, don't touch the poster just yet. There's really no sense at all in designing it before you actually have any results to show, so leave that one right until the very end.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 10536
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "C",
+          "text": "Understood. So, to recap: we sharpen the question, you handle ethics, Anna takes the survey, I do the coding, and the poster comes last of all. I think that really is everything.",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 12312
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "A",
+          "text": "That's a genuinely solid plan. Get me the revised research question by Monday and we'll take another good look at it together before you launch the full pilot survey.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 9936
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "B",
+          "text": "One last quick question before we finish — how large should the comparison group actually be? Should it match our volunteer sample exactly, or can it be a bit smaller if recruitment turns out to be tricky?",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 13536
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "A",
+          "text": "Aim to match them as closely as you reasonably can, but don't lose any sleep if the comparison group ends up slightly smaller — what matters far more is that the two groups are genuinely similar in age and in background.",
+          "audio": "audio/p3_s024.mp3",
+          "durationMs": 12048
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The study will focus on the effect of volunteering on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the people who receive help."
+                },
+                {
+                  "key": "B",
+                  "text": "the volunteers themselves."
+                },
+                {
+                  "key": "C",
+                  "text": "the organisations involved."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "They chose to study the effect on the volunteers themselves, unlike most existing research."
+            },
+            {
+              "number": 22,
+              "prompt": "They will collect their data mainly by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a series of one-off interviews."
+                },
+                {
+                  "key": "B",
+                  "text": "a survey repeated over time."
+                },
+                {
+                  "key": "C",
+                  "text": "analysing existing documents."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "They will run a survey repeated with the same volunteers at three points in the year."
+            },
+            {
+              "number": 23,
+              "prompt": "Anna's main concern about the study is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "finding enough participants."
+                },
+                {
+                  "key": "B",
+                  "text": "keeping participants involved over time."
+                },
+                {
+                  "key": "C",
+                  "text": "analysing the results."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "Recruitment is fine; she worries about people dropping out across the three rounds."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor advises them to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "add a comparison group."
+                },
+                {
+                  "key": "B",
+                  "text": "shorten the survey."
+                },
+                {
+                  "key": "C",
+                  "text": "interview the managers."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s009"
+              ],
+              "explanation": "He says they need a comparison group of non-volunteers to rule out other explanations."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What is the current status of each part of the project? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "has already been finished"
+            },
+            {
+              "key": "B",
+              "text": "still needs narrowing down"
+            },
+            {
+              "key": "C",
+              "text": "will be handled by the tutor"
+            },
+            {
+              "key": "D",
+              "text": "is Leo's task"
+            },
+            {
+              "key": "E",
+              "text": "is Anna's task"
+            },
+            {
+              "key": "F",
+              "text": "will be left until the end"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the pilot interviews",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "The pilot interviews are done and dusted."
+            },
+            {
+              "number": 26,
+              "prompt": "the research question",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "The research question is too wide and still needs narrowing down."
+            },
+            {
+              "number": 27,
+              "prompt": "the ethics form",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "The tutor will handle the ethics submission himself."
+            },
+            {
+              "number": 28,
+              "prompt": "the survey design",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s017"
+              ],
+              "explanation": "Anna will draft the survey design."
+            },
+            {
+              "number": 29,
+              "prompt": "the data coding",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "Leo will take on the data coding using the analysis package."
+            },
+            {
+              "number": 30,
+              "prompt": "the showcase poster",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s020"
+              ],
+              "explanation": "The poster is to be left until the very end, after results exist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on social capital and community networks",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-GB-SoniaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good morning. In this lecture I want to introduce one of the most influential ideas in all of modern social science — the concept of social capital — and to explain why it has become so absolutely central to how we now think about communities and, indeed, about volunteering.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 15888
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "The term itself has quite a long history, but it was popularised above all by the academic Robert Putnam, whose work during the nineteen nineties carried it to an enormous audience well beyond the walls of the university.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 12024
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "Putnam's most famous work carries a wonderfully memorable title: Bowling Alone. The image is of Americans who once bowled together in organised leagues but who are now increasingly bowling alone, and he used it as a vivid symbol of fraying community life.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 15384
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "So what exactly is social capital? At its very simplest, it is the value that is found in social networks — the idea that our relationships and connections are themselves a genuine kind of resource, every bit as real as money in the bank or as skills inside our heads.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 15624
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "Just as a factory represents physical capital, and a good education represents human capital, so the whole web of relationships that surrounds each one of us represents social capital — and it can, remarkably, be measured, spent, and steadily built up over the years.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 15456
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "Now for a crucial distinction. Researchers generally divide social capital into two broad types. The first of these is bonding capital, and the second is bridging capital, and the difference between the two of them matters enormously for how a community actually functions.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 16584
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Bonding capital describes the strong ties found within a tight group — think of a close family, or a group of very old friends. Crucially, bonding capital links people who are already similar to one another, and it gives us support and a warm sense of belonging.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 15264
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "Bridging capital is rather different, and in some ways more powerful. Bridging ties reach right across social boundaries; they connect different groups who would not otherwise ever meet — people of another generation, another background, or another neighbourhood entirely.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 15456
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Why does the distinction matter so much? Because a community that is rich in bonding but poor in bridging can become rather inward-looking, even suspicious of outsiders, whereas bridging ties are precisely what allow information, opportunity and tolerance to flow freely between groups.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 16848
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "Underpinning the whole of this is one absolutely essential ingredient: trust. Dense social networks steadily build trust between people, and that trust, in its turn, is what makes cooperation possible — from lending a neighbour a ladder to running an entire voluntary organisation.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 16824
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "Putnam was particularly interested in why social capital appeared to be declining across the late twentieth century. He pointed his finger at several different culprits, but the one that attracted by far the most attention and debate was television.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 14304
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "His argument was that, as people spent more and more of their evenings watching television alone at home, they correspondingly spent far less time in the clubs, the committees and the associations that had traditionally knitted whole communities together.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 13512
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "The consequences of all this are far from trivial. A large body of research now firmly links high levels of social capital to a whole range of benefits, and one of the most striking of these is better health — well-connected people simply tend to live longer, healthier lives.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 16032
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "The effects extend well beyond health, too: communities with strong social networks tend to have lower crime, better-performing schools, and noticeably more responsive local government. The relationships, in other words, do real and genuinely measurable work for us.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 16440
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "Which brings us very neatly back to volunteering. Volunteering is one of the most direct and reliable ways in which ordinary people build social capital — every single shift at a food bank or a hospital creates brand-new ties and quietly reinforces the older ones.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 15456
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "When you volunteer, you are not only helping the immediate recipient of that help; you are also weaving yourself into a much wider web of relationships, and in doing exactly that you strengthen the whole fabric of your surrounding community.",
+          "audio": "audio/p4_s016.mp3",
+          "durationMs": 12744
+        },
+        {
+          "id": "p4_s017",
+          "speaker": "A",
+          "text": "There are, of course, some serious criticisms of the theory. Certain scholars argue that social capital is frustratingly hard to measure with any precision, while others warn that it can have a darker side — the very same tight bonds that support a group can also work to exclude the outsider.",
+          "audio": "audio/p4_s017.mp3",
+          "durationMs": 16824
+        },
+        {
+          "id": "p4_s018",
+          "speaker": "A",
+          "text": "Nevertheless, the core insight has proved remarkably durable over time. Relationships are a resource; that resource can either grow or decay; and the everyday choices we make — including whether or not we give up our time — help in the end to decide which way it goes.",
+          "audio": "audio/p4_s018.mp3",
+          "durationMs": 15984
+        },
+        {
+          "id": "p4_s019",
+          "speaker": "A",
+          "text": "In next week's session we'll look at how various governments have tried, with decidedly mixed success, to rebuild social capital through deliberate policy, and we'll ask whether trust, once it has been lost, can ever really be manufactured from the top down.",
+          "audio": "audio/p4_s019.mp3",
+          "durationMs": 14280
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD for each answer.",
+          "layout": "notes",
+          "title": "Social Capital and Community Networks — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The concept was popularised by Robert ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Putnam"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "It was popularised above all by the academic Robert Putnam."
+            },
+            {
+              "number": 32,
+              "prompt": "His famous book is titled Bowling ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Alone"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "His most famous work is titled Bowling Alone."
+            },
+            {
+              "number": 33,
+              "prompt": "Social capital is the value found in social ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "networks"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "It is the value found in social networks."
+            },
+            {
+              "number": 34,
+              "prompt": "The two types are bonding capital and ______ capital.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "bridging"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "The two broad types are bonding capital and bridging capital."
+            },
+            {
+              "number": 35,
+              "prompt": "Bonding capital links people who are already ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "similar"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s007"
+              ],
+              "explanation": "Bonding capital links people who are already similar to one another."
+            },
+            {
+              "number": 36,
+              "prompt": "Bridging ties connect ______ groups.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "different"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "Bridging ties connect different groups who would not otherwise meet."
+            },
+            {
+              "number": 37,
+              "prompt": "Dense networks build ______ between people.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "trust"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Dense social networks build trust, which makes cooperation possible."
+            },
+            {
+              "number": 38,
+              "prompt": "Putnam blamed the decline largely on ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "television"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s011"
+              ],
+              "explanation": "The culprit that attracted the most attention was television."
+            },
+            {
+              "number": 39,
+              "prompt": "High social capital is linked to better ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "health"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s013"
+              ],
+              "explanation": "One of the most striking benefits is better health and longer life."
+            },
+            {
+              "number": 40,
+              "prompt": "Volunteering is a key way to ______ social capital.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "build"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s015"
+              ],
+              "explanation": "Volunteering is a direct way in which ordinary people build social capital."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

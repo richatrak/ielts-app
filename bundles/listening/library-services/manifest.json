@@ -1,0 +1,1371 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/library-services",
+  "title": "Practice Test — Library Services",
+  "targetBand": "9",
+  "createdAt": "2026-07-05T23:36:54.630Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A new resident phones a public library to join and reserve a study room",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Library assistant",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "New member",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, you've come through to the membership desk at Ashford Central Public Library. My name is Denise — how can I help you this morning?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 8544
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Oh, hello. I've recently moved to the area, and I'd like to join the library. And if it's at all possible, I'd also like to reserve one of your study rooms for next week.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 11688
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Absolutely, I can arrange both of those for you right now, over the phone. Let me open a new membership record first. Could I take your full name, please?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 10464
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Yes, of course. It's Daniel Whitcombe. The surname is spelt W-H-I-T-C-O-M-B-E. A lot of people leave out the T in the middle, but it really is there.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 12024
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Thank you — Whitcombe, with the T. And what's your new address? I'll need that both for our records and so we can post your membership card out to you.",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 9432
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "I'm at number forty-two Larkspur Road. That's L-A-R-K-S-P-U-R. It's just off the high street, very close to the old cinema, if you happen to know the spot.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 11496
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Lovely, Larkspur Road. Now, for all new members we do need to see proof of address. A recent utility bill is ideal, though a bank statement works perfectly well too.",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 11712
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "I've got a gas bill from last week, so a utility bill it is, then. Shall I bring that along with me when I come in to collect the card?",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 8688
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Yes, please do. Now, we offer two kinds of card. There's a standard membership, which is free, and a premium one at twelve pounds a year that adds e-magazines and extra loans.",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 12120
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "I think the standard membership will be plenty for me for the time being. I can always upgrade to premium later on if I find that I really need those extras.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 9600
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "That's fine. Your card will be printed overnight and ready to collect from Thursday onwards — not Wednesday, I'm afraid, as the card printer is being serviced that particular day.",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 10536
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "Thursday's perfect. I'll pop in after work, then. Now, about that study room — how does the booking side of things actually work here?",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 9936
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Certainly. We have several bookable rooms of different sizes. The most popular by far is the Oakwood Room, which seats six people and has a large screen for presentations.",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 11136
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "The Oakwood Room sounds absolutely ideal — I'll be preparing for a group presentation with some colleagues. Whereabouts in the building is it, exactly?",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 9408
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "It used to be down on the ground floor, but after last year's refurbishment it moved up to the first floor, just past the reference section and the newspapers.",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 8904
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "First floor, got it. And would I be able to book it for next Tuesday? That's the one day when the whole group happens to be free.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 9384
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "Let me just check the diary for you… Tuesday, yes, there's availability. I'd first thought Monday looked clearer, but Monday is actually fully booked, so Tuesday really is your best bet.",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 12216
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "Tuesday it is, then. And how long are we allowed to keep the room for? We might well need a good chunk of the afternoon to rehearse properly.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 9792
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Each group may book the room for a maximum of three hours in any one sitting. We used to allow four, but demand has grown so much recently that it's three now.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 9936
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "Three hours should be more than enough for the four of us. And is there any charge at all for using the room itself?",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 7344
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "The room is completely free to use, but we do take a refundable deposit of ten pounds, which you get straight back as long as you leave the room tidy and finish on time.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 9552
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "That seems very fair indeed. So, just to confirm everything: standard membership, card ready on Thursday, and the Oakwood Room booked for next Tuesday. Have I got all that right?",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 11808
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "That's exactly right. I'll send you a confirmation by email as well, so you've got it in writing. Could I just take a contact number in case anything changes with the booking?",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 10944
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "Sure, it's my mobile — I'll read it out to you now. And thank you, honestly, you've made all of this really straightforward for me.",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 8544
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "You're very welcome, Mr Whitcombe. One more thing while I have you — the library's opening hours have changed recently, and it's worth knowing.",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 8904
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "A",
+          "text": "We're now open until eight in the evening on weekdays, which is later than before, and until five o'clock on Saturdays. We're closed all day on Sundays for the time being.",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 10440
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "B",
+          "text": "That's really handy, the later weekday hours especially. I often can't get anywhere much before six, so staying open until eight makes a genuine difference to me.",
+          "audio": "audio/p1_s027.mp3",
+          "durationMs": 9960
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "A",
+          "text": "I thought that might help. And do bear in mind that the study rooms get extremely busy around exam season, so it's always worth booking a week or two ahead if you can.",
+          "audio": "audio/p1_s028.mp3",
+          "durationMs": 9792
+        },
+        {
+          "id": "p1_s029",
+          "speaker": "B",
+          "text": "Good to know. I'll make a habit of booking nice and early, then. Thanks again for all your help this morning, Denise — you've been brilliant.",
+          "audio": "audio/p1_s029.mp3",
+          "durationMs": 9744
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "Ashford Central Library — New Membership & Room Booking",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Whitcombe"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s004"
+              ],
+              "explanation": "The caller spells his surname W-H-I-T-C-O-M-B-E, i.e. Whitcombe."
+            },
+            {
+              "number": 2,
+              "prompt": "Address: 42 ______ Road",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Larkspur"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "He lives at number forty-two Larkspur Road, spelled L-A-R-K-S-P-U-R."
+            },
+            {
+              "number": 3,
+              "prompt": "Proof of address needed: a recent ______ bill",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "utility"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s007"
+              ],
+              "explanation": "A recent utility bill is ideal; a bank statement is only the alternative."
+            },
+            {
+              "number": 4,
+              "prompt": "Card type chosen: ______ membership",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "standard"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "He picks the standard membership rather than the premium one."
+            },
+            {
+              "number": 5,
+              "prompt": "Card ready to collect from: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Thursday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s011"
+              ],
+              "explanation": "The card is ready from Thursday, not Wednesday when the printer is serviced."
+            },
+            {
+              "number": 6,
+              "prompt": "Study room booked: the ______ Room",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Oakwood"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s013"
+              ],
+              "explanation": "The most popular room, the Oakwood Room, is chosen."
+            },
+            {
+              "number": 7,
+              "prompt": "Room is located on the ______ floor",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "first"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s015"
+              ],
+              "explanation": "It moved from the ground floor up to the first floor after the refurbishment."
+            },
+            {
+              "number": 8,
+              "prompt": "Room booked for (day): ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Tuesday"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s016"
+              ],
+              "explanation": "Tuesday is booked because Monday is fully booked."
+            },
+            {
+              "number": 9,
+              "prompt": "Maximum booking length: ______ hours",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "three",
+                "3"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "The maximum is now three hours, reduced from the previous four."
+            },
+            {
+              "number": 10,
+              "prompt": "Refundable deposit: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "ten",
+                "10"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s021"
+              ],
+              "explanation": "A refundable deposit of ten pounds is taken for the room."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A librarian's talk introducing a public library's new digital services",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Digital services librarian",
+          "voice": "en-AU-NatashaNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Right, if everyone could gather round for a moment — welcome, and thank you all for coming to this short briefing on the new digital services we've launched here at Millbrook Library. I'll try to keep it brisk, and then you're very welcome to go off and explore on your own.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 16920
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "Let me start with the change most of you have been asking about, which is our e-book and audiobook service. We switched to a new provider this year, and the headline improvement isn't the size of the catalogue, as many people assume — it's that there are no waiting lists any more, because a digital title never runs out of copies.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 20088
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "Borrowing couldn't be simpler. You sign in with your library card number and a four-digit PIN, and that's it. There's no separate app to download now — the whole thing runs straight inside your web browser, which has been a real relief for members with older phones and tablets.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 17664
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Now for the part I'm personally most excited about: the Maker Corner, which we've tucked away at the back of the ground floor. It's a small but well-equipped workshop, open to every member, and its star attraction is, without any doubt, the brand-new 3D printer.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 17160
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "One important word of warning about that printer, though. It is enormously popular, so you must book a slot in advance — you genuinely can't just wander over and start using it. And while the machine itself costs nothing to use, we do ask you to pay for the plastic filament by weight.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 19056
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "Sitting alongside the 3D printer, we've added a vinyl cutter, a sewing machine, and a bank of laptops loaded with design software. The sewing machine, I should mention, was very kindly donated by the local craft guild, so please do treat it with a little bit of care.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 17664
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "Let me turn now to opening hours, because these have genuinely changed and they do catch people out. From this month, the digital zone and the Maker Corner stay open considerably later than the rest of the building — right up until nine o'clock in the evening on weekdays.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 16680
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "Weekends are a little more restricted, mind you. On Saturdays the whole library closes at five, and on Sundays our digital services are available online only — the physical building itself stays firmly shut all day.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 15288
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "People always want to know exactly what costs money and what doesn't, so let me be crystal clear. Borrowing e-books and audiobooks won't cost you a penny; it's completely free. And the same goes for our weekly technology drop-in, a friendly session where volunteers help you with phones, tablets and laptops at no charge at all.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 22200
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "The things you do have to pay for are fairly minor. Printing documents on paper is ten pence a sheet, the 3D printer's filament is charged by weight, as I said, and if you'd like to hire the little meeting pod for a private call, there's a modest fee for each hour.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 16992
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "Let me quickly orient you around the building, because a few of the areas have shifted about. The children's library has just been completely refurbished, and it reopened only last week with a wonderful new storytelling area and a much brighter reading corner.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 16824
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "The local history room, which is upstairs on the second floor, is a real treasure. However, it's staffed only part-time, so if you want to consult the rare maps and the old photographs, you'll need to arrange your visit in advance.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 14952
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "The meeting pod, which I mentioned a moment ago, is the little glass room just by the entrance. It's bookable, and there's that small charge, but it is the only place in the whole library where you are actually allowed to take a phone call.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 14928
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "Down here on the ground floor we've installed a brand-new returns machine. You no longer have to queue at the desk to bring your books back — you simply drop each item into the slot, and the system checks it in by self-service, entirely automatically.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 15840
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "And finally, the entire top floor is now our silent study area. Please, absolutely no talking and no phone calls at all up there — it's the one space we keep strictly quiet, and our regular readers really do complain if that rule isn't respected.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 17064
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "So, to sum all of that up: sign in with your card and PIN for the e-books, remember to book ahead for both the 3D printer and the local history room, and note that the digital zone now stays open until nine. Right — off you go and enjoy exploring.",
+          "audio": "audio/p2_s016.mp3",
+          "durationMs": 16656
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The main advantage of the new e-book service is that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the catalogue is much larger."
+                },
+                {
+                  "key": "B",
+                  "text": "there are no longer any waiting lists."
+                },
+                {
+                  "key": "C",
+                  "text": "borrowing charges are lower."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s002"
+              ],
+              "explanation": "The speaker says the headline improvement is not catalogue size but that there are no waiting lists."
+            },
+            {
+              "number": 12,
+              "prompt": "To use the 3D printer, members must",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "book a slot in advance."
+                },
+                {
+                  "key": "B",
+                  "text": "pay a membership fee."
+                },
+                {
+                  "key": "C",
+                  "text": "bring their own materials."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "You must book a slot in advance; only the filament is paid for, and the machine itself is free."
+            },
+            {
+              "number": 13,
+              "prompt": "Compared with the rest of the building, the digital zone now",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "opens earlier in the morning."
+                },
+                {
+                  "key": "B",
+                  "text": "stays open later in the evening."
+                },
+                {
+                  "key": "C",
+                  "text": "keeps exactly the same hours."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "The digital zone stays open later, until nine in the evening on weekdays."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO services are free of charge?",
+          "options": [
+            {
+              "key": "A",
+              "text": "borrowing e-books and audiobooks"
+            },
+            {
+              "key": "B",
+              "text": "the 3D printer's filament"
+            },
+            {
+              "key": "C",
+              "text": "printing documents on paper"
+            },
+            {
+              "key": "D",
+              "text": "the weekly technology drop-in"
+            },
+            {
+              "key": "E",
+              "text": "hiring the meeting pod"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "D"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s009",
+            "p2_s010"
+          ],
+          "explanation": "E-books and the weekly technology drop-in are free; filament, paper printing and the meeting pod all carry a charge."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the speaker say about each area of the library? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "has recently been refurbished"
+            },
+            {
+              "key": "B",
+              "text": "must be arranged in advance"
+            },
+            {
+              "key": "C",
+              "text": "is the only place phone calls are allowed"
+            },
+            {
+              "key": "D",
+              "text": "now works by self-service"
+            },
+            {
+              "key": "E",
+              "text": "no talking is permitted"
+            },
+            {
+              "key": "F",
+              "text": "is temporarily closed for repairs"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the children's library",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s011"
+              ],
+              "explanation": "It has just been completely refurbished and reopened last week."
+            },
+            {
+              "number": 17,
+              "prompt": "the local history room",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s012"
+              ],
+              "explanation": "Because it is staffed part-time, visits must be arranged in advance."
+            },
+            {
+              "number": 18,
+              "prompt": "the meeting pod",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s013"
+              ],
+              "explanation": "It is the only place in the library where a phone call may be taken."
+            },
+            {
+              "number": 19,
+              "prompt": "the returns machine",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s014"
+              ],
+              "explanation": "Books are now returned by self-service, automatically."
+            },
+            {
+              "number": 20,
+              "prompt": "the top-floor study area",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s015"
+              ],
+              "explanation": "It is a silent study area where no talking is permitted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students plan an information-literacy research project",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-RyanNeural"
+        },
+        {
+          "id": "B",
+          "role": "Priya",
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Sam",
+          "voice": "en-NZ-MitchellNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Come in, both of you, take a seat. Let's use this tutorial to pin down your information-literacy project properly, because the proposal deadline is creeping up on us. Remind me where you'd got to when we last spoke.",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 14016
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "Sure. Originally we wanted to look at how students use the library catalogue in general, but we felt that was far too broad, so we've narrowed it right down. We're now focusing specifically on how first-year students judge whether an online source is trustworthy.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 17040
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "A",
+          "text": "That's a much sharper focus, and I'm pleased you've resisted the temptation to do everything at once. Evaluating credibility really is the skill they most struggle with. So how exactly are you planning to gather your data?",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 13728
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "C",
+          "text": "We went back and forth on this one. We seriously considered running a couple of focus groups, but in the end we think we'll get far richer detail from a series of short observation sessions — actually watching students search in real time, rather than just asking them what they did afterwards.",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 17784
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "A",
+          "text": "Observation is ambitious, but when it's done well it can be genuinely rewarding. What is it that's worrying you most about the design at this stage?",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 9096
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "B",
+          "text": "Honestly, it isn't recruitment this time — we've got plenty of volunteers lined up already. My real worry is consistency. If Sam and I each watch different students and end up scoring them by slightly different standards, our data simply won't be comparable.",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 16776
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "A",
+          "text": "That's a very mature concern to have raised, and you're quite right to flag it now rather than later. The standard fix is to agree a detailed scoring rubric in advance, and, ideally, for the two of you to score the first few sessions side by side until your judgements reliably line up.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 16944
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "C",
+          "text": "That makes a great deal of sense. We could trial the rubric in a pilot session next week and iron out any disagreements before the real data collection actually begins.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 10584
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Good plan. Now let's divide up the workload so that nothing falls through the cracks between the three of you. Where have you got to with the literature review?",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 10056
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "B",
+          "text": "That's actually the one thing we can tick off completely — the literature review is finished and fully written up. We ended up reading far more widely than we'd expected to, so we're really confident it's solid.",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 12816
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "Excellent, that's one major component out of the way already. And what about the scoring rubric that we were just discussing a moment ago?",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 8616
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "C",
+          "text": "We decided that one's simply too important to split up. Priya and I are going to draft the rubric together, so that we both understand every single criterion in exactly the same way.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 11952
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "B",
+          "text": "Then, moving on, there's the observation sheet — the form we'll physically fill in while we're watching each student search. I'm quite happy to design that one on my own, since I've put together very similar forms before.",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 13608
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "C",
+          "text": "And I'll take charge of the data analysis once all the sessions are finished. I've been teaching myself the statistics software over the summer, so it only really makes sense for that part to be mine.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 12024
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "That's a sensible allocation all round. Now, I have to say, the section on research ethics in your draft proposal still looks rather thin to me at the moment.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 10512
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "B",
+          "text": "You're absolutely right, and we know it. We need to do considerably more reading on informed consent and on data protection before we can write that particular section up to the standard you'd expect.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 12264
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "C",
+          "text": "What about the presentation slides for the end-of-term showcase — should we make a start on those now, while we've got a bit of momentum behind us?",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 8952
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "A",
+          "text": "No, I'd leave the slides right until the very end. There's honestly no point polishing them before you actually have any findings to present, so put those off until later in the process.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 11328
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "B",
+          "text": "That all sounds genuinely manageable now. Thank you — I feel a great deal clearer about who's responsible for which part of the project.",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 9264
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "A",
+          "text": "I'm glad. One last thing on scope: aim for a sample of around twenty students. I know you'd floated forty earlier, but forty is quite unrealistic in the time you've got, and twenty will still give you plenty to work with.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 14784
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "C",
+          "text": "Twenty it is, then. We'll send you the rubric draft by Friday so that you can look it over carefully before our pilot session next week.",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 9144
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "A",
+          "text": "Perfect. Do exactly that, and we'll review it together first thing next week. I really think this is shaping up into a very strong project indeed.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 10608
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The project now focuses on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "how students use the library catalogue."
+                },
+                {
+                  "key": "B",
+                  "text": "how first-years judge the reliability of online sources."
+                },
+                {
+                  "key": "C",
+                  "text": "students' reading speeds."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s002"
+              ],
+              "explanation": "They narrowed the broad catalogue idea down to how first-years judge whether an online source is trustworthy."
+            },
+            {
+              "number": 22,
+              "prompt": "They will mainly gather data by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "running focus groups."
+                },
+                {
+                  "key": "B",
+                  "text": "observing students as they search."
+                },
+                {
+                  "key": "C",
+                  "text": "analysing students' essays."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s004"
+              ],
+              "explanation": "They chose short observation sessions over the focus groups they had considered."
+            },
+            {
+              "number": 23,
+              "prompt": "Priya's main concern about the study is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "recruiting enough participants."
+                },
+                {
+                  "key": "B",
+                  "text": "scoring students consistently."
+                },
+                {
+                  "key": "C",
+                  "text": "the cost of the software."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s006"
+              ],
+              "explanation": "She says recruitment is fine this time; her worry is consistency of scoring."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor recommends that they",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "shorten each session."
+                },
+                {
+                  "key": "B",
+                  "text": "agree a shared scoring rubric."
+                },
+                {
+                  "key": "C",
+                  "text": "reduce the sample size."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s007"
+              ],
+              "explanation": "He advises agreeing a detailed scoring rubric in advance and scoring the first sessions together."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What is the current status of each part of the project? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "has already been completed"
+            },
+            {
+              "key": "B",
+              "text": "still needs further reading"
+            },
+            {
+              "key": "C",
+              "text": "will be done by both students together"
+            },
+            {
+              "key": "D",
+              "text": "is Priya's responsibility"
+            },
+            {
+              "key": "E",
+              "text": "is Sam's responsibility"
+            },
+            {
+              "key": "F",
+              "text": "has been put off until later"
+            }
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "the literature review",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s010"
+              ],
+              "explanation": "The literature review is finished and fully written up."
+            },
+            {
+              "number": 26,
+              "prompt": "the scoring rubric",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s012"
+              ],
+              "explanation": "Priya and Sam will draft the rubric together."
+            },
+            {
+              "number": 27,
+              "prompt": "the observation sheet",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s013"
+              ],
+              "explanation": "Priya is happy to design the observation sheet on her own."
+            },
+            {
+              "number": 28,
+              "prompt": "the data analysis",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s014"
+              ],
+              "explanation": "Sam will take charge of the data analysis using the statistics software."
+            },
+            {
+              "number": 29,
+              "prompt": "the section on ethics",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s016"
+              ],
+              "explanation": "The ethics section is thin and needs much more reading on consent and data protection."
+            },
+            {
+              "number": 30,
+              "prompt": "the presentation slides",
+              "answer": "F",
+              "evidenceSegmentIds": [
+                "p3_s018"
+              ],
+              "explanation": "The tutor says to leave the slides until the very end."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the history of libraries and printing",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-US-JennyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Good afternoon. Today I want to trace the long history of the library, from the ancient world right through to the digital present, and I want to link that story to the parallel history of how we have reproduced the written word.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 12888
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "We should begin, as almost everyone does, with the great library of Alexandria in Egypt, founded in the third century before the common era. Its ambition was frankly staggering: to collect a copy of every single book in the entire known world.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 15432
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "The texts held there were not books as we would recognise them at all. They were scrolls, and the writing surface was papyrus, a material made from a reed that grew in abundance along the banks of the River Nile.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 12288
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "Papyrus was wonderfully flexible and relatively cheap to produce, but it was also fragile, and it did not survive damp climates at all well. That fragility, as much as any famous fire, explains why so very little of Alexandria's collection reaches us today.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 16824
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "Now move forward roughly a thousand years, and the centre of gravity for book production in Europe had shifted firmly to the monasteries. Within each monastery, books were copied out by hand in a dedicated room that was known as the scriptorium.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 14808
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "The work there was extraordinarily painstaking. A single monk might spend the better part of an entire year copying just one large volume, letter by letter, which is precisely why medieval books were so valuable — and why they were so often physically chained to the shelves.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 16608
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Then everything changed in the middle of the fifteenth century. In the German city of Mainz, around fourteen fifty, a craftsman named Johannes Gutenberg perfected a technology that would go on to transform the whole of Europe: the printing press.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 14928
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "The real genius of his system was not the press itself, which he borrowed from wine-making, but the type. Gutenberg used movable type — individual metal letters that could be arranged, inked, printed from, and then broken up and reused for the very next page.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 15984
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "The first major work to come off his new press, and still by far the most famous, was the Bible — a beautifully printed edition that proved beyond doubt that the new method could rival even the finest handwritten manuscripts of the age.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 13680
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "The consequences of all this were nothing short of revolutionary. Once books could be produced in real quantity, the cost of a book collapsed dramatically. What had once been a luxury reserved for princes and bishops slowly became affordable to ordinary readers.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 16176
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "For several centuries after Gutenberg, however, the great majority of libraries remained stubbornly private — the preserve of universities, of churches, and of a handful of wealthy individuals. The general public had little or no access to organised collections.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 16800
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "That situation began to change decisively during the nineteenth century. Across Britain and North America, reformers argued that reading was a genuine public good, and a great wave of free public libraries was established, funded largely from local taxes.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 16296
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "One name towers over this entire movement: the industrialist Andrew Carnegie. Having made an enormous fortune in steel, Carnegie gave much of it away, and he personally funded the building of well over two thousand libraries right around the world.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 14880
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "But building the libraries was only ever half the challenge; the books inside them still had to be found. To manage ever-larger collections, librarians developed the card catalogue, in which every title was recorded on its own small card and neatly filed by author and subject.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 16920
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "The twentieth century then brought its own quiet revolution in reading. In the nineteen thirties, the British publisher Allen Lane launched a series of cheap, pocket-sized editions, and with that the modern paperback was born, putting good literature within reach of almost everyone.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 16464
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "Later decades added microfilm, then computer databases, and eventually the e-book and the vast online archive we now take for granted. Each new format in turn was greeted, quite wrongly as it turned out, as the certain death of the library.",
+          "audio": "audio/p4_s016.mp3",
+          "durationMs": 15144
+        },
+        {
+          "id": "p4_s017",
+          "speaker": "A",
+          "text": "And yet libraries have stubbornly refused to die. If anything, their role has broadened considerably. Today they are valued far less as mere warehouses of books and much more as community hubs — places for study, for meeting, and for reliable access to information.",
+          "audio": "audio/p4_s017.mp3",
+          "durationMs": 17424
+        },
+        {
+          "id": "p4_s018",
+          "speaker": "A",
+          "text": "So the single thread that runs through this entire story is access. Every advance we have looked at, from papyrus to the printing press to the free public library, has been, at its very heart, about widening ordinary people's access to knowledge.",
+          "audio": "audio/p4_s018.mp3",
+          "durationMs": 15384
+        },
+        {
+          "id": "p4_s019",
+          "speaker": "A",
+          "text": "Before we finish, a quick word on why this long history should matter to you as researchers. Understanding how information has been stored and shared over the centuries helps you think far more critically about the sources you rely on every single day.",
+          "audio": "audio/p4_s019.mp3",
+          "durationMs": 14304
+        },
+        {
+          "id": "p4_s020",
+          "speaker": "A",
+          "text": "Consider, if you will, that the very questions Alexandria's librarians once faced — what to collect, how best to organise it, and who should be allowed to use it — are almost exactly the questions that digital libraries are still wrestling with today.",
+          "audio": "audio/p4_s020.mp3",
+          "durationMs": 14856
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD for each answer.",
+          "layout": "notes",
+          "title": "The History of Libraries and Printing — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "At Alexandria, texts were written on ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "papyrus"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s003"
+              ],
+              "explanation": "The writing surface at Alexandria was papyrus, made from a Nile reed."
+            },
+            {
+              "number": 32,
+              "prompt": "In monasteries, books were copied by hand in the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "scriptorium"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "The dedicated copying room was called the scriptorium."
+            },
+            {
+              "number": 33,
+              "prompt": "Gutenberg's key innovation was ______ type.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "movable"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "He used movable metal type that could be rearranged and reused."
+            },
+            {
+              "number": 34,
+              "prompt": "The first major work printed was the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Bible"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s009"
+              ],
+              "explanation": "The famous first major printed work was the Bible."
+            },
+            {
+              "number": 35,
+              "prompt": "Mass printing caused the ______ of a book to collapse.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cost"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Once books could be produced in quantity, the cost of a book collapsed."
+            },
+            {
+              "number": 36,
+              "prompt": "In the 19th century, free ______ libraries were established.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "public"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s012"
+              ],
+              "explanation": "A wave of free public libraries was funded from local taxes."
+            },
+            {
+              "number": 37,
+              "prompt": "The industrialist ______ funded over two thousand libraries.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Carnegie"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s013"
+              ],
+              "explanation": "Andrew Carnegie funded well over two thousand libraries worldwide."
+            },
+            {
+              "number": 38,
+              "prompt": "Librarians organised collections using a ______ catalogue.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "card"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s014"
+              ],
+              "explanation": "They used a card catalogue, with each title recorded on its own card."
+            },
+            {
+              "number": 39,
+              "prompt": "In the 1930s, Allen Lane launched the modern ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "paperback"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s015"
+              ],
+              "explanation": "The cheap pocket-sized editions gave rise to the modern paperback."
+            },
+            {
+              "number": 40,
+              "prompt": "Today libraries are valued as community ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "hubs"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s017"
+              ],
+              "explanation": "Libraries are now valued as community hubs, not just book warehouses."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

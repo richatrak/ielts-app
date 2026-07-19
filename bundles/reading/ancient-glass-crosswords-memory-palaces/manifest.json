@@ -1,0 +1,773 @@
+{
+  "schemaVersion": 2,
+  "section": "reading",
+  "id": "reading/ancient-glass-crosswords-memory-palaces",
+  "title": "Practice Test — Ancient Glass, Crosswords & Memory Palaces",
+  "targetBand": "9",
+  "createdAt": "2026-07-07T23:53:17.828Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "2.0",
+    "ttsProvider": "none"
+  },
+  "timing": {
+    "totalSec": 3600
+  },
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Glassmaking in the Ancient World",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Glass is so thoroughly woven into modern life — in windows, lenses, screens and bottles — that it is easy to forget it ever had to be invented. It is among the first entirely artificial materials that human beings produced: unlike worked stone or carved wood, it exists nowhere in nature in a usable form, apart from the volcanic glass obsidian and the rare glassy splashes created when lightning strikes sand. The earliest deliberately made glass appeared in Mesopotamia and Egypt well over four thousand years ago, initially as small beads and inlays rather than as vessels. Far from being an everyday substance, the new material was a luxury of the highest order, prized alongside gold, silver and imported gemstones in the treasuries of palaces and temples, and buried with kings."
+        },
+        {
+          "id": "B",
+          "text": "The recipe sounds deceptively simple. The body of ancient glass was silica, obtained from crushed quartz pebbles or from carefully selected sands, but silica alone melts at temperatures no ancient furnace could reach. Glassmakers therefore added a flux to lower the melting point: in Egypt this was usually natron, a mineral soda scraped from the beds of desert lakes, while Mesopotamian workshops generally used the ashes of salt-tolerant plants. A third ingredient, lime, entered the mixture — often accidentally, riding in with the sand — and stabilised the finished glass against decay. Getting the proportions right, and holding a wood-fired furnace at around a thousand degrees for many hours, demanded skill, patience and a prodigious quantity of fuel, which is one reason the material remained so costly for so long."
+        },
+        {
+          "id": "C",
+          "text": "Before anyone thought of blowing glass, vessels were built up by a laborious method known as core-forming. The craftsman first modelled a core of clay and dung around the tip of a metal rod, shaping it into the intended interior of the vessel. Hot glass was then trailed or dipped around this core, rolled smooth against a flat stone slab, and decorated with soft threads of contrasting colour that were dragged into feathery zigzag patterns while still warm. Once the piece had cooled slowly in the dying furnace, the rod was withdrawn and the crumbling core scraped out through the neck. The results were rarely bigger than a human fist: little flasks and jars destined to hold perfume, scented oils and cosmetics for those wealthy enough to afford them."
+        },
+        {
+          "id": "D",
+          "text": "Colour was not an afterthought but the very point of the material. By dissolving small quantities of metal oxides in the melt, ancient glassmakers could summon a remarkable palette: copper yielded turquoise blues and, under different furnace conditions, sealing-wax reds; cobalt produced a saturated dark blue that deliberately imitated lapis lazuli, a semi-precious stone imported at great expense from the mountains of Afghanistan; compounds of antimony turned glass an opaque white or yellow. Such recipes were closely guarded. Cuneiform tablets from Mesopotamia record glassmaking instructions in deliberately obscure language, and production appears to have been concentrated in a small number of workshops attached to royal courts and temples, where the craft could be supervised and its secrets contained."
+        },
+        {
+          "id": "E",
+          "text": "By the Late Bronze Age, glass had become an international commodity, and the industry had divided into two distinct stages. Primary workshops, mostly in Egypt and Mesopotamia, melted the raw materials into coloured glass and cast it into portable ingots; secondary workshops scattered around the eastern Mediterranean then remelted these blocks and worked them into finished objects. The most vivid evidence for this trade comes from the seabed. A merchant ship that went down off Uluburun, on the southern coast of modern Turkey, in about 1300 BCE was carrying some 175 glass ingots, most of them cobalt blue, alongside copper, tin, ebony and ivory — a cargo fit for a royal gift exchange, in which glass travelled as an equal among treasures."
+        },
+        {
+          "id": "F",
+          "text": "The transformation of glass from treasure into everyday convenience came surprisingly late, in the middle of the first century BCE, somewhere on the Syro-Palestinian coast of the eastern Mediterranean. There a craftsman discovered that a blob of molten glass gathered on the end of a hollow iron blowpipe could be inflated like a bubble and shaped in moments. Glassblowing cut the time needed to make a vessel from days to minutes, and under Roman rule the consequences were sweeping: cups, bottles and storage jars became cheap enough for ordinary households, and by the first century CE workshops were even producing flat panes for windows. A material once reserved for the tombs of pharaohs had become, within a few generations, almost as unremarkable as pottery."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "Glass in the ancient world — key facts",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Earliest glass objects: small inlays and ______, not vessels",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "beads"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the earliest glass appeared 'initially as small beads and inlays rather than as vessels'."
+            },
+            {
+              "number": 2,
+              "prompt": "Egyptian flux: ______, a mineral soda collected from desert lakes",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "natron"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'in Egypt this was usually natron, a mineral soda scraped from the beds of desert lakes'."
+            },
+            {
+              "number": 3,
+              "prompt": "Core-forming: vessel shaped around a core of dung and ______ on a metal rod",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "clay"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'The craftsman first modelled a core of clay and dung around the tip of a metal rod.'"
+            },
+            {
+              "number": 4,
+              "prompt": "______ gave a dark blue colour that copied the appearance of lapis lazuli",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cobalt"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'cobalt produced a saturated dark blue that deliberately imitated lapis lazuli'."
+            },
+            {
+              "number": 5,
+              "prompt": "Raw coloured glass was cast into portable ______ for trade",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "ingots"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: primary workshops 'melted the raw materials into coloured glass and cast it into portable ingots'."
+            },
+            {
+              "number": 6,
+              "prompt": "Glassblowing: molten glass inflated on the end of a hollow iron ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "blowpipe"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'a blob of molten glass gathered on the end of a hollow iron blowpipe could be inflated like a bubble'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "When glass was first produced, it was considered as valuable as precious metals and stones.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: the new material was 'prized alongside gold, silver and imported gemstones' — a paraphrase of the statement."
+            },
+            {
+              "number": 8,
+              "prompt": "Ancient furnaces were hot enough to melt silica on its own.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B states that 'silica alone melts at temperatures no ancient furnace could reach', which is why a flux was needed."
+            },
+            {
+              "number": 9,
+              "prompt": "Lime was always added to the glass mixture on purpose.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says lime entered the mixture 'often accidentally, riding in with the sand', contradicting the idea of a consistently deliberate addition."
+            },
+            {
+              "number": 10,
+              "prompt": "Vessels made by core-forming were generally modest in size.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the results 'were rarely bigger than a human fist' — a paraphrase of 'modest in size'."
+            },
+            {
+              "number": 11,
+              "prompt": "Written glassmaking instructions from Mesopotamia were composed so that outsiders could not easily follow them.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: recipes were 'closely guarded' and cuneiform tablets record instructions 'in deliberately obscure language'."
+            },
+            {
+              "number": 12,
+              "prompt": "The ship that sank at Uluburun was caught in a storm.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E describes the wreck and its cargo but never explains why the ship went down."
+            },
+            {
+              "number": 13,
+              "prompt": "Roman window panes were of poorer quality than modern window glass.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F mentions the production of flat panes for windows but makes no comparison with modern glass quality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "The Crossword Craze of the 1920s",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "On 21 December 1913, readers of the Sunday edition of the New York World were confronted with a novelty in the paper's 'Fun' supplement: a grid of numbered squares arranged in the shape of a diamond, accompanied by a list of clues and an invitation to fill in the blanks. Its creator, Arthur Wynne, was a journalist from Liverpool who had been asked to devise something fresh for the Christmas issue, and he adapted a word-square game he remembered playing as a child. He called his invention a 'word-cross'; within weeks a typesetting slip had reversed the two halves of the name, and the 'cross-word' — soon shedding its hyphen — was born, almost without anyone noticing."
+        },
+        {
+          "id": "B",
+          "text": "For a decade the puzzle remained a modest local habit. It was troublesome to print — every grid meant hand-setting dozens of tiny numbered squares — and the World's compositors detested it; more than once the editors resolved to drop the feature quietly. Each attempt provoked such a flood of indignant letters that the puzzle was hastily reinstated within days. Other newspapers, meanwhile, showed little interest, dismissing the crossword as a printer's headache with no future. The World thus enjoyed, almost by accident, a ten-year monopoly on what would shortly become the most popular word game on earth, defended not by lawyers or patents but by the stubborn loyalty of its solvers."
+        },
+        {
+          "id": "C",
+          "text": "The turning point came in 1924, when two young New Yorkers, Richard Simon and Max Schuster, opened a publishing house and went looking for a first project. At the suggestion of Simon's aunt, a devoted solver, they paid the World's puzzle editors to compile a collection, and hedged their bets by leaving the firm's name off the cover in case the venture embarrassed them. The Cross Word Puzzle Book appeared that April with a sharpened pencil attached to every copy by a string. It sold out its first printing almost immediately; within a year the partners had shifted hundreds of thousands of copies, and a nervous experiment had turned into the foundation of a publishing empire."
+        },
+        {
+          "id": "D",
+          "text": "What followed was less a fashion than a fever. The Baltimore and Ohio Railroad placed dictionaries in its carriages for the benefit of puzzling commuters, and other lines printed crosswords on the menus of their dining cars. Dressmakers sold fabric patterned with black and white squares, jewellers produced crossword brooches, and a Broadway revue was staged under the title Puzzles of 1925. A popular song lamented a sweetheart lost to the grid, while newspapers reported — with how much accuracy it is difficult now to say — on dinners burned, marriages strained and sermons rewritten as clues. In 1924 and 1925 the crossword was not merely a pastime in the United States; it was, by common consent, the pastime."
+        },
+        {
+          "id": "E",
+          "text": "Not everyone was amused. Librarians complained that reference shelves were being monopolised by solvers, and some libraries rationed access to dictionaries or blacked out the puzzle in their newspaper copies. Editorial writers diagnosed a national sickness: the New York Times, which would not print a puzzle of its own until 1942, sniffed in 1924 that the craze was a primitive form of mental exercise and confidently predicted its imminent death. Across the Atlantic, The Times of London went further, publishing an article under the headline 'An Enslaved America' which calculated, with suspicious precision, the millions of working hours the puzzle was devouring every day and mourned the books that were going unread because of it."
+        },
+        {
+          "id": "F",
+          "text": "Britain's mockery did not last. The crossword crossed the Atlantic within months of the 1924 boom, and British setters soon remade it in their own image. In place of the American style of straightforward definitions, they developed clues built on anagrams, puns, hidden words and elaborate misdirection — the style now known as the cryptic crossword. Its pioneers wrote under theatrical pseudonyms: Edward Powys Mathers, who set fearsome puzzles as 'Torquemada', named himself after the Grand Inquisitor of Spain in cheerful acknowledgement of the suffering he inflicted on his solvers. Even The Times of London capitulated in the end, printing its first crossword in 1930; solving it at speed quietly became one of the unofficial credentials of the English establishment."
+        },
+        {
+          "id": "G",
+          "text": "A century on, the judgement of the sceptics has not aged well. The crossword outlived the dance marathons, the flagpole-sitters and every other celebrated fad of the 1920s, and settled into daily life as a ritual somewhere between exercise and meditation. Psychologists still debate how much puzzling actually protects the ageing brain, but the game's endurance no longer depends on such claims. The crossword survived because the 1920s had stumbled on a perfect formula: a challenge small enough to finish over breakfast, hard enough to feel earned, and renewed, with bureaucratic reliability, every single morning."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A publishing gamble that paid off"
+            },
+            {
+              "key": "ii",
+              "text": "How the puzzle got its inventor and its name"
+            },
+            {
+              "key": "iii",
+              "text": "Disapproval from institutions and the press"
+            },
+            {
+              "key": "iv",
+              "text": "The puzzle remade with deliberate trickery"
+            },
+            {
+              "key": "v",
+              "text": "A feature saved by its own readers"
+            },
+            {
+              "key": "vi",
+              "text": "Proof that puzzles keep the brain young"
+            },
+            {
+              "key": "vii",
+              "text": "A nation in the grip of an obsession"
+            },
+            {
+              "key": "viii",
+              "text": "The decline of the crossword after 1930"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B describes how floods of indignant letters forced the editors to reinstate the puzzle every time they tried to drop it."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C recounts Simon and Schuster's nervous first venture, which became the foundation of a publishing empire."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "vii",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D catalogues the national fever of 1924-25, from railway dictionaries to crossword fashion and songs."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "iii",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E covers the backlash from libraries and from editorial writers on both sides of the Atlantic."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F describes British setters rebuilding the puzzle around anagrams, puns and misdirection — the cryptic style."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "Arthur Wynne's puzzle for the New York World was based on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a game he had known in childhood."
+                },
+                {
+                  "key": "B",
+                  "text": "a puzzle submitted by a reader."
+                },
+                {
+                  "key": "C",
+                  "text": "a feature in a rival newspaper."
+                },
+                {
+                  "key": "D",
+                  "text": "an idea proposed by his editor."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: Wynne 'adapted a word-square game he remembered playing as a child'."
+            },
+            {
+              "number": 20,
+              "prompt": "The World kept publishing the crossword during its first decade mainly because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "its compositors found the grids easy to set."
+                },
+                {
+                  "key": "B",
+                  "text": "readers protested fiercely whenever it was removed."
+                },
+                {
+                  "key": "C",
+                  "text": "rival newspapers had started copying the feature."
+                },
+                {
+                  "key": "D",
+                  "text": "the paper had patented the puzzle's design."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: each attempt to drop the puzzle 'provoked such a flood of indignant letters that the puzzle was hastily reinstated'."
+            },
+            {
+              "number": 21,
+              "prompt": "Simon and Schuster omitted their firm's name from The Cross Word Puzzle Book because they",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "had not yet legally registered their company."
+                },
+                {
+                  "key": "B",
+                  "text": "wanted the World's editors to take the credit."
+                },
+                {
+                  "key": "C",
+                  "text": "feared the book might prove an embarrassment."
+                },
+                {
+                  "key": "D",
+                  "text": "hoped to avoid paying for publication rights."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: they 'hedged their bets by leaving the firm's name off the cover in case the venture embarrassed them'."
+            },
+            {
+              "number": 22,
+              "prompt": "The article 'An Enslaved America' claimed that the crossword was",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "consuming an enormous amount of working time."
+                },
+                {
+                  "key": "B",
+                  "text": "reducing the sales of British newspapers."
+                },
+                {
+                  "key": "C",
+                  "text": "too difficult for the ordinary reader."
+                },
+                {
+                  "key": "D",
+                  "text": "certain to disappear within a year."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the article 'calculated... the millions of working hours the puzzle was devouring every day'; the prediction of imminent death was the New York Times's, not this article's."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "layout": "sentences",
+          "title": "From novelty to institution",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "Every copy of the first crossword book came with a ______ tied to it by a string.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pencil"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: the book appeared 'with a sharpened pencil attached to every copy by a string'."
+            },
+            {
+              "number": 24,
+              "prompt": "One American railway company provided ______ in its carriages for solvers.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "dictionaries"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'The Baltimore and Ohio Railroad placed dictionaries in its carriages for the benefit of puzzling commuters.'"
+            },
+            {
+              "number": 25,
+              "prompt": "The British style of clue-writing, full of misdirection, is called the ______ crossword.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "cryptic"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: the British style is 'now known as the cryptic crossword'."
+            },
+            {
+              "number": 26,
+              "prompt": "The Times of London finally published its own first crossword in ______.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "1930"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'Even The Times of London capitulated in the end, printing its first crossword in 1930.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "The Memory Palace: Does the Ancient Art of Memory Still Matter?",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "According to a story told by Cicero, the poet Simonides of Ceos was the sole survivor when the roof of a banqueting hall collapsed, crushing the guests beyond recognition. Simonides found he could identify the bodies by recalling where each person had been sitting, and in that grim discovery the ancients located the birth of the art of memory: if places could preserve the identities of the dead, they could be made to store anything at all. For two thousand years afterwards, orators, monks and scholars trained themselves to build 'memory palaces' — imagined buildings whose rooms held vivid images standing for the things to be remembered. Today, when every fact lives a search away, the technique survives in the public mind chiefly as a curiosity of competitive memorisation. I want to argue that dismissing it so lightly is a mistake."
+        },
+        {
+          "id": "B",
+          "text": "The method is disarmingly simple. The practitioner chooses a familiar route — a childhood home, a walk to work — and mentally deposits along it a series of images, each deliberately exaggerated, grotesque or absurd, since the mind grips the outrageous far more firmly than the mundane. To recall the material, one simply walks the route again and collects what was left there. The technique, known formally as the method of loci, exploits a bias built deep into our evolutionary inheritance: human memory for places is prodigious, honed over millennia of foraging and wayfinding, while memory for arbitrary lists is feeble. The palace works, in short, by smuggling weak cargo inside a strong vehicle."
+        },
+        {
+          "id": "C",
+          "text": "Modern neuroscience has treated these ancient claims with unexpected respect. When researchers scanned the brains of leading memory athletes — people who can memorise the order of a shuffled pack of cards in well under a minute — they found nothing anatomically unusual; what distinguished the champions was a characteristic pattern of activity in regions governing spatial navigation. More strikingly, the advantage proved teachable. In one training study, volunteers who practised the method of loci for six weeks roughly doubled their performance on word-list tests, and their patterns of brain connectivity had shifted measurably towards those of the athletes. Months later, without further practice, much of the improvement remained. Whatever else the memory palace is, it is not a myth."
+        },
+        {
+          "id": "D",
+          "text": "The obvious retort is that none of this matters any more. Why train the memory when our devices remember for us — flawlessly, permanently and without effort? I concede part of the point at once: nobody should feel diminished for outsourcing telephone numbers, and the medieval scholar's need to carry entire libraries in his head has gone the way of the quill. But the retort confuses two different things: storage and thought. A search engine can hold facts for you; it cannot connect them for you. Understanding happens when knowledge is internal — when facts collide, combine and breed inside a single mind — and a head kept deliberately empty has nothing to think with. The external archive is a magnificent supplement to a furnished mind, and a wretched replacement for one."
+        },
+        {
+          "id": "E",
+          "text": "There are also quieter, more practical returns. Medical students taught the method of loci have used it to master the brutal vocabulary lists of anatomy and pharmacology, and several small classroom trials report that pupils who build palaces retain course material better than classmates who reread and highlight — techniques that research has repeatedly found to be among the least effective ways to study, whatever their popularity. The investment required is trivial: no equipment, no software, a few hours of instruction and a little imagination. If a pill produced comparable improvements in recall, at no cost and with no side effects, it is hard to believe that schools would decline to prescribe it."
+        },
+        {
+          "id": "F",
+          "text": "None of this amounts to a demand that children memorise epic poetry, still less a sentimental campaign against the smartphone. It is simply a recognition that an ancient technique answers a modern question with embarrassing efficiency, and that a civilisation which stores everything and remembers nothing has misunderstood what memory is for. The Greeks made memory a goddess, Mnemosyne, and made her the mother of the Muses: no creation, the genealogy implies, without remembrance. That old myth strikes me as neuroscience by other means. The palace is not a museum. Its rooms are still open, and they are still worth furnishing."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "People remember locations more easily than lists of unconnected items.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'human memory for places is prodigious... while memory for arbitrary lists is feeble' — the statement paraphrases this."
+            },
+            {
+              "number": 28,
+              "prompt": "Memory champions are born with unusually structured brains.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: scans of memory athletes 'found nothing anatomically unusual'; the difference was strategic, not structural."
+            },
+            {
+              "number": 29,
+              "prompt": "The gains produced by loci training vanish soon after practice ends.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'Months later, without further practice, much of the improvement remained' — the statement contradicts this."
+            },
+            {
+              "number": 30,
+              "prompt": "Some memory athletes earn money by giving public demonstrations.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "The passage describes athletes' abilities and brain activity but says nothing about payment or public performances."
+            },
+            {
+              "number": 31,
+              "prompt": "There is nothing shameful about letting a device remember telephone numbers.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: the writer concedes that 'nobody should feel diminished for outsourcing telephone numbers'."
+            },
+            {
+              "number": 32,
+              "prompt": "Children should be required to learn long poems by heart.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'None of this amounts to a demand that children memorise epic poetry' — the writer explicitly disclaims this."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "The writer tells the story of Simonides in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "show that ancient accounts of memory cannot be trusted."
+                },
+                {
+                  "key": "B",
+                  "text": "explain how the link between places and memory was first recognised."
+                },
+                {
+                  "key": "C",
+                  "text": "illustrate the dangers of public gatherings in antiquity."
+                },
+                {
+                  "key": "D",
+                  "text": "demonstrate that Cicero used a memory palace himself."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A presents Simonides's identification of the bodies by seat as the moment 'the ancients located the birth of the art of memory'."
+            },
+            {
+              "number": 34,
+              "prompt": "According to the writer, images placed in a memory palace should be bizarre because",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "strange images are quicker to invent."
+                },
+                {
+                  "key": "B",
+                  "text": "the mind holds on to the outrageous more firmly than the ordinary."
+                },
+                {
+                  "key": "C",
+                  "text": "absurdity makes the practice more entertaining."
+                },
+                {
+                  "key": "D",
+                  "text": "grotesque images fit more naturally into familiar routes."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: images are exaggerated 'since the mind grips the outrageous far more firmly than the mundane'."
+            },
+            {
+              "number": 35,
+              "prompt": "In the fourth paragraph, the writer argues that critics of memory training",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "overstate the reliability of digital devices."
+                },
+                {
+                  "key": "B",
+                  "text": "confuse the storage of facts with thinking about them."
+                },
+                {
+                  "key": "C",
+                  "text": "underestimate how hard the method of loci is to learn."
+                },
+                {
+                  "key": "D",
+                  "text": "are chiefly motivated by commercial interests."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'the retort confuses two different things: storage and thought.'"
+            },
+            {
+              "number": 36,
+              "prompt": "The writer refers to the goddess Mnemosyne in order to suggest that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "creativity depends on what a mind already holds."
+                },
+                {
+                  "key": "B",
+                  "text": "the Greeks anticipated the findings of brain scanning."
+                },
+                {
+                  "key": "C",
+                  "text": "religious belief once strengthened human memory."
+                },
+                {
+                  "key": "D",
+                  "text": "mythology is itself an effective memory aid."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: Mnemosyne as mother of the Muses implies 'no creation... without remembrance' — creativity rests on remembered material."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "The formal name for the memory palace technique is the method of ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "loci"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'The technique, known formally as the method of loci'."
+            },
+            {
+              "number": 38,
+              "prompt": "After six weeks of training, volunteers' brain ______ had moved closer to the pattern seen in memory athletes.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "connectivity"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'their patterns of brain connectivity had shifted measurably towards those of the athletes'."
+            },
+            {
+              "number": 39,
+              "prompt": "The writer describes stored digital information as an external ______, valuable only as a supplement to a well-stocked mind.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "archive"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'The external archive is a magnificent supplement to a furnished mind, and a wretched replacement for one.'"
+            },
+            {
+              "number": 40,
+              "prompt": "Medical students have used the technique to learn the vocabulary of pharmacology and ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "anatomy"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: students used it 'to master the brutal vocabulary lists of anatomy and pharmacology'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1497 @@
+{
+  "schemaVersion": 2,
+  "section": "listening",
+  "id": "listening/city-transport",
+  "title": "Practice Test — City Transport",
+  "targetBand": "9",
+  "createdAt": "2026-07-04T14:34:13.359Z",
+  "generator": {
+    "model": "external",
+    "promptVersion": "1.0",
+    "ttsProvider": "edge-tts"
+  },
+  "timing": {
+    "reviewTimeSec": 120
+  },
+  "parts": [
+    {
+      "part": 1,
+      "scenario": "A caller books an airport shuttle transfer by telephone",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Booking agent",
+          "voice": "en-GB-LibbyNeural"
+        },
+        {
+          "id": "B",
+          "role": "Caller",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p1_s001",
+          "speaker": "A",
+          "text": "Good morning, City Airport Transfers, Anna speaking. How can I help you today?",
+          "audio": "audio/p1_s001.mp3",
+          "durationMs": 6864
+        },
+        {
+          "id": "p1_s002",
+          "speaker": "B",
+          "text": "Hi there. I'd like to book a shuttle to the airport for next week, please, for a small group of us.",
+          "audio": "audio/p1_s002.mp3",
+          "durationMs": 7080
+        },
+        {
+          "id": "p1_s003",
+          "speaker": "A",
+          "text": "Of course, I can sort all of that out for you over the phone. Can I start by taking your name?",
+          "audio": "audio/p1_s003.mp3",
+          "durationMs": 7344
+        },
+        {
+          "id": "p1_s004",
+          "speaker": "B",
+          "text": "Yes, it's Mark, and the surname is Petersen.",
+          "audio": "audio/p1_s004.mp3",
+          "durationMs": 3696
+        },
+        {
+          "id": "p1_s005",
+          "speaker": "A",
+          "text": "Could you just spell the surname for me, so I don't get it wrong on the booking?",
+          "audio": "audio/p1_s005.mp3",
+          "durationMs": 5088
+        },
+        {
+          "id": "p1_s006",
+          "speaker": "B",
+          "text": "Sure. It's Petersen — that's P-E-T-E-R-S-E-N. A lot of people spell it with an O in the middle, but mine is E-R-S-E-N.",
+          "audio": "audio/p1_s006.mp3",
+          "durationMs": 9696
+        },
+        {
+          "id": "p1_s007",
+          "speaker": "A",
+          "text": "Thank you, Petersen with an E. And how many passengers will be travelling altogether?",
+          "audio": "audio/p1_s007.mp3",
+          "durationMs": 6528
+        },
+        {
+          "id": "p1_s008",
+          "speaker": "B",
+          "text": "There'll be four of us in total — that's myself, my wife, and two colleagues from work who are flying out with us.",
+          "audio": "audio/p1_s008.mp3",
+          "durationMs": 6336
+        },
+        {
+          "id": "p1_s009",
+          "speaker": "A",
+          "text": "Four passengers, lovely. And whereabouts in the city would you like the driver to collect you all?",
+          "audio": "audio/p1_s009.mp3",
+          "durationMs": 7200
+        },
+        {
+          "id": "p1_s010",
+          "speaker": "B",
+          "text": "We're all staying at the same place, the Kingsway Hotel, right in the city centre. It's easiest if we're picked up from there.",
+          "audio": "audio/p1_s010.mp3",
+          "durationMs": 8136
+        },
+        {
+          "id": "p1_s011",
+          "speaker": "A",
+          "text": "The Kingsway Hotel, yes, I know it well; there's a good drop-off point right outside. And which airport, or rather which terminal, are you heading to?",
+          "audio": "audio/p1_s011.mp3",
+          "durationMs": 11328
+        },
+        {
+          "id": "p1_s012",
+          "speaker": "B",
+          "text": "It's the main international airport, and our flight goes from Terminal 2.",
+          "audio": "audio/p1_s012.mp3",
+          "durationMs": 4728
+        },
+        {
+          "id": "p1_s013",
+          "speaker": "A",
+          "text": "Terminal 2, noted. It's worth being precise, because some of our drivers just assume everyone wants Terminal 1, and then there's a mad dash across. What date is the trip?",
+          "audio": "audio/p1_s013.mp3",
+          "durationMs": 13152
+        },
+        {
+          "id": "p1_s014",
+          "speaker": "B",
+          "text": "It's for the fourteenth of March, so a couple of weeks from now.",
+          "audio": "audio/p1_s014.mp3",
+          "durationMs": 4104
+        },
+        {
+          "id": "p1_s015",
+          "speaker": "A",
+          "text": "The fourteenth of March, got it. And roughly what time does your flight actually depart?",
+          "audio": "audio/p1_s015.mp3",
+          "durationMs": 6840
+        },
+        {
+          "id": "p1_s016",
+          "speaker": "B",
+          "text": "The flight itself is at eight in the morning, so obviously we'll need to be at the terminal in very good time before that.",
+          "audio": "audio/p1_s016.mp3",
+          "durationMs": 6480
+        },
+        {
+          "id": "p1_s017",
+          "speaker": "A",
+          "text": "In that case, given the morning traffic, I'd strongly recommend a pick-up at a quarter to five — so that's 4:45 in the morning — which should get you there with plenty to spare.",
+          "audio": "audio/p1_s017.mp3",
+          "durationMs": 11712
+        },
+        {
+          "id": "p1_s018",
+          "speaker": "B",
+          "text": "That sounds sensible, if a little painful. Let's go with 4:45, then.",
+          "audio": "audio/p1_s018.mp3",
+          "durationMs": 6240
+        },
+        {
+          "id": "p1_s019",
+          "speaker": "A",
+          "text": "Now, for four passengers travelling with airport luggage, I'd suggest a minibus rather than a standard saloon car, so nobody's squashed.",
+          "audio": "audio/p1_s019.mp3",
+          "durationMs": 9768
+        },
+        {
+          "id": "p1_s020",
+          "speaker": "B",
+          "text": "A minibus sounds ideal, thank you. We'll all have suitcases with us.",
+          "audio": "audio/p1_s020.mp3",
+          "durationMs": 5832
+        },
+        {
+          "id": "p1_s021",
+          "speaker": "A",
+          "text": "Let me just calculate the fare for you. For that distance, and with the very early start, the total comes to sixty pounds — that's 60 all in, with no hidden extras or surcharges.",
+          "audio": "audio/p1_s021.mp3",
+          "durationMs": 12816
+        },
+        {
+          "id": "p1_s022",
+          "speaker": "B",
+          "text": "That's very reasonable, actually. Can I go ahead and pay for it now?",
+          "audio": "audio/p1_s022.mp3",
+          "durationMs": 5784
+        },
+        {
+          "id": "p1_s023",
+          "speaker": "A",
+          "text": "You're welcome to pay the driver on the day if you prefer, but most people choose to pay by card in advance over the phone, and it's one less thing to think about at five in the morning.",
+          "audio": "audio/p1_s023.mp3",
+          "durationMs": 10704
+        },
+        {
+          "id": "p1_s024",
+          "speaker": "B",
+          "text": "That makes sense — I'll pay by card right now, then, if that's alright.",
+          "audio": "audio/p1_s024.mp3",
+          "durationMs": 4464
+        },
+        {
+          "id": "p1_s025",
+          "speaker": "A",
+          "text": "Perfect. Just one thing to be aware of — each passenger is allowed one large item of luggage plus a small bag; if anyone has more than that, we'll need to send a bigger vehicle instead.",
+          "audio": "audio/p1_s025.mp3",
+          "durationMs": 13320
+        },
+        {
+          "id": "p1_s026",
+          "speaker": "B",
+          "text": "One large item of luggage each is more than enough for us, so that's no problem at all.",
+          "audio": "audio/p1_s026.mp3",
+          "durationMs": 5256
+        },
+        {
+          "id": "p1_s027",
+          "speaker": "A",
+          "text": "Wonderful. I'll text you a confirmation and the driver's mobile number the night before, so you'll know exactly who to expect and where they'll be waiting for you.",
+          "audio": "audio/p1_s027.mp3",
+          "durationMs": 11040
+        },
+        {
+          "id": "p1_s031",
+          "speaker": "B",
+          "text": "That's helpful. And just so I know, whereabouts should we actually stand? The Kingsway has quite a large entrance, and I'd hate for us to be waiting at the wrong door in the dark.",
+          "audio": "audio/p1_s031.mp3",
+          "durationMs": 11472
+        },
+        {
+          "id": "p1_s032",
+          "speaker": "A",
+          "text": "Good thinking. The driver will always pull up on the main road side, by the revolving doors under the canopy, rather than round the back where the deliveries go. Just look out for a silver minibus with our logo on the side.",
+          "audio": "audio/p1_s032.mp3",
+          "durationMs": 15264
+        },
+        {
+          "id": "p1_s033",
+          "speaker": "B",
+          "text": "Perfect, the main entrance under the canopy. And would you also be able to arrange the return transfer for us, coming back from the airport a week later?",
+          "audio": "audio/p1_s033.mp3",
+          "durationMs": 9696
+        },
+        {
+          "id": "p1_s034",
+          "speaker": "A",
+          "text": "Absolutely, I can book the return leg at the same time and give you a small discount for booking both together. Just let me know the flight number and the landing time once you've got them confirmed.",
+          "audio": "audio/p1_s034.mp3",
+          "durationMs": 13128
+        },
+        {
+          "id": "p1_s035",
+          "speaker": "B",
+          "text": "Brilliant, I'll email those over to you this evening once I've double-checked the details with the others.",
+          "audio": "audio/p1_s035.mp3",
+          "durationMs": 5760
+        },
+        {
+          "id": "p1_s028",
+          "speaker": "B",
+          "text": "Great. Actually, one quick question — will the driver wait if we're a few minutes late coming out of the hotel?",
+          "audio": "audio/p1_s028.mp3",
+          "durationMs": 7392
+        },
+        {
+          "id": "p1_s029",
+          "speaker": "A",
+          "text": "Yes, the driver will happily wait up to ten minutes at no extra charge, and they'll always ring your mobile the moment they pull up outside.",
+          "audio": "audio/p1_s029.mp3",
+          "durationMs": 9048
+        },
+        {
+          "id": "p1_s030",
+          "speaker": "B",
+          "text": "That's really reassuring to hear. Thank you so much for your help, Anna. Goodbye.",
+          "audio": "audio/p1_s030.mp3",
+          "durationMs": 7248
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the booking form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "form",
+          "title": "City Airport Transfers — Booking Form",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Caller's surname: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Petersen"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s006"
+              ],
+              "explanation": "The caller spells his surname P-E-T-E-R-S-E-N, Petersen."
+            },
+            {
+              "number": 2,
+              "prompt": "Number of passengers: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "four",
+                "4"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s008"
+              ],
+              "explanation": "There will be four passengers in total."
+            },
+            {
+              "number": 3,
+              "prompt": "Pick-up point: the ______ Hotel",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Kingsway"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s010"
+              ],
+              "explanation": "They will be collected from the Kingsway Hotel in the city centre."
+            },
+            {
+              "number": 4,
+              "prompt": "Destination: Terminal ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "2"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s012"
+              ],
+              "explanation": "The flight departs from Terminal 2; Terminal 1 is the distractor."
+            },
+            {
+              "number": 5,
+              "prompt": "Date of travel: the fourteenth of ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "March"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s014"
+              ],
+              "explanation": "The trip is booked for the fourteenth of March."
+            },
+            {
+              "number": 6,
+              "prompt": "Pick-up time: ______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "4:45"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s017"
+              ],
+              "explanation": "The recommended pick-up time is 4:45 in the morning."
+            },
+            {
+              "number": 7,
+              "prompt": "Vehicle type: ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "minibus"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s019"
+              ],
+              "explanation": "A minibus is suggested for four passengers with luggage."
+            },
+            {
+              "number": 8,
+              "prompt": "Total fare: £______",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "60"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s021"
+              ],
+              "explanation": "The total fare is sixty pounds, stated as 60 all in."
+            },
+            {
+              "number": 9,
+              "prompt": "Payment method: by ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "card"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s023"
+              ],
+              "explanation": "The caller chooses to pay by card in advance."
+            },
+            {
+              "number": 10,
+              "prompt": "Each passenger may bring one large item of ______",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "luggage"
+              ],
+              "evidenceSegmentIds": [
+                "p1_s025"
+              ],
+              "explanation": "Each passenger is allowed one large item of luggage plus a small bag."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "scenario": "A talk introducing a new city bike-share scheme",
+      "prepTimeSec": 30,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Scheme spokesperson",
+          "voice": "en-AU-WilliamNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p2_s001",
+          "speaker": "A",
+          "text": "Thanks very much for coming along this evening. I'm here to tell you all about CityCycle, the brand-new bike-share scheme that the council is about to roll out right across the city.",
+          "audio": "audio/p2_s001.mp3",
+          "durationMs": 9432
+        },
+        {
+          "id": "p2_s002",
+          "speaker": "A",
+          "text": "For anyone who hasn't come across one before, a bike-share scheme simply lets you pick up a bicycle from one docking station, ride it wherever you happen to need to go, and then drop it off again at any other station in the network.",
+          "audio": "audio/p2_s002.mp3",
+          "durationMs": 11616
+        },
+        {
+          "id": "p2_s003",
+          "speaker": "A",
+          "text": "We actually ran a fairly small trial last year, with just two hundred bikes in the very centre of town, and it proved so popular that we're now expanding the whole thing quite dramatically.",
+          "audio": "audio/p2_s003.mp3",
+          "durationMs": 9600
+        },
+        {
+          "id": "p2_s004",
+          "speaker": "A",
+          "text": "Let me start with the question everyone asks first: when does it actually launch? Now, some of the early leaflets we printed did say the spring, but I'm afraid that was always a little optimistic.",
+          "audio": "audio/p2_s004.mp3",
+          "durationMs": 11280
+        },
+        {
+          "id": "p2_s005",
+          "speaker": "A",
+          "text": "The confirmed launch date is now the first of June, so it'll be up and running just in time for the summer holidays and the better weather.",
+          "audio": "audio/p2_s005.mp3",
+          "durationMs": 6864
+        },
+        {
+          "id": "p2_s006",
+          "speaker": "A",
+          "text": "The next thing people always want to know is: how do I actually hire one of the bikes? During the trial, you could simply tap a bank card on the docking station and off you went.",
+          "audio": "audio/p2_s006.mp3",
+          "durationMs": 9624
+        },
+        {
+          "id": "p2_s007",
+          "speaker": "A",
+          "text": "We've now moved away from that system completely. From launch day, the only way to unlock a bike will be through the CityCycle app on your phone, which conveniently also shows you exactly where the nearest available bike is parked.",
+          "audio": "audio/p2_s007.mp3",
+          "durationMs": 12216
+        },
+        {
+          "id": "p2_s008",
+          "speaker": "A",
+          "text": "Now, on to pricing, because I know full well that's what really matters to most of you sitting here tonight. We've deliberately kept it very simple and very cheap.",
+          "audio": "audio/p2_s008.mp3",
+          "durationMs": 9192
+        },
+        {
+          "id": "p2_s009",
+          "speaker": "A",
+          "text": "Here's the key point to remember: the first thirty minutes of every single journey are completely free of charge. After that, it's just one pound for each additional half hour you keep the bike.",
+          "audio": "audio/p2_s009.mp3",
+          "durationMs": 10392
+        },
+        {
+          "id": "p2_s010",
+          "speaker": "A",
+          "text": "And since the overwhelming majority of city journeys take well under half an hour anyway, the plain truth is that most of your trips will end up costing you absolutely nothing at all.",
+          "audio": "audio/p2_s010.mp3",
+          "durationMs": 9024
+        },
+        {
+          "id": "p2_s011",
+          "speaker": "A",
+          "text": "So, what's genuinely new this time compared with last year's little trial? Well, there are a few things that I think you'll be really rather pleased about.",
+          "audio": "audio/p2_s011.mp3",
+          "durationMs": 8664
+        },
+        {
+          "id": "p2_s012",
+          "speaker": "A",
+          "text": "First and foremost, the entire fleet is now electric — every single bike has a battery and a small motor to give you a gentle push up the hills, which the old trial bikes most certainly did not have.",
+          "audio": "audio/p2_s012.mp3",
+          "durationMs": 10344
+        },
+        {
+          "id": "p2_s013",
+          "speaker": "A",
+          "text": "Second, and this is a big one for shift workers, the scheme will now run right around the clock. The trial shut down completely at eleven at night, but the new bikes will be available twenty-four hours a day, every day.",
+          "audio": "audio/p2_s013.mp3",
+          "durationMs": 12216
+        },
+        {
+          "id": "p2_s014",
+          "speaker": "A",
+          "text": "People do sometimes ask me about helmets and child seats — and I'm sorry to say we won't be providing either of those, so please do bring along your own helmet if you'd like to wear one.",
+          "audio": "audio/p2_s014.mp3",
+          "durationMs": 9264
+        },
+        {
+          "id": "p2_s015",
+          "speaker": "A",
+          "text": "Let me finish up by telling you a little about five of the main docking stations, because each one really serves a slightly different sort of purpose within the city.",
+          "audio": "audio/p2_s015.mp3",
+          "durationMs": 8040
+        },
+        {
+          "id": "p2_s016",
+          "speaker": "A",
+          "text": "The Central Station dock is comfortably the largest of them all, with space for well over a hundred bikes at once, so you'll almost always be able to find one waiting there for you.",
+          "audio": "audio/p2_s016.mp3",
+          "durationMs": 8856
+        },
+        {
+          "id": "p2_s017",
+          "speaker": "A",
+          "text": "The Riverside dock is easily the most scenic of the lot; it sits right on the water's edge, and it's the one we'd particularly recommend for a gentle, leisurely ride at the weekend.",
+          "audio": "audio/p2_s017.mp3",
+          "durationMs": 9408
+        },
+        {
+          "id": "p2_s018",
+          "speaker": "A",
+          "text": "The University dock, by contrast, is by far the busiest first thing in the morning, so if you're heading there for a nine o'clock lecture, do set off nice and early, because the bikes disappear astonishingly quickly.",
+          "audio": "audio/p2_s018.mp3",
+          "durationMs": 11304
+        },
+        {
+          "id": "p2_s019",
+          "speaker": "A",
+          "text": "The Hospital dock is reserved mainly for hospital staff during the daytime, so please don't count on finding a free bike there during ordinary working hours; it's really there for the shift teams.",
+          "audio": "audio/p2_s019.mp3",
+          "durationMs": 9792
+        },
+        {
+          "id": "p2_s020",
+          "speaker": "A",
+          "text": "And finally the Market Square dock is the very newest of all of them, only installed last month, and rather cleverly it's entirely solar-powered. Right, I'll happily take any questions you might have now.",
+          "audio": "audio/p2_s020.mp3",
+          "durationMs": 11352
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p2_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "The CityCycle scheme will launch",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "in the spring."
+                },
+                {
+                  "key": "B",
+                  "text": "on the first of June."
+                },
+                {
+                  "key": "C",
+                  "text": "at the end of summer."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s005"
+              ],
+              "explanation": "The confirmed launch is the first of June; the spring is the outdated leaflet distractor."
+            },
+            {
+              "number": 12,
+              "prompt": "From the launch, riders can hire a bike only by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "tapping a bank card."
+                },
+                {
+                  "key": "B",
+                  "text": "using the CityCycle app."
+                },
+                {
+                  "key": "C",
+                  "text": "buying a paper ticket."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s007"
+              ],
+              "explanation": "Hiring is now only via the CityCycle app; the bank card was the old trial method."
+            },
+            {
+              "number": 13,
+              "prompt": "The first thirty minutes of each journey",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "cost one pound."
+                },
+                {
+                  "key": "B",
+                  "text": "are completely free."
+                },
+                {
+                  "key": "C",
+                  "text": "are charged at half price."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s009"
+              ],
+              "explanation": "The first thirty minutes are free; the one-pound charge applies only after that."
+            }
+          ]
+        },
+        {
+          "groupId": "p2_g2",
+          "type": "mc_multi",
+          "instruction": "Choose TWO letters, A–E.",
+          "prompt": "Which TWO features are new compared with last year's trial?",
+          "options": [
+            {
+              "key": "A",
+              "text": "electric bikes"
+            },
+            {
+              "key": "B",
+              "text": "child seats"
+            },
+            {
+              "key": "C",
+              "text": "free helmets"
+            },
+            {
+              "key": "D",
+              "text": "availability twenty-four hours a day"
+            },
+            {
+              "key": "E",
+              "text": "a mobile app"
+            }
+          ],
+          "numbers": [
+            14,
+            15
+          ],
+          "answers": [
+            "A",
+            "D"
+          ],
+          "evidenceSegmentIds": [
+            "p2_s012",
+            "p2_s013",
+            "p2_s014"
+          ],
+          "explanation": "The two genuinely new features are the electric fleet and round-the-clock availability; child seats and helmets are explicitly not provided."
+        },
+        {
+          "groupId": "p2_g3",
+          "type": "matching",
+          "instruction": "What does the speaker say about each docking station? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "the largest, with the most bikes"
+            },
+            {
+              "key": "B",
+              "text": "best for a relaxing weekend ride"
+            },
+            {
+              "key": "C",
+              "text": "busiest on weekday mornings"
+            },
+            {
+              "key": "D",
+              "text": "mainly reserved for staff"
+            },
+            {
+              "key": "E",
+              "text": "the newest and solar-powered"
+            },
+            {
+              "key": "F",
+              "text": "closed overnight"
+            }
+          ],
+          "items": [
+            {
+              "number": 16,
+              "prompt": "the Central Station dock",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p2_s016"
+              ],
+              "explanation": "Central Station is the largest, holding over a hundred bikes."
+            },
+            {
+              "number": 17,
+              "prompt": "the Riverside dock",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p2_s017"
+              ],
+              "explanation": "Riverside is scenic and recommended for a leisurely weekend ride."
+            },
+            {
+              "number": 18,
+              "prompt": "the University dock",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p2_s018"
+              ],
+              "explanation": "The University dock is busiest early on weekday mornings."
+            },
+            {
+              "number": 19,
+              "prompt": "the Hospital dock",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p2_s019"
+              ],
+              "explanation": "The Hospital dock is mainly reserved for staff during the day."
+            },
+            {
+              "number": 20,
+              "prompt": "the Market Square dock",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p2_s020"
+              ],
+              "explanation": "Market Square is the newest dock and is solar-powered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "scenario": "A tutor and two students discuss a fieldwork study on commuting patterns",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Tutor",
+          "voice": "en-GB-SoniaNeural"
+        },
+        {
+          "id": "B",
+          "role": "Emma (student)",
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "id": "C",
+          "role": "Jack (student)",
+          "voice": "en-GB-RyanNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p3_s001",
+          "speaker": "A",
+          "text": "Come in, Emma, Jack, take a seat. So, you're both doing the fieldwork module on urban commuting this term. Talk me through exactly what you're planning to do.",
+          "audio": "audio/p3_s001.mp3",
+          "durationMs": 11112
+        },
+        {
+          "id": "p3_s002",
+          "speaker": "B",
+          "text": "Sure. Broadly speaking, we're interested in how people actually get to work in the city, but we've really tried to make the question a lot more specific than just that.",
+          "audio": "audio/p3_s002.mp3",
+          "durationMs": 10896
+        },
+        {
+          "id": "p3_s003",
+          "speaker": "C",
+          "text": "Right — our main focus is on how people's choice of transport changes depending on how far they live from the centre of the city.",
+          "audio": "audio/p3_s003.mp3",
+          "durationMs": 7464
+        },
+        {
+          "id": "p3_s004",
+          "speaker": "A",
+          "text": "So the distance from the centre is essentially your key variable. And you're predicting, what, that the people living further out tend to drive more?",
+          "audio": "audio/p3_s004.mp3",
+          "durationMs": 8952
+        },
+        {
+          "id": "p3_s005",
+          "speaker": "B",
+          "text": "Exactly that — our hunch is that beyond a certain distance the train becomes the dominant mode of travel, rather than either the car or the bus.",
+          "audio": "audio/p3_s005.mp3",
+          "durationMs": 8616
+        },
+        {
+          "id": "p3_s006",
+          "speaker": "A",
+          "text": "That's a nice clear hypothesis to test. Now, the practical bit — how are you actually going to gather your data out there in the field?",
+          "audio": "audio/p3_s006.mp3",
+          "durationMs": 8232
+        },
+        {
+          "id": "p3_s007",
+          "speaker": "C",
+          "text": "Well, we debated it for a while. We did think about a roadside questionnaire, but stopping people in the street is genuinely difficult, and honestly a bit intrusive too.",
+          "audio": "audio/p3_s007.mp3",
+          "durationMs": 11040
+        },
+        {
+          "id": "p3_s008",
+          "speaker": "B",
+          "text": "So instead we're going to rely on direct observation — literally standing there and counting how many people arrive by each mode of transport at three different transport hubs around the city.",
+          "audio": "audio/p3_s008.mp3",
+          "durationMs": 11064
+        },
+        {
+          "id": "p3_s009",
+          "speaker": "A",
+          "text": "Manual counts can work very well indeed for this sort of study. But let me flag up what I think is the single biggest weakness before you commit yourselves to it.",
+          "audio": "audio/p3_s009.mp3",
+          "durationMs": 9624
+        },
+        {
+          "id": "p3_s010",
+          "speaker": "C",
+          "text": "Is it the fact that we're only going to be looking at three locations in total?",
+          "audio": "audio/p3_s010.mp3",
+          "durationMs": 4560
+        },
+        {
+          "id": "p3_s011",
+          "speaker": "A",
+          "text": "That's part of it, admittedly, but actually my far bigger concern is time. If you only ever count on one single day, your results might simply end up reflecting that particular day's weather, or some one-off event you didn't know about.",
+          "audio": "audio/p3_s011.mp3",
+          "durationMs": 13944
+        },
+        {
+          "id": "p3_s012",
+          "speaker": "B",
+          "text": "That's a really fair point. A sudden rainy day would completely skew how many people we saw arriving by bike, for instance.",
+          "audio": "audio/p3_s012.mp3",
+          "durationMs": 8712
+        },
+        {
+          "id": "p3_s013",
+          "speaker": "A",
+          "text": "Precisely so. Therefore you should try to build some repetition into your design if you possibly can, rather than relying on a single snapshot. Which day of the week were you actually thinking of?",
+          "audio": "audio/p3_s013.mp3",
+          "durationMs": 11928
+        },
+        {
+          "id": "p3_s014",
+          "speaker": "C",
+          "text": "We were originally going to do it on a Monday, mainly to catch people right at the start of the working week.",
+          "audio": "audio/p3_s014.mp3",
+          "durationMs": 6288
+        },
+        {
+          "id": "p3_s015",
+          "speaker": "A",
+          "text": "I'd actually steer clear of a Monday if I were you — they're so often disrupted by delays and cancellations. A proper midweek day, something like a Tuesday, tends to be far more typical of normal, settled commuting behaviour.",
+          "audio": "audio/p3_s015.mp3",
+          "durationMs": 13608
+        },
+        {
+          "id": "p3_s016",
+          "speaker": "B",
+          "text": "Okay, understood. We'll shift all our counts to a Tuesday instead, then.",
+          "audio": "audio/p3_s016.mp3",
+          "durationMs": 6192
+        },
+        {
+          "id": "p3_s017",
+          "speaker": "A",
+          "text": "Good. And here's one strong recommendation from me: do try to supplement your own counts with the published passenger figures from the transport authority. It'll give you something solid to compare your findings against.",
+          "audio": "audio/p3_s017.mp3",
+          "durationMs": 12816
+        },
+        {
+          "id": "p3_s018",
+          "speaker": "C",
+          "text": "Oh, that's a really good idea; we honestly hadn't thought about using their official data at all.",
+          "audio": "audio/p3_s018.mp3",
+          "durationMs": 6096
+        },
+        {
+          "id": "p3_s019",
+          "speaker": "A",
+          "text": "Right, let's get the responsibilities sorted out between you. What's already been taken care of at this stage?",
+          "audio": "audio/p3_s019.mp3",
+          "durationMs": 7200
+        },
+        {
+          "id": "p3_s020",
+          "speaker": "B",
+          "text": "Well, the risk assessment is completely done — I finished writing that up last week, so we're formally cleared to be out on site collecting data.",
+          "audio": "audio/p3_s020.mp3",
+          "durationMs": 8736
+        },
+        {
+          "id": "p3_s021",
+          "speaker": "C",
+          "text": "And I'm going to be the one who books all the equipment we need — the tally counters and the hi-vis jackets — from the department store.",
+          "audio": "audio/p3_s021.mp3",
+          "durationMs": 7704
+        },
+        {
+          "id": "p3_s022",
+          "speaker": "B",
+          "text": "Meanwhile I'll take charge of designing the recording sheet that we'll actually use to log each individual count while we're standing out there.",
+          "audio": "audio/p3_s022.mp3",
+          "durationMs": 7944
+        },
+        {
+          "id": "p3_s023",
+          "speaker": "A",
+          "text": "Don't forget you'll also need formal permission — counting people on what is a private station forecourt means the access request will have to be signed off by the station managers before you turn up.",
+          "audio": "audio/p3_s023.mp3",
+          "durationMs": 10632
+        },
+        {
+          "id": "p3_s024",
+          "speaker": "C",
+          "text": "Right, so the access request goes to the station managers first. And when exactly should we write up the method section of the report?",
+          "audio": "audio/p3_s024.mp3",
+          "durationMs": 8304
+        },
+        {
+          "id": "p3_s025",
+          "speaker": "A",
+          "text": "I'd leave writing up the full report until after the fieldwork itself, obviously, but you can perfectly well draft the method now, since you've only just finished designing it. Send me that draft sometime next week.",
+          "audio": "audio/p3_s025.mp3",
+          "durationMs": 12648
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p3_g1",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "The main focus of the fieldwork is how transport choice changes with",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the weather."
+                },
+                {
+                  "key": "B",
+                  "text": "distance from the city centre."
+                },
+                {
+                  "key": "C",
+                  "text": "the time of day."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s003"
+              ],
+              "explanation": "Their main focus is how transport choice changes with distance from the centre."
+            },
+            {
+              "number": 22,
+              "prompt": "They have decided to collect their data by",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a roadside questionnaire."
+                },
+                {
+                  "key": "B",
+                  "text": "directly counting travellers."
+                },
+                {
+                  "key": "C",
+                  "text": "a smartphone app."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s008"
+              ],
+              "explanation": "They will use direct observation, counting arrivals by mode; the questionnaire was rejected as intrusive."
+            },
+            {
+              "number": 23,
+              "prompt": "The tutor's biggest concern is that",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "there are only three locations."
+                },
+                {
+                  "key": "B",
+                  "text": "counting on a single day may be unrepresentative."
+                },
+                {
+                  "key": "C",
+                  "text": "the equipment is expensive."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s011"
+              ],
+              "explanation": "The tutor's bigger concern is that a single day's count could reflect that day's weather or events."
+            },
+            {
+              "number": 24,
+              "prompt": "The tutor advises them to carry out the counts on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a Monday."
+                },
+                {
+                  "key": "B",
+                  "text": "a Tuesday."
+                },
+                {
+                  "key": "C",
+                  "text": "a weekend."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s015"
+              ],
+              "explanation": "The tutor recommends a midweek day such as a Tuesday, and warns against a Monday."
+            },
+            {
+              "number": 25,
+              "prompt": "The tutor recommends that they also use",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "published passenger figures."
+                },
+                {
+                  "key": "B",
+                  "text": "satellite images."
+                },
+                {
+                  "key": "C",
+                  "text": "interviews with drivers."
+                }
+              ],
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s017"
+              ],
+              "explanation": "The tutor suggests supplementing the counts with published passenger figures from the transport authority."
+            }
+          ]
+        },
+        {
+          "groupId": "p3_g2",
+          "type": "matching",
+          "instruction": "What is the status of each task? Choose from the list A–F.",
+          "options": [
+            {
+              "key": "A",
+              "text": "already completed"
+            },
+            {
+              "key": "B",
+              "text": "Emma's responsibility"
+            },
+            {
+              "key": "C",
+              "text": "Jack's responsibility"
+            },
+            {
+              "key": "D",
+              "text": "needs approval from station managers"
+            },
+            {
+              "key": "E",
+              "text": "to be drafted now"
+            },
+            {
+              "key": "F",
+              "text": "to be left until after the fieldwork"
+            }
+          ],
+          "items": [
+            {
+              "number": 26,
+              "prompt": "the risk assessment",
+              "answer": "A",
+              "evidenceSegmentIds": [
+                "p3_s020"
+              ],
+              "explanation": "Emma finished the risk assessment last week, so it is already completed."
+            },
+            {
+              "number": 27,
+              "prompt": "booking the equipment",
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "p3_s021"
+              ],
+              "explanation": "Jack will book the tally counters and hi-vis jackets."
+            },
+            {
+              "number": 28,
+              "prompt": "designing the recording sheet",
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "p3_s022"
+              ],
+              "explanation": "Emma will design the recording sheet used to log each count."
+            },
+            {
+              "number": 29,
+              "prompt": "the access request",
+              "answer": "D",
+              "evidenceSegmentIds": [
+                "p3_s023"
+              ],
+              "explanation": "The access request must be signed off by the station managers first."
+            },
+            {
+              "number": 30,
+              "prompt": "the method section",
+              "answer": "E",
+              "evidenceSegmentIds": [
+                "p3_s025"
+              ],
+              "explanation": "The method section can be drafted now, while the full report waits until after the fieldwork."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "scenario": "A university lecture on the history of the underground railway",
+      "prepTimeSec": 45,
+      "checkTimeSec": 30,
+      "speakers": [
+        {
+          "id": "A",
+          "role": "Lecturer",
+          "voice": "en-NZ-MollyNeural"
+        }
+      ],
+      "segments": [
+        {
+          "id": "p4_s001",
+          "speaker": "A",
+          "text": "Today we're going to look closely at the history of the urban underground railway, an invention that fundamentally transformed the way people are able to live and work in very large cities.",
+          "audio": "audio/p4_s001.mp3",
+          "durationMs": 12720
+        },
+        {
+          "id": "p4_s002",
+          "speaker": "A",
+          "text": "The story really begins in one particular place. The world's very first underground railway was built in London, driven above all by the sheer, choking congestion of its overcrowded streets.",
+          "audio": "audio/p4_s002.mp3",
+          "durationMs": 13992
+        },
+        {
+          "id": "p4_s003",
+          "speaker": "A",
+          "text": "By the middle of the nineteenth century, London's roads had become so hopelessly clogged with horse-drawn traffic that some genuinely radical solution was clearly needed to get people across the city.",
+          "audio": "audio/p4_s003.mp3",
+          "durationMs": 12432
+        },
+        {
+          "id": "p4_s004",
+          "speaker": "A",
+          "text": "That radical solution, the Metropolitan Railway, opened to the fare-paying public in 1863, carrying its passengers along beneath the busy streets for the very first time in human history.",
+          "audio": "audio/p4_s004.mp3",
+          "durationMs": 13512
+        },
+        {
+          "id": "p4_s005",
+          "speaker": "A",
+          "text": "Now, we all take smooth electric trains completely for granted these days, but back in 1863 there was simply no practical electric traction available, so those first underground trains had to be pulled along by steam locomotives.",
+          "audio": "audio/p4_s005.mp3",
+          "durationMs": 15768
+        },
+        {
+          "id": "p4_s006",
+          "speaker": "A",
+          "text": "You can readily imagine the obvious problem this created. Running hot steam engines through long, enclosed tunnels quickly filled the stations with thick smoke, and passengers frequently complained, quite bitterly, about the choking fumes.",
+          "audio": "audio/p4_s006.mp3",
+          "durationMs": 16128
+        },
+        {
+          "id": "p4_s007",
+          "speaker": "A",
+          "text": "Ventilation shafts, cut up to the surface, helped the situation a little, but the fumes nonetheless remained genuinely unpleasant, and at times were even considered dangerous to health.",
+          "audio": "audio/p4_s007.mp3",
+          "durationMs": 12096
+        },
+        {
+          "id": "p4_s008",
+          "speaker": "A",
+          "text": "The real breakthrough finally arrived towards the end of the century, and it came with a complete change in power. The switch to electric trains, which began from the 1890s onwards, transformed the whole experience of underground travel.",
+          "audio": "audio/p4_s008.mp3",
+          "durationMs": 16224
+        },
+        {
+          "id": "p4_s009",
+          "speaker": "A",
+          "text": "Electric traction produced no smoke whatsoever, and this meant that, for the very first time, engineers could confidently dig much deeper tunnels without having to worry constantly about ventilating them.",
+          "audio": "audio/p4_s009.mp3",
+          "durationMs": 12984
+        },
+        {
+          "id": "p4_s010",
+          "speaker": "A",
+          "text": "It was at roughly this point that the whole network quietly acquired its famous nickname. Because the new deep-level tunnels were perfectly round, rather like enormous pipes, Londoners simply started calling it the Tube, and that name has stuck firmly ever since.",
+          "audio": "audio/p4_s010.mp3",
+          "durationMs": 17376
+        },
+        {
+          "id": "p4_s011",
+          "speaker": "A",
+          "text": "Let me now say a quick word about how these tunnels were actually constructed, because two strikingly different engineering methods were used at different depths.",
+          "audio": "audio/p4_s011.mp3",
+          "durationMs": 10032
+        },
+        {
+          "id": "p4_s012",
+          "speaker": "A",
+          "text": "The earliest, shallower lines used a delightfully simple technique known as cut-and-cover: essentially you dig a great big trench straight along the line of the street, build your railway down inside it, and then roof the whole thing over again.",
+          "audio": "audio/p4_s012.mp3",
+          "durationMs": 15288
+        },
+        {
+          "id": "p4_s013",
+          "speaker": "A",
+          "text": "The deeper lines, however, needed something distinctly cleverer. Engineers bored them out using a remarkable device called a tunnelling shield, which was a great cylindrical iron frame that protected the workers as they dug forward through the London clay.",
+          "audio": "audio/p4_s013.mp3",
+          "durationMs": 17088
+        },
+        {
+          "id": "p4_s014",
+          "speaker": "A",
+          "text": "The shield allowed tunnels to be driven far below the surface, safely underneath existing buildings and even beneath the river itself, without disturbing anything above.",
+          "audio": "audio/p4_s014.mp3",
+          "durationMs": 11160
+        },
+        {
+          "id": "p4_s015",
+          "speaker": "A",
+          "text": "The underground very soon became deeply woven into the everyday life of the city, and sometimes in genuinely unexpected ways that its original engineers could never have foreseen.",
+          "audio": "audio/p4_s015.mp3",
+          "durationMs": 12024
+        },
+        {
+          "id": "p4_s016",
+          "speaker": "A",
+          "text": "Most dramatically of all, during the Second World War, when bombs were raining down on the city night after night, many thousands of ordinary people sheltered deep underground; the deepest stations were pressed into service and used as air-raid shelters.",
+          "audio": "audio/p4_s016.mp3",
+          "durationMs": 15648
+        },
+        {
+          "id": "p4_s017",
+          "speaker": "A",
+          "text": "Whole communities ended up sleeping down on the platforms, and the authorities eventually provided proper bunks, refreshments, and even small lending libraries for them down there in the dark.",
+          "audio": "audio/p4_s017.mp3",
+          "durationMs": 12528
+        },
+        {
+          "id": "p4_s018",
+          "speaker": "A",
+          "text": "Finally, I want to mention one of the truly great design achievements associated with the underground, and that is its celebrated map.",
+          "audio": "audio/p4_s018.mp3",
+          "durationMs": 9000
+        },
+        {
+          "id": "p4_s019",
+          "speaker": "A",
+          "text": "The earliest maps had tried gamely to show all the lines in their true geographical positions, but the result was hopelessly cluttered, cramped and confusing for the ordinary traveller to read.",
+          "audio": "audio/p4_s019.mp3",
+          "durationMs": 12168
+        },
+        {
+          "id": "p4_s020",
+          "speaker": "A",
+          "text": "Then, in 1931, an engineering draughtsman by the name of Harry Beck proposed something genuinely revolutionary; he simply threw strict geographical accuracy away altogether.",
+          "audio": "audio/p4_s020.mp3",
+          "durationMs": 12912
+        },
+        {
+          "id": "p4_s021",
+          "speaker": "A",
+          "text": "Beck had realised that the map didn't actually need to match the streets up above at all. Instead, he cleverly based his entire design on an electrical circuit diagram, using only straight lines and neat, regular angles.",
+          "audio": "audio/p4_s021.mp3",
+          "durationMs": 15312
+        },
+        {
+          "id": "p4_s022",
+          "speaker": "A",
+          "text": "His circuit-style map turned out to be so beautifully clear that it was rapidly adopted worldwide, and very nearly every metro map you see today, anywhere on the planet, is really a direct descendant of Beck's original idea.",
+          "audio": "audio/p4_s022.mp3",
+          "durationMs": 14712
+        },
+        {
+          "id": "p4_s023",
+          "speaker": "A",
+          "text": "So, from steam and smoke, through electric trains, deep tunnels and that iconic map, that is the broad arc of the underground's first century. Next week, we'll turn our attention to the rise of high-speed rail.",
+          "audio": "audio/p4_s023.mp3",
+          "durationMs": 15024
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "p4_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "layout": "notes",
+          "title": "The History of the Underground Railway — Lecture Notes",
+          "items": [
+            {
+              "number": 31,
+              "prompt": "The world's first underground railway was built in ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "London"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s002"
+              ],
+              "explanation": "The first underground railway was built in London."
+            },
+            {
+              "number": 32,
+              "prompt": "The Metropolitan Railway opened to the public in ______.",
+              "maxWords": 1,
+              "allowNumbers": true,
+              "answers": [
+                "1863"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s004"
+              ],
+              "explanation": "It opened to the public in 1863."
+            },
+            {
+              "number": 33,
+              "prompt": "The first underground trains were pulled by ______ locomotives.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "steam"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s005"
+              ],
+              "explanation": "Before electric power, the trains were pulled by steam locomotives."
+            },
+            {
+              "number": 34,
+              "prompt": "Passengers complained about the choking ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "fumes"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s006"
+              ],
+              "explanation": "Passengers complained about the choking fumes from the steam engines."
+            },
+            {
+              "number": 35,
+              "prompt": "The switch to ______ trains removed the smoke.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "electric"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s008"
+              ],
+              "explanation": "The switch to electric trains removed the smoke problem."
+            },
+            {
+              "number": 36,
+              "prompt": "The network's famous nickname is the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Tube"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s010"
+              ],
+              "explanation": "Because the deep tunnels were round like pipes, it was nicknamed the Tube."
+            },
+            {
+              "number": 37,
+              "prompt": "Deep tunnels were dug using a tunnelling ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "shield"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s013"
+              ],
+              "explanation": "Deep lines were bored using a tunnelling shield."
+            },
+            {
+              "number": 38,
+              "prompt": "During the war, deep stations were used as air-raid ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "shelters"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s016"
+              ],
+              "explanation": "During the Second World War the deep stations were used as air-raid shelters."
+            },
+            {
+              "number": 39,
+              "prompt": "The famous map was designed by Harry ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Beck"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s020"
+              ],
+              "explanation": "The revolutionary map was designed by Harry Beck."
+            },
+            {
+              "number": 40,
+              "prompt": "Beck based his map on an electrical ______ diagram.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "circuit"
+              ],
+              "evidenceSegmentIds": [
+                "p4_s021"
+              ],
+              "explanation": "Beck based his design on an electrical circuit diagram."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

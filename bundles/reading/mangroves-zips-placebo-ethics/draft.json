@@ -1,0 +1,765 @@
+{
+  "schemaVersion": 2,
+  "title": "Practice Test — Mangroves, Zips & Placebo Ethics",
+  "targetBand": "9",
+  "promptVersion": "2.0",
+  "section": "reading",
+  "passages": [
+    {
+      "passage": 1,
+      "title": "Mangrove forests: coastal engineers between land and sea",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Where the land dissolves into the sea along tropical and subtropical coastlines, a peculiar forest takes root in conditions that would kill almost any other tree. Mangroves are not a single species but a loose assembly of some seventy salt-tolerant trees and shrubs that have independently evolved the ability to live with their feet in salt water. Twice a day the tide floods their roots and then retreats, leaving behind a soft, oxygen-poor mud that most plants cannot penetrate. Rather than merely enduring this hostile zone, mangroves have come to define it, building the very shoreline they inhabit. Ecologists sometimes call them coastal engineers, because the forest does not simply occupy the boundary between land and sea; it actively reshapes that boundary, trapping sediment, blunting waves and creating habitat where none existed before."
+        },
+        {
+          "id": "B",
+          "text": "Living in seawater poses a chemical problem as much as a physical one, for salt that enters a plant in large quantities is toxic. Different mangroves solve this in different ways. Some species, the salt excluders, filter seawater at the root, their tissues acting like an ultrafine membrane that turns away most of the salt before it can rise into the trunk. Others admit the salt but expel it, pumping the excess out through specialised glands on the leaves, where it dries into visible white crystals that the wind and rain eventually carry away. A third strategy is simply to store the surplus salt in ageing leaves and then shed them. All these mechanisms are demanding in energy, which is one reason mangrove trees grow more slowly than their freshwater relatives and rarely reach great height in the harshest sites."
+        },
+        {
+          "id": "C",
+          "text": "The most conspicuous feature of a mangrove forest is its tangle of roots. Because the mud is starved of oxygen, ordinary underground roots would suffocate, so many mangroves breathe through structures that project into the air. Some send up thousands of pencil-thin spikes, called pneumatophores, which stand around the trunk like a bed of nails and draw in air through tiny pores. Others, notably the red mangroves, prop themselves above the water on arching stilt roots that branch downward from the trunk. This dense lattice does more than support the tree and supply it with air. As tides wash through the thicket, the roots slow the water and cause suspended particles of silt and clay to settle out, so that mud accumulates and the shoreline gradually creeps seaward. In this way the forest manufactures its own foundation."
+        },
+        {
+          "id": "D",
+          "text": "The submerged portion of this root system is one of the richest nurseries in the sea. Sheltered from the open water, the spaces between the roots offer young fish, prawns and crabs a refuge where larger predators cannot easily follow, and an abundance of food in the form of fallen leaves and the microbes that decompose them. A striking proportion of the fish caught on tropical coasts spend part of their early lives among mangroves before moving out to coral reefs or the open ocean. The forest also supports specialised creatures found nowhere else, such as tree-climbing crabs and mud-skipping fish that gulp air at low tide. Birds and monkeys also forage in the canopy above. Few habitats of comparable size shelter such a dense concentration of animal life."
+        },
+        {
+          "id": "E",
+          "text": "For the people who live behind them, mangroves perform a service that is easy to overlook until it is lost. A belt of mangrove forest absorbs the energy of incoming waves, and during storms it can lower the height of a surge before it reaches inhabited land. After the catastrophic tsunami of 2004, surveys of the affected coastlines suggested that villages sheltered behind wide stretches of mangrove had, on average, suffered less damage and fewer deaths than comparable settlements on cleared shores, though the size of the effect remains debated. Even in ordinary weather, the roots hold the coast together, resisting the erosion that open beaches suffer with every tide. Where mangroves have been removed to make way for shrimp ponds or seafront hotels, coastlines have often begun to retreat and flooding has grown worse."
+        },
+        {
+          "id": "F",
+          "text": "Recently mangroves have attracted attention for a quieter service still. The waterlogged, airless mud in which they grow preserves fallen leaves and roots instead of allowing them to rot, so that carbon accumulates in the sediment and can remain locked away for thousands of years. Hectare for hectare, mangroves and other coastal wetlands may bury carbon several times faster than tropical rainforest, a store now known as blue carbon. Yet the forests are vanishing, cleared for aquaculture, agriculture and urban expansion, so that when the mud is dug up or drained its ancient carbon escapes to the atmosphere. Conservationists therefore argue that protecting and replanting mangroves is unusually good value, defending coastlines, sustaining fisheries and slowing climate change at the same time. Restoration, however, succeeds only when the original tidal flows are restored, not merely when seedlings are planted in rows."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r1_g1",
+          "type": "gap_fill",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "notes",
+          "title": "Mangroves — how they cope and what they build",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Ecologists sometimes describe mangroves as coastal ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "engineers"
+              ],
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: 'Ecologists sometimes call them coastal engineers.'"
+            },
+            {
+              "number": 2,
+              "prompt": "Salt excluders remove most salt at the ______ before it can rise into the trunk.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "root"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: salt excluders 'filter seawater at the root'."
+            },
+            {
+              "number": 3,
+              "prompt": "Other species push excess salt out through glands on the ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "leaves"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: they expel salt 'through specialised glands on the leaves'."
+            },
+            {
+              "number": 4,
+              "prompt": "Air is drawn into the tree through thin spikes known as ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "pneumatophores"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: 'thousands of pencil-thin spikes, called pneumatophores'."
+            },
+            {
+              "number": 5,
+              "prompt": "Red mangroves hold themselves above the water on arching ______ roots.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "stilt"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: red mangroves 'prop themselves above the water on arching stilt roots'."
+            },
+            {
+              "number": 6,
+              "prompt": "Carbon stored in the sediment of coastal wetlands is called ______ carbon.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "blue"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: 'a store now known as blue carbon'."
+            }
+          ]
+        },
+        {
+          "groupId": "r1_g2",
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            {
+              "number": 7,
+              "prompt": "Mangroves are made up of many unrelated salt-tolerant species.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A calls them 'a loose assembly of some seventy salt-tolerant trees and shrubs that have independently evolved' the trait — i.e. unrelated."
+            },
+            {
+              "number": 8,
+              "prompt": "Every mangrove species removes salt through glands on its leaves.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B lists several different strategies; only some species use leaf glands, while excluders filter at the root and others store salt in old leaves."
+            },
+            {
+              "number": 9,
+              "prompt": "Pneumatophores obtain oxygen from the mud surrounding the tree.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C says the mud is oxygen-starved and the spikes 'draw in air' from above, not from the mud."
+            },
+            {
+              "number": 10,
+              "prompt": "The mangrove canopy is home to monkey species found nowhere else on Earth.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D mentions monkeys foraging in the canopy but never says any monkey species is unique to mangroves."
+            },
+            {
+              "number": 11,
+              "prompt": "Most tropical coastal fish spend their entire lives among the mangroves.",
+              "answer": "FALSE",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D says the fish spend only 'part of their early lives among mangroves before moving out' to reefs or the open ocean."
+            },
+            {
+              "number": 12,
+              "prompt": "The scale of the mangroves' protective effect during the 2004 tsunami is still disputed among researchers.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E notes the apparent benefit 'though the size of the effect remains debated'."
+            },
+            {
+              "number": 13,
+              "prompt": "Successful mangrove restoration depends on re-establishing natural tidal flows.",
+              "answer": "TRUE",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: restoration 'succeeds only when the original tidal flows are restored, not merely when seedlings are planted in rows'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "title": "The slow invention of the zip fastener",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "The zip fastener is now so commonplace that we notice it only when it fails. A single garment may carry several, and we operate them without a thought. Yet this small machine, with its two rows of interlocking teeth and a slider that marries them in a single stroke, took the better part of a century to perfect. Its history is not the story of one flash of genius but of a succession of inventors, most of whom died before their idea earned a penny. The zip had to wait for the machinery that could make it cheaply, for the slider that could make it reliable, and finally for the name that could make it fashionable. It is a case study in how slowly a good idea can travel."
+        },
+        {
+          "id": "B",
+          "text": "The first recognisable ancestor appeared in 1851, when Elias Howe, already celebrated for his work on the sewing machine, patented what he called an automatic continuous clothing closure. It was a row of clasps drawn together by a string, and although the drawing survives, Howe never manufactured the device or attempted to sell it. Perhaps distracted by the profits and lawsuits of his sewing machine, he let the patent lapse into obscurity. For more than forty years the idea lay dormant, and when the next inventor took it up he seems to have been entirely unaware that Howe had been there before him. The episode set the pattern for the zip's whole history: a workable concept arriving long before the world was ready to make use of it."
+        },
+        {
+          "id": "C",
+          "text": "That next inventor was Whitcomb Judson, a mechanically minded American who, in 1893, patented a clasp locker intended to spare people the tedium of fastening the many buttons on a pair of high boots. Judson's device was a series of hooks and eyes closed by a sliding guide, and he exhibited it to a curious public at the Chicago World's Fair of that year. Reactions were polite rather than enthusiastic. The mechanism sprang open without warning, jammed with equal suddenness, and was difficult to manufacture consistently. Judson founded a company to promote it, but sales were negligible, and the clasp locker never found a market beyond a few adventurous customers. Its chief significance was that it kept the idea alive and drew in the engineer who would eventually solve its problems."
+        },
+        {
+          "id": "D",
+          "text": "That engineer was Gideon Sundback, a Swedish-born electrical engineer who joined Judson's struggling firm and, by 1913, had rethought the mechanism from first principles. Sundback abandoned the troublesome hooks and eyes in favour of dozens of identical teeth, each with a dimple on one side and a matching bump on the other, so that a tooth on one tape nested precisely into the gap between two teeth on the opposite tape. A slider forced the two rows together or drew them apart, and once closed the teeth held fast under tension. The result, which he called the hookless fastener, was flexible, strong and far less likely to burst open. Sundback had, in essence, invented the zip we use today, though the public would take years to notice."
+        },
+        {
+          "id": "E",
+          "text": "An elegant design was not enough; the teeth had to be produced in their millions, identical to a fraction of a millimetre, or the fastener would not close smoothly. Much of Sundback's effort therefore went not into the fastener itself but into the machine that made it, a device that punched the teeth from a special Y-shaped wire and clamped them onto the cloth tape at a rate no hand could match. This manufacturing breakthrough, quite as much as the design, is what turned a clever curiosity into a product cheap enough for everyday clothing. Without it, the zip would have remained a luxury, and its inventors would have joined the long list of those defeated not by their ideas but by the cost of making them."
+        },
+        {
+          "id": "F",
+          "text": "For all its merits, the fastener still lacked a memorable name, and it was a customer rather than an inventor who supplied one. In 1923 the American rubber company B. F. Goodrich fitted the devices to a line of rubber galoshes and, delighted by the brisk sound the slider made, marketed the boots under the name Zipper. The word was pure onomatopoeia, an imitation of the noise of fastening, and it caught on so completely that it soon detached itself from the boots and attached itself to the fastener. Goodrich had trademarked the name only for its footwear, but the public used zipper for the device itself, and the company's later attempt to defend its trademark failed. The fastener had finally acquired the one thing its earlier forms had lacked: an identity people could remember."
+        },
+        {
+          "id": "G",
+          "text": "Even then, acceptance was gradual. Zips were first taken up for boots, tobacco pouches and money belts, and only in the 1930s did the fashion trade embrace them, encouraged by designers who praised their neatness and by makers of children's clothing. From then on the device spread everywhere, so thoroughly that its tangled origins were forgotten. The zip is often held up as proof that invention is rarely a single moment of inspiration. It is more often a relay, in which each runner carries the idea a little further, and the prize goes not to the first to start but to the one who happens to be holding it when the world is finally ready."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r2_g1",
+          "type": "matching",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "A name born from a sound"
+            },
+            {
+              "key": "ii",
+              "text": "An early idea that was quietly abandoned"
+            },
+            {
+              "key": "iii",
+              "text": "The environmental impact of production"
+            },
+            {
+              "key": "iv",
+              "text": "A public demonstration that disappointed"
+            },
+            {
+              "key": "v",
+              "text": "Rethinking the mechanism from scratch"
+            },
+            {
+              "key": "vi",
+              "text": "Making the parts cheaply enough to sell"
+            },
+            {
+              "key": "vii",
+              "text": "How the fastener reached the fashion world"
+            },
+            {
+              "key": "viii",
+              "text": "The first factory built for fasteners"
+            }
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph B",
+              "answer": "ii",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "B describes Howe's patent, which he never made or sold and allowed to lapse into obscurity."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph C",
+              "answer": "iv",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "C recounts Judson's showing at the Chicago World's Fair, which drew only polite reactions."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph D",
+              "answer": "v",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "D explains how Sundback discarded the old hooks and eyes and redesigned the mechanism with interlocking teeth."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph E",
+              "answer": "vi",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "E is about the machine that mass-produced the teeth cheaply enough for everyday use."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph F",
+              "answer": "i",
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "F tells how the onomatopoeic name Zipper, imitating the sound of the slider, was coined."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "Elias Howe failed to profit from his 1851 invention because he",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "was refused a patent by the authorities."
+                },
+                {
+                  "key": "B",
+                  "text": "never produced or tried to sell the device."
+                },
+                {
+                  "key": "C",
+                  "text": "was copied by a rival before he could act."
+                },
+                {
+                  "key": "D",
+                  "text": "found the sewing machine made it pointless."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'Howe never manufactured the device or attempted to sell it.'"
+            },
+            {
+              "number": 20,
+              "prompt": "Judson's clasp locker was originally designed to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "seal tents against bad weather."
+                },
+                {
+                  "key": "B",
+                  "text": "spare people the effort of buttoning high boots."
+                },
+                {
+                  "key": "C",
+                  "text": "close the seams of rubber galoshes."
+                },
+                {
+                  "key": "D",
+                  "text": "fasten sacks quickly in factories."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: it was 'intended to spare people the tedium of fastening the many buttons on a pair of high boots'."
+            },
+            {
+              "number": 21,
+              "prompt": "The key change Sundback made to the mechanism was to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "fit a second slider for extra reliability."
+                },
+                {
+                  "key": "B",
+                  "text": "replace the hooks and eyes with interlocking teeth."
+                },
+                {
+                  "key": "C",
+                  "text": "make the fastener from rubber instead of metal."
+                },
+                {
+                  "key": "D",
+                  "text": "attach the teeth to a much stronger tape."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: Sundback 'abandoned the troublesome hooks and eyes in favour of dozens of identical teeth'."
+            },
+            {
+              "number": 22,
+              "prompt": "According to the passage, what finally made the zip cheap enough for everyday clothing?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "The interlocking-tooth design itself."
+                },
+                {
+                  "key": "B",
+                  "text": "The popularity of the Zipper galoshes."
+                },
+                {
+                  "key": "C",
+                  "text": "A machine that made the teeth in vast numbers."
+                },
+                {
+                  "key": "D",
+                  "text": "The financial backing of B. F. Goodrich."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E credits 'the machine that made it' — the true manufacturing breakthrough — rather than the design alone."
+            }
+          ]
+        },
+        {
+          "groupId": "r2_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the summary below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "title": "Summary: a century in the making",
+          "items": [
+            {
+              "number": 23,
+              "prompt": "In Howe's device, a row of clasps was drawn together by a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "string"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'a row of clasps drawn together by a string'."
+            },
+            {
+              "number": 24,
+              "prompt": "Judson displayed his invention to the public at the Chicago World's ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "Fair"
+              ],
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "Paragraph C: he exhibited it 'at the Chicago World's Fair of that year'."
+            },
+            {
+              "number": 25,
+              "prompt": "Sundback named his improved design the ______ fastener.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "hookless"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'The result, which he called the hookless fastener'."
+            },
+            {
+              "number": 26,
+              "prompt": "The teeth were punched from a special Y-shaped ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "wire"
+              ],
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: the machine 'punched the teeth from a special Y-shaped wire'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "title": "The ethics of prescribing placebos",
+      "paragraphs": [
+        {
+          "id": "A",
+          "text": "Suppose a patient arrives complaining of a persistent ache for which every test comes back normal, and suppose the doctor, out of options, prescribes a sugar pill described as a powerful analgesic. If the pain fades, has the doctor healed the patient or merely fooled them? The placebo — an inert treatment that works because the patient believes it will — sits at an awkward junction of medicine and ethics. That such treatments can relieve real suffering is no longer seriously disputed. What remains fiercely contested is whether a physician may honourably prescribe one, given that the effect has traditionally seemed to depend on an act of deception. My aim here is to argue that the dilemma, though genuine, has been overstated, and that there is a defensible place for placebos in ordinary care."
+        },
+        {
+          "id": "B",
+          "text": "The evidence that placebos do something is now substantial. In carefully controlled trials, patients given inert pills report measurable reductions in pain, nausea, fatigue and the distress of conditions such as irritable bowel syndrome, and brain imaging has traced these reports to the release of the body's own painkilling chemicals. The effect is strongest for symptoms that are subjective and self-reported, and weakest, or absent, for objective disease processes: a placebo may ease the experience of breathlessness but it will not shrink a tumour or mend a broken bone. This distinction matters, because it marks out the legitimate territory of placebo use. Where a complaint is real but resistant to conventional treatment, and where the burden is chiefly one of suffering rather than of underlying damage, the placebo has something genuine to offer."
+        },
+        {
+          "id": "C",
+          "text": "Against this stands a principle that modern medicine has fought hard to establish: that patients are entitled to the truth. To hand someone a sugar pill while implying it is a drug is to deceive them, and deception, however kindly meant, treats the patient as a means rather than a person capable of deciding for themselves. Critics warn, too, of a corrosive effect on trust. If it became known that doctors routinely dispensed dummies dressed up as medicines, patients might come to doubt every prescription they were given, and the credibility on which all treatment depends would be weakened. On this view the placebo is not a harmless white lie but a threat to the honesty that should govern the relationship between doctor and patient. I take this objection seriously; indeed I think it decisive against one common practice."
+        },
+        {
+          "id": "D",
+          "text": "That practice is the covert placebo — the pill handed over with a misleading description, the patient kept in the dark. Here the critics are right, and the appeal to good intentions does not rescue it. But the assumption smuggled into the whole debate is that a placebo works only if the patient is deceived, and that assumption now looks false. A growing body of research on so-called open-label placebos suggests that inert pills can help even when patients are told plainly that what they are taking contains no active drug. If that finding holds, the supposed conflict between honesty and benefit largely dissolves, for the doctor can offer the placebo openly, explain the reasoning, and leave the choice to the patient."
+        },
+        {
+          "id": "E",
+          "text": "The results, though still early, are striking. In several trials, patients with chronic back pain, irritable bowel syndrome or cancer-related fatigue were given bottles openly labelled as placebo and told, truthfully, that the pills contained no medication but that the ritual of taking them might nonetheless trigger the body's own responses. Many improved compared with those given nothing at all. Why an admitted placebo should work remains uncertain. It may be that the act of taking a pill, the attention of a clinician and the expectation of relief are themselves therapeutic, quite apart from any belief in a chemical. Whatever the mechanism, the practical implication is important: at least some of the benefit of placebos can be had without telling a single lie."
+        },
+        {
+          "id": "F",
+          "text": "None of this licenses a free-for-all. An open-label placebo must still be offered for a suitable complaint, with a candid account of what is and is not known, and never as a substitute for a treatment that would genuinely work better. Nor should the honest version be used as cover for the dishonest one. But within those limits I can see no good reason to withhold from a suffering patient a remedy that is cheap, safe and, on the evidence, sometimes effective, merely because its workings are not fully understood. The old objection assumed that to use a placebo was to lie. Once that assumption is dropped, the ethical case against the placebo loses most of its force, and what remains is not a scandal to be hidden but a modest tool to be used with honesty and care."
+        }
+      ],
+      "questionGroups": [
+        {
+          "groupId": "r3_g1",
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "It is now widely accepted that placebos can relieve genuine suffering.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A: that placebos 'can relieve real suffering is no longer seriously disputed'."
+            },
+            {
+              "number": 28,
+              "prompt": "Placebos work just as well against physical disease as against subjective symptoms.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B says the effect is strongest for subjective symptoms and 'weakest, or absent, for objective disease processes'."
+            },
+            {
+              "number": 29,
+              "prompt": "The writer regards giving a placebo under a false description as ethically acceptable.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "The writer calls the objection 'decisive against' the covert placebo and says 'the critics are right' about that practice."
+            },
+            {
+              "number": 30,
+              "prompt": "Doctors who prescribe placebos should be reported to medical regulators.",
+              "answer": "NOT GIVEN",
+              "evidenceSegmentIds": [
+                "C"
+              ],
+              "explanation": "The writer discusses the ethics of deception but never raises the question of reporting doctors to regulators."
+            },
+            {
+              "number": 31,
+              "prompt": "Placebos can be beneficial even when patients are told the pills contain no active drug.",
+              "answer": "YES",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: open-label placebos 'can help even when patients are told plainly that what they are taking contains no active drug'."
+            },
+            {
+              "number": 32,
+              "prompt": "The way open-label placebos produce their effect is now well understood.",
+              "answer": "NO",
+              "evidenceSegmentIds": [
+                "E"
+              ],
+              "explanation": "Paragraph E: 'Why an admitted placebo should work remains uncertain.'"
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g2",
+          "type": "mc_single",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "number": 33,
+              "prompt": "What is the writer's main purpose in the passage?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "To prove placebos are more effective than conventional drugs."
+                },
+                {
+                  "key": "B",
+                  "text": "To argue that placebos have a legitimate but limited role in care."
+                },
+                {
+                  "key": "C",
+                  "text": "To warn doctors never to use placebos at all."
+                },
+                {
+                  "key": "D",
+                  "text": "To describe how placebos alter activity in the brain."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "A"
+              ],
+              "explanation": "Paragraph A states the aim: to show the dilemma is overstated and that 'there is a defensible place for placebos in ordinary care'."
+            },
+            {
+              "number": 34,
+              "prompt": "According to the passage, the placebo effect is most dependable when treating",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "life-threatening illnesses."
+                },
+                {
+                  "key": "B",
+                  "text": "broken bones and tumours."
+                },
+                {
+                  "key": "C",
+                  "text": "symptoms that patients experience and report themselves."
+                },
+                {
+                  "key": "D",
+                  "text": "conditions with an obvious physical cause."
+                }
+              ],
+              "answer": "C",
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: the effect 'is strongest for symptoms that are subjective and self-reported'."
+            },
+            {
+              "number": 35,
+              "prompt": "The writer accepts that one objection is decisive. Which practice does it rule out?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Giving placebos to patients who request them."
+                },
+                {
+                  "key": "B",
+                  "text": "Prescribing a placebo without telling the patient it is inert."
+                },
+                {
+                  "key": "C",
+                  "text": "Using placebos as controls in clinical trials."
+                },
+                {
+                  "key": "D",
+                  "text": "Labelling a bottle honestly as a placebo."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D identifies the ruled-out practice as the covert placebo, 'the pill handed over with a misleading description'."
+            },
+            {
+              "number": 36,
+              "prompt": "Why does the discovery of open-label placebo effects matter to the writer's argument?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It proves placebos outperform real medicines."
+                },
+                {
+                  "key": "B",
+                  "text": "It shows the conflict between honesty and benefit can largely disappear."
+                },
+                {
+                  "key": "C",
+                  "text": "It means patients no longer need conventional treatment."
+                },
+                {
+                  "key": "D",
+                  "text": "It finally explains exactly how placebos work."
+                }
+              ],
+              "answer": "B",
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: if the finding holds, 'the supposed conflict between honesty and benefit largely dissolves'."
+            }
+          ]
+        },
+        {
+          "groupId": "r3_g3",
+          "type": "gap_fill",
+          "instruction": "Complete the sentences below. Write ONE WORD ONLY from the passage for each answer.",
+          "layout": "sentences",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "Brain imaging links placebo pain relief to the release of the body's own ______ chemicals.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "painkilling"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: 'the release of the body's own painkilling chemicals'."
+            },
+            {
+              "number": 38,
+              "prompt": "A placebo may ease breathlessness but it cannot shrink a ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "tumour",
+                "tumor"
+              ],
+              "evidenceSegmentIds": [
+                "B"
+              ],
+              "explanation": "Paragraph B: a placebo 'will not shrink a tumour or mend a broken bone'."
+            },
+            {
+              "number": 39,
+              "prompt": "In a covert placebo, the pill is handed over with a misleading ______.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "description"
+              ],
+              "evidenceSegmentIds": [
+                "D"
+              ],
+              "explanation": "Paragraph D: 'the pill handed over with a misleading description'."
+            },
+            {
+              "number": 40,
+              "prompt": "The writer concludes that the placebo is a modest ______ to be used with honesty and care.",
+              "maxWords": 1,
+              "allowNumbers": false,
+              "answers": [
+                "tool"
+              ],
+              "evidenceSegmentIds": [
+                "F"
+              ],
+              "explanation": "Paragraph F: what remains is 'a modest tool to be used with honesty and care'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
